@@ -20,6 +20,7 @@ curl -fsSL https://raw.githubusercontent.com/grisuno/LazyOwn/main/bootstrap.sh |
 | `--with-ollama` | Install the local Ollama runtime |
 | `--with-ml` | Install the heavy torch/CUDA + sklearn stack (~2 GB) |
 | `--existing update\|clean\|abort` | Existing-checkout policy without prompting |
+| `--profile light\|full` | Install profile: `full` (default) or `light` (shell + C2 + recon core, no analytics/AI stack; runtime equivalent: `LAZYOWN_PROFILE=light`) |
 | `--run-mode normal\|fast\|none` | Launch mode without prompting |
 | `--no-run` | Install only, do not launch |
 
