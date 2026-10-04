@@ -19,6 +19,8 @@ The installer clones into `~/LazyOwn`, installs dependencies, then asks whether 
 | [[Essentials]] | The 18 commands that cover 80% of engagements |
 | [[Cheatsheet]] | The next 40 frequent commands by goal |
 | [[Architecture]] | How the framework is organized (consumers) |
+| [[Collaboration]] | Multi-operator C2: SSE stream, publish, target locks |
+| [[Beacons]] | Linux BOF beacon: build, deliver, port from Windows |
 | [[C2-and-API]] | Web C2 dashboard and REST API |
 | [[Plugins-Marketplace]] | YAML addons, Lua plugins, YARA + Nuclei |
 

@@ -6,6 +6,8 @@
 - [[Essentials]]
 - [[Cheatsheet]]
 - [[Architecture]]
+- [[Collaboration]]
+- [[Beacons]]
 - [[C2-and-API]]
 - [[Plugins-Marketplace]]
 
