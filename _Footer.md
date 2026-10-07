@@ -1,1 +1,1 @@
-*Generated from the [LazyOwn repository docs](https://github.com/grisuno/LazyOwn) by `scripts/publish_wiki.sh`. Do not edit here — edit the source and re-run the script.*
+Generated offline by readmenator from commit `45c4a6708fa9`. Edits here are overwritten by `readmenator . --rebuild`.
