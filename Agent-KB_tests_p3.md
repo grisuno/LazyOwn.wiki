@@ -69,7 +69,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_engine_from_dict` (method, line 442) `def test_engine_from_dict(self)`
   - `test_engine_from_payload` (method, line 455) `def test_engine_from_payload(self)`
   - `test_engine_empty_payload_falls_back_to_defaults` (method, line 465) `def test_engine_empty_payload_falls_back_to_defaults(self)`
-- Depends on: [`modules/c2_profile_engine.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/modules/c2_profile_engine.py)
+- Depends on: [`modules/c2_profile_engine.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/c2_profile_engine.py)
 
 ## tests/test_c2_route_auth.py
 - Doc: Guard the C2 route-level auth boundaries.
@@ -134,7 +134,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_no_duplicate_all_categories` (method, line 164) `def test_no_duplicate_all_categories(self)`
   - `test_all_categories_count` (method, line 167) `def test_all_categories_count(self)`
   - `test_forward_and_reverse_match` (method, line 172) `def test_forward_and_reverse_match(self)`
-- Depends on: [`modules/categories.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/modules/categories.py)
+- Depends on: [`modules/categories.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/categories.py)
 
 ## tests/test_chain_mode.py
 - Doc: Tests for cli/chain_mode.py.
@@ -169,7 +169,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `fake_input` (method, line 63) `def fake_input(prompt)`
   - `raise_ki` (method, line 179) `def raise_ki(prompt)`
   - `broken` (method, line 212) `def broken(cmd, phase)`
-- Depends on: [`cli/chain_mode.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/chain_mode.py)
+- Depends on: [`cli/chain_mode.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/chain_mode.py)
 
 ## tests/test_ci_strict.py
 - Doc: Contract tests for the strict CI workflow.
@@ -197,7 +197,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_claude_md_does_not_reference_deduplicated_config` (function, line 41) `def test_claude_md_does_not_reference_deduplicated_config(claude_md_text)`
 
 ## tests/test_claudemd_size.py
-- Doc: Enforce a hard cap on `[`CLAUDE.md`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/CLAUDE.md)` size.
+- Doc: Enforce a hard cap on `[`CLAUDE.md`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/CLAUDE.md)` size.
 - Layer: testing
 - Language: py
 - Symbols:
@@ -244,7 +244,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_returns_keys_starting_with_text` (method, line 233) `def test_returns_keys_starting_with_text(self)`
   - `test_no_completion_for_value_position` (method, line 250) `def test_no_completion_for_value_position(self)`
   - `saver` (method, line 72) `def saver(p)`
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/show.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/core/config.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/show.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/config.py)
 
 ## tests/test_cli_command_sets.py
 - Doc: ``cli`` package declarativeness and ``CommandSet`` registration tests.
@@ -254,60 +254,60 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `_add_repo_root_to_syspath` (function, line 24) `def _add_repo_root_to_syspath()`
   - `_load_yaml` (function, line 29) `def _load_yaml()`
   - `_legacy_alias_keys_from_lazyown` (function, line 34) `def _legacy_alias_keys_from_lazyown()`
-  - `TestAliasYamlIntegrity` (class, line 174) `class TestAliasYamlIntegrity`
-  - `TestAliasLoaderSubstitution` (class, line 205) `class TestAliasLoaderSubstitution`
-  - `TestLazyOwnRefactor` (class, line 294) `class TestLazyOwnRefactor`
-  - `TestCommandSetDiscovery` (class, line 321) `class TestCommandSetDiscovery`
-  - `TestRegisterCommandSets` (class, line 353) `class TestRegisterCommandSets`
-  - `TestLazyOwnStillParses` (class, line 391) `class TestLazyOwnStillParses`
-  - `TestPrivateHelperForwarding` (class, line 396) `class TestPrivateHelperForwarding`
-  - `test_yaml_loads` (method, line 175) `def test_yaml_loads(self)`
-  - `test_yaml_keys_match_legacy_set` (method, line 180) `def test_yaml_keys_match_legacy_set(self)`
-  - `test_yaml_count_is_125` (method, line 188) `def test_yaml_count_is_125(self)`
-  - `test_all_values_are_strings` (method, line 191) `def test_all_values_are_strings(self)`
-  - `test_vuln_alias_carries_ansi_escape` (method, line 195) `def test_vuln_alias_carries_ansi_escape(self)`
-  - `test_ls_is_unchanged` (method, line 198) `def test_ls_is_unchanged(self)`
-  - `test_q_is_exit` (method, line 201) `def test_q_is_exit(self)`
-  - `test_load_aliases_substitutes_payload_values` (method, line 211) `def test_load_aliases_substitutes_payload_values(self)`
-  - `test_missing_keys_substitute_to_empty_string` (method, line 233) `def test_missing_keys_substitute_to_empty_string(self)`
-  - `test_none_values_substitute_to_empty_string` (method, line 240) `def test_none_values_substitute_to_empty_string(self)`
-  - `test_aliases_with_no_placeholders_unchanged` (method, line 246) `def test_aliases_with_no_placeholders_unchanged(self)`
-  - `test_loader_rejects_non_mapping` (method, line 254) `def test_loader_rejects_non_mapping(self, tmp_path)`
-  - `test_loader_rejects_non_string_value` (method, line 262) `def test_loader_rejects_non_string_value(self, tmp_path)`
-  - `test_loader_handles_empty_file` (method, line 270) `def test_loader_handles_empty_file(self, tmp_path)`
-  - `test_real_yaml_loads_with_real_payload` (method, line 277) `def test_real_yaml_loads_with_real_payload(self)`
-  - `test_lazy_default_preserves_placeholders` (method, line 286) `def test_lazy_default_preserves_placeholders(self)`
-  - `lazyown_text` (method, line 296) `def lazyown_text(self)`
-  - `test_no_inline_aliases_dict_with_entries` (method, line 299) `def test_no_inline_aliases_dict_with_entries(self, lazyown_text)`
-  - `test_imports_cli_aliases_loader` (method, line 308) `def test_imports_cli_aliases_loader(self, lazyown_text)`
-  - `test_imports_cli_registry` (method, line 311) `def test_imports_cli_registry(self, lazyown_text)`
-  - `test_init_populates_aliases_at_runtime` (method, line 314) `def test_init_populates_aliases_at_runtime(self, lazyown_text)`
-  - `test_init_registers_command_sets` (method, line 317) `def test_init_registers_command_sets(self, lazyown_text)`
-  - `test_discovery_excludes_underscore_modules` (method, line 322) `def test_discovery_excludes_underscore_modules(self)`
-  - `test_discovers_diagnostics_pilot` (method, line 328) `def test_discovers_diagnostics_pilot(self)`
-  - `test_pilot_commandset_subclasses_base` (method, line 334) `def test_pilot_commandset_subclasses_base(self)`
-  - `test_pilot_commandset_declares_phase` (method, line 340) `def test_pilot_commandset_declares_phase(self)`
-  - `test_pilot_commandset_has_do_methods` (method, line 345) `def test_pilot_commandset_has_do_methods(self)`
-  - `test_registers_on_a_minimal_cmd2_instance` (method, line 354) `def test_registers_on_a_minimal_cmd2_instance(self)`
-  - `test_register_skips_failing_commandset_without_aborting` (method, line 366) `def test_register_skips_failing_commandset_without_aborting(self, monkeypatch)`
-  - `test_ast_parse` (method, line 392) `def test_ast_parse(self)`
-  - `_probe_class` (method, line 406) `def _probe_class(self)`
-  - `_shell_class` (method, line 421) `def _shell_class(self)`
-  - `test_private_helper_inert_before_registration` (method, line 434) `def test_private_helper_inert_before_registration(self)`
-  - `test_private_helper_forwards_after_registration` (method, line 439) `def test_private_helper_forwards_after_registration(self)`
-  - `test_dunder_still_refused_after_registration` (method, line 445) `def test_dunder_still_refused_after_registration(self)`
-  - `test_missing_private_raises_not_utils_fallback` (method, line 452) `def test_missing_private_raises_not_utils_fallback(self)`
-  - `_Bare` (class, line 359) `class _Bare(Cmd)`
-  - `_ExplosiveCommandSet` (class, line 371) `class _ExplosiveCommandSet(CommandSet)`
-  - `fake_iter` (method, line 375) `def fake_iter()`
-  - `_Bare` (class, line 383) `class _Bare(Cmd)`
-  - `_Probe` (class, line 411) `class _Probe(LazyOwnCommandSet)`
-  - `_Shell` (class, line 424) `class _Shell(Cmd)`
-  - `__init__` (method, line 372) `def __init__(self)`
-  - `do_probe` (method, line 416) `def do_probe(self, line)`
-  - `__init__` (method, line 425) `def __init__(self)`
-  - `_scope_helper` (method, line 429) `def _scope_helper(self)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/__init__.py), [`cli/aliases.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/aliases.py), [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/commands/_base.py), [`cli/commands/diagnostics.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/commands/diagnostics.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/registry.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/core/config.py)
+  - `TestAliasYamlIntegrity` (class, line 177) `class TestAliasYamlIntegrity`
+  - `TestAliasLoaderSubstitution` (class, line 208) `class TestAliasLoaderSubstitution`
+  - `TestLazyOwnRefactor` (class, line 297) `class TestLazyOwnRefactor`
+  - `TestCommandSetDiscovery` (class, line 324) `class TestCommandSetDiscovery`
+  - `TestRegisterCommandSets` (class, line 356) `class TestRegisterCommandSets`
+  - `TestLazyOwnStillParses` (class, line 394) `class TestLazyOwnStillParses`
+  - `TestPrivateHelperForwarding` (class, line 399) `class TestPrivateHelperForwarding`
+  - `test_yaml_loads` (method, line 178) `def test_yaml_loads(self)`
+  - `test_yaml_keys_match_legacy_set` (method, line 183) `def test_yaml_keys_match_legacy_set(self)`
+  - `test_yaml_count_is_125` (method, line 191) `def test_yaml_count_is_125(self)`
+  - `test_all_values_are_strings` (method, line 194) `def test_all_values_are_strings(self)`
+  - `test_vuln_alias_carries_ansi_escape` (method, line 198) `def test_vuln_alias_carries_ansi_escape(self)`
+  - `test_ls_is_unchanged` (method, line 201) `def test_ls_is_unchanged(self)`
+  - `test_q_is_exit` (method, line 204) `def test_q_is_exit(self)`
+  - `test_load_aliases_substitutes_payload_values` (method, line 214) `def test_load_aliases_substitutes_payload_values(self)`
+  - `test_missing_keys_substitute_to_empty_string` (method, line 236) `def test_missing_keys_substitute_to_empty_string(self)`
+  - `test_none_values_substitute_to_empty_string` (method, line 243) `def test_none_values_substitute_to_empty_string(self)`
+  - `test_aliases_with_no_placeholders_unchanged` (method, line 249) `def test_aliases_with_no_placeholders_unchanged(self)`
+  - `test_loader_rejects_non_mapping` (method, line 257) `def test_loader_rejects_non_mapping(self, tmp_path)`
+  - `test_loader_rejects_non_string_value` (method, line 265) `def test_loader_rejects_non_string_value(self, tmp_path)`
+  - `test_loader_handles_empty_file` (method, line 273) `def test_loader_handles_empty_file(self, tmp_path)`
+  - `test_real_yaml_loads_with_real_payload` (method, line 280) `def test_real_yaml_loads_with_real_payload(self)`
+  - `test_lazy_default_preserves_placeholders` (method, line 289) `def test_lazy_default_preserves_placeholders(self)`
+  - `lazyown_text` (method, line 299) `def lazyown_text(self)`
+  - `test_no_inline_aliases_dict_with_entries` (method, line 302) `def test_no_inline_aliases_dict_with_entries(self, lazyown_text)`
+  - `test_imports_cli_aliases_loader` (method, line 311) `def test_imports_cli_aliases_loader(self, lazyown_text)`
+  - `test_imports_cli_registry` (method, line 314) `def test_imports_cli_registry(self, lazyown_text)`
+  - `test_init_populates_aliases_at_runtime` (method, line 317) `def test_init_populates_aliases_at_runtime(self, lazyown_text)`
+  - `test_init_registers_command_sets` (method, line 320) `def test_init_registers_command_sets(self, lazyown_text)`
+  - `test_discovery_excludes_underscore_modules` (method, line 325) `def test_discovery_excludes_underscore_modules(self)`
+  - `test_discovers_diagnostics_pilot` (method, line 331) `def test_discovers_diagnostics_pilot(self)`
+  - `test_pilot_commandset_subclasses_base` (method, line 337) `def test_pilot_commandset_subclasses_base(self)`
+  - `test_pilot_commandset_declares_phase` (method, line 343) `def test_pilot_commandset_declares_phase(self)`
+  - `test_pilot_commandset_has_do_methods` (method, line 348) `def test_pilot_commandset_has_do_methods(self)`
+  - `test_registers_on_a_minimal_cmd2_instance` (method, line 357) `def test_registers_on_a_minimal_cmd2_instance(self)`
+  - `test_register_skips_failing_commandset_without_aborting` (method, line 369) `def test_register_skips_failing_commandset_without_aborting(self, monkeypatch)`
+  - `test_ast_parse` (method, line 395) `def test_ast_parse(self)`
+  - `_probe_class` (method, line 409) `def _probe_class(self)`
+  - `_shell_class` (method, line 424) `def _shell_class(self)`
+  - `test_private_helper_inert_before_registration` (method, line 437) `def test_private_helper_inert_before_registration(self)`
+  - `test_private_helper_forwards_after_registration` (method, line 442) `def test_private_helper_forwards_after_registration(self)`
+  - `test_dunder_still_refused_after_registration` (method, line 448) `def test_dunder_still_refused_after_registration(self)`
+  - `test_missing_private_raises_not_utils_fallback` (method, line 455) `def test_missing_private_raises_not_utils_fallback(self)`
+  - `_Bare` (class, line 362) `class _Bare(Cmd)`
+  - `_ExplosiveCommandSet` (class, line 374) `class _ExplosiveCommandSet(CommandSet)`
+  - `fake_iter` (method, line 378) `def fake_iter()`
+  - `_Bare` (class, line 386) `class _Bare(Cmd)`
+  - `_Probe` (class, line 414) `class _Probe(LazyOwnCommandSet)`
+  - `_Shell` (class, line 427) `class _Shell(Cmd)`
+  - `__init__` (method, line 375) `def __init__(self)`
+  - `do_probe` (method, line 419) `def do_probe(self, line)`
+  - `__init__` (method, line 428) `def __init__(self)`
+  - `_scope_helper` (method, line 432) `def _scope_helper(self)`
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/__init__.py), [`cli/aliases.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/aliases.py), [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/_base.py), [`cli/commands/diagnostics.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/diagnostics.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/registry.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/config.py)
 
 ## tests/test_cli_enhancements.py
 - Doc: Tests for cli/cli_enhancements.py and the audit CommandSet.
@@ -364,7 +364,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `get_all_commands` (method, line 384) `def get_all_commands(self)`
   - `do_lazynmap` (method, line 387) `def do_lazynmap(self, _)`
   - `do_gobuster` (method, line 390) `def do_gobuster(self, _)`
-- Depends on: [`cli/aliases.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/aliases.py), [`cli/cli_enhancements.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/cli_enhancements.py), [`cli/commands/audit.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/commands/audit.py)
+- Depends on: [`cli/aliases.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/aliases.py), [`cli/cli_enhancements.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/cli_enhancements.py), [`cli/commands/audit.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/audit.py)
 
 ## tests/test_collab_and_onboarding.py
 - Doc: tests/test_collab_and_onboarding.py  Tests for: - Gap #2 (team server): collab_bp UI route, SSE...
@@ -462,7 +462,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_collab_join_uses_c2_port` (method, line 469) `def test_collab_join_uses_c2_port(self, command_src)`
   - `test_collab_join_prints_ui_url` (method, line 472) `def test_collab_join_prints_ui_url(self, command_src)`
   - `test_collab_join_has_docstring` (method, line 475) `def test_collab_join_has_docstring(self, command_src)`
-- Depends on: [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/modules/collab_bp.py)
+- Depends on: [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/collab_bp.py)
 
 ## tests/test_command_allowlist.py
 - Doc: TDD tests for the command allowlist contract.
@@ -483,7 +483,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_uppercase_token_matches` (method, line 95) `def test_uppercase_token_matches(self)`
   - `test_audit_log_appends_jsonl` (method, line 104) `def test_audit_log_appends_jsonl(self, tmp_path)`
   - `test_audit_log_disabled_is_noop` (method, line 116) `def test_audit_log_disabled_is_noop(self, tmp_path)`
-- Depends on: [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/lazyc2/security/command_allowlist.py)
+- Depends on: [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/lazyc2/security/command_allowlist.py)
 
 ## tests/test_command_allowlist_behavior.py
 - Doc: BDD behavior scenarios for the command allowlist contract.
@@ -493,7 +493,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_given_allowlisted_ping_when_checked_then_allowed` (function, line 11) `def test_given_allowlisted_ping_when_checked_then_allowed()`
   - `test_given_rm_when_checked_then_denied` (function, line 18) `def test_given_rm_when_checked_then_denied()`
   - `test_given_injection_when_checked_then_denied` (function, line 26) `def test_given_injection_when_checked_then_denied(tmp_path)`
-- Depends on: [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/lazyc2/security/command_allowlist.py)
+- Depends on: [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/lazyc2/security/command_allowlist.py)
 
 
 Next: [KB_tests_p4.md](Agent-KB_tests_p4)

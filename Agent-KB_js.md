@@ -13,7 +13,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `d` (function, line 6)
   - `h` (function, line 6)
   - `i` (function, line 6)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/show.py)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/show.py)
 
 ## static/js/bootstrap-5.3.0.bundle.min.js
 - Doc: W: !
@@ -48,7 +48,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `_n` (class, line 6)
   - `xn` (class, line 6)
   - `Nn` (class, line 6)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/show.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/show.py)
 
 ## static/js/chart.min.js
 - Doc: xt: !
@@ -143,7 +143,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `ya` (class, line 13)
   - `wa` (class, line 13)
   - `Wa` (class, line 13)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/cli/show.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/45c4a6708fa989eb824592da1ec9d2d8e47e1bfd/lazyown-docker/init.sh)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/show.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/lazyown-docker/init.sh)
 
 
 Next: [KB_js_p2.md](Agent-KB_js_p2)

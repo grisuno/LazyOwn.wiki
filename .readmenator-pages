@@ -150,7 +150,7 @@ Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
 community_0_modules_autonomous_daemon.md
-community_10_skills_claude_md_orchestrator.md
+community_10_modules_metrics.md
 community_11_modules_kerberos_core.md
 community_12_modules_saas_attacks.md
 community_13_modules_polymorphic_engine.md
@@ -165,12 +165,12 @@ community_20_test.md
 community_21_tools.md
 community_22_orphans.md
 community_2_cli.md
-community_3_lazyc2_security.md
+community_3_modules_lazyc2.md
 community_4_modules_wizard.md
 community_5_lazygui_panels.md
 community_6_modules_world_model.md
-community_7_modules_lazy_rbac.md
-community_8_static_js.md
-community_9_skills_hermes_lazyown.md
+community_7_static_js.md
+community_8_skills_hermes_lazyown.md
+community_9_skills_claude_md_orchestrator.md
 concepts.md
 queries.md
