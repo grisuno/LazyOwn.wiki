@@ -76,7 +76,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_rejects_missing_file` (method, line 634) `def test_rejects_missing_file(self)`
   - `test_finds_existing_tool` (method, line 652) `def test_finds_existing_tool(self)`
   - `test_returns_none_for_missing_tool` (method, line 661) `def test_returns_none_for_missing_tool(self)`
-- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/safe_exec.py)
+- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/core/safe_exec.py)
 
 ## tests/test_security_hardening_v5.py
 - Doc: SDD+TDD+BDD tests for CodeQL security batch — weak crypto, clear-text secrets, TLS.
@@ -125,7 +125,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_listener_error_is_generic` (method, line 271) `def test_listener_error_is_generic(self)`
   - `test_loads_only_generic_error` (method, line 275) `def test_loads_only_generic_error(self)`
   - `BrokenDB` (class, line 280) `class BrokenDB`
-- Depends on: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/lazyc2/blueprints/api.py), [`modules/icmp_server.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/icmp_server.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/phishing_orchestrator.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/utils.py)
+- Depends on: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/lazyc2/blueprints/api.py), [`modules/icmp_server.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/modules/icmp_server.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/modules/phishing_orchestrator.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/utils.py)
 
 ## tests/test_security_lazyc2.py
 - Doc: Security tests for the LazyOwn C2 web layer.
@@ -190,7 +190,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_traversal_characters_are_stripped` (method, line 396) `def test_traversal_characters_are_stripped(self, tmp_path)`
   - `test_alphanumeric_plus_hyphen_underscore_accepted` (method, line 404) `def test_alphanumeric_plus_hyphen_underscore_accepted(self, tmp_path)`
   - `test_returns_valid_os_path` (method, line 410) `def test_returns_valid_os_path(self, tmp_path)`
-- Depends on: [`lazyc2/security/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/lazyc2/security/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/lazyc2/security/services.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/lazyc2/security/validators.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/beacon_history.py)
+- Depends on: [`lazyc2/security/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/lazyc2/security/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/lazyc2/security/services.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/lazyc2/security/validators.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/modules/beacon_history.py)
 
 ## tests/test_security_sanitizers.py
 - Doc: Unit tests for :mod:`modules.security_sanitizers`.
@@ -242,7 +242,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_real_payload_file_builds_config` (method, line 314) `def test_real_payload_file_builds_config(self)`
   - `Custom` (class, line 303) `class Custom`
   - `__str__` (method, line 304) `def __str__(self)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/__init__.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/security_sanitizers.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/modules/__init__.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/modules/security_sanitizers.py)
 
 ## tests/test_session_ops_command_set.py
 - Doc: Session ops command set extraction tests.
@@ -258,7 +258,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_source_no_longer_defines_cluster` (method, line 116) `def test_source_no_longer_defines_cluster()`
   - `test_registry_registers_target` (method, line 122) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (method, line 129) `def test_no_command_collisions_with_source()`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/_dormancy.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/misc_migrated.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/session_ops.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/registry.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/commands/_dormancy.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/commands/misc_migrated.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/commands/session_ops.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/registry.py)
 
 ## tests/test_sessions_browser.py
 - Doc: Tests for cli/sessions_browser.py.
@@ -273,7 +273,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_preview_rejects_path_traversal` (function, line 73) `def test_preview_rejects_path_traversal(tmp_path)`
   - `test_state_filter_keeps_matching_entries` (function, line 81) `def test_state_filter_keeps_matching_entries(tmp_path)`
   - `test_category_label_for_known_identifier` (function, line 91) `def test_category_label_for_known_identifier(tmp_path)`
-- Depends on: [`cli/sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/sessions_browser.py)
+- Depends on: [`cli/sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/sessions_browser.py)
 
 ## tests/test_shell_semantics.py
 - Doc: Contract tests for shell-semantics detection and colored child output.
@@ -290,7 +290,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_safe_runner_interprets_shell_syntax` (function, line 87) `def test_safe_runner_interprets_shell_syntax()`
   - `_FakePopen` (class, line 75) `class _FakePopen`
   - `__init__` (method, line 76) `def __init__(self, argv)`
-- Depends on: [`cli/commands/privilege_escalation.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/privilege_escalation.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/hardening.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/process.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/safe_exec.py), [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/safe_subprocess.py)
+- Depends on: [`cli/commands/privilege_escalation.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/commands/privilege_escalation.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/core/hardening.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/core/process.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/core/safe_exec.py), [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/core/safe_subprocess.py)
 
 ## tests/test_shellsys_command_set.py
 - Doc: Shell/sys command set extraction tests.
@@ -306,7 +306,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_source_no_longer_defines_cluster` (method, line 95) `def test_source_no_longer_defines_cluster()`
   - `test_registry_registers_target` (method, line 101) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (method, line 108) `def test_no_command_collisions_with_source()`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/_dormancy.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/misc_migrated.py), [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/commands/shellsys.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/registry.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/commands/_dormancy.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/commands/misc_migrated.py), [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/commands/shellsys.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/registry.py)
 
 ## tests/test_short_url_file_containment.py
 - Doc: Containment contract for short-URL file serving.
@@ -327,7 +327,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_symlink_escape_rejected` (method, line 63) `def test_symlink_escape_rejected(self, sessions_dir, tmp_path)`
   - `test_empty_rejected` (method, line 73) `def test_empty_rejected(self, sessions_dir)`
   - `test_abort_propagates` (method, line 85) `def test_abort_propagates(self)`
-- Depends on: [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/lazyc2/security/validators.py)
+- Depends on: [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/lazyc2/security/validators.py)
 
 ## tests/test_sleep_obfuscation.py
 - Doc: Tests for modules/sleep_obfuscation.py — SleepTechnique, SleepObfuscationConfig...
@@ -375,7 +375,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_custom_catalog` (method, line 293) `def test_custom_catalog(self)`
   - `test_os_platform_values` (method, line 308) `def test_os_platform_values(self)`
   - `test_technique_risk_values` (method, line 312) `def test_technique_risk_values(self)`
-- Depends on: [`modules/sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/sleep_obfuscation.py)
+- Depends on: [`modules/sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/modules/sleep_obfuscation.py)
 
 ## tests/test_socks_proxy.py
 - Doc: Tests for modules/socks_proxy.py — SocksProxyConfig, SocksSession, SocksValidator...
@@ -434,7 +434,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_auth_method_values` (method, line 370) `def test_auth_method_values(self)`
   - `test_command_values` (method, line 375) `def test_command_values(self)`
   - `test_address_type_values` (method, line 380) `def test_address_type_values(self)`
-- Depends on: [`modules/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/socks_proxy.py)
+- Depends on: [`modules/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/modules/socks_proxy.py)
 
 ## tests/test_status_bar_operators.py
 - Doc: Tests for the operator-presence segment of cli/status_bar.py.
@@ -450,7 +450,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_build_default_manager_wires_operators_when_enabled` (function, line 92) `def test_build_default_manager_wires_operators_when_enabled(tmp_path)`
   - `test_render_prompt_uses_default_theme_when_unspecified` (function, line 99) `def test_render_prompt_uses_default_theme_when_unspecified(tmp_path)`
   - `test_render_prompt_switches_colour_with_tui_theme` (function, line 107) `def test_render_prompt_switches_colour_with_tui_theme(tmp_path)`
-- Depends on: [`cli/status_bar.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/status_bar.py)
+- Depends on: [`cli/status_bar.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/status_bar.py)
 
 ## tests/test_structured_logging.py
 - Doc: Tests for ``core.logging`` — structured JSON-lines logger.
@@ -476,7 +476,7 @@ Previous: [KB_tests_p11.md](Agent-KB_tests_p11)
   - `test_cold_logger_gets_console_and_file_wiring` (method, line 203) `def test_cold_logger_gets_console_and_file_wiring(self, tmp_path)`
   - `test_warm_logger_keeps_custom_handler_and_appends_json_file` (method, line 220) `def test_warm_logger_keeps_custom_handler_and_appends_json_file(self, tmp_path)`
   - `test_second_install_is_idempotent` (method, line 241) `def test_second_install_is_idempotent(self, tmp_path)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/logging.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/core/logging.py)
 
 
 Next: [KB_tests_p13.md](Agent-KB_tests_p13)

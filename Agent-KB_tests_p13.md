@@ -19,7 +19,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_iter_descendants_walks_only_outgoing_edges` (function, line 203) `def test_iter_descendants_walks_only_outgoing_edges(tmp_path, sessions_dir)`
   - `test_build_surface_graph_factory_works_without_payload_file` (function, line 213) `def test_build_surface_graph_factory_works_without_payload_file(tmp_path, sessions_dir)`
   - `test_invalid_portscan_blob_does_not_crash` (function, line 221) `def test_invalid_portscan_blob_does_not_crash(tmp_path, sessions_dir)`
-- Depends on: [`cli/surface_graph.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/surface_graph.py)
+- Depends on: [`cli/surface_graph.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/surface_graph.py)
 
 ## tests/test_sync_doc_stats.py
 - Doc: Tests for the documentation-stats single source of truth.
@@ -45,7 +45,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_theme_from_payload_none_yields_default` (function, line 40) `def test_theme_from_payload_none_yields_default()`
   - `test_theme_from_payload_picks_named_theme` (function, line 45) `def test_theme_from_payload_picks_named_theme()`
   - `test_theme_dataclass_is_immutable` (function, line 51) `def test_theme_dataclass_is_immutable()`
-- Depends on: [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/themes.py)
+- Depends on: [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/themes.py)
 
 ## tests/test_timeline_browser.py
 - Doc: Tests for cli/timeline_browser.py.
@@ -60,7 +60,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_column_value_falls_back_through_source_keys` (function, line 80) `def test_column_value_falls_back_through_source_keys(tmp_path)`
   - `test_state_reload_drops_cache` (function, line 90) `def test_state_reload_drops_cache(tmp_path)`
   - `test_reader_truncates_long_field_values` (function, line 101) `def test_reader_truncates_long_field_values(tmp_path)`
-- Depends on: [`cli/timeline_browser.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/timeline_browser.py)
+- Depends on: [`cli/timeline_browser.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/timeline_browser.py)
 
 ## tests/test_tips_engine.py
 - Doc: Tests for cli.tips_engine — unified post-command suggestion engine.
@@ -134,7 +134,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `stub` (method, line 213) `def stub(name)`
   - `record` (method, line 167) `def record()`
   - `record` (method, line 214) `def record()`
-- Depends on: [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/tips_engine.py)
+- Depends on: [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/tips_engine.py)
 
 ## tests/test_toast_bus.py
 - Doc: Tests for cli/toast_bus.py.
@@ -155,7 +155,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_render_toasts_returns_count` (function, line 168) `def test_render_toasts_returns_count(tmp_path)`
   - `test_build_default_bus_honours_budget` (function, line 178) `def test_build_default_bus_honours_budget(tmp_path)`
   - `test_reader_picks_up_new_events_after_offset` (function, line 190) `def test_reader_picks_up_new_events_after_offset(tmp_path)`
-- Depends on: [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/themes.py), [`cli/toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/toast_bus.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/console.py)
+- Depends on: [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/themes.py), [`cli/toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/toast_bus.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/core/console.py)
 
 ## tests/test_trusted_proxy.py
 - Doc: TDD tests for the trusted proxy resolver contract.
@@ -173,7 +173,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_empty_header_falls_back` (method, line 82) `def test_empty_header_falls_back(self)`
   - `test_match` (method, line 99) `def test_match(self)`
   - `test_no_match` (method, line 106) `def test_no_match(self)`
-- Depends on: [`lazyc2/security/trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/lazyc2/security/trusted_proxy.py)
+- Depends on: [`lazyc2/security/trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/lazyc2/security/trusted_proxy.py)
 
 ## tests/test_tui_splash.py
 - Doc: Tests for cli.splash — the animated first-run overlay.
@@ -197,7 +197,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_render_splash_no_clear_when_disabled` (method, line 134) `def test_render_splash_no_clear_when_disabled(self)`
   - `test_empty_lines_is_noop` (method, line 146) `def test_empty_lines_is_noop(self)`
   - `test_lines_with_brackets_render_verbatim` (method, line 156) `def test_lines_with_brackets_render_verbatim(self)`
-- Depends on: [`cli/splash.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/splash.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/console.py)
+- Depends on: [`cli/splash.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/splash.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/core/console.py)
 
 ## tests/test_tui_style.py
 - Doc: Tests for the cli/style semantic token layer.
@@ -212,7 +212,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_paint_returns_rich_text_with_style` (method, line 39) `def test_paint_returns_rich_text_with_style(self)`
   - `test_render_prompt_emits_segments_separated_by_bar` (method, line 44) `def test_render_prompt_emits_segments_separated_by_bar(self)`
   - `test_render_prompt_empty_is_noop` (method, line 59) `def test_render_prompt_empty_is_noop(self)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/__init__.py), [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/themes.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/console.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/__init__.py), [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/themes.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/core/console.py)
 
 ## tests/test_tui_theme_command.py
 - Doc: Tests for the cli.tui_theme command logic.
@@ -238,7 +238,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_prev_walks_backwards_and_wraps` (method, line 94) `def test_prev_walks_backwards_and_wraps(self)`
   - `test_theme_order_covers_every_registered_theme` (method, line 106) `def test_theme_order_covers_every_registered_theme(self)`
   - `test_theme_order_has_no_duplicates` (method, line 109) `def test_theme_order_has_no_duplicates(self)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/__init__.py), [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/themes.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/__init__.py), [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/themes.py)
 
 ## tests/test_tui_themes.py
 - Doc: Tests for the four new themes added on top of the original four.
@@ -260,7 +260,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_every_token_renders_with_ansi_escapes_in_256color` (method, line 112) `def test_every_token_renders_with_ansi_escapes_in_256color(self)`
   - `test_order_covers_every_registered_theme_exactly_once` (method, line 131) `def test_order_covers_every_registered_theme_exactly_once(self)`
   - `test_order_is_reexported_by_tui_theme_command` (method, line 135) `def test_order_is_reexported_by_tui_theme_command(self)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/__init__.py), [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/themes.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/core/console.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/__init__.py), [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/themes.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/core/console.py)
 
 ## tests/test_unified_dashboard.py
 - Doc: Tests for modules/unified_dashboard.py.
@@ -285,7 +285,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_render_contains_sections` (method, line 74) `def test_render_contains_sections(self, tmp_path)`
   - `test_render_contains_timestamp` (method, line 83) `def test_render_contains_timestamp(self, tmp_path)`
   - `test_export_json` (method, line 90) `def test_export_json(self, tmp_path)`
-- Depends on: [`modules/unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/unified_dashboard.py)
+- Depends on: [`modules/unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/modules/unified_dashboard.py)
 
 ## tests/test_viral_adoption.py
 - Doc: Viral adoption assets: GIFs, smoke script, drift CI, launch kit.
@@ -365,7 +365,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `_fail` (method, line 114) `def _fail()`
   - `fake_check` (method, line 147) `def fake_check()`
   - `fake_check` (method, line 168) `def fake_check()`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/__init__.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/__init__.py)
 
 ## tests/test_wizard_llm.py
 - Doc: Contract tests for the wizard LLM provider setup step.
@@ -403,7 +403,7 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_sensitive_values_masked` (method, line 152) `def test_sensitive_values_masked(self)`
   - `_fake` (method, line 94) `def _fake(message)`
   - `_fake` (method, line 111) `def _fake(message)`
-- Depends on: [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/cli/wizard.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/llm_factory.py)
+- Depends on: [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/cli/wizard.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/modules/llm_factory.py)
 
 ## tests/test_world_model_extended.py
 - Doc: Tests for extended WorldModel methods: set_os_hint, get_host, get_hosts_summary.
@@ -431,5 +431,5 @@ Previous: [KB_tests_p12.md](Agent-KB_tests_p12)
   - `test_phase_post_exploitation_on_owned` (method, line 100) `def test_phase_post_exploitation_on_owned(self, world_model)`
   - `test_phase_complete_when_all_owned` (method, line 105) `def test_phase_complete_when_all_owned(self, world_model)`
   - `test_phase_recon_when_no_hosts` (method, line 110) `def test_phase_recon_when_no_hosts(self, world_model)`
-- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/a8eff8fb28480cdb91e9c0d14a0b68eed9d9597b/modules/world_model.py)
+- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/modules/world_model.py)
 

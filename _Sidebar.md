@@ -139,6 +139,7 @@
 - [KB_widgets](Agent-KB_widgets)
 - [KB_win_rootkit](Agent-KB_win_rootkit)
 - [KB_windows](Agent-KB_windows)
+- [MEMORY](Agent-MEMORY)
 - [SECURITY](Agent-SECURITY)
 - [SYMBOLS](Agent-SYMBOLS)
 - [SYMBOLS_p10](Agent-SYMBOLS_p10)
