@@ -47,7 +47,7 @@
   - `main` (method, line 229) `def main(argv)`
   - `__post_init__` (method, line 53) `def __post_init__(self)`
   - `_resolve` (method, line 58) `def _resolve(self, path)`
-- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/tests/test_contract_manifest.py)
+- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/tests/test_contract_manifest.py)
 
 ## scripts/fix_migrated_classes.py
 - Layer: utility
@@ -83,7 +83,7 @@
   - `category_id` (method, line 192) `def category_id(self)`
   - `post` (method, line 206) `def post(self, title, body)`
   - `entries` (method, line 223) `def entries(self, limit)`
-- Imported by: [`scripts/read_journal.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/scripts/read_journal.py), [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/tests/test_journal.py)
+- Imported by: [`scripts/read_journal.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/scripts/read_journal.py), [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/tests/test_journal.py)
 
 ## scripts/migrate_commandsets.py
 - Doc: Merge _migrated.py CommandSet methods into clean phase modules.
@@ -108,7 +108,7 @@
   - `rewrite_globals` (function, line 96) `def rewrite_globals(method_source)`
   - `build_migrated_module` (function, line 124) `def build_migrated_module(phase, category, methods)`
   - `main` (function, line 173) `def main()`
-- Imported by: [`tests/test_migrate_lazyown_generator.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/tests/test_migrate_lazyown_generator.py)
+- Imported by: [`tests/test_migrate_lazyown_generator.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/tests/test_migrate_lazyown_generator.py)
 
 ## scripts/mutate.sh
 - Doc: Mutation gate for LazyOwn.
@@ -145,7 +145,7 @@
 - Symbols:
   - `_build_parser` (function, line 19) `def _build_parser()`
   - `main` (function, line 29) `def main(argv)`
-- Depends on: [`scripts/journal.py`](https://github.com/grisuno/LazyOwn/blob/a68dbb08062c43f94c2ca71f4ab3fcfbdc3dc997/scripts/journal.py)
+- Depends on: [`scripts/journal.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/scripts/journal.py)
 
 ## scripts/setup_hermes_mcp.sh
 - Doc: — register LazyOwn MCP server in Hermes Agent config Usage: bash scripts/setup_hermes_mcp.sh...
