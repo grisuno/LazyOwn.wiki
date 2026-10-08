@@ -35,7 +35,7 @@ Open work clusters around documentation (85% file coverage), 0 security findings
 
 ```
 grep -rn '<keyword>' index.md community_*.md
-readmenator query "<question>" --target readmenator_LazyOwn_l8ifvy2k
+readmenator query "<question>" --target push_LazyOwn_20261007_212737
 ```
 
 ## Concept Wiki
