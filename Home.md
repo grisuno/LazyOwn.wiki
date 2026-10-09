@@ -1,13 +1,13 @@
 # Second Brain
 
-*Last synthesized: 2026-10-08 | 897 files | 22 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-09 | 898 files | 22 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on `logging.py`, [`utils.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/utils.py), `_base.py`. Architecturally it is 6 layers, dominant utility (563 files) across 22 import-based communities. Recorded risk surface: 0 security findings and 21 dependency cycles.
+The codebase centres on `logging.py`, [`utils.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/utils.py), `_base.py`. Architecturally it is 6 layers, dominant utility (563 files) across 22 import-based communities. Recorded risk surface: 0 security findings and 21 dependency cycles.
 
 Surprising tissue lives between modules: autonomous_daemon, cli/commands, cli: 20 extracted cross-community imports and 0 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
@@ -17,15 +17,15 @@ Open work clusters around documentation (86% file coverage), 0 security findings
 
 | Metric | Value |
 |--------|-------|
-| Files | 897 |
-| Symbols | 17103 |
+| Files | 898 |
+| Symbols | 17119 |
 | Resolved imports | 3204 |
 | Languages | asm, c, cpp, cs, h, js, lua, php, py, sh |
 | Communities | 22 |
-| Doc coverage | 86% (767/897 files) |
+| Doc coverage | 86% (768/898 files) |
 | Security findings | 0 |
-| Estimated read cost | ~530672 tokens (chars/4, offline so $0) |
-| Large files (>256KB, maybe generated) | 7: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/lazyc2.py), `lazyown_mcp.py`, `mcp_generated_tools.py`, `html2pdf.bundle.min.js`, `vis-network-9.1.2.min.js` (+2 more) |
+| Estimated read cost | ~531736 tokens (chars/4, offline so $0) |
+| Large files (>256KB, maybe generated) | 7: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazyc2.py), `lazyown_mcp.py`, `mcp_generated_tools.py`, `html2pdf.bundle.min.js`, `vis-network-9.1.2.min.js` (+2 more) |
 
 ## Reading Order
 
@@ -61,17 +61,17 @@ readmenator query "<question>" --target LazyOwn
 - [scripts: migrate_lazyown (2 files, cohesion 1.00)](community_18_scripts_migrate_lazyown)
 - [test (2 files, cohesion 1.00)](community_19_test)
 - [tools (2 files, cohesion 1.00)](community_20_tools)
-- [orphans (207 files, cohesion 0.00)](community_21_orphans)
+- [orphans (208 files, cohesion 0.00)](community_21_orphans)
 
 ## God Nodes
 
 | File | Score |
 |------|-------|
-| [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/core/logging.py) | 247.2 |
-| [`utils.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/utils.py) | 194.1 |
-| [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/cli/commands/_base.py) | 172.7 |
-| [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/skills/lazyown_mcp.py) | 150.5 (large, maybe generated) |
-| [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/lazyc2.py) | 112.3 (large, maybe generated) |
+| [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/core/logging.py) | 247.2 |
+| [`utils.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/utils.py) | 194.1 |
+| [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/cli/commands/_base.py) | 172.7 |
+| [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/skills/lazyown_mcp.py) | 150.5 (large, maybe generated) |
+| [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazyc2.py) | 112.3 (large, maybe generated) |
 
 ## Strongest Connections
 
