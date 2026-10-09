@@ -1,4 +1,4 @@
-# Subsystem: tests (page 2 of 13)
+# Subsystem: tests (page 2 of 14)
 Previous: [KB_tests.md](Agent-KB_tests)
 
 ## tests/test_attack_surface_addons.py
@@ -101,10 +101,10 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_encrypt_decrypt_roundtrip` (method, line 85) `def test_encrypt_decrypt_roundtrip(self, crypto_module, tmp_sessions)`
   - `test_salt_is_persisted` (method, line 121) `def test_salt_is_persisted(self, crypto_module, tmp_sessions)`
   - `test_build_provider_returns_callable` (method, line 144) `def test_build_provider_returns_callable(self)`
-- Depends on: [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/cli/auto_crypto.py)
+- Depends on: [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/cli/auto_crypto.py)
 
 ## tests/test_autonomous_replay.py
-- Doc: Tests for `[`skills/autonomous_replay.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/skills/autonomous_replay.py)`.
+- Doc: Tests for `[`skills/autonomous_replay.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/skills/autonomous_replay.py)`.
 - Layer: testing
 - Language: py
 - Symbols:
@@ -126,7 +126,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `__init__` (method, line 155) `def __init__(self)`
   - `run` (method, line 158) `def run(self, command, timeout)`
   - `run` (method, line 179) `def run(self, command, timeout)`
-- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/skills/autonomous_daemon.py), [`skills/autonomous_replay.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/skills/autonomous_replay.py)
+- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/skills/autonomous_daemon.py), [`skills/autonomous_replay.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/skills/autonomous_replay.py)
 
 ## tests/test_autosuggest.py
 - Doc: Unit tests for cli.autosuggest.
@@ -174,7 +174,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `print` (method, line 308) `def print(self, value)`
   - `__init__` (method, line 353) `def __init__(self, suggestions)`
   - `suggest` (method, line 357) `def suggest(self, context)`
-- Depends on: [`cli/autosuggest.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/cli/autosuggest.py)
+- Depends on: [`cli/autosuggest.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/cli/autosuggest.py)
 
 ## tests/test_banner_config.py
 - Doc: Tests for cli/banner_config.py — registry, settings, renderer, wizard.
@@ -226,7 +226,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `__enter__` (method, line 257) `def __enter__(self)`
   - `__exit__` (method, line 259) `def __exit__(self)`
   - `read` (method, line 261) `def read(self)`
-- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/cli/banner_config.py)
+- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/cli/banner_config.py)
 
 ## tests/test_bdd_infra_range_report.py
 - Doc: BDD scenarios for disposable infra, range, and executive reporting.
@@ -238,7 +238,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_bdd_range_compose_topology` (function, line 63) `def test_bdd_range_compose_topology()`
   - `test_bdd_report_executive_summary_without_ai` (function, line 81) `def test_bdd_report_executive_summary_without_ai()`
   - `Completed` (class, line 27) `class Completed`
-- Depends on: [`cli/commands/infra.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/cli/commands/infra.py), [`cli/commands/lab.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/cli/commands/lab.py), [`modules/c2_builder.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/modules/c2_builder.py), [`modules/professional_report.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/modules/professional_report.py)
+- Depends on: [`cli/commands/infra.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/cli/commands/infra.py), [`cli/commands/lab.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/cli/commands/lab.py), [`modules/c2_builder.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/modules/c2_builder.py), [`modules/professional_report.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/modules/professional_report.py)
 
 ## tests/test_beacon_config_builder.py
 - Doc: Tests for modules/beacon_config_builder.py — BeaconConfig, BeaconConfigBuilder, and...
@@ -261,7 +261,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_basic_bof_command` (method, line 206) `def test_basic_bof_command(self)`
   - `test_bof_with_args` (method, line 214) `def test_bof_with_args(self)`
   - `test_custom_bofs_dir` (method, line 224) `def test_custom_bofs_dir(self)`
-- Depends on: [`modules/beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/modules/beacon_config_builder.py)
+- Depends on: [`modules/beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/modules/beacon_config_builder.py)
 
 ## tests/test_beacon_history.py
 - Doc: BDD-style tests for persistent beacon command/result history storage.
@@ -278,7 +278,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_skips_malformed_lines` (method, line 59) `def test_skips_malformed_lines(self, tmp_path)`
   - `test_missing_history_reads_empty` (method, line 72) `def test_missing_history_reads_empty(self, tmp_path)`
   - `test_record_without_client_id_is_rejected` (method, line 75) `def test_record_without_client_id_is_rejected(self, tmp_path)`
-- Depends on: [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/modules/beacon_history.py)
+- Depends on: [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/modules/beacon_history.py)
 
 ## tests/test_blacksandbeacon_addon.py
 - Doc: tests/test_blacksandbeacon_addon.py  Validation suite for the blacksandbeacon and...
@@ -402,7 +402,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_bulk_install` (method, line 352) `def test_bulk_install(self, tmp_sessions)`
   - `test_platform_values` (method, line 360) `def test_platform_values(self)`
   - `test_category_values` (method, line 364) `def test_category_values(self)`
-- Depends on: [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/modules/bof_registry.py)
+- Depends on: [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/modules/bof_registry.py)
 
 ## tests/test_bootstrap_installer.py
 - Doc: Integration tests for the installer scripts (no network, no apt).
@@ -444,7 +444,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `__init__` (method, line 88) `def __init__(self)`
   - `list_tools` (method, line 91) `def list_tools(self)`
   - `call_tool` (method, line 95) `def call_tool(self)`
-- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/skills/lazyown_mcp.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/utils.py)
+- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/skills/lazyown_mcp.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/utils.py)
 
 ## tests/test_bridge_catalog_filtered.py
 - Doc: tests/test_bridge_catalog_filtered.py  Tests for ``BridgeDispatcher.catalog_summary_filtered``...
@@ -471,7 +471,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_os_hint_only_appears_in_header` (method, line 127) `def test_os_hint_only_appears_in_header(self)`
   - `test_unknown_phase_returns_friendly_no_match` (method, line 133) `def test_unknown_phase_returns_friendly_no_match(self)`
   - `test_registry_exposes_optional_phase_and_os` (method, line 138) `def test_registry_exposes_optional_phase_and_os(self)`
-- Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/modules/lazyown_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/f0e78f0b33bbc9a192f986ccd01823fae2daa07e/skills/lazyown_groq_agents.py)
+- Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/modules/lazyown_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/5529c6a6037af08f2b91d185f66bcfc520473ddb/skills/lazyown_groq_agents.py)
 
 
 Next: [KB_tests_p3.md](Agent-KB_tests_p3)
