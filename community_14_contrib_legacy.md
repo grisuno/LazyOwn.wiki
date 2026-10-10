@@ -45,7 +45,7 @@ This community groups 5 file(s) rooted at `contrib/legacy` with dominant languag
 
 ## Risks
 
-- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/banner_config.py) -> [`modules/lazyencoder_decoder.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyencoder_decoder.py) via `subprocess` (5 hops)
+- No scoped security, taint, cycle, or layer risks.
 
 ## Open Questions
 

@@ -1,5 +1,128 @@
-# Subsystem: tests (page 6 of 14)
+# Subsystem: tests (page 6 of 15)
 Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
+
+## tests/test_daemon_loop.py
+- Doc: BDD tests for the integrated autonomous loop in the daemon.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_Phase` (class, line 24) `class _Phase`
+  - `_World` (class, line 30) `class _World`
+  - `_Parser` (class, line 50) `class _Parser`
+  - `_Strategy` (class, line 58) `class _Strategy`
+  - `_EmptyPlanner` (class, line 75) `class _EmptyPlanner`
+  - `_patch` (method, line 82) `def _patch(monkeypatch, tmp_path)`
+  - `_events` (method, line 104) `def _events(tmp_path)`
+  - `_run` (method, line 112) `def _run(monkeypatch, tmp_path, objective, commands, planner, world, max_steps)`
+  - `test_loop_ends_when_no_new_direction` (method, line 126) `def test_loop_ends_when_no_new_direction(monkeypatch, tmp_path)`
+  - `test_loop_skips_unapproved_gated_command` (method, line 134) `def test_loop_skips_unapproved_gated_command(monkeypatch, tmp_path)`
+  - `test_loop_stops_when_objective_proven` (method, line 155) `def test_loop_stops_when_objective_proven(monkeypatch, tmp_path)`
+  - `test_loop_skips_duplicate_success` (method, line 164) `def test_loop_skips_duplicate_success(monkeypatch, tmp_path)`
+  - `test_decompose_goal_splits_compound` (method, line 197) `def test_decompose_goal_splits_compound(tmp_path)`
+  - `test_marker_helpers_extract_real_output` (method, line 216) `def test_marker_helpers_extract_real_output()`
+  - `__init__` (method, line 25) `def __init__(self, value)`
+  - `__init__` (method, line 31) `def __init__(self, state)`
+  - `get_phase` (method, line 35) `def get_phase(self)`
+  - `snapshot` (method, line 39) `def snapshot(self)`
+  - `update_from_findings` (method, line 43) `def update_from_findings(self, _findings)`
+  - `update_host` (method, line 46) `def update_host(self, _target)`
+  - `parse` (method, line 51) `def parse(self, _output, host, tool)`
+  - `__init__` (method, line 59) `def __init__(self, commands)`
+  - `next_command` (method, line 64) `def next_command(self, target, phase, services, os_hint)`
+  - `register_output` (method, line 70) `def register_output(self, _output, _command, platform, success)`
+  - `plan` (method, line 76) `def plan(self, _target, max_candidates)`
+  - `_fake_os` (method, line 90) `def _fake_os(_target, _loop)`
+  - `_fake_get_db` (method, line 98) `def _fake_get_db(db_path)`
+  - `_RepeatPlanner` (class, line 168) `class _RepeatPlanner`
+  - `__init__` (method, line 169) `def __init__(self)`
+  - `plan` (method, line 173) `def plan(self, target, max_candidates)`
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/db.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py), [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/planner.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_objective.py)
+
+## tests/test_dashboard_routes.py
+- Doc: Integration tests for dashboard_bp loot and timeline routes.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_TestUser` (class, line 16) `class _TestUser(UserMixin)`
+  - `client` (method, line 22) `def client(tmp_path)`
+  - `_write_credentials_file` (method, line 45) `def _write_credentials_file(sessions_dir, filename, lines)`
+  - `_write_hashes_file` (method, line 49) `def _write_hashes_file(sessions_dir, filename, lines)`
+  - `_write_loot_file` (method, line 53) `def _write_loot_file(sessions_dir, rel_path, content)`
+  - `_write_csv_report` (method, line 60) `def _write_csv_report(sessions_dir, rows)`
+  - `_write_events_jsonl` (method, line 69) `def _write_events_jsonl(sessions_dir, events)`
+  - `TestLootRoute` (class, line 75) `class TestLootRoute`
+  - `TestTimelineRoute` (class, line 180) `class TestTimelineRoute`
+  - `TestDashboardIndexRoute` (class, line 391) `class TestDashboardIndexRoute`
+  - `__init__` (method, line 17) `def __init__(self, user_id)`
+  - `load_user` (method, line 34) `def load_user(user_id)`
+  - `test_loot_route_returns_200_with_data` (method, line 78) `def test_loot_route_returns_200_with_data(self, client)`
+  - `test_loot_empty_returns_200` (method, line 107) `def test_loot_empty_returns_200(self, client)`
+  - `test_loot_skips_comment_lines` (method, line 117) `def test_loot_skips_comment_lines(self, client)`
+  - `test_loot_respects_max_entries` (method, line 148) `def test_loot_respects_max_entries(self, client)`
+  - `test_loot_multiple_credential_files` (method, line 165) `def test_loot_multiple_credential_files(self, client)`
+  - `test_timeline_route_returns_200_with_data` (method, line 183) `def test_timeline_route_returns_200_with_data(self, client)`
+  - `test_timeline_empty_returns_200` (method, line 230) `def test_timeline_empty_returns_200(self, client)`
+  - `test_timeline_sorted_newest_first` (method, line 238) `def test_timeline_sorted_newest_first(self, client)`
+  - `test_timeline_handles_csv_tool_column` (method, line 266) `def test_timeline_handles_csv_tool_column(self, client)`
+  - `test_timeline_csv_without_timestamp` (method, line 278) `def test_timeline_csv_without_timestamp(self, client)`
+  - `test_timeline_respects_max_rows` (method, line 296) `def test_timeline_respects_max_rows(self, client)`
+  - `test_timeline_normalizes_iso_timestamps` (method, line 318) `def test_timeline_normalizes_iso_timestamps(self, client)`
+  - `test_timeline_only_events_no_csv` (method, line 339) `def test_timeline_only_events_no_csv(self, client)`
+  - `test_timeline_only_csv_no_events` (method, line 360) `def test_timeline_only_csv_no_events(self, client)`
+  - `test_timeline_handles_malformed_jsonl` (method, line 375) `def test_timeline_handles_malformed_jsonl(self, client)`
+  - `test_dashboard_index_returns_200` (method, line 394) `def test_dashboard_index_returns_200(self, client)`
+  - `test_dashboard_api_data_returns_json` (method, line 401) `def test_dashboard_api_data_returns_json(self, client)`
+- Depends on: [`modules/dashboard_bp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/dashboard_bp.py)
+
+## tests/test_dashboard_tui.py
+- Doc: Tests for cli/dashboard_tui.py.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `TestReadJson` (class, line 29) `class TestReadJson`
+  - `TestCountLinesInGlob` (class, line 44) `class TestCountLinesInGlob`
+  - `TestReadRecentCommands` (class, line 65) `class TestReadRecentCommands`
+  - `TestKillChainPhases` (class, line 117) `class TestKillChainPhases`
+  - `TestGraphHints` (class, line 131) `class TestGraphHints`
+  - `test_reads_valid_file` (method, line 30) `def test_reads_valid_file(self, tmp_path)`
+  - `test_missing_file_returns_empty_dict` (method, line 35) `def test_missing_file_returns_empty_dict(self, tmp_path)`
+  - `test_invalid_json_returns_empty_dict` (method, line 38) `def test_invalid_json_returns_empty_dict(self, tmp_path)`
+  - `test_counts_non_empty_lines` (method, line 45) `def test_counts_non_empty_lines(self, tmp_path)`
+  - `test_empty_file_returns_zero` (method, line 51) `def test_empty_file_returns_zero(self, tmp_path)`
+  - `test_no_matching_files_returns_zero` (method, line 56) `def test_no_matching_files_returns_zero(self, tmp_path)`
+  - `test_multiple_files_summed` (method, line 59) `def test_multiple_files_summed(self, tmp_path)`
+  - `_make_transcript` (method, line 66) `def _make_transcript(self, tmp_path, rows)`
+  - `test_reads_recent_commands` (method, line 77) `def test_reads_recent_commands(self, tmp_path)`
+  - `test_missing_file_returns_empty` (method, line 89) `def test_missing_file_returns_empty(self, tmp_path)`
+  - `test_empty_file_returns_empty` (method, line 93) `def test_empty_file_returns_empty(self, tmp_path)`
+  - `test_respects_window_limit` (method, line 98) `def test_respects_window_limit(self, tmp_path)`
+  - `test_skips_empty_tool_rows` (method, line 105) `def test_skips_empty_tool_rows(self, tmp_path)`
+  - `test_all_phases_present` (method, line 118) `def test_all_phases_present(self)`
+  - `test_phases_ordered` (method, line 125) `def test_phases_ordered(self)`
+  - `test_returns_list_when_advisor_unavailable` (method, line 132) `def test_returns_list_when_advisor_unavailable(self)`
+  - `test_returns_list_on_exception` (method, line 137) `def test_returns_list_on_exception(self)`
+  - `test_returns_labels_from_advisor` (method, line 142) `def test_returns_labels_from_advisor(self)`
+- Depends on: [`cli/dashboard_tui.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/dashboard_tui.py)
+
+## tests/test_db.py
+- Doc: Tests for modules.db — LazyOwnDB SQLite layer.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `fresh_db` (function, line 20) `def fresh_db()`
+  - `TestLazyOwnDB` (class, line 28) `class TestLazyOwnDB`
+  - `test_initial_schema` (method, line 29) `def test_initial_schema(self, fresh_db)`
+  - `test_workspace_create_and_list` (method, line 46) `def test_workspace_create_and_list(self, fresh_db)`
+  - `test_duplicate_workspace_returns_negative_one` (method, line 54) `def test_duplicate_workspace_returns_negative_one(self, fresh_db)`
+  - `test_host_crud` (method, line 60) `def test_host_crud(self, fresh_db)`
+  - `test_host_upsert_updates_existing` (method, line 73) `def test_host_upsert_updates_existing(self, fresh_db)`
+  - `test_service_crud` (method, line 82) `def test_service_crud(self, fresh_db)`
+  - `test_credential_storage` (method, line 94) `def test_credential_storage(self, fresh_db)`
+  - `test_csv_export` (method, line 105) `def test_csv_export(self, fresh_db)`
+  - `test_nmap_xml_import` (method, line 114) `def test_nmap_xml_import(self, fresh_db, tmp_path)`
+  - `test_workspace_delete` (method, line 144) `def test_workspace_delete(self, fresh_db)`
+  - `test_loot_and_notes` (method, line 151) `def test_loot_and_notes(self, fresh_db)`
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/db.py)
 
 ## tests/test_dependencies.py
 - Doc: Tests for ``core.dependencies`` graceful optional-import handling.
@@ -350,132 +473,6 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `test_purges_and_persists` (method, line 190) `def test_purges_and_persists(self, tmp_path)`
   - `test_idempotent_on_clean_state` (method, line 207) `def test_idempotent_on_clean_state(self, tmp_path)`
 - Depends on: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/engagement_hooks.py)
-
-## tests/test_engagement_elo_and_methodology.py
-- Doc: Tests for the ELO + karma + methodology extensions of cli/engagement_hooks.py.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_no_cli_operator` (function, line 31) `def _no_cli_operator(monkeypatch)`
-  - `_redirect_paths` (function, line 48) `def _redirect_paths(tmp_path)`
-  - `_restore_paths` (function, line 76) `def _restore_paths(saved)`
-  - `TestGetKarmaName` (class, line 88) `class TestGetKarmaName`
-  - `TestAwardElo` (class, line 119) `class TestAwardElo`
-  - `TestSyncUserElo` (class, line 179) `class TestSyncUserElo`
-  - `TestPersistNotification` (class, line 252) `class TestPersistNotification`
-  - `TestMethodologyRewards` (class, line 313) `class TestMethodologyRewards`
-  - `TestKarmaUp` (class, line 425) `class TestKarmaUp`
-  - `TestRenderEngagementHookIntegration` (class, line 463) `class TestRenderEngagementHookIntegration`
-  - `TestStateSnapshot` (class, line 524) `class TestStateSnapshot`
-  - `test_thresholds` (method, line 110) `def test_thresholds(self, elo, expected)`
-  - `test_base_only_for_unknown_command_and_phase` (method, line 120) `def test_base_only_for_unknown_command_and_phase(self)`
-  - `test_high_value_bonus_applied` (method, line 125) `def test_high_value_bonus_applied(self)`
-  - `test_phase_bonus_applied` (method, line 131) `def test_phase_bonus_applied(self)`
-  - `test_first_time_bonus` (method, line 137) `def test_first_time_bonus(self)`
-  - `test_new_phase_bonus` (method, line 143) `def test_new_phase_bonus(self)`
-  - `test_all_bonuses_stack` (method, line 149) `def test_all_bonuses_stack(self)`
-  - `test_do_prefix_is_stripped` (method, line 169) `def test_do_prefix_is_stripped(self)`
-  - `test_patches_matching_username` (method, line 180) `def test_patches_matching_username(self, tmp_path)`
-  - `test_silent_when_payload_missing` (method, line 199) `def test_silent_when_payload_missing(self, tmp_path)`
-  - `test_silent_when_username_not_found` (method, line 211) `def test_silent_when_username_not_found(self, tmp_path)`
-  - `test_ignores_non_positive_delta` (method, line 224) `def test_ignores_non_positive_delta(self, tmp_path)`
-  - `test_atomic_rename_leaves_no_tmp` (method, line 234) `def test_atomic_rename_leaves_no_tmp(self, tmp_path)`
-  - `test_creates_file_on_first_call` (method, line 253) `def test_creates_file_on_first_call(self, tmp_path)`
-  - `test_appends_to_existing_file` (method, line 264) `def test_appends_to_existing_file(self, tmp_path)`
-  - `test_ring_cap_drops_oldest` (method, line 277) `def test_ring_cap_drops_oldest(self, tmp_path)`
-  - `test_recovers_from_corrupt_file` (method, line 297) `def test_recovers_from_corrupt_file(self, tmp_path)`
-  - `test_task_reward_silent_when_no_file` (method, line 314) `def test_task_reward_silent_when_no_file(self, tmp_path, capsys)`
-  - `test_task_reward_renders_pending_match` (method, line 324) `def test_task_reward_renders_pending_match(self, tmp_path, capsys)`
-  - `test_task_reward_silent_when_all_done` (method, line 344) `def test_task_reward_silent_when_all_done(self, tmp_path, capsys)`
-  - `test_objective_reward_uses_phase_to_next_cmd` (method, line 361) `def test_objective_reward_uses_phase_to_next_cmd(self, tmp_path, capsys)`
-  - `test_objective_reward_silent_when_no_pending` (method, line 379) `def test_objective_reward_silent_when_no_pending(self, tmp_path, capsys)`
-  - `test_note_reward_renders_latest` (method, line 391) `def test_note_reward_renders_latest(self, tmp_path, capsys)`
-  - `test_note_reward_silent_when_empty` (method, line 412) `def test_note_reward_silent_when_empty(self, tmp_path, capsys)`
-  - `test_fires_on_threshold_crossing` (method, line 426) `def test_fires_on_threshold_crossing(self, tmp_path, capsys)`
-  - `test_idempotent_when_no_threshold_cross` (method, line 440) `def test_idempotent_when_no_threshold_cross(self, capsys)`
-  - `test_persists_notification` (method, line 447) `def test_persists_notification(self, tmp_path)`
-  - `test_elo_accumulates_across_commands` (method, line 464) `def test_elo_accumulates_across_commands(self, tmp_path)`
-  - `test_first_time_bonus_only_once_per_command` (method, line 479) `def test_first_time_bonus_only_once_per_command(self, tmp_path)`
-  - `test_users_json_syncd_when_payload_present` (method, line 493) `def test_users_json_syncd_when_payload_present(self, tmp_path)`
-  - `test_disabled_flag_is_noop` (method, line 508) `def test_disabled_flag_is_noop(self, tmp_path, capsys)`
-  - `test_returns_required_keys` (method, line 525) `def test_returns_required_keys(self, tmp_path)`
-- Depends on: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/engagement_hooks.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/cli_auth.py)
-
-## tests/test_evidence_hints.py
-- Doc: Tests for evidence-backed inline hints.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_rec` (function, line 33) `def _rec(action, score, reasons, sources, command_preview)`
-  - `_FakeEngine` (class, line 50) `class _FakeEngine`
-  - `TestConfidenceFromScore` (class, line 62) `class TestConfidenceFromScore`
-  - `TestBuildEvidenceHints` (class, line 86) `class TestBuildEvidenceHints`
-  - `TestRenderEvidenceHints` (class, line 131) `class TestRenderEvidenceHints`
-  - `TestRecommendWithEvidence` (class, line 144) `class TestRecommendWithEvidence`
-  - `tmp_sessions_with_csv` (method, line 162) `def tmp_sessions_with_csv()`
-  - `_engine_with_stub` (method, line 170) `def _engine_with_stub(sessions, recs, evidence)`
-  - `TestTipsEngineEvidenceWiring` (class, line 178) `class TestTipsEngineEvidenceWiring`
-  - `__init__` (method, line 53) `def __init__(self, recs)`
-  - `recommend` (method, line 57) `def recommend(self, ctx)`
-  - `test_zero_score_is_zero_confidence` (method, line 63) `def test_zero_score_is_zero_confidence(self)`
-  - `test_negative_score_floored_to_zero` (method, line 66) `def test_negative_score_floored_to_zero(self)`
-  - `test_half_score_constant_yields_fifty` (method, line 69) `def test_half_score_constant_yields_fifty(self)`
-  - `test_monotonic_non_decreasing` (method, line 72) `def test_monotonic_non_decreasing(self)`
-  - `test_never_reaches_or_exceeds_hundred` (method, line 76) `def test_never_reaches_or_exceeds_hundred(self)`
-  - `test_bounded_in_unit_range_scaled` (method, line 80) `def test_bounded_in_unit_range_scaled(self)`
-  - `test_maps_core_fields` (method, line 87) `def test_maps_core_fields(self)`
-  - `test_strips_source_tag_from_reason` (method, line 100) `def test_strips_source_tag_from_reason(self)`
-  - `test_prefers_command_preview_over_action` (method, line 104) `def test_prefers_command_preview_over_action(self)`
-  - `test_skips_recommendation_without_verb` (method, line 111) `def test_skips_recommendation_without_verb(self)`
-  - `test_skips_recommendation_without_reason` (method, line 115) `def test_skips_recommendation_without_reason(self)`
-  - `test_respects_limit` (method, line 119) `def test_respects_limit(self)`
-  - `test_truncates_long_reason` (method, line 125) `def test_truncates_long_reason(self)`
-  - `test_prints_verb_confidence_and_reason` (method, line 132) `def test_prints_verb_confidence_and_reason(self, capsys)`
-  - `test_empty_list_prints_nothing` (method, line 139) `def test_empty_list_prints_nothing(self, capsys)`
-  - `test_returns_engine_output` (method, line 145) `def test_returns_engine_output(self)`
-  - `test_phase_override_reaches_engine_context` (method, line 150) `def test_phase_override_reaches_engine_context(self)`
-  - `test_target_falls_back_to_rhost` (method, line 155) `def test_target_falls_back_to_rhost(self)`
-  - `test_disabled_flag_returns_empty` (method, line 179) `def test_disabled_flag_returns_empty(self, tmp_sessions_with_csv)`
-  - `test_missing_engine_returns_empty` (method, line 183) `def test_missing_engine_returns_empty(self, tmp_sessions_with_csv)`
-  - `test_returns_evidence_hints` (method, line 190) `def test_returns_evidence_hints(self, tmp_sessions_with_csv)`
-  - `test_filters_already_run_commands` (method, line 196) `def test_filters_already_run_commands(self, tmp_sessions_with_csv)`
-  - `test_render_prefers_evidence_over_bare_names` (method, line 208) `def test_render_prefers_evidence_over_bare_names(self, tmp_sessions_with_csv)`
-  - `test_render_falls_back_to_bare_names` (method, line 214) `def test_render_falls_back_to_bare_names(self, tmp_sessions_with_csv)`
-- Depends on: [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/reactive_hints.py), [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/recommendation_signals.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tips_engine.py)
-
-## tests/test_exploitgym_gym.py
-- Doc: Tests for the ExploitGym integration module.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_add_repo_root_to_syspath` (function, line 18) `def _add_repo_root_to_syspath()`
-  - `fake_repo` (function, line 24) `def fake_repo(tmp_path)`
-  - `_params` (function, line 39) `def _params(root)`
-  - `test_detect_domain_userspace` (function, line 51) `def test_detect_domain_userspace(fake_repo)`
-  - `test_list_tasks_filters_by_domain` (function, line 60) `def test_list_tasks_filters_by_domain(fake_repo)`
-  - `test_list_tasks_empty_without_repo` (function, line 77) `def test_list_tasks_empty_without_repo(tmp_path)`
-  - `test_check_readiness_ready` (function, line 84) `def test_check_readiness_ready(fake_repo, monkeypatch)`
-  - `test_check_readiness_missing_docker` (function, line 99) `def test_check_readiness_missing_docker(fake_repo, monkeypatch)`
-  - `test_check_readiness_missing_keys` (function, line 115) `def test_check_readiness_missing_keys(fake_repo, monkeypatch)`
-  - `test_extract_flag` (function, line 129) `def test_extract_flag()`
-  - `test_run_task_writes_log_and_records` (function, line 137) `def test_run_task_writes_log_and_records(fake_repo, tmp_path, monkeypatch)`
-  - `test_run_task_reports_missing_repo` (function, line 166) `def test_run_task_reports_missing_repo(tmp_path)`
-  - `test_pull_task_success` (function, line 174) `def test_pull_task_success(fake_repo, monkeypatch)`
-  - `test_score_task_reuses_redteam_pipeline` (function, line 192) `def test_score_task_reuses_redteam_pipeline(fake_repo, monkeypatch)`
-  - `test_setup_harness_reports_missing_repo` (function, line 212) `def test_setup_harness_reports_missing_repo(tmp_path, monkeypatch)`
-  - `test_setup_harness_runs_requested_steps` (function, line 221) `def test_setup_harness_runs_requested_steps(fake_repo, monkeypatch)`
-  - `test_command_set_declares_exploitgym` (function, line 241) `def test_command_set_declares_exploitgym()`
-  - `test_bridge_catalog_has_exploitgym` (function, line 248) `def test_bridge_catalog_has_exploitgym()`
-  - `fake_which` (function, line 87) `def fake_which(name)`
-  - `fake_which` (function, line 102) `def fake_which(name)`
-  - `fake_which` (function, line 118) `def fake_which(name)`
-  - `FakeProc` (class, line 143) `class FakeProc`
-  - `fake_run` (method, line 148) `def fake_run(cmd, cwd, capture_output, text, timeout, env)`
-  - `FakeProc` (class, line 177) `class FakeProc`
-  - `fake_run` (method, line 182) `def fake_run(cmd, cwd, capture_output, text, timeout, env)`
-  - `fake_record` (method, line 195) `def fake_record(challenge_id, success, elo_bonus, techniques)`
-  - `fake_run_streaming` (method, line 226) `def fake_run_streaming(cmd, cwd, timeout)`
-- Depends on: [`cli/commands/exploitgym.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/exploitgym.py), [`modules/exploitgym_gym.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/exploitgym_gym.py), [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bridge.py)
 
 
 Next: [KB_tests_p7.md](Agent-KB_tests_p7)

@@ -1,5 +1,43 @@
-# Subsystem: tests (page 2 of 14)
+# Subsystem: tests (page 2 of 15)
 Previous: [KB_tests.md](Agent-KB_tests)
+
+## tests/test_asset_gate.py
+- Doc: Asset gate + un-nerfed outputs + IntelGraph CSP regression tests.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `gate_env` (function, line 18) `def gate_env(tmp_path, monkeypatch)`
+  - `test_gate_exact_and_fuzzy_match` (function, line 25) `def test_gate_exact_and_fuzzy_match(gate_env)`
+  - `test_gate_cidr_match` (function, line 36) `def test_gate_cidr_match(gate_env)`
+  - `test_gate_task_allow_is_closed_whitelist` (function, line 43) `def test_gate_task_allow_is_closed_whitelist(gate_env)`
+  - `test_gate_blocks_asset_insert` (function, line 57) `def test_gate_blocks_asset_insert(gate_env)`
+  - `test_lazy_gate_surface` (function, line 66) `def test_lazy_gate_surface()`
+  - `test_traffic_clear` (function, line 75) `def test_traffic_clear(gate_env)`
+  - `test_intel_template_uses_vendored_libs` (function, line 83) `def test_intel_template_uses_vendored_libs()`
+  - `test_intel_template_embedded_in_lazyown_chrome` (function, line 94) `def test_intel_template_embedded_in_lazyown_chrome()`
+  - `test_intel_template_maps_edges_to_links` (function, line 106) `def test_intel_template_maps_edges_to_links()`
+  - `test_intel_template_readmenator_grade` (function, line 114) `def test_intel_template_readmenator_grade()`
+  - `test_intel_nodes_carry_community` (function, line 126) `def test_intel_nodes_carry_community()`
+  - `test_intel_payload_readmenator_shape` (function, line 136) `def test_intel_payload_readmenator_shape()`
+  - `test_compact_unfolded_cap_and_flag` (function, line 157) `def test_compact_unfolded_cap_and_flag(gate_env)`
+  - `test_digest_overview_expandable` (function, line 174) `def test_digest_overview_expandable(gate_env)`
+  - `test_hot_facts_never_truncated` (function, line 194) `def test_hot_facts_never_truncated(gate_env)`
+- Depends on: [`cli/commands/lazyops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/lazyops.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/intel_fusion.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazy_loop.py)
+
+## tests/test_attack_surface3d.py
+- Doc: Attack-surface 3D module: surface+intel fusion + embedded pages.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_fixture_sessions` (function, line 24) `def _fixture_sessions(tmp_path)`
+  - `test_attack_fuses_surface_and_intel` (function, line 47) `def test_attack_fuses_surface_and_intel(tmp_path)`
+  - `test_attack_payload_readmenator_shape` (function, line 59) `def test_attack_payload_readmenator_shape(tmp_path)`
+  - `test_attack_bundle_payload` (function, line 72) `def test_attack_bundle_payload(tmp_path)`
+  - `test_attack_summary_feeds_loop` (function, line 93) `def test_attack_summary_feeds_loop(tmp_path)`
+  - `test_attack_pages_embedded_and_wired` (function, line 109) `def test_attack_pages_embedded_and_wired()`
+  - `test_attack_menu_entry_and_routes` (function, line 129) `def test_attack_menu_entry_and_routes()`
+  - `test_new_endpoints_require_login_and_decoy` (function, line 144) `def test_new_endpoints_require_login_and_decoy()`
+- Depends on: [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/attack_surface3d.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/intel_fusion.py)
 
 ## tests/test_attack_surface_addons.py
 - Doc: tests/test_attack_surface_addons.py  BDD: Validate cloud, supply-chain, and web attack-surface...
@@ -102,6 +140,27 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_salt_is_persisted` (method, line 122) `def test_salt_is_persisted(self, crypto_module, tmp_sessions)`
   - `test_build_provider_returns_callable` (method, line 145) `def test_build_provider_returns_callable(self)`
 - Depends on: [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/auto_crypto.py)
+
+## tests/test_auto_registry.py
+- Doc: Auto-verb registry: loop-ready automation commands.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `test_registry_covers_auto_family` (function, line 25) `def test_registry_covers_auto_family()`
+  - `test_build_command_binds_target` (function, line 35) `def test_build_command_binds_target()`
+  - `test_is_shell_verb_matches_first_token` (function, line 44) `def test_is_shell_verb_matches_first_token()`
+  - `test_verbs_for_matches_keywords` (function, line 52) `def test_verbs_for_matches_keywords()`
+  - `test_propose_and_translate_roundtrip` (function, line 60) `def test_propose_and_translate_roundtrip()`
+  - `_FakeShell` (class, line 70) `class _FakeShell`
+  - `_HangingShell` (class, line 83) `class _HangingShell`
+  - `test_execute_shell_verb_captures_output` (method, line 93) `def test_execute_shell_verb_captures_output()`
+  - `test_execute_shell_verb_rejects_non_verbs` (method, line 101) `def test_execute_shell_verb_rejects_non_verbs()`
+  - `test_execute_shell_verb_timeout_never_hangs` (method, line 109) `def test_execute_shell_verb_timeout_never_hangs()`
+  - `test_execute_shell_verb_without_shell` (method, line 115) `def test_execute_shell_verb_without_shell()`
+  - `__init__` (method, line 73) `def __init__(self, output)`
+  - `onecmd_plus_hooks` (method, line 77) `def onecmd_plus_hooks(self, command)`
+  - `onecmd` (method, line 86) `def onecmd(self, command)`
+- Depends on: [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/auto_registry.py)
 
 ## tests/test_autonomous_ops.py
 - Doc: BDD scoped tests for integrated autonomous operations C04-C10.
@@ -427,48 +486,6 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_platform_values` (method, line 360) `def test_platform_values(self)`
   - `test_category_values` (method, line 364) `def test_category_values(self)`
 - Depends on: [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/bof_registry.py)
-
-## tests/test_bootstrap_installer.py
-- Doc: Integration tests for the installer scripts (no network, no apt).
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_run_bootstrap` (function, line 29) `def _run_bootstrap(args, env, cwd)`
-  - `_git` (function, line 44) `def _git(args, cwd)`
-  - `test_bootstrap_help_lists_options` (function, line 55) `def test_bootstrap_help_lists_options()`
-  - `test_bootstrap_rejects_unknown_flag` (function, line 63) `def test_bootstrap_rejects_unknown_flag()`
-  - `test_bootstrap_rejects_bad_modes` (function, line 75) `def test_bootstrap_rejects_bad_modes()`
-  - `test_install_pipe_guard` (function, line 88) `def test_install_pipe_guard(tmp_path)`
-  - `_make_stub_repo` (function, line 105) `def _make_stub_repo(path)`
-  - `test_existing_checkout_abort_changes_nothing` (function, line 118) `def test_existing_checkout_abort_changes_nothing(tmp_path)`
-  - `test_debug_flag_traces_execution` (function, line 138) `def test_debug_flag_traces_execution(tmp_path)`
-  - `test_existing_checkout_update_reinstalls` (function, line 153) `def test_existing_checkout_update_reinstalls(tmp_path)`
-  - `test_existing_checkout_clean_backs_up_payload` (function, line 170) `def test_existing_checkout_clean_backs_up_payload(tmp_path)`
-  - `test_non_checkout_path_fails_without_tty` (function, line 195) `def test_non_checkout_path_fails_without_tty(tmp_path)`
-  - `test_install_uses_supported_pip_flags` (function, line 208) `def test_install_uses_supported_pip_flags()`
-  - `test_scripts_are_executable_and_clean` (function, line 220) `def test_scripts_are_executable_and_clean()`
-
-## tests/test_boyscout_contracts.py
-- Doc: Boy-scout contracts for critical shared surfaces.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_bound_import_names` (function, line 27) `def _bound_import_names(tree)`
-  - `test_lazyown_has_no_unused_imports` (function, line 42) `def test_lazyown_has_no_unused_imports()`
-  - `_load_mcp_module` (function, line 52) `def _load_mcp_module()`
-  - `test_playbook_target_is_shell_quoted` (function, line 110) `def test_playbook_target_is_shell_quoted()`
-  - `test_replace_placeholders_matches_single_pass_engine` (function, line 119) `def test_replace_placeholders_matches_single_pass_engine()`
-  - `test_replace_placeholders_keeps_brace_values_literal` (function, line 133) `def test_replace_placeholders_keeps_brace_values_literal()`
-  - `test_deploy_has_no_todo_markers` (function, line 141) `def test_deploy_has_no_todo_markers()`
-  - `Tool` (class, line 66) `class Tool`
-  - `TextContent` (class, line 73) `class TextContent`
-  - `Server` (class, line 83) `class Server`
-  - `__init__` (method, line 69) `def __init__(self)`
-  - `__init__` (method, line 76) `def __init__(self)`
-  - `__init__` (method, line 86) `def __init__(self)`
-  - `list_tools` (method, line 89) `def list_tools(self)`
-  - `call_tool` (method, line 93) `def call_tool(self)`
-- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py)
 
 
 Next: [KB_tests_p3.md](Agent-KB_tests_p3)

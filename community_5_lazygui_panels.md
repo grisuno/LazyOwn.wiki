@@ -1,6 +1,6 @@
 # lazygui/panels
 
-*Community 6 | 54 files | cohesion 0.94*
+*Community 5 | 54 files | cohesion 0.94*
 
 ## Definition
 
@@ -95,7 +95,7 @@ This community groups 54 file(s) rooted at `lazygui/panels` with dominant langua
 - `_configure_logging` (method, [`lazygui/app.py:224`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/app.py#L224)) `def _configure_logging(self)` - Install a basic log configuration directing INFO+ to stderr.
 - `C2Credentials` (class, [`lazygui/config/c2_credentials.py:24`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/config/c2_credentials.py#L24)) `class C2Credentials` - Parsed credentials from the auto-generated file.
 - `empty` (method, [`lazygui/config/c2_credentials.py:33`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/config/c2_credentials.py#L33)) `def empty(cls)` - Return a sentinel representing no credentials available.
-- `load_c2_credentials_from_file` (method, [`lazygui/config/c2_credentials.py:38`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/config/c2_credentials.py#L38)) `def load_c2_credentials_from_file(file_path)` - Parse ``.c2_credentials.txt`` and return username + password.
+- `load_c2_credentials_from_file` (method, [`lazygui/config/c2_credentials.py:38`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/config/c2_credentials.py#L38)) `def load_c2_credentials_from_file(file_path)` - Parse `[`.c2_credentials.txt`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/.c2_credentials.txt)` and return username + password.
 - `load_c2_credentials` (method, [`lazygui/config/c2_credentials.py:71`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/config/c2_credentials.py#L71)) `def load_c2_credentials(project_root)` - Resolve and parse the credentials file relative to ``project_root``.
 - `WindowConstants` (class, [`lazygui/config/constants.py:18`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/config/constants.py#L18)) `class WindowConstants` - Geometry defaults for top-level windows.
 - `TimingConstants` (class, [`lazygui/config/constants.py:34`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/config/constants.py#L34)) `class TimingConstants` - Timer intervals expressed in milliseconds.

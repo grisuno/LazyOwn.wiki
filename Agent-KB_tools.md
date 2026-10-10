@@ -1,7 +1,7 @@
 # Subsystem: tools
 
 ## tools/contract_check.py
-- Doc: Contract conformance checker for single-file ARTEX port modules.
+- Doc: Contract conformance checker for single-file LAZY port modules.
 - Layer: utility
 - Language: py
 - Symbols:

@@ -1,14 +1,14 @@
 # cli
 
-*Community 2 | 89 files | cohesion 0.56*
+*Community 3 | 85 files | cohesion 0.54*
 
 ## Definition
 
-This community groups 89 file(s) rooted at `cli` with dominant language py (cohesion 0.56). Central symbols: `AddonCatalog`, `AddonEntry`, `AddonHotReloader`, `AliasResolver`, `AptPlaybook`, `AptPlaybookEngine`, `AtomicTestRef`, `AuditCommandSet`. Core file: [`tests/test_command_palette.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_command_palette.py) (238 symbols). Documented purpose: LazyOwn CLI infrastructure.  Tier 2 introduces a declarative, modular layer above `[`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyown.py)`:  - `[`cli/aliases.yaml`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/aliases.yaml)` and :func:`cli.aliases.load_aliases` p.
+This community groups 85 file(s) rooted at `cli` with dominant language py (cohesion 0.54). Central symbols: `AddonCatalog`, `AddonEntry`, `AddonHotReloader`, `AliasResolver`, `AptPlaybook`, `AptPlaybookEngine`, `AtomicTestRef`, `AuditCommandSet`. Core file: [`tests/test_command_palette.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_command_palette.py) (238 symbols). Documented purpose: LazyOwn CLI infrastructure.  Tier 2 introduces a declarative, modular layer above `[`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyown.py)`:  - `[`cli/aliases.yaml`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/aliases.yaml)` and :func:`cli.aliases.load_aliases` p.
 
 ## Files
 
-### `cli` (39 files)
+### `cli` (38 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -17,13 +17,14 @@ This community groups 89 file(s) rooted at `cli` with dominant language py (cohe
 | [`cli/cli_enhancements.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/cli_enhancements.py) | py | utility | 69 | yes |
 | [`cli/command_chain.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/command_chain.py) | py | utility | 25 | yes |
 
-### `tests` (36 files)
+### `tests` (35 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`tests/test_chain_mode.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_chain_mode.py) | py | testing | 28 | yes |
 | [`tests/test_cli_enhancements.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_cli_enhancements.py) | py | testing | 50 | yes |
 | [`tests/test_command_chain.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_command_chain.py) | py | testing | 24 | yes |
+| [`tests/test_command_form.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_command_form.py) | py | testing | 13 | yes |
 
 ### `poc_tui` (4 files)
 
@@ -32,14 +33,7 @@ This community groups 89 file(s) rooted at `cli` with dominant language py (cohe
 | [`poc_tui/__main__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/poc_tui/__main__.py) | py | utility | 0 | yes |
 | [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/poc_tui/app.py) | py | utility | 47 | yes |
 | [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/poc_tui/run.py) | py | utility | 1 | yes |
-
-### `modules` (3 files)
-
-| File | Language | Layer | Symbols | Doc |
-|------|----------|-------|---------|-----|
-| [`modules/apt_playbooks.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/apt_playbooks.py) | py | utility | 15 | yes |
-| [`modules/lazyk8s.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyk8s.py) | py | utility | 32 | yes |
-| [`modules/search.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/search.py) | py | utility | 0 | yes |
+| [`poc_tui/test_app.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/poc_tui/test_app.py) | py | testing | 56 | yes |
 
 ### `cli/commands` (2 files)
 
@@ -55,6 +49,13 @@ This community groups 89 file(s) rooted at `cli` with dominant language py (cohe
 | [`core/command_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/command_bridge.py) | py | utility | 9 | yes |
 | [`core/text_utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/text_utils.py) | py | utility | 1 | yes |
 
+### `modules` (2 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`modules/apt_playbooks.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/apt_playbooks.py) | py | utility | 15 | yes |
+| [`modules/lazyk8s.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyk8s.py) | py | utility | 32 | yes |
+
 ### `.` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
@@ -67,13 +68,7 @@ This community groups 89 file(s) rooted at `cli` with dominant language py (cohe
 |------|----------|-------|---------|-----|
 | [`scripts/devtools/command_audit.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/scripts/devtools/command_audit.py) | py | utility | 4 | yes |
 
-### `static/js` (1 files)
-
-| File | Language | Layer | Symbols | Doc |
-|------|----------|-------|---------|-----|
-| [`static/js/showdown-2.1.0.min.js`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/showdown-2.1.0.min.js) | js | utility | 5 | yes |
-
-*... and 69 more files in this community.*
+*... and 65 more files in this community.*
 
 
 ## Key Symbols
@@ -111,14 +106,14 @@ This community groups 89 file(s) rooted at `cli` with dominant language py (cohe
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 323
-- Cross-boundary resolved imports (EXTRACTED): 172
+- Internal resolved imports (EXTRACTED): 313
+- Cross-boundary resolved imports (EXTRACTED): 179
 
 ## Connections
 
-- [EXTRACTED] depends_on community 2 <-> 0 (strength 0.9): Extracted import edge crosses communities: cli/__init__.py imports cli/aliases.py.
-- [EXTRACTED] depends_on community 2 <-> 1 (strength 0.9): Extracted import edge crosses communities: cli/chain_mode.py imports core/logging.py.
-- [EXTRACTED] depends_on community 5 <-> 2 (strength 0.9): Extracted import edge crosses communities: cli/command_explorer.py imports cli/palette.py.
+- [EXTRACTED] depends_on community 3 <-> 0 (strength 0.9): Extracted import edge crosses communities: cli/__init__.py imports cli/aliases.py.
+- [EXTRACTED] depends_on community 3 <-> 2 (strength 0.9): Extracted import edge crosses communities: cli/chain_mode.py imports core/logging.py.
+- [EXTRACTED] depends_on community 4 <-> 3 (strength 0.9): Extracted import edge crosses communities: cli/command_explorer.py imports cli/palette.py.
 
 ## Risks
 
@@ -129,7 +124,7 @@ This community groups 89 file(s) rooted at `cli` with dominant language py (cohe
 ## Open Questions
 
 - What would break if the most connected file in cli changed?
-- Should cli be split, given cohesion 0.56?
+- Should cli be split, given cohesion 0.54?
 
 ## Sources
 
@@ -153,4 +148,4 @@ This community groups 89 file(s) rooted at `cli` with dominant language py (cohe
 - [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/palette.py)
 - [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/palette_command.py)
 - [`cli/palette_graph.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/palette_graph.py)
-- *... and 69 more*
+- *... and 65 more*

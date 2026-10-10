@@ -1,5 +1,127 @@
-# Subsystem: modules (page 5 of 11)
+# Subsystem: modules (page 5 of 12)
 Previous: [KB_modules_p4.md](Agent-KB_modules_p4)
+
+## modules/fast_run_service.sh
+- Doc: LazyOwn service-mode orchestrator.
+- Layer: business_logic
+- Language: sh
+- Symbols:
+  - `log_timestamp` (function, line 69)
+  - `log_info` (function, line 73)
+  - `log_warn` (function, line 77)
+  - `log_error` (function, line 81)
+  - `require_root` (function, line 89)
+  - `require_deps` (function, line 97)
+  - `require_paths` (function, line 113)
+  - `prepare_runtime_dirs` (function, line 126)
+  - `load_config` (function, line 139)
+  - `config_truthy` (function, line 155)
+  - `pid_file_for` (function, line 166)
+  - `log_file_for` (function, line 171)
+  - `read_pid_value` (function, line 176)
+  - `is_pid_alive` (function, line 189)
+  - `is_service_running` (function, line 194)
+  - `write_pid_file` (function, line 201)
+  - `ensure_log_file` (function, line 211)
+  - `spawn_as_target_user` (function, line 228)
+  - `spawn_as_root` (function, line 247)
+  - `terminate_pid_tree` (function, line 264)
+  - `stop_named_service` (function, line 292)
+  - `chown_project_tree` (function, line 310)
+  - `start_chown_watcher` (function, line 315)
+  - `start_lazyc2_service` (function, line 342)
+  - `start_www_service` (function, line 356)
+  - `start_vpn_service` (function, line 363)
+  - `start_discord_service` (function, line 380)
+  - `start_telegram_service` (function, line 390)
+  - `start_cloudflare_service` (function, line 400)
+  - `start_ollama_service` (function, line 410)
+  - `managed_services_in_order` (function, line 429)
+  - `cmd_start` (function, line 445)
+  - `cmd_stop` (function, line 465)
+  - `cmd_restart` (function, line 480)
+  - `cmd_status` (function, line 486)
+  - `cmd_logs` (function, line 505)
+  - `cmd_chown_now` (function, line 521)
+  - `usage` (function, line 528)
+  - `main` (function, line 557)
+
+## modules/finding_lifecycle.py
+- Doc: Finding confirmation lifecycle: pending -> confirmed / rejected.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_store_path` (function, line 34) `def _store_path(sessions_dir)`
+  - `_load` (function, line 39) `def _load(sessions_dir)`
+  - `_save` (function, line 52) `def _save(sessions_dir, data)`
+  - `confirm` (function, line 60) `def confirm(finding_id, evidence, sessions_dir, by)`
+  - `reject` (function, line 86) `def reject(finding_id, reason, sessions_dir, by)`
+  - `add_dead_end` (function, line 98) `def add_dead_end(kind, value, reason, sessions_dir)`
+  - `is_dead_end` (function, line 112) `def is_dead_end(kind, value, sessions_dir)`
+  - `suppressed_values` (function, line 120) `def suppressed_values(sessions_dir)`
+  - `resolve` (function, line 127) `def resolve(node, sessions_dir)`
+  - `apply_confirmation` (function, line 153) `def apply_confirmation(nodes, sessions_dir)`
+- Depends on: [`modules/osint_enrich.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/osint_enrich.py)
+- Imported by: [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/attack_surface3d.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/intel_fusion.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazy_loop.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_autonomous_ops.py), [`tests/test_finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_finding_lifecycle.py)
+
+## modules/forensic_cleaner.py
+- Doc: Forensic artifact cleaner — Prefetch, Shimcache, Amcache, MFT/USN cleanup.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `ForensicCleanerConfig` (class, line 23) `class ForensicCleanerConfig`
+  - `ForensicCleaner` (class, line 57) `class ForensicCleaner`
+  - `__init__` (method, line 67) `def __init__(self, config)`
+  - `windows_cleanup` (method, line 70) `def windows_cleanup(self)`
+  - `linux_cleanup` (method, line 165) `def linux_cleanup(self)`
+  - `macos_cleanup` (method, line 193) `def macos_cleanup(self)`
+  - `windows_prefetch_parse` (method, line 221) `def windows_prefetch_parse(self, prefetch_path)`
+  - `amcache_parse` (method, line 259) `def amcache_parse(self)`
+- Imported by: [`cli/commands/opsec_cleanup.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/opsec_cleanup.py)
+
+## modules/gcp_attacks.py
+- Doc: GCP privilege escalation — service account impersonation, Cloud Functions, GCS enumeration.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `GCPConfig` (class, line 57) `class GCPConfig`
+  - `GCPAttackEngine` (class, line 77) `class GCPAttackEngine`
+  - `__init__` (method, line 90) `def __init__(self, config)`
+  - `enumerate_iam_policy` (method, line 93) `def enumerate_iam_policy(self, resource)`
+  - `service_account_impersonation` (method, line 119) `def service_account_impersonation(self)`
+  - `cloud_functions_backdoor` (method, line 144) `def cloud_functions_backdoor(self)`
+  - `compute_engine_metadata_exfil` (method, line 173) `def compute_engine_metadata_exfil(self)`
+  - `gcs_enumeration` (method, line 194) `def gcs_enumeration(self)`
+  - `cloudbuild_abuse` (method, line 230) `def cloudbuild_abuse(self)`
+  - `organization_escalation` (method, line 261) `def organization_escalation(self)`
+  - `summary` (method, line 297) `def summary(self)`
+- Imported by: [`cli/commands/cloud_attacks.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/cloud_attacks.py)
+
+## modules/generate_tools.py
+- Layer: utility
+- Language: py
+- Symbols:
+  - `extract_cmd2_tools` (function, line 6) `def extract_cmd2_tools(script_path)`
+
+## modules/goals.py
+- Doc: Goal decomposition round-0 with constraints and proof.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `GoalSpec` (class, line 20) `class GoalSpec`
+  - `TaskConstraints` (class, line 29) `class TaskConstraints`
+  - `decompose_rule_based` (method, line 63) `def decompose_rule_based(objective_text, max_goals)`
+  - `load_constraints` (method, line 83) `def load_constraints(payload)`
+  - `constraint_block_text` (method, line 103) `def constraint_block_text(constraints)`
+  - `GoalTracker` (class, line 117) `class GoalTracker`
+  - `blocked` (method, line 35) `def blocked(self, command)`
+  - `__init__` (method, line 120) `def __init__(self, goals)`
+  - `goals` (method, line 125) `def goals(self)`
+  - `prove_goal` (method, line 129) `def prove_goal(self, goal_text, evidence)`
+  - `goal_met` (method, line 140) `def goal_met(self, opt_in)`
+  - `all_achieved` (method, line 148) `def all_achieved(self)`
+  - `open_goals` (method, line 152) `def open_goals(self)`
+- Imported by: [`cli/commands/daemon_ctl.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/daemon_ctl.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`tests/test_lazy_parity.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_lazy_parity.py)
 
 ## modules/gpo_abuse.py
 - Doc: GPO abuse module — Group Policy Object manipulation for AD persistence and privilege escalation.
@@ -158,6 +280,37 @@ Previous: [KB_modules_p4.md](Agent-KB_modules_p4)
   - `imagen_a_binario` (function, line 7) `def imagen_a_binario(imagen_input, binario_output, block_size)`
   - `main` (function, line 43) `def main()`
 
+## modules/intel_fusion.py
+- Doc: Sessions attack-intel fusion: data -> information -> intelligence.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_family_color` (function, line 95) `def _family_color(name)`
+  - `node_id` (function, line 106) `def node_id(kind, value)`
+  - `_load_json` (function, line 112) `def _load_json(path, default)`
+  - `_read_lines` (function, line 122) `def _read_lines(path, limit)`
+  - `_host_mentions` (function, line 139) `def _host_mentions(text)`
+  - `_file_pagerank` (function, line 146) `def _file_pagerank(ids, pairs, alpha, max_iter, tol)`
+  - `build_intel_graph` (function, line 176) `def build_intel_graph(sessions_dir, est_cap)`
+  - `_node_doc` (function, line 390) `def _node_doc(node)`
+  - `_symbol_list` (function, line 413) `def _symbol_list(node)`
+  - `_enrich_readmenator_fields` (function, line 428) `def _enrich_readmenator_fields(nodes, edges)`
+  - `group_colors` (function, line 512) `def group_colors(graph)`
+  - `page_settings` (function, line 528) `def page_settings(graph)`
+  - `build_analytics` (function, line 585) `def build_analytics(graph, summary)`
+  - `_fibonacci_sphere` (function, line 610) `def _fibonacci_sphere(count)`
+  - `_split_caps` (function, line 626) `def _split_caps(labels, sizes, points, lattice, out)`
+  - `_unit` (function, line 651) `def _unit(vec)`
+  - `build_bundle_payload` (function, line 659) `def build_bundle_payload(graph)`
+  - `bundle_settings` (function, line 769) `def bundle_settings(graph)`
+  - `assign_layout` (function, line 800) `def assign_layout(graph, mode)`
+  - `write_summary` (function, line 865) `def write_summary(graph, sessions_dir)`
+  - `add_node` (function, line 183) `def add_node(kind, value, label)`
+  - `add_edge` (function, line 197) `def add_edge(src, dst, kind, evidence, weight)`
+  - `tag_source` (function, line 205) `def tag_source(nid, source)`
+- Depends on: [`modules/estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/estorides_fusion.py), [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/finding_lifecycle.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/attack_surface3d.py), [`tests/test_asset_gate.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_asset_gate.py), [`tests/test_attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_attack_surface3d.py), [`tests/test_intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_intel_fusion.py)
+
 ## modules/intelligence_engine.py
 - Doc: IntelligenceEngine — unified collection→analysis→intelligence pipeline.
 - Layer: utility
@@ -226,7 +379,7 @@ Previous: [KB_modules_p4.md](Agent-KB_modules_p4)
   - `audit_log` (method, line 296) `def audit_log(self, limit)`
   - `attribution` (method, line 301) `def attribution(self)`
 - Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/enum.py)
-- Imported by: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`tests/test_engage_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engage_gates.py), [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_safety_gates.py)
+- Imported by: [`cli/commands/daemon_ctl.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/daemon_ctl.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazy_loop.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`tests/test_engage_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engage_gates.py), [`tests/test_lazy_parity.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_lazy_parity.py), [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_safety_gates.py)
 
 ## modules/internal_discover.sh
 - Layer: utility
@@ -327,98 +480,6 @@ Previous: [KB_modules_p4.md](Agent-KB_modules_p4)
   - `validate_flags` (method, line 719) `def validate_flags(ticket, required_flags)`
   - `validate_pac_checksums` (method, line 735) `def validate_pac_checksums(pac)`
 - Imported by: [`modules/kerberoasting.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/kerberoasting.py), [`modules/kerberos_tickets.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/kerberos_tickets.py)
-
-## modules/kerberos_tickets.py
-- Doc: Kerberos ticket forgery attacks — silver, golden, diamond, sapphire tickets.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `SilverTicketConfig` (class, line 36) `class SilverTicketConfig`
-  - `GoldenTicketConfig` (class, line 65) `class GoldenTicketConfig`
-  - `DiamondTicketConfig` (class, line 94) `class DiamondTicketConfig`
-  - `SilverTicketForger` (class, line 124) `class SilverTicketForger`
-  - `GoldenTicketForger` (class, line 265) `class GoldenTicketForger`
-  - `DiamondTicketForger` (class, line 397) `class DiamondTicketForger`
-  - `SapphireTicketForger` (class, line 462) `class SapphireTicketForger`
-  - `SkeletonKeyInjector` (class, line 567) `class SkeletonKeyInjector`
-  - `__init__` (method, line 131) `def __init__(self)`
-  - `forge` (method, line 134) `def forge(self, config)`
-  - `_resolve_key` (method, line 190) `def _resolve_key(self, config)`
-  - `_build_silver_pac` (method, line 200) `def _build_silver_pac(self, config, start, end)`
-  - `_build_enc_ticket_part` (method, line 206) `def _build_enc_ticket_part(self, config, start, end, flags, key, etype)`
-  - `_build_ticket_structure` (method, line 225) `def _build_ticket_structure(self, config, flags, enc_part)`
-  - `_build_kirbi` (method, line 235) `def _build_kirbi(self, ticket, enc_part, etype)`
-  - `_mimikatz_inject_command` (method, line 244) `def _mimikatz_inject_command(self, config)`
-  - `_impacket_command` (method, line 254) `def _impacket_command(self, config)`
-  - `__init__` (method, line 272) `def __init__(self)`
-  - `forge` (method, line 275) `def forge(self, config)`
-  - `_resolve_krbtgt_key` (method, line 324) `def _resolve_krbtgt_key(self, config)`
-  - `_build_golden_pac` (method, line 339) `def _build_golden_pac(self, config)`
-  - `_build_golden_enc_part` (method, line 346) `def _build_golden_enc_part(self, config, start, end, flags, key)`
-  - `_assemble_tgt` (method, line 368) `def _assemble_tgt(self, config, flags, enc_part)`
-  - `_mimikatz_command` (method, line 379) `def _mimikatz_command(self, config)`
-  - `_impacket_command` (method, line 388) `def _impacket_command(self, config)`
-  - `__init__` (method, line 405) `def __init__(self)`
-  - `forge` (method, line 408) `def forge(self, config)`
-  - `_build_diamond_pac` (method, line 446) `def _build_diamond_pac(self, config)`
-  - `__init__` (method, line 469) `def __init__(self, kerberos_core)`
-  - `forge_s4u2self` (method, line 472) `def forge_s4u2self(self, tgt, session_key, target_user, target_service, domain)`
-  - `forge_rbcd` (method, line 530) `def forge_rbcd(self, machine_account_hash, target_service, domain, username)`
-  - `detect_skeleton_key` (method, line 578) `def detect_skeleton_key(target_host, domain, dc_ip)`
-  - `inject_command` (method, line 600) `def inject_command(target_host)`
-  - `cleanup_command` (method, line 612) `def cleanup_command()`
-- Depends on: [`modules/kerberos_core.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/kerberos_core.py)
-- Imported by: [`cli/commands/active_directory.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/active_directory.py)
-
-## modules/kill_chain_viz.py
-- Doc: SVG / HTML kill-chain visualizer — generates standalone HTML with embedded SVG.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_load_phases` (function, line 20) `def _load_phases(sessions)`
-  - `_read_target` (function, line 27) `def _read_target()`
-  - `_build_svg` (function, line 34) `def _build_svg(phases)`
-  - `generate_html` (function, line 69) `def generate_html(target, sessions)`
-  - `generate_svg` (function, line 102) `def generate_svg(target, sessions)`
-- Depends on: [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/killchain.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py)
-
-## modules/killchain.py
-- Doc: Unified kill-chain — single source of truth consumed by all surfaces.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `KillChainConfig` (class, line 38) `class KillChainConfig`
-  - `PhaseStatus` (class, line 136) `class PhaseStatus`
-  - `KillChain` (class, line 145) `class KillChain`
-  - `get_killchain` (method, line 440) `def get_killchain()`
-  - `world_model_path` (method, line 116) `def world_model_path(self)`
-  - `phase_index` (method, line 120) `def phase_index(self, phase)`
-  - `is_valid_phase` (method, line 127) `def is_valid_phase(self, phase)`
-  - `config` (method, line 154) `def config()`
-  - `phases` (method, line 159) `def phases()`
-  - `phase_labels` (method, line 164) `def phase_labels()`
-  - `phase_colors` (method, line 169) `def phase_colors()`
-  - `phase_rich_colors` (method, line 174) `def phase_rich_colors()`
-  - `engagement_phase_to_cli` (method, line 179) `def engagement_phase_to_cli(engagement_value)`
-  - `cli_phase_to_host_state` (method, line 191) `def cli_phase_to_host_state(phase)`
-  - `current_phase` (method, line 204) `def current_phase(world_model_path)`
-  - `advance_phase` (method, line 251) `def advance_phase(new_phase, world_model_path)`
-  - `get_progress` (method, line 315) `def get_progress(world_model_path)`
-  - `compact_progress` (method, line 364) `def compact_progress(current_phase, phases_entered)`
-  - `phases_for_display` (method, line 384) `def phases_for_display()`
-  - `phase_index` (method, line 395) `def phase_index(phase)`
-  - `snapshot` (method, line 400) `def snapshot(world_model_path)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/world_model.py)
-- Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py), [`cli/dashboard_tui.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/dashboard_tui.py), [`cli/killchain.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/killchain.py), [`cli/ops_commands.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py), [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/recon_plan.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tips_engine.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`lazygui/panels/killchain_panel.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/panels/killchain_panel.py), [`modules/kill_chain_viz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/kill_chain_viz.py), [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bridge.py), [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/opsec_scorer.py), [`scripts/devtools/core_smoke.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/scripts/devtools/core_smoke.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/hermes-lazyown/constants.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`tests/test_killchain_snapshot.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_killchain_snapshot.py), [`tests/test_killchain_unified_v2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_killchain_unified_v2.py)
-
-## modules/kivi.py
-- Layer: utility
-- Language: py
-- Symbols:
-  - `ReverseShellApp` (class, line 11) `class ReverseShellApp(App)`
-  - `build` (method, line 12) `def build(self)`
-  - `connect_to_server` (method, line 27) `def connect_to_server(self, instance)`
 
 
 Next: [KB_modules_p6.md](Agent-KB_modules_p6)

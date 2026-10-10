@@ -80,65 +80,65 @@ Pages: [KB_skills.md](Agent-KB_skills), [KB_skills_p2.md](Agent-KB_skills_p2), [
   - `BridgeSelector` (class, line 749) `class BridgeSelector(ICommandSelector)`
   - `_get_phase_command_catalog` (method, line 799) `def _get_phase_command_catalog(phase)`
   - `LLMSelector` (class, line 818) `class LLMSelector(ICommandSelector)`
-  - `SWANSelector` (class, line 905) `class SWANSelector(ICommandSelector)`
-  - `FallbackSelector` (class, line 975) `class FallbackSelector(ICommandSelector)`
-  - `MetricsAwareSelector` (class, line 998) `class MetricsAwareSelector(ICommandSelector)`
-  - `_wrap_chain_with_metrics_bias` (method, line 1191) `def _wrap_chain_with_metrics_bias(selectors, enabled)`
-  - `CredentialSpraySelector` (class, line 1229) `class CredentialSpraySelector(ICommandSelector)`
-  - `CascadeStrategy` (class, line 1285) `class CascadeStrategy`
-  - `StrategyEngine` (class, line 1316) `class StrategyEngine`
-  - `StepResult` (class, line 1389) `class StepResult`
-  - `IObjectiveHandler` (class, line 1401) `class IObjectiveHandler(ABC)`
-  - `ExecutionEngine` (class, line 1415) `class ExecutionEngine(IObjectiveHandler)`
-  - `_load_payload` (method, line 1525) `def _load_payload()`
-  - `_read_recent_csv_commands` (method, line 1533) `def _read_recent_csv_commands(limit)`
-  - `_load_campaign_blacklist` (method, line 1554) `def _load_campaign_blacklist()`
-  - `_get_campaign_blacklist` (method, line 1584) `def _get_campaign_blacklist()`
-  - `_compute_step_reward` (method, line 1594) `def _compute_step_reward(output, command, phase, success, findings, prev_cmds)`
-  - `_detect_target_os` (method, line 1667) `def _detect_target_os(target, loop)`
-  - `_run_objective` (method, line 1714) `def _run_objective(objective_id, objective_text, target, max_steps, strategy, world_model, obs_parser, facts, loop...`
-  - `DroneCoordinator` (class, line 2753) `class DroneCoordinator`
-  - `_world_fingerprint` (method, line 2956) `def _world_fingerprint()`
-  - `_current_bridge_phase` (method, line 2965) `def _current_bridge_phase()`
-  - `_target_services` (method, line 2978) `def _target_services(target)`
-  - `_tactic_phase` (method, line 2997) `def _tactic_phase(tactic)`
-  - `_ledger_path` (method, line 3002) `def _ledger_path()`
-  - `_ledger_write` (method, line 3012) `def _ledger_write(engagement_id, intent_id, command, phase, state, reason)`
-  - `_settle_state` (method, line 3026) `def _settle_state(result)`
-  - `EnginePhaseStep` (class, line 3039) `class EnginePhaseStep`
-  - `EnginePhaseResult` (class, line 3056) `class EnginePhaseResult`
-  - `IToolFallbackResolver` (class, line 3073) `class IToolFallbackResolver(ABC)`
-  - `StaticFallbackResolver` (class, line 3086) `class StaticFallbackResolver(IToolFallbackResolver)`
-  - `BridgeFallbackResolver` (class, line 3107) `class BridgeFallbackResolver(IToolFallbackResolver)`
-  - `_ShellDetector` (class, line 3155) `class _ShellDetector`
-  - `EngageOrchestrator` (class, line 3246) `class EngageOrchestrator`
-  - `_maybe_generate_report` (method, line 3884) `def _maybe_generate_report()`
-  - `_engage_run_sync` (method, line 3910) `def _engage_run_sync(target, max_switches_per_step, auto)`
-  - `mcp_engage_target` (method, line 3953) `def mcp_engage_target(target, max_switches_per_step, detach, auto)`
-  - `mcp_engage_status` (method, line 4043) `def mcp_engage_status(last_n)`
-  - `mcp_engage_approve` (method, line 4069) `def mcp_engage_approve(approval_id, decision, operator)`
-  - `mcp_engage_list_pending` (method, line 4094) `def mcp_engage_list_pending()`
-  - `cmd_engage` (method, line 4112) `def cmd_engage(target, max_switches_per_step, detach)`
-  - `_write_status` (method, line 4140) `def _write_status()`
-  - `objective_loop` (method, line 4151) `def objective_loop(max_steps, loop)`
-  - `world_model_watcher` (method, line 4294) `def world_model_watcher(loop)`
-  - `heartbeat_loop` (method, line 4479) `def heartbeat_loop()`
-  - `_main_async` (method, line 4527) `def _main_async(max_steps)`
-  - `_write_pid` (method, line 4578) `def _write_pid()`
-  - `_clear_pid` (method, line 4583) `def _clear_pid()`
-  - `_read_pid` (method, line 4588) `def _read_pid()`
-  - `_is_running` (method, line 4595) `def _is_running()`
-  - `cmd_run` (method, line 4606) `def cmd_run(max_steps)`
-  - `cmd_start` (method, line 4615) `def cmd_start(max_steps)`
-  - `cmd_stop` (method, line 4645) `def cmd_stop()`
-  - `cmd_status` (method, line 4662) `def cmd_status()`
-  - `cmd_inject` (method, line 4678) `def cmd_inject(text, priority)`
-  - `mcp_autonomous_start` (method, line 4712) `def mcp_autonomous_start(max_steps, backend)`
-  - `mcp_autonomous_stop` (method, line 4754) `def mcp_autonomous_stop()`
-  - `mcp_autonomous_status` (method, line 4770) `def mcp_autonomous_status()`
-  - `mcp_autonomous_inject` (method, line 4783) `def mcp_autonomous_inject(text, priority, target)`
-  - `mcp_autonomous_events` (method, line 4827) `def mcp_autonomous_events(last_n)`
-  - `_dispatch_pipeline` (method, line 4858) `def _dispatch_pipeline(args)`
+  - `SWANSelector` (class, line 916) `class SWANSelector(ICommandSelector)`
+  - `FallbackSelector` (class, line 986) `class FallbackSelector(ICommandSelector)`
+  - `MetricsAwareSelector` (class, line 1009) `class MetricsAwareSelector(ICommandSelector)`
+  - `_wrap_chain_with_metrics_bias` (method, line 1202) `def _wrap_chain_with_metrics_bias(selectors, enabled)`
+  - `CredentialSpraySelector` (class, line 1240) `class CredentialSpraySelector(ICommandSelector)`
+  - `CascadeStrategy` (class, line 1296) `class CascadeStrategy`
+  - `StrategyEngine` (class, line 1327) `class StrategyEngine`
+  - `StepResult` (class, line 1400) `class StepResult`
+  - `IObjectiveHandler` (class, line 1412) `class IObjectiveHandler(ABC)`
+  - `ExecutionEngine` (class, line 1426) `class ExecutionEngine(IObjectiveHandler)`
+  - `_load_payload` (method, line 1536) `def _load_payload()`
+  - `_read_recent_csv_commands` (method, line 1544) `def _read_recent_csv_commands(limit)`
+  - `_load_campaign_blacklist` (method, line 1565) `def _load_campaign_blacklist()`
+  - `_get_campaign_blacklist` (method, line 1595) `def _get_campaign_blacklist()`
+  - `_compute_step_reward` (method, line 1605) `def _compute_step_reward(output, command, phase, success, findings, prev_cmds)`
+  - `_detect_target_os` (method, line 1678) `def _detect_target_os(target, loop)`
+  - `_run_objective` (method, line 1725) `def _run_objective(objective_id, objective_text, target, max_steps, strategy, world_model, obs_parser, facts, loop...`
+  - `DroneCoordinator` (class, line 2764) `class DroneCoordinator`
+  - `_world_fingerprint` (method, line 2967) `def _world_fingerprint()`
+  - `_current_bridge_phase` (method, line 2976) `def _current_bridge_phase()`
+  - `_target_services` (method, line 2989) `def _target_services(target)`
+  - `_tactic_phase` (method, line 3008) `def _tactic_phase(tactic)`
+  - `_ledger_path` (method, line 3013) `def _ledger_path()`
+  - `_ledger_write` (method, line 3023) `def _ledger_write(engagement_id, intent_id, command, phase, state, reason)`
+  - `_settle_state` (method, line 3037) `def _settle_state(result)`
+  - `EnginePhaseStep` (class, line 3050) `class EnginePhaseStep`
+  - `EnginePhaseResult` (class, line 3067) `class EnginePhaseResult`
+  - `IToolFallbackResolver` (class, line 3084) `class IToolFallbackResolver(ABC)`
+  - `StaticFallbackResolver` (class, line 3097) `class StaticFallbackResolver(IToolFallbackResolver)`
+  - `BridgeFallbackResolver` (class, line 3118) `class BridgeFallbackResolver(IToolFallbackResolver)`
+  - `_ShellDetector` (class, line 3166) `class _ShellDetector`
+  - `EngageOrchestrator` (class, line 3257) `class EngageOrchestrator`
+  - `_maybe_generate_report` (method, line 3895) `def _maybe_generate_report()`
+  - `_engage_run_sync` (method, line 3921) `def _engage_run_sync(target, max_switches_per_step, auto)`
+  - `mcp_engage_target` (method, line 3964) `def mcp_engage_target(target, max_switches_per_step, detach, auto)`
+  - `mcp_engage_status` (method, line 4054) `def mcp_engage_status(last_n)`
+  - `mcp_engage_approve` (method, line 4080) `def mcp_engage_approve(approval_id, decision, operator)`
+  - `mcp_engage_list_pending` (method, line 4105) `def mcp_engage_list_pending()`
+  - `cmd_engage` (method, line 4123) `def cmd_engage(target, max_switches_per_step, detach)`
+  - `_write_status` (method, line 4151) `def _write_status()`
+  - `objective_loop` (method, line 4162) `def objective_loop(max_steps, loop)`
+  - `world_model_watcher` (method, line 4305) `def world_model_watcher(loop)`
+  - `heartbeat_loop` (method, line 4490) `def heartbeat_loop()`
+  - `_main_async` (method, line 4538) `def _main_async(max_steps)`
+  - `_write_pid` (method, line 4589) `def _write_pid()`
+  - `_clear_pid` (method, line 4594) `def _clear_pid()`
+  - `_read_pid` (method, line 4599) `def _read_pid()`
+  - `_is_running` (method, line 4606) `def _is_running()`
+  - `cmd_run` (method, line 4617) `def cmd_run(max_steps)`
+  - `cmd_start` (method, line 4626) `def cmd_start(max_steps)`
+  - `cmd_stop` (method, line 4656) `def cmd_stop()`
+  - `cmd_status` (method, line 4673) `def cmd_status()`
+  - `cmd_inject` (method, line 4689) `def cmd_inject(text, priority)`
+  - `mcp_autonomous_start` (method, line 4723) `def mcp_autonomous_start(max_steps, backend)`
+  - `mcp_autonomous_stop` (method, line 4765) `def mcp_autonomous_stop()`
+  - `mcp_autonomous_status` (method, line 4781) `def mcp_autonomous_status()`
+  - `mcp_autonomous_inject` (method, line 4794) `def mcp_autonomous_inject(text, priority, target)`
+  - `mcp_autonomous_events` (method, line 4838) `def mcp_autonomous_events(last_n)`
+  - `_dispatch_pipeline` (method, line 4869) `def _dispatch_pipeline(args)`
   - `run` (method, line 385) `def run(self, command, timeout)`
   - `name` (method, line 390) `def name(self)`
   - `name` (method, line 441) `def name(self)`
@@ -160,50 +160,50 @@ Pages: [KB_skills.md](Agent-KB_skills), [KB_skills_p2.md](Agent-KB_skills_p2), [
   - `_bridge_candidate` (method, line 770) `def _bridge_candidate(self, phase, services, tag, os_hint)`
   - `select` (method, line 825) `def select(self, target, phase, context)`
   - `_llm_candidate` (method, line 831) `def _llm_candidate(self, target, phase, context)`
-  - `select` (method, line 936) `def select(self, target, phase, context)`
-  - `_swan_candidate` (method, line 942) `def _swan_candidate(self, target, phase, context)`
-  - `select` (method, line 982) `def select(self, target, phase, context)`
-  - `__init__` (method, line 1019) `def __init__(self, wrapped, metrics_source, min_success_rate, min_attempts, window_seconds, cache_ttl_s, clock)`
-  - `wrapped` (method, line 1065) `def wrapped(self)`
-  - `_resolve_source` (method, line 1070) `def _resolve_source(self)`
-  - `_current_summary` (method, line 1097) `def _current_summary(self)`
-  - `_should_skip` (method, line 1127) `def _should_skip(self, command)`
-  - `select` (method, line 1151) `def select(self, target, phase, context)`
-  - `__init__` (method, line 1252) `def __init__(self, fail_counts)`
-  - `select` (method, line 1256) `def select(self, target, phase, context)`
-  - `__init__` (method, line 1292) `def __init__(self, selectors)`
-  - `next_command` (method, line 1295) `def next_command(self, target, phase, context)`
-  - `__init__` (method, line 1330) `def __init__(self, runner, selectors)`
-  - `register_output` (method, line 1357) `def register_output(self, output, command, platform, success)`
-  - `next_command` (method, line 1371) `def next_command(self, target, phase, services, os_hint)`
-  - `handle` (method, line 1405) `def handle(self, objective_id, objective_text, target, context)`
-  - `__init__` (method, line 1427) `def __init__(self, strategy, max_steps, world_model, obs_parser, facts, loop)`
-  - `handle` (method, line 1443) `def handle(self, objective_id, objective_text, target, context)`
-  - `run_async` (method, line 1453) `def run_async(self, objective_id, objective_text, target)`
-  - `_run_sync` (method, line 1473) `def _run_sync(self, objective_id, objective_text, target)`
-  - `__init__` (method, line 2762) `def __init__(self)`
-  - `process_findings` (method, line 2767) `def process_findings(self, findings, target, objective_id, payload_key)`
-  - `did_switch` (method, line 3068) `def did_switch(self)`
-  - `next_tool` (method, line 3077) `def next_tool(self, failed_command, phase, attempt)`
-  - `next_tool` (method, line 3094) `def next_tool(self, failed_command, phase, attempt)`
-  - `__init__` (method, line 3116) `def __init__(self, dispatcher)`
-  - `_candidates` (method, line 3121) `def _candidates(self, primary, phase)`
-  - `next_tool` (method, line 3141) `def next_tool(self, failed_command, phase, attempt)`
-  - `__init__` (method, line 3168) `def __init__(self, narrator)`
-  - `poll` (method, line 3173) `def poll(self, target)`
-  - `detect_in_output` (method, line 3214) `def detect_in_output(self, output, target)`
-  - `__init__` (method, line 3260) `def __init__(self, target, runner, narrator, approval_gate, fallback_resolver, shell_detector, plan...`
-  - `engagement_id` (method, line 3305) `def engagement_id(self)`
-  - `run` (method, line 3309) `def run(self)`
-  - `_run_planner_intents` (method, line 3468) `def _run_planner_intents(self, results, fp_before, max_intents, planner)`
-  - `_planner_fallback_verb` (method, line 3587) `def _planner_fallback_verb(self, tried)`
-  - `_run_step` (method, line 3611) `def _run_step(self, step)`
-  - `_consult_gate` (method, line 3831) `def _consult_gate(self, step)`
-  - `_execute` (method, line 3846) `def _execute(self, command, timeout_s)`
-  - `_step_succeeded` (method, line 3852) `def _step_succeeded(command, output)`
-  - `_worker` (method, line 4007) `def _worker()`
-  - `_run` (method, line 4726) `def _run()`
-  - `_ask_via` (method, line 878) `def _ask_via(_backend, _goal, _key)`
+  - `select` (method, line 947) `def select(self, target, phase, context)`
+  - `_swan_candidate` (method, line 953) `def _swan_candidate(self, target, phase, context)`
+  - `select` (method, line 993) `def select(self, target, phase, context)`
+  - `__init__` (method, line 1030) `def __init__(self, wrapped, metrics_source, min_success_rate, min_attempts, window_seconds, cache_ttl_s, clock)`
+  - `wrapped` (method, line 1076) `def wrapped(self)`
+  - `_resolve_source` (method, line 1081) `def _resolve_source(self)`
+  - `_current_summary` (method, line 1108) `def _current_summary(self)`
+  - `_should_skip` (method, line 1138) `def _should_skip(self, command)`
+  - `select` (method, line 1162) `def select(self, target, phase, context)`
+  - `__init__` (method, line 1263) `def __init__(self, fail_counts)`
+  - `select` (method, line 1267) `def select(self, target, phase, context)`
+  - `__init__` (method, line 1303) `def __init__(self, selectors)`
+  - `next_command` (method, line 1306) `def next_command(self, target, phase, context)`
+  - `__init__` (method, line 1341) `def __init__(self, runner, selectors)`
+  - `register_output` (method, line 1368) `def register_output(self, output, command, platform, success)`
+  - `next_command` (method, line 1382) `def next_command(self, target, phase, services, os_hint)`
+  - `handle` (method, line 1416) `def handle(self, objective_id, objective_text, target, context)`
+  - `__init__` (method, line 1438) `def __init__(self, strategy, max_steps, world_model, obs_parser, facts, loop)`
+  - `handle` (method, line 1454) `def handle(self, objective_id, objective_text, target, context)`
+  - `run_async` (method, line 1464) `def run_async(self, objective_id, objective_text, target)`
+  - `_run_sync` (method, line 1484) `def _run_sync(self, objective_id, objective_text, target)`
+  - `__init__` (method, line 2773) `def __init__(self)`
+  - `process_findings` (method, line 2778) `def process_findings(self, findings, target, objective_id, payload_key)`
+  - `did_switch` (method, line 3079) `def did_switch(self)`
+  - `next_tool` (method, line 3088) `def next_tool(self, failed_command, phase, attempt)`
+  - `next_tool` (method, line 3105) `def next_tool(self, failed_command, phase, attempt)`
+  - `__init__` (method, line 3127) `def __init__(self, dispatcher)`
+  - `_candidates` (method, line 3132) `def _candidates(self, primary, phase)`
+  - `next_tool` (method, line 3152) `def next_tool(self, failed_command, phase, attempt)`
+  - `__init__` (method, line 3179) `def __init__(self, narrator)`
+  - `poll` (method, line 3184) `def poll(self, target)`
+  - `detect_in_output` (method, line 3225) `def detect_in_output(self, output, target)`
+  - `__init__` (method, line 3271) `def __init__(self, target, runner, narrator, approval_gate, fallback_resolver, shell_detector, plan...`
+  - `engagement_id` (method, line 3316) `def engagement_id(self)`
+  - `run` (method, line 3320) `def run(self)`
+  - `_run_planner_intents` (method, line 3479) `def _run_planner_intents(self, results, fp_before, max_intents, planner)`
+  - `_planner_fallback_verb` (method, line 3598) `def _planner_fallback_verb(self, tried)`
+  - `_run_step` (method, line 3622) `def _run_step(self, step)`
+  - `_consult_gate` (method, line 3842) `def _consult_gate(self, step)`
+  - `_execute` (method, line 3857) `def _execute(self, command, timeout_s)`
+  - `_step_succeeded` (method, line 3863) `def _step_succeeded(command, output)`
+  - `_worker` (method, line 4018) `def _worker()`
+  - `_run` (method, line 4737) `def _run()`
+  - `_ask_via` (method, line 885) `def _ask_via(_backend, _goal, _key)`
 - Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py), [`modules/asset_graph.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/asset_graph.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/db.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/detection_oracle.py), [`modules/enrich.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py), [`modules/event_consumers.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/event_consumers.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/evidence.py), [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/finding_lifecycle.py), [`modules/goals.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/goals.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/intercept.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/killchain.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/logging_config.py), [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/metrics.py), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py), [`modules/pipeline_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/pipeline_engine.py), [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/planner.py), [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/reactive_engine.py), [`modules/rl_trainer.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py), [`modules/toolset.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toolset.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/traffic_recorder.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/world_model.py), [`skills/daemon_control.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/daemon_control.py), [`skills/lazyown_llm.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_llm.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_objective.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_policy.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/swan_agent.py)
 - Imported by: [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/session_ops.py), [`modules/pipeline_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/pipeline_engine.py), [`skills/autonomous_replay.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_replay.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`skills/tests/test_autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/tests/test_autonomous_daemon.py), [`skills/unified_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/unified_orchestrator.py), [`tests/test_autonomous_replay.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_autonomous_replay.py), [`tests/test_daemon_loop.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_daemon_loop.py), [`tests/test_engage_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engage_gates.py), [`tests/test_engage_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engage_orchestrator.py), [`tests/test_metrics_aware_selector.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_metrics_aware_selector.py), [`tests/test_moe_rl_swan.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_moe_rl_swan.py), [`tests/test_pipeline_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_pipeline_engine.py), [`tests/test_scope_bound_auto_gate.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_scope_bound_auto_gate.py)
 

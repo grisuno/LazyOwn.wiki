@@ -1,8 +1,82 @@
-# Symbols (page 7 of 36)
+# Symbols (page 7 of 38)
 Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `ensure_blocking_stdio` | function | [`core/console.py:161`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py#L161) | `def ensure_blocking_stdio()` |
+| `format_line` | function | [`core/console.py:121`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py#L121) | `def format_line(prefix, message, glyph)` |
+| `print_error` | function | [`core/console.py:137`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py#L137) | `def print_error(error)` |
+| `print_msg` | function | [`core/console.py:143`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py#L143) | `def print_msg(msg)` |
+| `print_succ` | function | [`core/console.py:155`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py#L155) | `def print_succ(msg)` |
+| `print_warn` | function | [`core/console.py:149`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py#L149) | `def print_warn(warn)` |
+| `write_stdout` | function | [`core/console.py:180`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py#L180) | `def write_stdout(text)` |
+| `_get_aes_key` | function | [`core/credential_vault.py:79`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credential_vault.py#L79) | `def _get_aes_key(payload)` |
+| `check_dangerous_defaults` | function | [`core/credential_vault.py:63`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credential_vault.py#L63) | `def check_dangerous_defaults(payload)` |
+| `generate_secure_defaults` | function | [`core/credential_vault.py:215`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credential_vault.py#L215) | `def generate_secure_defaults()` |
+| `rotate_aes_key` | function | [`core/credential_vault.py:186`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credential_vault.py#L186) | `def rotate_aes_key(payload, current_key)` |
+| `seal_payload` | function | [`core/credential_vault.py:141`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credential_vault.py#L141) | `def seal_payload(payload, key)` |
+| `seal_value` | function | [`core/credential_vault.py:93`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credential_vault.py#L93) | `def seal_value(plaintext, key)` |
+| `unseal_payload` | function | [`core/credential_vault.py:164`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credential_vault.py#L164) | `def unseal_payload(payload, key)` |
+| `unseal_value` | function | [`core/credential_vault.py:112`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credential_vault.py#L112) | `def unseal_value(sealed, key)` |
+| `Spray` | function | [`core/credentials.py:273`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L273) | `def Spray(domain, users, password, target_url, wait, verbose, more_verbose)` |
+| `crack_password` | function | [`core/credentials.py:183`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L183) | `def crack_password(crypttext)` |
+| `find_ea` | function | [`core/credentials.py:220`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L220) | `def find_ea(keyword)` |
+| `find_ps` | function | [`core/credentials.py:249`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L249) | `def find_ps(keyword)` |
+| `find_ss` | function | [`core/credentials.py:261`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L261) | `def find_ss(keyword)` |
+| `format_openssh_key` | function | [`core/credentials.py:341`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L341) | `def format_openssh_key(raw_key)` |
+| `format_rsa_key` | function | [`core/credentials.py:355`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L355) | `def format_rsa_key(raw_key)` |
+| `generate_emails` | function | [`core/credentials.py:160`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L160) | `def generate_emails(full_name, domain)` |
+| `get_credentials` | function | [`core/credentials.py:17`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L17) | `def get_credentials(file, ncred)` |
+| `get_domain` | function | [`core/credentials.py:67`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L67) | `def get_domain(url)` |
+| `get_hash` | function | [`core/credentials.py:81`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L81) | `def get_hash(dir)` |
+| `get_users_dic` | function | [`core/credentials.py:115`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L115) | `def get_users_dic(txt)` |
+| `return_creds` | function | [`core/credentials.py:146`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py#L146) | `def return_creds()` |
+| `AESdecrypt` | function | [`core/crypto.py:123`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/crypto.py#L123) | `def AESdecrypt(data, key)` |
+| `AESencrypt` | function | [`core/crypto.py:98`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/crypto.py#L98) | `def AESencrypt(plaintext, key)` |
+| `derive_key` | function | [`core/crypto.py:36`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/crypto.py#L36) | `def derive_key(password, salt)` |
+| `dropFile` | function | [`core/crypto.py:154`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/crypto.py#L154) | `def dropFile(key, ciphertext)` |
+| `generate_salt` | function | [`core/crypto.py:24`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/crypto.py#L24) | `def generate_salt(length)` |
+| `generate_xor_key` | function | [`core/crypto.py:83`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/crypto.py#L83) | `def generate_xor_key(length)` |
+| `xor_encrypt_decrypt` | function | [`core/crypto.py:67`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/crypto.py#L67) | `def xor_encrypt_decrypt(data, key)` |
+| `DependencyReport` | class | [`core/dependencies.py:268`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L268) | `class DependencyReport` |
+| `DependencySpec` | class | [`core/dependencies.py:66`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L66) | `class DependencySpec` |
+| `DependencyStatus` | class | [`core/dependencies.py:253`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L253) | `class DependencyStatus` |
+| `MissingDependencyError` | class | [`core/dependencies.py:37`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L37) | `class MissingDependencyError(ImportError)` |
+| `_DeferredImport` | class | [`core/dependencies.py:101`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L101) | `class _DeferredImport` |
+| `__bool__` | method | [`core/dependencies.py:152`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L152) | `def __bool__(self)` |
+| `__call__` | method | [`core/dependencies.py:136`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L136) | `def __call__(self)` |
+| `__getattr__` | method | [`core/dependencies.py:132`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L132) | `def __getattr__(self, _name)` |
+| `__getitem__` | method | [`core/dependencies.py:140`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L140) | `def __getitem__(self, _key)` |
+| `__init__` | method | [`core/dependencies.py:45`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L45) | `def __init__(self, import_name, pip_package, feature)` |
+| `__init__` | method | [`core/dependencies.py:115`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L115) | `def __init__(self, spec)` |
+| `__iter__` | method | [`core/dependencies.py:144`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L144) | `def __iter__(self)` |
+| `__len__` | method | [`core/dependencies.py:148`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L148) | `def __len__(self)` |
+| `_raise` | method | [`core/dependencies.py:123`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L123) | `def _raise(self)` |
+| `_spec_for` | method | [`core/dependencies.py:157`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L157) | `def _spec_for(import_name, pip_package, feature)` |
+| `collect_dependency_report` | method | [`core/dependencies.py:312`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L312) | `def collect_dependency_report()` |
+| `format_report` | method | [`core/dependencies.py:323`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L323) | `def format_report(report)` |
+| `main` | method | [`core/dependencies.py:368`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L368) | `def main()` |
+| `missing` | method | [`core/dependencies.py:278`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L278) | `def missing(self)` |
+| `ok` | method | [`core/dependencies.py:283`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L283) | `def ok(self)` |
+| `optional_attr` | method | [`core/dependencies.py:209`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L209) | `def optional_attr(import_name, attr)` |
+| `optional_import` | method | [`core/dependencies.py:183`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L183) | `def optional_import(import_name)` |
+| `probe_python_dependency` | method | [`core/dependencies.py:288`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py#L288) | `def probe_python_dependency(spec)` |
+| `ErrorAdvice` | class | [`core/error_advice.py:27`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/error_advice.py#L27) | `class ErrorAdvice` |
+| `ErrorAdviceConfig` | class | [`core/error_advice.py:16`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/error_advice.py#L16) | `class ErrorAdviceConfig` |
+| `docs_url` | method | [`core/error_advice.py:35`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/error_advice.py#L35) | `def docs_url(self, config)` |
+| `get_advice` | method | [`core/error_advice.py:74`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/error_advice.py#L74) | `def get_advice(key)` |
+| `render_advice` | method | [`core/error_advice.py:86`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/error_advice.py#L86) | `def render_advice(key, config)` |
+| `AuthError` | class | [`core/errors.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L92) | `class AuthError(LazyOwnError)` |
+| `ConfigError` | class | [`core/errors.py:78`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L78) | `class ConfigError(LazyOwnError)` |
+| `DatabaseError` | class | [`core/errors.py:113`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L113) | `class DatabaseError(LazyOwnError)` |
+| `ErrorCode` | class | [`core/errors.py:10`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L10) | `class ErrorCode(IntEnum)` |
+| `LazyOwnError` | class | [`core/errors.py:58`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L58) | `class LazyOwnError(Exception)` |
+| `NetworkError` | class | [`core/errors.py:120`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L120) | `class NetworkError(LazyOwnError)` |
+| `PayloadError` | class | [`core/errors.py:106`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L106) | `class PayloadError(LazyOwnError)` |
+| `PermissionError` | class | [`core/errors.py:127`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L127) | `class PermissionError(LazyOwnError)` |
+| `TargetError` | class | [`core/errors.py:85`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L85) | `class TargetError(LazyOwnError)` |
+| `ToolError` | class | [`core/errors.py:99`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L99) | `class ToolError(LazyOwnError)` |
+| `ValidationError` | class | [`core/errors.py:134`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L134) | `class ValidationError(LazyOwnError)` |
 | `__init__` | method | [`core/errors.py:61`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L61) | `def __init__(self, message, error_code)` |
 | `__init__` | method | [`core/errors.py:81`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L81) | `def __init__(self, message, error_code)` |
 | `__init__` | method | [`core/errors.py:88`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L88) | `def __init__(self, message, error_code)` |
@@ -195,6 +269,11 @@ Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 | `put` | method | [`core/protocols.py:54`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/protocols.py#L54) | `def put(self, key, value)` |
 | `search` | method | [`core/protocols.py:58`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/protocols.py#L58) | `def search(self, query, k)` |
 | `suggest` | method | [`core/protocols.py:27`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/protocols.py#L27) | `def suggest(self, target, phase, context)` |
+| `get_console` | function | [`core/safe_console.py:42`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_console.py#L42) | `def get_console()` |
+| `milestone_glyph` | function | [`core/safe_console.py:57`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_console.py#L57) | `def milestone_glyph(state)` |
+| `panel_box` | function | [`core/safe_console.py:52`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_console.py#L52) | `def panel_box()` |
+| `progress_bar` | function | [`core/safe_console.py:67`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_console.py#L67) | `def progress_bar(ratio, width)` |
+| `supports_unicode` | function | [`core/safe_console.py:33`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_console.py#L33) | `def supports_unicode()` |
 | `CommandInjectionError` | class | [`core/safe_exec.py:44`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_exec.py#L44) | `class CommandInjectionError(PermissionError)` |
 | `UrlValidationError` | class | [`core/safe_exec.py:48`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_exec.py#L48) | `class UrlValidationError(PermissionError)` |
 | `needs_shell` | method | [`core/safe_exec.py:52`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_exec.py#L52) | `def needs_shell(command)` |
@@ -401,100 +480,21 @@ Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 | `aicmd_view` | method | [`lazyc2.py:5326`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5326) | `def aicmd_view()` |
 | `analyze_behavioral_data` | method | [`lazyc2.py:2341`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L2341) | `def analyze_behavioral_data(behavioral_events)` |
 | `analyze_campaign_progress` | method | [`lazyc2.py:2369`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L2369) | `def analyze_campaign_progress(campaign_id, events)` |
+| `api_attack_bundle` | method | [`lazyc2.py:7088`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7088) | `def api_attack_bundle()` |
+| `api_attack_graph` | method | [`lazyc2.py:7036`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7036) | `def api_attack_graph()` |
 | `api_beacon_results` | method | [`lazyc2.py:6388`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6388) | `def api_beacon_results(client_id)` |
-| `api_dashboard` | method | [`lazyc2.py:7427`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7427) | `def api_dashboard()` |
+| `api_dashboard` | method | [`lazyc2.py:7666`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7666) | `def api_dashboard()` |
 | `api_data` | method | [`lazyc2.py:4216`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4216) | `def api_data()` |
+| `api_intel_bundle` | method | [`lazyc2.py:7003`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7003) | `def api_intel_bundle()` |
+| `api_intel_graph` | method | [`lazyc2.py:6947`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6947) | `def api_intel_graph()` |
 | `api_killchain` | method | [`lazyc2.py:6357`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6357) | `def api_killchain()` |
-| `api_listeners` | method | [`lazyc2.py:7497`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7497) | `def api_listeners()` |
-| `api_listeners_create` | method | [`lazyc2.py:7504`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7504) | `def api_listeners_create()` |
-| `api_listeners_delete` | method | [`lazyc2.py:7536`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7536) | `def api_listeners_delete(listener_id)` |
-| `api_listeners_start` | method | [`lazyc2.py:7520`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7520) | `def api_listeners_start(listener_id)` |
-| `api_listeners_stop` | method | [`lazyc2.py:7528`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7528) | `def api_listeners_stop(listener_id)` |
+| `api_listeners` | method | [`lazyc2.py:7736`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7736) | `def api_listeners()` |
+| `api_listeners_create` | method | [`lazyc2.py:7743`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7743) | `def api_listeners_create()` |
+| `api_listeners_delete` | method | [`lazyc2.py:7775`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7775) | `def api_listeners_delete(listener_id)` |
+| `api_listeners_start` | method | [`lazyc2.py:7759`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7759) | `def api_listeners_start(listener_id)` |
+| `api_listeners_stop` | method | [`lazyc2.py:7767`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7767) | `def api_listeners_stop(listener_id)` |
 | `api_surface_live` | method | [`lazyc2.py:6854`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6854) | `def api_surface_live()` |
-| `aumentar_elo` | method | [`lazyc2.py:1095`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1095) | `def aumentar_elo(user_id, cantidad)` |
-| `aumentar_elo_route` | method | [`lazyc2.py:6010`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6010) | `def aumentar_elo_route(user_id)` |
-| `authenticate` | method | [`lazyc2.py:1346`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1346) | `def authenticate()` |
-| `banners` | method | [`lazyc2.py:6026`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6026) | `def banners()` |
-| `campaign_report` | method | [`lazyc2.py:7075`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7075) | `def campaign_report(campaign_id)` |
-| `capture_audio` | method | [`lazyc2.py:6815`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6815) | `def capture_audio()` |
-| `capture_image` | method | [`lazyc2.py:6789`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6789) | `def capture_image()` |
-| `change_password` | method | [`lazyc2.py:5944`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5944) | `def change_password()` |
-| `chatbot` | method | [`lazyc2.py:4778`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4778) | `def chatbot()` |
-| `check_auth` | method | [`lazyc2.py:1331`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1331) | `def check_auth(username, password)` |
-| `clean_expired_tokens` | method | [`lazyc2.py:593`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L593) | `def clean_expired_tokens()` |
-| `clean_json` | method | [`lazyc2.py:601`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L601) | `def clean_json(text)` |
-| `compliance_add_evidence` | method | [`lazyc2.py:6186`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6186) | `def compliance_add_evidence()` |
-| `compliance_dashboard` | method | [`lazyc2.py:6135`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6135) | `def compliance_dashboard()` |
-| `compliance_export` | method | [`lazyc2.py:6236`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6236) | `def compliance_export(format)` |
-| `compliance_report` | method | [`lazyc2.py:6157`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6157) | `def compliance_report()` |
-| `compliance_verify_evidence` | method | [`lazyc2.py:6222`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6222) | `def compliance_verify_evidence()` |
-| `connect` | method | [`lazyc2.py:6488`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6488) | `def connect()` |
-| `create_campaign` | method | [`lazyc2.py:6959`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6959) | `def create_campaign()` |
-| `create_cves` | method | [`lazyc2.py:1047`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1047) | `def create_cves()` |
-| `create_multivector_campaign` | method | [`lazyc2.py:7204`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7204) | `def create_multivector_campaign()` |
-| `create_report` | method | [`lazyc2.py:1066`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1066) | `def create_report()` |
-| `create_route` | method | [`lazyc2.py:3972`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L3972) | `def create_route()` |
-| `create_short_url` | method | [`lazyc2.py:4378`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4378) | `def create_short_url()` |
-| `create_tool` | method | [`lazyc2.py:5393`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5393) | `def create_tool()` |
-| `csrf_protect` | method | [`lazyc2.py:1387`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1387) | `def csrf_protect(view)` |
-| `csv_to_html` | method | [`lazyc2.py:4932`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4932) | `def csv_to_html()` |
-| `cve` | method | [`lazyc2.py:5135`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5135) | `def cve(cve_id)` |
-| `cves` | method | [`lazyc2.py:5109`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5109) | `def cves()` |
-| `datetime_now_iso` | method | [`lazyc2.py:1201`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1201) | `def datetime_now_iso()` |
-| `decorated` | method | [`lazyc2.py:1365`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1365) | `def decorated()` |
-| `decorated` | method | [`lazyc2.py:1378`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1378) | `def decorated()` |
-| `decoy` | method | [`lazyc2.py:1899`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1899) | `def decoy()` |
-| `decrypt_data` | method | [`lazyc2.py:1946`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1946) | `def decrypt_data(encrypted_data, is_file)` |
-| `delete_tool` | method | [`lazyc2.py:5499`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5499) | `def delete_tool(toolname)` |
-| `download_file` | method | [`lazyc2.py:3843`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L3843) | `def download_file()` |
-| `download_files` | method | [`lazyc2.py:4506`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4506) | `def download_files(filename)` |
-| `dynamic_route` | method | [`lazyc2.py:4041`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4041) | `def dynamic_route(route_path, data)` |
-| `edit_cve` | method | [`lazyc2.py:5150`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5150) | `def edit_cve(cve_id)` |
-| `edit_event` | method | [`lazyc2.py:5249`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5249) | `def edit_event(event_name)` |
-| `edit_notes` | method | [`lazyc2.py:5184`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5184) | `def edit_notes()` |
-| `edit_task` | method | [`lazyc2.py:5075`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5075) | `def edit_task(task_id)` |
-| `encrypt_data` | method | [`lazyc2.py:1937`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1937) | `def encrypt_data(data)` |
-| `ensure_sessions_dir` | method | [`lazyc2.py:454`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L454) | `def ensure_sessions_dir()` |
-| `escape_js` | method | [`lazyc2.py:1131`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1131) | `def escape_js(s)` |
-| `escape_js_string` | method | [`lazyc2.py:1319`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1319) | `def escape_js_string(value)` |
-| `execute_command` | method | [`lazyc2.py:1682`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1682) | `def execute_command(command)` |
-| `extract_attack_vectors` | method | [`lazyc2.py:838`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L838) | `def extract_attack_vectors(nodes, edges)` |
-| `favicon` | method | [`lazyc2.py:4155`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4155) | `def favicon()` |
-| `format` | method | [`lazyc2.py:427`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L427) | `def format(self, record)` |
-| `fromjson` | method | [`lazyc2.py:755`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L755) | `def fromjson(value)` |
-| `generalbot` | method | [`lazyc2.py:4916`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4916) | `def generalbot()` |
-| `get_client_ip` | method | [`lazyc2.py:2109`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L2109) | `def get_client_ip()` |
-| `get_config` | method | [`lazyc2.py:6770`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6770) | `def get_config()` |
-| `get_connected_clients` | method | [`lazyc2.py:6107`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6107) | `def get_connected_clients()` |
-| `get_data` | method | [`lazyc2.py:6879`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6879) | `def get_data()` |
-| `get_discovered_hosts` | method | [`lazyc2.py:1982`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1982) | `def get_discovered_hosts()` |
-| `get_event_config` | method | [`lazyc2.py:5284`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5284) | `def get_event_config()` |
-| `get_event_config_view` | method | [`lazyc2.py:5291`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5291) | `def get_event_config_view()` |
-| `get_events` | method | [`lazyc2.py:5351`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5351) | `def get_events()` |
-| `get_karma_name` | method | [`lazyc2.py:738`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L738) | `def get_karma_name(elo)` |
-| `get_local_ip_addresses` | method | [`lazyc2.py:2032`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L2032) | `def get_local_ip_addresses()` |
-| `get_notes` | method | [`lazyc2.py:5202`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5202) | `def get_notes()` |
-| `get_output` | method | [`lazyc2.py:4669`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4669) | `def get_output()` |
-| `get_request_details` | method | [`lazyc2.py:2118`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L2118) | `def get_request_details()` |
-| `get_results` | method | [`lazyc2.py:4705`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4705) | `def get_results()` |
-| `get_safe_file_path` | method | [`lazyc2.py:2271`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L2271) | `def get_safe_file_path(user_path)` |
-| `get_tasks` | method | [`lazyc2.py:5055`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5055) | `def get_tasks()` |
-| `graph` | method | [`lazyc2.py:5031`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5031) | `def graph()` |
-| `handle_client` | method | [`lazyc2.py:1880`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L1880) | `def handle_client(client_socket, remote_host, remote_port)` |
-| `handle_input` | method | [`lazyc2.py:6585`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6585) | `def handle_input(data)` |
-| `health_check` | method | [`lazyc2.py:7381`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7381) | `def health_check()` |
-| `implants_check` | method | [`lazyc2.py:821`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L821) | `def implants_check()` |
-| `index` | method | [`lazyc2.py:2957`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L2957) | `def index()` |
-| `internal_server_error` | method | [`lazyc2.py:6761`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6761) | `def internal_server_error(e)` |
-| `is_binary` | method | [`lazyc2.py:552`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L552) | `def is_binary(safe_filename)` |
-| `is_insecure_credential` | function | [`lazyc2.py:187`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L187) | `def is_insecure_credential(user, pwd)` |
-| `is_safe_template_path` | method | [`lazyc2.py:512`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L512) | `def is_safe_template_path(template_path, template_name)` |
-| `is_valid_data` | method | [`lazyc2.py:4065`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4065) | `def is_valid_data(data)` |
-| `is_valid_route_path` | method | [`lazyc2.py:4058`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4058) | `def is_valid_route_path(route_path)` |
-| `is_valid_template_name` | method | [`lazyc2.py:4075`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L4075) | `def is_valid_template_name(template_name)` |
-| `is_valid_url` | method | [`lazyc2.py:2263`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L2263) | `def is_valid_url(url)` |
-| `issue_command` | method | [`lazyc2.py:3792`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L3792) | `def issue_command()` |
-| `killchain_view` | method | [`lazyc2.py:6327`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6327) | `def killchain_view()` |
-| `lazybot` | method | [`lazyc2.py:6118`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6118) | `def lazybot()` |
+| `attack3d_view` | method | [`lazyc2.py:6913`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6913) | `def attack3d_view()` |
+| `attack_bundle_view` | method | [`lazyc2.py:6932`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6932) | `def attack_bundle_view()` |
 
 Next: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)

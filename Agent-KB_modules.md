@@ -1,5 +1,5 @@
-# Subsystem: modules (page 1 of 11)
-Pages: [KB_modules.md](Agent-KB_modules), [KB_modules_p2.md](Agent-KB_modules_p2), [KB_modules_p3.md](Agent-KB_modules_p3), [KB_modules_p4.md](Agent-KB_modules_p4), [KB_modules_p5.md](Agent-KB_modules_p5), [KB_modules_p6.md](Agent-KB_modules_p6), [KB_modules_p7.md](Agent-KB_modules_p7), [KB_modules_p8.md](Agent-KB_modules_p8), [KB_modules_p9.md](Agent-KB_modules_p9), [KB_modules_p10.md](Agent-KB_modules_p10), [KB_modules_p11.md](Agent-KB_modules_p11)
+# Subsystem: modules (page 1 of 12)
+Pages: [KB_modules.md](Agent-KB_modules), [KB_modules_p2.md](Agent-KB_modules_p2), [KB_modules_p3.md](Agent-KB_modules_p3), [KB_modules_p4.md](Agent-KB_modules_p4), [KB_modules_p5.md](Agent-KB_modules_p5), [KB_modules_p6.md](Agent-KB_modules_p6), [KB_modules_p7.md](Agent-KB_modules_p7), [KB_modules_p8.md](Agent-KB_modules_p8), [KB_modules_p9.md](Agent-KB_modules_p9), [KB_modules_p10.md](Agent-KB_modules_p10), [KB_modules_p11.md](Agent-KB_modules_p11), [KB_modules_p12.md](Agent-KB_modules_p12)
 
 ## modules/49803.py
 - Doc: Exploit Title: OpenPLC 3 - Remote Code Execution (Authenticated) Date: 25/04/2021 Exploit...
@@ -293,6 +293,25 @@ Pages: [KB_modules.md](Agent-KB_modules), [KB_modules_p2.md](Agent-KB_modules_p2
 - Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py)
 - Imported by: [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_groq_agents.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_parquet_db.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_core_modules.py)
 
+## modules/attack_surface3d.py
+- Doc: Attack-surface 3D intel module: C2-centred campaign graph.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_family_color` (function, line 100) `def _family_color(name)`
+  - `_pagerank` (function, line 111) `def _pagerank(ids, pairs, alpha, max_iter, tol)`
+  - `_host_of` (function, line 141) `def _host_of(node)`
+  - `build_attack_graph` (function, line 147) `def build_attack_graph(sessions_dir, payload_path, est_cap)`
+  - `_intel_id_map` (function, line 315) `def _intel_id_map(intel, key_to_id)`
+  - `_doc` (function, line 327) `def _doc(node)`
+  - `_symbols` (function, line 346) `def _symbols(node)`
+  - `_enrich` (function, line 365) `def _enrich(nodes, edges)`
+  - `refresh_summary` (function, line 460) `def refresh_summary(graph, sessions_dir)`
+  - `add_edge` (function, line 155) `def add_edge(src, dst, kind, evidence, weight)`
+  - `tag` (function, line 166) `def tag(nid, source)`
+- Depends on: [`cli/surface_graph.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/surface_graph.py), [`modules/estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/estorides_fusion.py), [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/finding_lifecycle.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/intel_fusion.py)
+- Imported by: [`cli/commands/surface.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/surface.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`tests/test_attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_attack_surface3d.py)
+
 ## modules/auto_pivot.py
 - Doc: Auto-Pivoting Engine for LazyOwn.
 - Layer: utility
@@ -371,6 +390,23 @@ Pages: [KB_modules.md](Agent-KB_modules), [KB_modules_p2.md](Agent-KB_modules_p2
 - Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/config.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/process.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/detection_oracle.py)
 - Imported by: [`cli/commands/purple_team.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/purple_team.py)
 
+## modules/auto_registry.py
+- Doc: Registry of loop-ready automation verbs (the ``auto_*`` family).
+- Layer: utility
+- Language: py
+- Symbols:
+  - `AutoVerb` (class, line 29) `class AutoVerb`
+  - `verbs` (method, line 98) `def verbs()`
+  - `is_shell_verb` (method, line 103) `def is_shell_verb(token)`
+  - `build_command` (method, line 109) `def build_command(verb, target)`
+  - `verbs_for` (method, line 120) `def verbs_for(text)`
+  - `propose_intents` (method, line 127) `def propose_intents(goal, target, finding_texts)`
+  - `steps_for` (method, line 139) `def steps_for(text, target)`
+  - `ShellResult` (class, line 162) `class ShellResult`
+  - `execute_shell_verb` (method, line 169) `def execute_shell_verb(shell, command, timeout_sec)`
+  - `_target` (method, line 184) `def _target()`
+- Imported by: [`cli/commands/mcp_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazy_loop.py), [`tests/test_auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_auto_registry.py)
+
 ## modules/autonomous_exploit_engine.py
 - Doc: Autonomous Exploitation Engine — AI-powered self-adapting exploit chainer.
 - Layer: utility
@@ -442,50 +478,6 @@ Pages: [KB_modules.md](Agent-KB_modules), [KB_modules_p2.md](Agent-KB_modules_p2
   - `ec2_ssm_session_abuse` (method, line 274) `def ec2_ssm_session_abuse(self)`
   - `summary` (method, line 293) `def summary(self)`
 - Imported by: [`cli/commands/cloud_attacks.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/cloud_attacks.py)
-
-## modules/beacon_config_builder.py
-- Doc: Beacon configuration builder — wires profile engines into beacon compile-time config.
-- Layer: infrastructure
-- Language: py
-- Symbols:
-  - `BeaconConfig` (class, line 44) `class BeaconConfig`
-  - `BeaconConfigBuilder` (class, line 237) `class BeaconConfigBuilder`
-  - `generate_bof_execution_command` (method, line 416) `def generate_bof_execution_command(bof_name, c2_url, client_id, args, bofs_dir)`
-  - `to_gen_beacon_args` (method, line 117) `def to_gen_beacon_args(self)`
-  - `to_go_implant_vars` (method, line 137) `def to_go_implant_vars(self)`
-  - `to_config_json` (method, line 160) `def to_config_json(self)`
-  - `to_dict` (method, line 185) `def to_dict(self)`
-  - `__init__` (method, line 245) `def __init__(self, payload)`
-  - `build` (method, line 248) `def build(self, name)`
-  - `_inject_profile_engine` (method, line 318) `def _inject_profile_engine(self, config)`
-  - `_inject_sleep_engine` (method, line 366) `def _inject_sleep_engine(self, config)`
-  - `_inject_socks_engine` (method, line 385) `def _inject_socks_engine(self, config)`
-  - `from_payload` (method, line 403) `def from_payload(cls, payload)`
-  - `from_payload_file` (method, line 408) `def from_payload_file(cls, path)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/config.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py), [`modules/c2_profile_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/c2_profile_engine.py), [`modules/sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/sleep_obfuscation.py), [`modules/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/socks_proxy.py)
-- Imported by: [`cli/commands/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/bof_registry.py), [`tests/test_beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_beacon_config_builder.py)
-
-## modules/beacon_history.py
-- Doc: Persistent beacon command/result history storage.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `BeaconHistoryConfig` (class, line 28) `class BeaconHistoryConfig`
-  - `sanitize_client_id` (method, line 70) `def sanitize_client_id(client_id)`
-  - `append_record` (method, line 82) `def append_record(record, config)`
-  - `read_records` (method, line 116) `def read_records(client_id, config)`
-  - `records_path` (method, line 145) `def records_path(client_id, config)`
-  - `sessions_dir` (method, line 39) `def sessions_dir(self)`
-  - `records_path` (method, line 43) `def records_path(self, client_id)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/api_v1.py), [`tests/test_api_v1.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_api_v1.py), [`tests/test_beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_beacon_history.py), [`tests/test_security_lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_security_lazyc2.py)
-
-## modules/bin2img.py
-- Layer: utility
-- Language: py
-- Symbols:
-  - `binario_a_imagen` (function, line 7) `def binario_a_imagen(binario, imagen_input, imagen_output, block_size)`
-  - `main` (function, line 54) `def main()`
 
 
 Next: [KB_modules_p2.md](Agent-KB_modules_p2)

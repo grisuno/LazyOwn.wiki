@@ -183,13 +183,6 @@ This community groups 210 file(s) rooted at `modules` with dominant language py 
 - [dataflow UNCHECKED_ALLOC] [`contrib/legacy/lazylfi2rce.py:86`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/contrib/legacy/lazylfi2rce.py#L86) `main` `wordlist`: Result of allocator stored in `wordlist` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] [`modules/bin2img.py:17`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/bin2img.py#L17) `binario_a_imagen` `img`: Result of allocator stored in `img` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] [`modules/detailed_search.py:91`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/detailed_search.py#L91) `obtener_informacion` `csv_file`: Result of allocator stored in `csv_file` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] [`modules/exp.c:218`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/exp.c#L218) `spray_keyring_list_overwrite_purpose` `id_buffer`: Result of allocator stored in `id_buffer` is never checked against NULL.
-- [dataflow DEAD_STORE] [`modules/exp.c:274`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/exp.c#L274) `awake_partial_keys` `keylen`: `keylen` assigned at line 274 but never read afterwards.
-- [dataflow UNCHECKED_ALLOC] [`modules/exp.c:313`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/exp.c#L313) `unshare_setup` `temp`: Result of allocator stored in `temp` is never checked against NULL.
-- [dataflow DEAD_STORE] [`modules/exp.c:340`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/exp.c#L340) `set_stable_table_and_set` `set_id`: `set_id` assigned at line 340 but never read afterwards.
-- [dataflow DEAD_STORE] [`modules/exp.c:344`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/exp.c#L344) `set_stable_table_and_set` `exprid`: `exprid` assigned at line 344 but never read afterwards.
-- [dataflow DEAD_STORE] [`modules/exp.c:371`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/exp.c#L371) `set_stable_table_and_set` `seq`: `seq` assigned at line 371 but never read afterwards.
-- [dataflow DEAD_STORE] [`modules/exp.c:356`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/exp.c#L356) `set_stable_table_and_set` `table_seq`: `table_seq` assigned at line 356 but never read afterwards.
 
 ## Open Questions
 
