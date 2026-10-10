@@ -7,7 +7,7 @@
 
 ## Vault Overview
 
-The codebase centres on `logging.py`, [`utils.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/utils.py), `_base.py`. Architecturally it is 6 layers, dominant utility (563 files) across 22 import-based communities. Recorded risk surface: 0 security findings and 21 dependency cycles.
+The codebase centres on `logging.py`, [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/utils.py), `_base.py`. Architecturally it is 6 layers, dominant utility (563 files) across 22 import-based communities. Recorded risk surface: 0 security findings and 21 dependency cycles.
 
 Surprising tissue lives between modules: autonomous_daemon, cli/commands, cli: 20 extracted cross-community imports and 0 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
@@ -18,14 +18,14 @@ Open work clusters around documentation (86% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 898 |
-| Symbols | 17119 |
-| Resolved imports | 3204 |
+| Symbols | 17125 |
+| Resolved imports | 3208 |
 | Languages | asm, c, cpp, cs, h, js, lua, php, py, sh |
 | Communities | 22 |
 | Doc coverage | 86% (768/898 files) |
 | Security findings | 0 |
-| Estimated read cost | ~531736 tokens (chars/4, offline so $0) |
-| Large files (>256KB, maybe generated) | 7: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazyc2.py), `lazyown_mcp.py`, `mcp_generated_tools.py`, `html2pdf.bundle.min.js`, `vis-network-9.1.2.min.js` (+2 more) |
+| Estimated read cost | ~531933 tokens (chars/4, offline so $0) |
+| Large files (>256KB, maybe generated) | 7: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazyc2.py), `lazyown_mcp.py`, `mcp_generated_tools.py`, `html2pdf.bundle.min.js`, `vis-network-9.1.2.min.js` (+2 more) |
 
 ## Reading Order
 
@@ -67,11 +67,11 @@ readmenator query "<question>" --target LazyOwn
 
 | File | Score |
 |------|-------|
-| [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/core/logging.py) | 247.2 |
-| [`utils.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/utils.py) | 194.1 |
-| [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/cli/commands/_base.py) | 172.7 |
-| [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/skills/lazyown_mcp.py) | 150.5 (large, maybe generated) |
-| [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazyc2.py) | 112.3 (large, maybe generated) |
+| [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/core/logging.py) | 247.2 |
+| [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/utils.py) | 194.1 |
+| [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/cli/commands/_base.py) | 172.7 |
+| [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_mcp.py) | 150.5 (large, maybe generated) |
+| [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazyc2.py) | 112.3 (large, maybe generated) |
 
 ## Strongest Connections
 

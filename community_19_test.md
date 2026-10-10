@@ -4,34 +4,34 @@
 
 ## Definition
 
-This community groups 2 file(s) rooted at `test` with dominant language py (cohesion 1.00). Central symbols: `decrypt_data`, `encrypt_data`, `get_encrypted_command`, `post_result`, `send_command_via_web`, `test_discover`, `test_download`, `test_migrate`. Core file: [`test/test_commands.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py) (15 symbols). Documented purpose: o config.py.
+This community groups 2 file(s) rooted at `test` with dominant language py (cohesion 1.00). Central symbols: `decrypt_data`, `encrypt_data`, `get_encrypted_command`, `post_result`, `send_command_via_web`, `test_discover`, `test_download`, `test_migrate`. Core file: [`test/test_commands.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py) (15 symbols). Documented purpose: o config.py.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`test/config.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/config.py) | py | infrastructure | 2 | yes |
-| [`test/test_commands.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py) | py | testing | 15 | yes |
+| [`test/config.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/config.py) | py | infrastructure | 2 | yes |
+| [`test/test_commands.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py) | py | testing | 15 | yes |
 
 ## Key Symbols
 
-- `encrypt_data` (function, [`test/config.py:23`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/config.py#L23)) `def encrypt_data(data)`
-- `decrypt_data` (function, [`test/config.py:31`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/config.py#L31)) `def decrypt_data(b64_data)`
-- `send_command_via_web` (function, [`test/test_commands.py:35`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L35)) `def send_command_via_web(command)` - Simula enviar un comando vía interfaz web /issue_command con autenticación básica
-- `get_encrypted_command` (function, [`test/test_commands.py:49`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L49)) `def get_encrypted_command()` - Obtiene el comando cifrado del endpoint GET
-- `post_result` (function, [`test/test_commands.py:56`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L56)) `def post_result(result_data)` - Envía el resultado cifrado al C2
-- `test_migrate` (function, [`test/test_commands.py:69`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L69)) `def test_migrate()`
-- `test_uac_bypass` (function, [`test/test_commands.py:78`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L78)) `def test_uac_bypass()`
-- `test_portscan` (function, [`test/test_commands.py:87`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L87)) `def test_portscan()`
-- `test_discover` (function, [`test/test_commands.py:97`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L97)) `def test_discover()`
-- `test_proxy` (function, [`test/test_commands.py:107`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L107)) `def test_proxy()`
-- `test_download` (function, [`test/test_commands.py:123`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L123)) `def test_download()`
-- `test_upload` (function, [`test/test_commands.py:143`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L143)) `def test_upload()`
-- `test_persistence` (function, [`test/test_commands.py:160`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L160)) `def test_persistence()`
-- `test_softenum` (function, [`test/test_commands.py:169`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L169)) `def test_softenum()`
-- `test_simulate` (function, [`test/test_commands.py:178`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L178)) `def test_simulate()`
-- `test_reverse_shell` (function, [`test/test_commands.py:187`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L187)) `def test_reverse_shell()`
-- `test_shutdown` (function, [`test/test_commands.py:196`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py#L196)) `def test_shutdown()`
+- `encrypt_data` (function, [`test/config.py:24`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/config.py#L24)) `def encrypt_data(data)`
+- `decrypt_data` (function, [`test/config.py:33`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/config.py#L33)) `def decrypt_data(b64_data)`
+- `send_command_via_web` (function, [`test/test_commands.py:36`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L36)) `def send_command_via_web(command)` - Simula enviar un comando vía interfaz web /issue_command con autenticación básica
+- `get_encrypted_command` (function, [`test/test_commands.py:51`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L51)) `def get_encrypted_command()` - Obtiene el comando cifrado del endpoint GET
+- `post_result` (function, [`test/test_commands.py:59`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L59)) `def post_result(result_data)` - Envía el resultado cifrado al C2
+- `test_migrate` (function, [`test/test_commands.py:79`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L79)) `def test_migrate()`
+- `test_uac_bypass` (function, [`test/test_commands.py:89`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L89)) `def test_uac_bypass()`
+- `test_portscan` (function, [`test/test_commands.py:99`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L99)) `def test_portscan()`
+- `test_discover` (function, [`test/test_commands.py:110`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L110)) `def test_discover()`
+- `test_proxy` (function, [`test/test_commands.py:121`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L121)) `def test_proxy()`
+- `test_download` (function, [`test/test_commands.py:138`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L138)) `def test_download()`
+- `test_upload` (function, [`test/test_commands.py:159`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L159)) `def test_upload()`
+- `test_persistence` (function, [`test/test_commands.py:176`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L176)) `def test_persistence()`
+- `test_softenum` (function, [`test/test_commands.py:186`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L186)) `def test_softenum()`
+- `test_simulate` (function, [`test/test_commands.py:196`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L196)) `def test_simulate()`
+- `test_reverse_shell` (function, [`test/test_commands.py:206`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L206)) `def test_reverse_shell()`
+- `test_shutdown` (function, [`test/test_commands.py:216`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py#L216)) `def test_shutdown()`
 
 ## Internal vs External Edges
 
@@ -53,5 +53,5 @@ This community groups 2 file(s) rooted at `test` with dominant language py (cohe
 
 ## Sources
 
-- [`test/config.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/config.py)
-- [`test/test_commands.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/test/test_commands.py)
+- [`test/config.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/config.py)
+- [`test/test_commands.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py)

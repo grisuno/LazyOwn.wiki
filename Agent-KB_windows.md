@@ -4,7 +4,7 @@
 - Doc: Top-level windows and dialogs.
 - Layer: utility
 - Language: py
-- Depends on: [`lazygui/windows/command_palette_window.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/windows/command_palette_window.py), [`lazygui/windows/connect_dialog.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/windows/connect_dialog.py), [`lazygui/windows/main_window.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/windows/main_window.py)
+- Depends on: [`lazygui/windows/command_palette_window.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/windows/command_palette_window.py), [`lazygui/windows/connect_dialog.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/windows/connect_dialog.py), [`lazygui/windows/main_window.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/windows/main_window.py)
 
 ## lazygui/windows/command_palette_window.py
 - Doc: Frameless palette window invoked by ``Ctrl+K``.
@@ -15,10 +15,10 @@
   - `__init__` (method, line 18) `def __init__(self, constants, actions, parent)`
   - `set_actions` (method, line 43) `def set_actions(self, actions)`
   - `keyPressEvent` (method, line 48) `def keyPressEvent(self, event)`
-  - `showEvent` (method, line 69) `def showEvent(self, event)`
-  - `_on_action_invoked` (method, line 75) `def _on_action_invoked(self, action)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/config/constants.py), [`lazygui/widgets/command_palette_list.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/widgets/command_palette_list.py)
-- Imported by: [`lazygui/windows/__init__.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/windows/__init__.py), [`lazygui/windows/main_window.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/windows/main_window.py)
+  - `showEvent` (method, line 71) `def showEvent(self, event)`
+  - `_on_action_invoked` (method, line 77) `def _on_action_invoked(self, action)`
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/config/constants.py), [`lazygui/widgets/command_palette_list.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/widgets/command_palette_list.py)
+- Imported by: [`lazygui/windows/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/windows/__init__.py), [`lazygui/windows/main_window.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/windows/main_window.py)
 
 ## lazygui/windows/connect_dialog.py
 - Doc: Connection dialog for picking a backend.
@@ -28,14 +28,14 @@
   - `ConnectionRequest` (class, line 39) `class ConnectionRequest`
   - `ConnectDialog` (class, line 50) `class ConnectDialog(QDialog)`
   - `__init__` (method, line 53) `def __init__(self, constants, settings, paths, parent)`
-  - `request` (method, line 106) `def request(self)`
-  - `persist_choice` (method, line 121) `def persist_choice(self)`
-  - `_build_local_page` (method, line 136) `def _build_local_page(self)`
-  - `_build_teamserver_page` (method, line 151) `def _build_teamserver_page(self)`
-  - `_restore_last_choice` (method, line 169) `def _restore_last_choice(self)`
-  - `_on_kind_changed` (method, line 187) `def _on_kind_changed(self, index)`
-- Depends on: [`lazygui/config/c2_credentials.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/config/c2_credentials.py), [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/config/constants.py), [`lazygui/config/paths.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/config/paths.py), [`lazygui/config/settings.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/config/settings.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/services/models.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/services/teamserver_backend.py)
-- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/app.py), [`lazygui/windows/__init__.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/windows/__init__.py)
+  - `request` (method, line 105) `def request(self)`
+  - `persist_choice` (method, line 120) `def persist_choice(self)`
+  - `_build_local_page` (method, line 135) `def _build_local_page(self)`
+  - `_build_teamserver_page` (method, line 150) `def _build_teamserver_page(self)`
+  - `_restore_last_choice` (method, line 168) `def _restore_last_choice(self)`
+  - `_on_kind_changed` (method, line 186) `def _on_kind_changed(self, index)`
+- Depends on: [`lazygui/config/c2_credentials.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/config/c2_credentials.py), [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/config/constants.py), [`lazygui/config/paths.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/config/paths.py), [`lazygui/config/settings.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/config/settings.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/services/models.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/services/teamserver_backend.py)
+- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/app.py), [`lazygui/windows/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/windows/__init__.py)
 
 ## lazygui/windows/main_window.py
 - Doc: Operator console main window.
@@ -70,5 +70,5 @@
   - `panels` (method, line 398) `def panels(self)`
   - `_toggle` (method, line 303) `def _toggle()`
   - `_apply` (method, line 314) `def _apply()`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/config/constants.py), [`lazygui/config/settings.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/config/settings.py), [`lazygui/panels/registry.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/panels/registry.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/services/backend.py), [`lazygui/services/event_log.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/services/event_log.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/services/models.py), [`lazygui/theme/manager.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/theme/manager.py), [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/theme/tokens.py), [`lazygui/widgets/beacon_command_modal.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/widgets/beacon_command_modal.py), [`lazygui/widgets/command_palette_list.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/widgets/command_palette_list.py), [`lazygui/widgets/status_badge.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/widgets/status_badge.py), [`lazygui/windows/command_palette_window.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/windows/command_palette_window.py)
-- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/app.py), [`lazygui/windows/__init__.py`](https://github.com/grisuno/LazyOwn/blob/9eff3f3416c0ec04e46a9f0b055d3b3cfe8424d9/lazygui/windows/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/config/constants.py), [`lazygui/config/settings.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/config/settings.py), [`lazygui/panels/registry.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/panels/registry.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/services/backend.py), [`lazygui/services/event_log.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/services/event_log.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/services/models.py), [`lazygui/theme/manager.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/theme/manager.py), [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/theme/tokens.py), [`lazygui/widgets/beacon_command_modal.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/widgets/beacon_command_modal.py), [`lazygui/widgets/command_palette_list.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/widgets/command_palette_list.py), [`lazygui/widgets/status_badge.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/widgets/status_badge.py), [`lazygui/windows/command_palette_window.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/windows/command_palette_window.py)
+- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/app.py), [`lazygui/windows/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazygui/windows/__init__.py)
