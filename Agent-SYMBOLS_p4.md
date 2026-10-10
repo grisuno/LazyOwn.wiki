@@ -3,6 +3,7 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `update_data` | method | [`cli/dashboard_tui.py:619`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/dashboard_tui.py#L619) | `def update_data(self, hints)` |
 | `update_data` | method | [`cli/dashboard_tui.py:671`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/dashboard_tui.py#L671) | `def update_data(self, payload, sessions_dir, width)` |
 | `update_data` | method | [`cli/dashboard_tui.py:718`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/dashboard_tui.py#L718) | `def update_data(self, recommendations)` |
 | `CheckResult` | class | [`cli/doctor.py:96`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/doctor.py#L96) | `class CheckResult` |
@@ -321,18 +322,18 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 | `_glob_count` | function | [`cli/ops_commands.py:374`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L374) | `def _glob_count(sessions_dir, pattern)` |
 | `_highlight_match` | function | [`cli/ops_commands.py:265`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L265) | `def _highlight_match(line, rx)` |
 | `_host_label` | method | [`cli/ops_commands.py:863`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L863) | `def _host_label(node)` |
-| `_human_age` | method | [`cli/ops_commands.py:1462`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1462) | `def _human_age(seconds)` |
-| `_human_size` | method | [`cli/ops_commands.py:1472`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1472) | `def _human_size(n)` |
+| `_human_age` | method | [`cli/ops_commands.py:1474`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1474) | `def _human_age(seconds)` |
+| `_human_size` | method | [`cli/ops_commands.py:1484`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1484) | `def _human_size(n)` |
 | `_join` | method | [`cli/ops_commands.py:900`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L900) | `def _join(items)` |
 | `_load_tasks` | method | [`cli/ops_commands.py:1058`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1058) | `def _load_tasks()` |
 | `_loot_provenance` | method | [`cli/ops_commands.py:656`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L656) | `def _loot_provenance(query, sessions_dir)` |
 | `_os_identified` | function | [`cli/ops_commands.py:366`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L366) | `def _os_identified(sessions_dir)` |
 | `_phase_rank` | function | [`cli/ops_commands.py:287`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L287) | `def _phase_rank(phase)` |
-| `_print_next_steps` | method | [`cli/ops_commands.py:1374`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1374) | `def _print_next_steps(rhost, phase, has_scan, cred_count, n_tasks_new, n_hosts)` |
+| `_print_next_steps` | method | [`cli/ops_commands.py:1386`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1386) | `def _print_next_steps(rhost, phase, has_scan, cred_count, n_tasks_new, n_hosts)` |
 | `_read_json` | function | [`cli/ops_commands.py:424`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L424) | `def _read_json(path)` |
-| `_read_plan` | method | [`cli/ops_commands.py:1441`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1441) | `def _read_plan()` |
+| `_read_plan` | method | [`cli/ops_commands.py:1453`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1453) | `def _read_plan()` |
 | `_render_progress_bar` | function | [`cli/ops_commands.py:359`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L359) | `def _render_progress_bar(ratio)` |
-| `_render_steps` | method | [`cli/ops_commands.py:1436`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1436) | `def _render_steps(steps)` |
+| `_render_steps` | method | [`cli/ops_commands.py:1448`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1448) | `def _render_steps(steps)` |
 | `_report_artifact_exists` | function | [`cli/ops_commands.py:379`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L379) | `def _report_artifact_exists(sessions_dir)` |
 | `_save_tasks` | method | [`cli/ops_commands.py:1065`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L1065) | `def _save_tasks(tasks)` |
 | `_search_csv` | function | [`cli/ops_commands.py:211`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py#L211) | `def _search_csv(rx, hits, limit)` |
@@ -495,6 +496,5 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 | `_after` | method | [`cli/protips.py:75`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/protips.py#L75) | `def _after(ctx)` |
 | `_has_api_key` | method | [`cli/protips.py:59`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/protips.py#L59) | `def _has_api_key(ctx)` |
 | `_has_domain` | method | [`cli/protips.py:55`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/protips.py#L55) | `def _has_domain(ctx)` |
-| `_has_rhost` | method | [`cli/protips.py:51`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/protips.py#L51) | `def _has_rhost(ctx)` |
 
 Next: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)

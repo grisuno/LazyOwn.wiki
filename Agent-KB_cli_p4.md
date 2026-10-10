@@ -330,43 +330,46 @@ Previous: [KB_cli_p3.md](Agent-KB_cli_p3)
 - Language: py
 - Symbols:
   - `ToastConfig` (class, line 42) `class ToastConfig`
-  - `ToastEvent` (class, line 80) `class ToastEvent`
-  - `ToastState` (class, line 91) `class ToastState`
-  - `ToastReader` (class, line 173) `class ToastReader`
-  - `ToastFormatter` (class, line 278) `class ToastFormatter`
-  - `ToastBus` (class, line 352) `class ToastBus`
-  - `_is_truthy` (method, line 423) `def _is_truthy(value, config, default)`
-  - `toasts_enabled` (method, line 437) `def toasts_enabled(payload, config)`
-  - `_budget` (method, line 445) `def _budget(payload, config)`
-  - `build_default_bus` (method, line 460) `def build_default_bus(payload, sessions_dir, console)`
-  - `render_toasts` (method, line 525) `def render_toasts(payload, sessions_dir, console, bus_factory)`
-  - `emit_toast` (method, line 549) `def emit_toast(message, severity, event_type, sessions_dir, config)`
-  - `read_recent_toasts` (method, line 594) `def read_recent_toasts(sessions_dir, limit, config)`
-  - `build_toast_renderable` (method, line 638) `def build_toast_renderable(events, payload, width, config)`
-  - `__init__` (method, line 99) `def __init__(self, config, root)`
-  - `path` (method, line 114) `def path(self)`
-  - `get` (method, line 118) `def get(self, name)`
-  - `set` (method, line 123) `def set(self, name, offset)`
-  - `reset` (method, line 129) `def reset(self)`
-  - `flush` (method, line 134) `def flush(self)`
-  - `_ensure_loaded` (method, line 152) `def _ensure_loaded(self)`
-  - `__init__` (method, line 176) `def __init__(self, config, root)`
-  - `root` (method, line 187) `def root(self)`
-  - `read_unseen` (method, line 191) `def read_unseen(self, name, start_offset)`
-  - `_parse` (method, line 222) `def _parse(self, text, source, base_offset)`
-  - `_build_event` (method, line 237) `def _build_event(self, line, source, offset)`
-  - `_coerce_str` (method, line 258) `def _coerce_str(value)`
-  - `_summary` (method, line 266) `def _summary(record)`
-  - `__init__` (method, line 281) `def __init__(self, config, theme)`
-  - `format` (method, line 286) `def format(self, event)`
-  - `format_many` (method, line 298) `def format_many(self, events, width)`
-  - `_console_width` (method, line 333) `def _console_width(self)`
-  - `_role_for` (method, line 340) `def _role_for(self, severity)`
-  - `_truncate` (method, line 346) `def _truncate(self, value)`
-  - `__init__` (method, line 359) `def __init__(self, config, state, reader, formatter, console)`
-  - `collect` (method, line 374) `def collect(self)`
-  - `render` (method, line 386) `def render(self, enabled)`
-  - `mark_all_seen` (method, line 415) `def mark_all_seen(self)`
+  - `ToastEvent` (class, line 83) `class ToastEvent`
+  - `ToastState` (class, line 94) `class ToastState`
+  - `ToastReader` (class, line 176) `class ToastReader`
+  - `ToastFormatter` (class, line 289) `class ToastFormatter`
+  - `ToastBus` (class, line 416) `class ToastBus`
+  - `_is_truthy` (method, line 487) `def _is_truthy(value, config, default)`
+  - `toasts_enabled` (method, line 501) `def toasts_enabled(payload, config)`
+  - `_budget` (method, line 509) `def _budget(payload, config)`
+  - `build_default_bus` (method, line 524) `def build_default_bus(payload, sessions_dir, console)`
+  - `render_toasts` (method, line 589) `def render_toasts(payload, sessions_dir, console, bus_factory)`
+  - `emit_toast` (method, line 613) `def emit_toast(message, severity, event_type, sessions_dir, config)`
+  - `read_recent_toasts` (method, line 658) `def read_recent_toasts(sessions_dir, limit, config)`
+  - `build_toast_renderable` (method, line 702) `def build_toast_renderable(events, payload, width, config)`
+  - `__init__` (method, line 102) `def __init__(self, config, root)`
+  - `path` (method, line 117) `def path(self)`
+  - `get` (method, line 121) `def get(self, name)`
+  - `set` (method, line 126) `def set(self, name, offset)`
+  - `reset` (method, line 132) `def reset(self)`
+  - `flush` (method, line 137) `def flush(self)`
+  - `_ensure_loaded` (method, line 155) `def _ensure_loaded(self)`
+  - `__init__` (method, line 179) `def __init__(self, config, root)`
+  - `root` (method, line 190) `def root(self)`
+  - `read_unseen` (method, line 194) `def read_unseen(self, name, start_offset)`
+  - `_parse` (method, line 225) `def _parse(self, text, source, base_offset)`
+  - `_build_event` (method, line 240) `def _build_event(self, line, source, offset)`
+  - `_coerce_str` (method, line 261) `def _coerce_str(value)`
+  - `_summary` (method, line 269) `def _summary(record)`
+  - `__init__` (method, line 292) `def __init__(self, config, theme)`
+  - `format` (method, line 297) `def format(self, event)`
+  - `is_prominent` (method, line 309) `def is_prominent(self, event)`
+  - `format_prominent` (method, line 319) `def format_prominent(self, event)`
+  - `digest_line` (method, line 337) `def digest_line(dropped)`
+  - `format_many` (method, line 345) `def format_many(self, events, width)`
+  - `_console_width` (method, line 397) `def _console_width(self)`
+  - `_role_for` (method, line 404) `def _role_for(self, severity)`
+  - `_truncate` (method, line 410) `def _truncate(self, value)`
+  - `__init__` (method, line 423) `def __init__(self, config, state, reader, formatter, console)`
+  - `collect` (method, line 438) `def collect(self)`
+  - `render` (method, line 450) `def render(self, enabled)`
+  - `mark_all_seen` (method, line 479) `def mark_all_seen(self)`
 - Depends on: [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/themes.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py), [`core/text_utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/text_utils.py)
 - Imported by: [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/misc_migrated.py), [`cli/commands/ux.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ux.py), [`cli/dashboard_tui.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/dashboard_tui.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyown.py), [`tests/test_toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_toast_bus.py)
 

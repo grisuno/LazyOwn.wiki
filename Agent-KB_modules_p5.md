@@ -1,6 +1,40 @@
 # Subsystem: modules (page 5 of 11)
 Previous: [KB_modules_p4.md](Agent-KB_modules_p4)
 
+## modules/gpo_abuse.py
+- Doc: GPO abuse module — Group Policy Object manipulation for AD persistence and privilege escalation.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `GPOInfo` (class, line 54) `class GPOInfo`
+  - `GPOAbusePlan` (class, line 83) `class GPOAbusePlan`
+  - `GPOAbuseEngine` (class, line 105) `class GPOAbuseEngine`
+  - `__init__` (method, line 118) `def __init__(self, domain, dc_ip)`
+  - `parse_gpo_list` (method, line 124) `def parse_gpo_list(self, raw_gpo_output)`
+  - `parse_bloodhound_gpos` (method, line 160) `def parse_bloodhound_gpos(self, bloodhound_nodes)`
+  - `plan_scheduled_task` (method, line 182) `def plan_scheduled_task(self, gpo, command, task_name)`
+  - `plan_startup_script` (method, line 208) `def plan_startup_script(self, gpo, script_content, script_name)`
+  - `plan_logon_script` (method, line 238) `def plan_logon_script(self, gpo, command)`
+  - `plan_local_admin_addition` (method, line 266) `def plan_local_admin_addition(self, gpo, username, group)`
+  - `plan_wmi_filter_abuse` (method, line 293) `def plan_wmi_filter_abuse(self, gpo, wmi_query)`
+  - `plan_registry_preference` (method, line 322) `def plan_registry_preference(self, gpo, registry_path, value_name, value_data, value_type)`
+  - `plan_service_installation` (method, line 356) `def plan_service_installation(self, gpo, service_name, binary_path)`
+  - `generate_all_plans` (method, line 382) `def generate_all_plans(self, command, username)`
+  - `detect_risky_gpos` (method, line 406) `def detect_risky_gpos(self)`
+  - `summary` (method, line 434) `def summary(self)`
+- Imported by: [`cli/commands/active_directory.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/active_directory.py)
+
+## modules/gui_askpass.sh
+- Doc: — SUDO_ASKPASS helper for LazyOwn MCP  Used by: sudo -A <script>  (set SUDO_ASKPASS to this...
+- Layer: utility
+- Language: sh
+- Symbols:
+  - `has` (function, line 22)
+  - `try_zenity` (function, line 24)
+  - `try_yad` (function, line 28)
+  - `try_ssh_askpass` (function, line 33)
+  - `try_kdialog` (function, line 40)
+
 ## modules/hash_cracker.py
 - Doc: Hash cracking pipeline — John the Ripper and Hashcat integration.
 - Layer: utility
@@ -170,26 +204,29 @@ Previous: [KB_modules_p4.md](Agent-KB_modules_p4)
   - `PendingApproval` (class, line 77) `class PendingApproval`
   - `InterceptVerdict` (class, line 92) `class InterceptVerdict`
   - `builtin_rules` (method, line 101) `def builtin_rules()`
-  - `Interceptor` (class, line 120) `class Interceptor`
-  - `Guard` (class, line 217) `class Guard`
+  - `scope_blocked` (method, line 131) `def scope_blocked(target)`
+  - `observe_post_tool` (method, line 144) `def observe_post_tool(output)`
+  - `Interceptor` (class, line 154) `class Interceptor`
+  - `Guard` (class, line 255) `class Guard`
   - `__post_init__` (method, line 61) `def __post_init__(self)`
   - `matches` (method, line 68) `def matches(self, tool, command)`
-  - `__init__` (method, line 123) `def __init__(self, rules, ask_timeout_sec)`
-  - `rules` (method, line 134) `def rules(self)`
-  - `add_rule` (method, line 139) `def add_rule(self, rule)`
-  - `remove_rule` (method, line 145) `def remove_rule(self, pattern)`
-  - `evaluate` (method, line 154) `def evaluate(self, tool, command)`
-  - `decide` (method, line 182) `def decide(self, approval_id, decision)`
-  - `pending_approvals` (method, line 196) `def pending_approvals(self)`
-  - `approval_status` (method, line 211) `def approval_status(self, approval_id)`
-  - `__init__` (method, line 220) `def __init__(self, interceptor)`
-  - `interceptor` (method, line 228) `def interceptor(self)`
-  - `check` (method, line 232) `def check(self, tool, command)`
-  - `record_failure` (method, line 242) `def record_failure(self, source)`
-  - `audit_log` (method, line 247) `def audit_log(self, limit)`
-  - `attribution` (method, line 252) `def attribution(self)`
+  - `__init__` (method, line 157) `def __init__(self, rules, ask_timeout_sec, timeout_action)`
+  - `rules` (method, line 172) `def rules(self)`
+  - `add_rule` (method, line 177) `def add_rule(self, rule)`
+  - `remove_rule` (method, line 183) `def remove_rule(self, pattern)`
+  - `evaluate` (method, line 192) `def evaluate(self, tool, command)`
+  - `decide` (method, line 220) `def decide(self, approval_id, decision)`
+  - `pending_approvals` (method, line 234) `def pending_approvals(self)`
+  - `approval_status` (method, line 249) `def approval_status(self, approval_id)`
+  - `__init__` (method, line 258) `def __init__(self, interceptor)`
+  - `interceptor` (method, line 266) `def interceptor(self)`
+  - `check` (method, line 270) `def check(self, tool, command)`
+  - `observe` (method, line 282) `def observe(self, output, source)`
+  - `record_failure` (method, line 291) `def record_failure(self, source)`
+  - `audit_log` (method, line 296) `def audit_log(self, limit)`
+  - `attribution` (method, line 301) `def attribution(self)`
 - Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/enum.py)
-- Imported by: [`cli/commands/artex.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/artex.py), [`skills/lazyown_artex_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_artex_bridge.py), [`tests/test_artex_ports_c01_c03.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_artex_ports_c01_c03.py)
+- Imported by: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`tests/test_engage_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engage_gates.py), [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_safety_gates.py)
 
 ## modules/internal_discover.sh
 - Layer: utility
@@ -373,7 +410,7 @@ Previous: [KB_modules_p4.md](Agent-KB_modules_p4)
   - `phase_index` (method, line 395) `def phase_index(phase)`
   - `snapshot` (method, line 400) `def snapshot(world_model_path)`
 - Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/world_model.py)
-- Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py), [`cli/dashboard_tui.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/dashboard_tui.py), [`cli/killchain.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/killchain.py), [`cli/ops_commands.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py), [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/recon_plan.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tips_engine.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`lazygui/panels/killchain_panel.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/panels/killchain_panel.py), [`modules/kill_chain_viz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/kill_chain_viz.py), [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bridge.py), [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/opsec_scorer.py), [`scripts/devtools/core_smoke.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/scripts/devtools/core_smoke.py), [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/hermes-lazyown/constants.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`tests/test_killchain_snapshot.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_killchain_snapshot.py), [`tests/test_killchain_unified_v2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_killchain_unified_v2.py)
+- Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py), [`cli/dashboard_tui.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/dashboard_tui.py), [`cli/killchain.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/killchain.py), [`cli/ops_commands.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/ops_commands.py), [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/recon_plan.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tips_engine.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`lazygui/panels/killchain_panel.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/panels/killchain_panel.py), [`modules/kill_chain_viz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/kill_chain_viz.py), [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bridge.py), [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/opsec_scorer.py), [`scripts/devtools/core_smoke.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/scripts/devtools/core_smoke.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/hermes-lazyown/constants.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`tests/test_killchain_snapshot.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_killchain_snapshot.py), [`tests/test_killchain_unified_v2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_killchain_unified_v2.py)
 
 ## modules/kivi.py
 - Layer: utility
@@ -382,100 +419,6 @@ Previous: [KB_modules_p4.md](Agent-KB_modules_p4)
   - `ReverseShellApp` (class, line 11) `class ReverseShellApp(App)`
   - `build` (method, line 12) `def build(self)`
   - `connect_to_server` (method, line 27) `def connect_to_server(self, instance)`
-
-## modules/lazy_rbac.py
-- Doc: modules/lazy_rbac.py
-- Layer: presentation
-- Language: py
-- Symbols:
-  - `Role` (class, line 55) `class Role(Enum)`
-  - `Permission` (class, line 66) `class Permission(Enum)`
-  - `_UsersFileUnreadable` (class, line 115) `class _UsersFileUnreadable(Exception)`
-  - `RBACUser` (class, line 124) `class RBACUser`
-  - `RBACStore` (class, line 210) `class RBACStore`
-  - `_generate_recovery_codes` (method, line 356) `def _generate_recovery_codes(count)`
-  - `TenantConfig` (class, line 368) `class TenantConfig`
-  - `TenantManager` (class, line 394) `class TenantManager`
-  - `_slugify` (method, line 514) `def _slugify(name)`
-  - `init_rbac_store` (method, line 523) `def init_rbac_store(users_path)`
-  - `init_tenant_manager` (method, line 527) `def init_tenant_manager(payloads_dir, config_path, default_payload)`
-  - `require_role` (method, line 539) `def require_role()`
-  - `require_permission` (method, line 565) `def require_permission()`
-  - `require_mfa` (method, line 596) `def require_mfa(f)`
-  - `_get_rbac_user` (method, line 619) `def _get_rbac_user(flask_user)`
-  - `_get_rbac_store` (method, line 632) `def _get_rbac_store()`
-  - `get_rbac_store` (method, line 639) `def get_rbac_store()`
-  - `set_rbac_store` (method, line 643) `def set_rbac_store(store)`
-  - `get_tenant_manager` (method, line 648) `def get_tenant_manager()`
-  - `set_tenant_manager` (method, line 655) `def set_tenant_manager(tm)`
-  - `check_cli_permission` (method, line 660) `def check_cli_permission(username, permission)`
-  - `get_user_role` (method, line 672) `def get_user_role(username)`
-  - `generate_mfa_qr_url` (method, line 680) `def generate_mfa_qr_url(secret, username)`
-  - `generate_qr_svg` (method, line 689) `def generate_qr_svg(data)`
-  - `_qr_choose_version` (method, line 744) `def _qr_choose_version(data)`
-  - `_qr_ec_codewords` (method, line 752) `def _qr_ec_codewords(version)`
-  - `_qr_encode_alphanumeric` (method, line 757) `def _qr_encode_alphanumeric(data, version)`
-  - `_qr_data_bits_for_version` (method, line 812) `def _qr_data_bits_for_version(version)`
-  - `_qr_blank_matrix` (method, line 823) `def _qr_blank_matrix(version)`
-  - `_qr_place_dark_module` (method, line 832) `def _qr_place_dark_module(matrix, size, version)`
-  - `_qr_add_format_info` (method, line 836) `def _qr_add_format_info(modules, size, ecl_bits, mask)`
-  - `_qr_svg_error` (method, line 860) `def _qr_svg_error(msg)`
-  - `_qr_place_finders` (method, line 869) `def _qr_place_finders(matrix, size)`
-  - `_qr_place_timing` (method, line 878) `def _qr_place_timing(matrix, size)`
-  - `_qr_data_bits_positions` (method, line 884) `def _qr_data_bits_positions(matrix, size)`
-  - `_bits_to_bytes` (method, line 903) `def _bits_to_bytes(bits, data_bits)`
-  - `_reed_solomon_encode` (method, line 914) `def _reed_solomon_encode(data, ec_words)`
-  - `_qr_best_mask` (method, line 950) `def _qr_best_mask(modules, size)`
-  - `_qr_apply_mask` (method, line 963) `def _qr_apply_mask(modules, size, mask)`
-  - `_qr_penalty` (method, line 996) `def _qr_penalty(modules, size)`
-  - `_qr_render_svg` (method, line 1058) `def _qr_render_svg(modules, size, modules_per_pixel)`
-  - `valid_roles` (method, line 62) `def valid_roles(cls)`
-  - `to_dict` (method, line 136) `def to_dict(self)`
-  - `from_dict` (method, line 140) `def from_dict(cls, data)`
-  - `get_role` (method, line 164) `def get_role(self)`
-  - `has_permission` (method, line 170) `def has_permission(self, permission)`
-  - `can_manage_role` (method, line 174) `def can_manage_role(self, target_role)`
-  - `get_mfa_provisioning_uri` (method, line 182) `def get_mfa_provisioning_uri(self)`
-  - `verify_totp` (method, line 187) `def verify_totp(self, token)`
-  - `verify_recovery_code` (method, line 192) `def verify_recovery_code(self, code)`
-  - `consume_recovery_code` (method, line 200) `def consume_recovery_code(self, code)`
-  - `__init__` (method, line 213) `def __init__(self, users_path)`
-  - `_read_users` (method, line 217) `def _read_users(self)`
-  - `_write_users` (method, line 232) `def _write_users(self, users)`
-  - `load_all` (method, line 245) `def load_all(self)`
-  - `find_by_id` (method, line 249) `def find_by_id(self, user_id)`
-  - `find_by_username` (method, line 255) `def find_by_username(self, username)`
-  - `save` (method, line 261) `def save(self, user)`
-  - `create_user` (method, line 274) `def create_user(self, username, password_hash, role, tenant_id)`
-  - `delete_user` (method, line 295) `def delete_user(self, user_id)`
-  - `update_role` (method, line 304) `def update_role(self, user_id, new_role)`
-  - `enable_mfa` (method, line 314) `def enable_mfa(self, user_id)`
-  - `disable_mfa` (method, line 324) `def disable_mfa(self, user_id)`
-  - `consume_recovery_code` (method, line 334) `def consume_recovery_code(self, user_id, code)`
-  - `ensure_admin` (method, line 343) `def ensure_admin(self, username, password_hash)`
-  - `from_payload` (method, line 377) `def from_payload(cls, tenant_id, name, payload_path)`
-  - `to_dict` (method, line 386) `def to_dict(self)`
-  - `from_dict` (method, line 390) `def from_dict(cls, data)`
-  - `__init__` (method, line 397) `def __init__(self, payloads_dir, config_path, default_payload)`
-  - `_load_config` (method, line 410) `def _load_config(self)`
-  - `_save_config` (method, line 421) `def _save_config(self)`
-  - `list_tenants` (method, line 431) `def list_tenants(self)`
-  - `get_active` (method, line 434) `def get_active(self)`
-  - `get_active_payload_path` (method, line 439) `def get_active_payload_path(self)`
-  - `get_active_sessions_dir` (method, line 445) `def get_active_sessions_dir(self)`
-  - `get_payload_for_tenant` (method, line 451) `def get_payload_for_tenant(self, tenant_id)`
-  - `create_tenant` (method, line 457) `def create_tenant(self, name, base_payload)`
-  - `switch_tenant` (method, line 486) `def switch_tenant(self, tenant_id)`
-  - `delete_tenant` (method, line 495) `def delete_tenant(self, tenant_id)`
-  - `ensure_default_tenant` (method, line 504) `def ensure_default_tenant(self)`
-  - `decorator` (method, line 542) `def decorator(f)`
-  - `decorator` (method, line 568) `def decorator(f)`
-  - `decorated` (method, line 600) `def decorated()`
-  - `gf_mul` (method, line 927) `def gf_mul(a, b)`
-  - `decorated` (method, line 544) `def decorated()`
-  - `decorated` (method, line 570) `def decorated()`
-- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/enum.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py)
-- Imported by: [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/session_ops.py), [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/engagement_hooks.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tips_engine.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/auth.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/extensions/users.py), [`lazyc2/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/models.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/cli_auth.py), [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py)
 
 
 Next: [KB_modules_p6.md](Agent-KB_modules_p6)

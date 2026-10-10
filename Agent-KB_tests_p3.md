@@ -1,6 +1,33 @@
 # Subsystem: tests (page 3 of 14)
 Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
 
+## tests/test_bridge_catalog_filtered.py
+- Doc: tests/test_bridge_catalog_filtered.py  Tests for ``BridgeDispatcher.catalog_summary_filtered``...
+- Layer: testing
+- Language: py
+- Symbols:
+  - `dispatcher` (function, line 26) `def dispatcher()`
+  - `TestCatalogSummaryFiltered` (class, line 32) `class TestCatalogSummaryFiltered`
+  - `TestBridgeCatalogToolFunction` (class, line 111) `class TestBridgeCatalogToolFunction`
+  - `test_no_args_matches_unfiltered_summary` (method, line 33) `def test_no_args_matches_unfiltered_summary(self, dispatcher)`
+  - `test_phase_arg_restricts_to_one_phase` (method, line 38) `def test_phase_arg_restricts_to_one_phase(self, dispatcher)`
+  - `test_phase_arg_accepts_world_model_alias` (method, line 43) `def test_phase_arg_accepts_world_model_alias(self, dispatcher)`
+  - `_entries_for` (method, line 48) `def _entries_for(self, dispatcher, phase, command_name)`
+  - `test_os_hint_linux_excludes_windows_only_entries` (method, line 51) `def test_os_hint_linux_excludes_windows_only_entries(self, dispatcher)`
+  - `test_os_hint_windows_excludes_linux_only_entries` (method, line 61) `def test_os_hint_windows_excludes_linux_only_entries(self, dispatcher)`
+  - `test_os_filter_shrinks_or_preserves_each_phase` (method, line 71) `def test_os_filter_shrinks_or_preserves_each_phase(self, dispatcher)`
+  - `test_phase_plus_os_combines_both_filters` (method, line 81) `def test_phase_plus_os_combines_both_filters(self, dispatcher)`
+  - `test_empty_phase_keeps_all_phases` (method, line 89) `def test_empty_phase_keeps_all_phases(self, dispatcher)`
+  - `test_phase_drops_smaller_than_unfiltered_total` (method, line 94) `def test_phase_drops_smaller_than_unfiltered_total(self, dispatcher)`
+  - `test_os_hint_any_is_passthrough` (method, line 100) `def test_os_hint_any_is_passthrough(self, dispatcher)`
+  - `test_os_hint_uppercase_normalized` (method, line 105) `def test_os_hint_uppercase_normalized(self, dispatcher)`
+  - `test_no_args_returns_full_catalog_header` (method, line 112) `def test_no_args_returns_full_catalog_header(self)`
+  - `test_phase_arg_appears_in_header` (method, line 120) `def test_phase_arg_appears_in_header(self)`
+  - `test_os_hint_only_appears_in_header` (method, line 127) `def test_os_hint_only_appears_in_header(self)`
+  - `test_unknown_phase_returns_friendly_no_match` (method, line 134) `def test_unknown_phase_returns_friendly_no_match(self)`
+  - `test_registry_exposes_optional_phase_and_os` (method, line 140) `def test_registry_exposes_optional_phase_and_os(self)`
+- Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_groq_agents.py)
+
 ## tests/test_c2_profile_engine.py
 - Doc: Tests for modules/c2_profile_engine.py — TlsProfile, DnsProfile, SmbProfile, WebSocketProfile...
 - Layer: testing
@@ -463,37 +490,6 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_collab_join_prints_ui_url` (method, line 492) `def test_collab_join_prints_ui_url(self, command_src)`
   - `test_collab_join_has_docstring` (method, line 495) `def test_collab_join_has_docstring(self, command_src)`
 - Depends on: [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py)
-
-## tests/test_command_allowlist.py
-- Doc: TDD tests for the command allowlist contract.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `TestBasicAllow` (class, line 29) `class TestBasicAllow`
-  - `TestShellMetachars` (class, line 45) `class TestShellMetachars`
-  - `TestEmptyInput` (class, line 70) `class TestEmptyInput`
-  - `TestCaseInsensitive` (class, line 92) `class TestCaseInsensitive`
-  - `TestAuditLog` (class, line 101) `class TestAuditLog`
-  - `test_known_command_is_allowed` (method, line 32) `def test_known_command_is_allowed(self)`
-  - `test_unknown_command_is_denied` (method, line 38) `def test_unknown_command_is_denied(self)`
-  - `test_metachar_rejected` (method, line 60) `def test_metachar_rejected(self, payload)`
-  - `test_empty_string_rejected` (method, line 73) `def test_empty_string_rejected(self)`
-  - `test_whitespace_only_rejected` (method, line 79) `def test_whitespace_only_rejected(self)`
-  - `test_non_string_rejected` (method, line 85) `def test_non_string_rejected(self)`
-  - `test_uppercase_token_matches` (method, line 95) `def test_uppercase_token_matches(self)`
-  - `test_audit_log_appends_jsonl` (method, line 104) `def test_audit_log_appends_jsonl(self, tmp_path)`
-  - `test_audit_log_disabled_is_noop` (method, line 116) `def test_audit_log_disabled_is_noop(self, tmp_path)`
-- Depends on: [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/command_allowlist.py)
-
-## tests/test_command_allowlist_behavior.py
-- Doc: BDD behavior scenarios for the command allowlist contract.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `test_given_allowlisted_ping_when_checked_then_allowed` (function, line 11) `def test_given_allowlisted_ping_when_checked_then_allowed()`
-  - `test_given_rm_when_checked_then_denied` (function, line 18) `def test_given_rm_when_checked_then_denied()`
-  - `test_given_injection_when_checked_then_denied` (function, line 26) `def test_given_injection_when_checked_then_denied(tmp_path)`
-- Depends on: [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/command_allowlist.py)
 
 
 Next: [KB_tests_p4.md](Agent-KB_tests_p4)

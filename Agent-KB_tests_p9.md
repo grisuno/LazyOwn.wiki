@@ -1,6 +1,91 @@
 # Subsystem: tests (page 9 of 14)
 Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
 
+## tests/test_llm_contract.py
+- Doc: LLM subsystem contract tests.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_import` (function, line 46) `def _import(name)`
+  - `TestDeadModuleRemoved` (class, line 50) `class TestDeadModuleRemoved`
+  - `TestLlmFactoryContract` (class, line 56) `class TestLlmFactoryContract`
+  - `TestSupportModulesContract` (class, line 86) `class TestSupportModulesContract`
+  - `TestBackendMetadataContract` (class, line 114) `class TestBackendMetadataContract`
+  - `test_unified_llm_client_does_not_exist` (method, line 51) `def test_unified_llm_client_does_not_exist(self)`
+  - `test_factory_importable` (method, line 57) `def test_factory_importable(self)`
+  - `test_factory_exposes_public_api` (method, line 60) `def test_factory_exposes_public_api(self)`
+  - `test_supported_backends_are_canonical` (method, line 65) `def test_supported_backends_are_canonical(self)`
+  - `test_backend_constants_exposed` (method, line 69) `def test_backend_constants_exposed(self)`
+  - `test_normalize_rejects_unknown_backend` (method, line 75) `def test_normalize_rejects_unknown_backend(self)`
+  - `test_normalize_falls_back_to_auto_on_empty` (method, line 80) `def test_normalize_falls_back_to_auto_on_empty(self)`
+  - `test_llm_client_exposes_public_api` (method, line 87) `def test_llm_client_exposes_public_api(self)`
+  - `test_llm_client_class_methods_present` (method, line 92) `def test_llm_client_class_methods_present(self)`
+  - `test_ai_fallback_exposes_public_api` (method, line 97) `def test_ai_fallback_exposes_public_api(self)`
+  - `test_ai_model_exposes_all_backends` (method, line 102) `def test_ai_model_exposes_all_backends(self)`
+  - `test_ai_fallback_reads_factory_constants` (method, line 107) `def test_ai_fallback_reads_factory_constants(self)`
+  - `test_metadata_helpers_exposed` (method, line 115) `def test_metadata_helpers_exposed(self)`
+  - `test_default_models_match_constants` (method, line 125) `def test_default_models_match_constants(self)`
+  - `test_model_config_keys_match_constants` (method, line 135) `def test_model_config_keys_match_constants(self)`
+  - `test_api_key_slots` (method, line 144) `def test_api_key_slots(self)`
+  - `test_requires_api_key_only_for_cloud` (method, line 153) `def test_requires_api_key_only_for_cloud(self)`
+  - `test_unknown_backend_rejected` (method, line 159) `def test_unknown_backend_rejected(self)`
+
+## tests/test_llm_legacy_isolation.py
+- Doc: Watchdog: core must not depend on the retired legacy Groq LLM scripts.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_core_source_files` (function, line 33) `def _core_source_files()`
+  - `_imported_targets` (function, line 47) `def _imported_targets(node)`
+  - `TestNoLegacyGroqImportInCore` (class, line 61) `class TestNoLegacyGroqImportInCore`
+  - `test_no_core_file_imports_legacy_groq` (method, line 62) `def test_no_core_file_imports_legacy_groq(self)`
+
+## tests/test_llm_prompts.py
+- Doc: Contract tests for :mod:`modules.llm_prompts`.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_write_json` (function, line 23) `def _write_json(path, payload)`
+  - `_config` (function, line 29) `def _config(tmp_path)`
+  - `TestTruncateMessage` (class, line 39) `class TestTruncateMessage`
+  - `TestKnowledgeStore` (class, line 53) `class TestKnowledgeStore`
+  - `TestConfig` (class, line 83) `class TestConfig`
+  - `TestTemplates` (class, line 129) `class TestTemplates`
+  - `TestRegistryIntegrity` (class, line 157) `class TestRegistryIntegrity`
+  - `test_short_message_returned_unchanged` (method, line 40) `def test_short_message_returned_unchanged(self)`
+  - `test_long_message_truncated_with_ellipsis` (method, line 43) `def test_long_message_truncated_with_ellipsis(self)`
+  - `test_boundary_length_kept` (method, line 48) `def test_boundary_length_kept(self)`
+  - `test_load_missing_file_returns_empty` (method, line 54) `def test_load_missing_file_returns_empty(self, tmp_path)`
+  - `test_load_malformed_file_returns_empty` (method, line 58) `def test_load_malformed_file_returns_empty(self, tmp_path)`
+  - `test_add_and_load_roundtrip` (method, line 63) `def test_add_and_load_roundtrip(self, tmp_path)`
+  - `test_relevant_filters_on_keyword` (method, line 69) `def test_relevant_filters_on_keyword(self, tmp_path)`
+  - `test_relevant_limits_results` (method, line 76) `def test_relevant_limits_results(self, tmp_path)`
+  - `test_from_defaults_points_under_module_parent` (method, line 84) `def test_from_defaults_points_under_module_parent(self, tmp_path, monkeypatch)`
+  - `test_knowledge_base_path_resolves_names` (method, line 90) `def test_knowledge_base_path_resolves_names(self, tmp_path)`
+  - `test_payload_context_defaults_to_empty` (method, line 94) `def test_payload_context_defaults_to_empty(self, tmp_path)`
+  - `test_payload_context_reads_values` (method, line 109) `def test_payload_context_reads_values(self, tmp_path)`
+  - `test_event_tool_output_empty_when_no_match` (method, line 116) `def test_event_tool_output_empty_when_no_match(self, tmp_path)`
+  - `test_event_tool_output_reads_file` (method, line 121) `def test_event_tool_output_reads_file(self, tmp_path)`
+  - `test_render_includes_operator_prompt` (method, line 131) `def test_render_includes_operator_prompt(self, tmp_path, name)`
+  - `test_render_embeds_knowledge_tail` (method, line 137) `def test_render_embeds_knowledge_tail(self, tmp_path, name)`
+  - `test_general_embeds_payload_rhost` (method, line 144) `def test_general_embeds_payload_rhost(self, tmp_path)`
+  - `test_vuln_embeds_payload_rhost` (method, line 150) `def test_vuln_embeds_payload_rhost(self, tmp_path)`
+  - `test_kb_domains_are_valid_file_names` (method, line 158) `def test_kb_domains_are_valid_file_names(self)`
+  - `test_all_templates_have_registered_kb_domain` (method, line 164) `def test_all_templates_have_registered_kb_domain(self)`
+- Depends on: [`modules/llm_prompts.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_prompts.py)
+
+## tests/test_logging_config.py
+- Doc: Tests for ``modules.logging_config`` — resilient file logging.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_make_logger` (function, line 13) `def _make_logger(handler)`
+  - `TestResilientRotatingFileHandler` (class, line 21) `class TestResilientRotatingFileHandler`
+  - `test_writes_normally_when_dir_writable` (method, line 22) `def test_writes_normally_when_dir_writable(self, tmp_path)`
+  - `test_detaches_silently_when_file_unwritable` (method, line 32) `def test_detaches_silently_when_file_unwritable(self, tmp_path, capsys)`
+  - `test_rotating_file_is_exposed` (method, line 47) `def test_rotating_file_is_exposed(self)`
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/logging_config.py)
+
 ## tests/test_mcp_improvements.py
 - Doc: Tests for the high/medium/low impact MCP improvements.
 - Layer: testing
@@ -369,96 +454,6 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_opsec_context_defaults` (method, line 147) `def test_opsec_context_defaults(self)`
   - `test_risk_profiles_shared_table_intact` (method, line 154) `def test_risk_profiles_shared_table_intact(self)`
 - Depends on: [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/opsec_scorer.py)
-
-## tests/test_packaging.py
-- Doc: Packaging and project-foundation tests.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_read_text` (function, line 25) `def _read_text(path)`
-  - `_load_toml` (function, line 29) `def _load_toml(path)`
-  - `_load_yaml` (function, line 34) `def _load_yaml(path)`
-  - `TestConfigDeduplication` (class, line 39) `class TestConfigDeduplication`
-  - `TestPyProjectToml` (class, line 98) `class TestPyProjectToml`
-  - `TestSetupPy` (class, line 154) `class TestSetupPy`
-  - `TestRequirementsDev` (class, line 193) `class TestRequirementsDev`
-  - `TestPreCommitConfig` (class, line 213) `class TestPreCommitConfig`
-  - `TestCIWorkflows` (class, line 242) `class TestCIWorkflows`
-  - `TestGitIgnore` (class, line 284) `class TestGitIgnore`
-  - `TestRequirementsLock` (class, line 303) `class TestRequirementsLock`
-  - `TestInstallScript` (class, line 343) `class TestInstallScript`
-  - `TestSourceFilesParse` (class, line 370) `class TestSourceFilesParse`
-  - `test_config_class_defined_exactly_once_in_core` (method, line 46) `def test_config_class_defined_exactly_once_in_core(self)`
-  - `test_config_class_not_redefined_in_utils` (method, line 52) `def test_config_class_not_redefined_in_utils(self)`
-  - `_run_in_subprocess` (method, line 59) `def _run_in_subprocess(snippet)`
-  - `test_config_attribute_access_works` (method, line 74) `def test_config_attribute_access_works(self)`
-  - `test_config_getitem_returns_value` (method, line 83) `def test_config_getitem_returns_value(self)`
-  - `test_config_getitem_returns_none_for_missing_key` (method, line 89) `def test_config_getitem_returns_none_for_missing_key(self)`
-  - `pyproject` (method, line 102) `def pyproject(self)`
-  - `test_parses` (method, line 105) `def test_parses(self, pyproject)`
-  - `test_has_no_typo_dependency` (method, line 108) `def test_has_no_typo_dependency(self, pyproject)`
-  - `test_does_not_list_stdlib_ast_as_dep` (method, line 113) `def test_does_not_list_stdlib_ast_as_dep(self, pyproject)`
-  - `test_lists_flask_wtf_correctly` (method, line 117) `def test_lists_flask_wtf_correctly(self, pyproject)`
-  - `test_does_not_list_broken_docx` (method, line 121) `def test_does_not_list_broken_docx(self, pyproject)`
-  - `test_has_ml_optional_dependencies` (method, line 126) `def test_has_ml_optional_dependencies(self, pyproject)`
-  - `test_has_dev_optional_dependencies` (method, line 132) `def test_has_dev_optional_dependencies(self, pyproject)`
-  - `test_has_ruff_section` (method, line 138) `def test_has_ruff_section(self, pyproject)`
-  - `test_has_pytest_section` (method, line 142) `def test_has_pytest_section(self, pyproject)`
-  - `test_has_mypy_section` (method, line 146) `def test_has_mypy_section(self, pyproject)`
-  - `test_has_bandit_section` (method, line 150) `def test_has_bandit_section(self, pyproject)`
-  - `setup_tree` (method, line 163) `def setup_tree(self)`
-  - `setup_text` (method, line 167) `def setup_text(self)`
-  - `test_parses` (method, line 170) `def test_parses(self, setup_tree)`
-  - `test_calls_setup` (method, line 173) `def test_calls_setup(self, setup_tree)`
-  - `test_does_not_duplicate_dependencies` (method, line 181) `def test_does_not_duplicate_dependencies(self, setup_text)`
-  - `test_no_typo_dep` (method, line 186) `def test_no_typo_dep(self, setup_text)`
-  - `test_no_stdlib_ast_dep` (method, line 189) `def test_no_stdlib_ast_dep(self, setup_text)`
-  - `deps` (method, line 197) `def deps(self)`
-  - `test_lists_tool` (method, line 208) `def test_lists_tool(self, deps, tool)`
-  - `cfg` (method, line 217) `def cfg(self)`
-  - `test_parses` (method, line 220) `def test_parses(self, cfg)`
-  - `test_has_ruff_repo` (method, line 225) `def test_has_ruff_repo(self, cfg)`
-  - `test_has_detect_secrets_repo` (method, line 229) `def test_has_detect_secrets_repo(self, cfg)`
-  - `test_has_core_hygiene_hooks` (method, line 233) `def test_has_core_hygiene_hooks(self, cfg)`
-  - `lint_wf` (method, line 246) `def lint_wf(self)`
-  - `test_wf` (method, line 250) `def test_wf(self)`
-  - `security_wf` (method, line 254) `def security_wf(self)`
-  - `test_lint_workflow_has_ruff_and_mypy_jobs` (method, line 257) `def test_lint_workflow_has_ruff_and_mypy_jobs(self, lint_wf)`
-  - `test_test_workflow_runs_pytest` (method, line 262) `def test_test_workflow_runs_pytest(self, test_wf)`
-  - `test_security_workflow_has_three_jobs` (method, line 267) `def test_security_workflow_has_three_jobs(self, security_wf)`
-  - `test_workflow_triggers_on_push_and_pr` (method, line 276) `def test_workflow_triggers_on_push_and_pr(self, wf_path)`
-  - `patterns` (method, line 288) `def patterns(self)`
-  - `test_pattern_present` (method, line 299) `def test_pattern_present(self, patterns, pattern)`
-  - `_entries` (method, line 308) `def _entries(name)`
-  - `_names` (method, line 316) `def _names(entries)`
-  - `test_core_lock_exists_and_pinned` (method, line 319) `def test_core_lock_exists_and_pinned(self)`
-  - `test_core_lock_has_python_docx_not_broken_docx` (method, line 325) `def test_core_lock_has_python_docx_not_broken_docx(self)`
-  - `test_core_lock_is_cross_platform` (method, line 330) `def test_core_lock_is_cross_platform(self)`
-  - `test_ml_lock_exists_pinned_with_torch` (method, line 335) `def test_ml_lock_exists_pinned_with_torch(self)`
-  - `text` (method, line 347) `def text(self)`
-  - `test_uses_strict_mode` (method, line 350) `def test_uses_strict_mode(self, text)`
-  - `test_does_not_install_stdlib_ast` (method, line 353) `def test_does_not_install_stdlib_ast(self, text)`
-  - `test_does_not_install_broken_docx` (method, line 358) `def test_does_not_install_broken_docx(self, text)`
-  - `test_installs_from_pinned_lock` (method, line 363) `def test_installs_from_pinned_lock(self, text)`
-  - `test_no_absolute_modules_ext_path` (method, line 366) `def test_no_absolute_modules_ext_path(self, text)`
-  - `test_parses` (method, line 374) `def test_parses(self, filename)`
-
-## tests/test_palette_overlay.py
-- Doc: Tests for cli/palette_overlay.py.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_fake_index` (function, line 24) `def _fake_index()`
-  - `test_rows_returns_all_commands_when_query_empty` (function, line 36) `def test_rows_returns_all_commands_when_query_empty()`
-  - `test_rows_filter_by_substring` (function, line 44) `def test_rows_filter_by_substring()`
-  - `test_rows_rank_recents_above_substrings` (function, line 52) `def test_rows_rank_recents_above_substrings()`
-  - `test_rows_respect_max_rows` (function, line 65) `def test_rows_respect_max_rows()`
-  - `test_build_state_returns_none_when_index_missing` (function, line 73) `def test_build_state_returns_none_when_index_missing(monkeypatch)`
-  - `test_launch_overlay_uses_runner_for_tests` (function, line 79) `def test_launch_overlay_uses_runner_for_tests()`
-  - `test_truncate_summary_uses_truncation_suffix` (function, line 90) `def test_truncate_summary_uses_truncation_suffix()`
-  - `test_set_query_strips_whitespace` (function, line 106) `def test_set_query_strips_whitespace()`
-  - `runner` (function, line 83) `def runner(context)`
-- Depends on: [`cli/palette_overlay.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/palette_overlay.py)
 
 
 Next: [KB_tests_p10.md](Agent-KB_tests_p10)

@@ -3,6 +3,11 @@ Previous: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `request_beacon_history` | method | [`lazygui/services/backend.py:158`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L158) | `def request_beacon_history(self, client_id)` |
+| `request_session_state` | method | [`lazygui/services/backend.py:172`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L172) | `def request_session_state(self)` |
+| `request_world_model` | method | [`lazygui/services/backend.py:144`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L144) | `def request_world_model(self)` |
+| `resize_terminal` | method | [`lazygui/services/backend.py:120`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L120) | `def resize_terminal(self, columns, rows)` |
+| `send_command` | method | [`lazygui/services/backend.py:112`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L112) | `def send_command(self, command, target_session)` |
 | `start` | method | [`lazygui/services/backend.py:104`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L104) | `def start(self)` |
 | `status` | method | [`lazygui/services/backend.py:93`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L93) | `def status(self)` |
 | `stop` | method | [`lazygui/services/backend.py:108`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L108) | `def stop(self)` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)
 | `_LazyImporter` | class | [`modules/ai_model.py:93`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_model.py#L93) | `class _LazyImporter` |
 | `__init__` | method | [`modules/ai_model.py:133`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_model.py#L133) | `def __init__(self, api_key, model)` |
 | `__init__` | method | [`modules/ai_model.py:213`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_model.py#L213) | `def __init__(self, model, host)` |
-| `__init__` | method | [`modules/ai_model.py:278`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_model.py#L278) | `def __init__(self, api_key, model)` |
-| `__init__` | method | [`modules/ai_model.py:337`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_model.py#L337) | `def __init__(self, api_key, model)` |
-| `__init__` | method | [`modules/ai_model.py:394`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_model.py#L394) | `def __init__(self, api_key, model)` |
-| `anthropic` | method | [`modules/ai_model.py:117`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_model.py#L117) | `def anthropic(cls)` |
-| `complete` | method | [`modules/ai_model.py:59`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_model.py#L59) | `def complete(self, system, user, max_tokens, temperature)` |
 
 Next: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)

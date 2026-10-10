@@ -210,7 +210,7 @@ Previous: [KB_modules_p3.md](Agent-KB_modules_p3)
   - `get` (method, line 90) `def get(self, content_hash)`
   - `exists` (method, line 98) `def exists(self, content_hash)`
   - `garbage_collect` (method, line 105) `def garbage_collect(self, referenced)`
-- Imported by: [`tests/test_artex_ports_c01_c03.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_artex_ports_c01_c03.py)
+- Imported by: [`modules/engage_summary.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engage_summary.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`tests/test_engage_summary.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engage_summary.py), [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_safety_gates.py)
 
 ## modules/evilhttprev.sh
 - Layer: utility
@@ -404,23 +404,38 @@ Previous: [KB_modules_p3.md](Agent-KB_modules_p3)
   - `main` (function, line 557)
 
 ## modules/finding_lifecycle.py
-- Doc: Finding lifecycle with independent retests and Markdown reports.
+- Doc: Finding lifecycle over the campaign database with retests.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `FindingConfig` (class, line 17) `class FindingConfig`
-  - `severity_order` (method, line 30) `def severity_order(severity, config)`
-  - `Finding` (class, line 40) `class Finding`
-  - `RetestRequest` (class, line 54) `class RetestRequest`
-  - `FindingStore` (class, line 64) `class FindingStore`
-  - `__init__` (method, line 67) `def __init__(self, config)`
-  - `record` (method, line 74) `def record(self, task_id, name, severity, summary, poc)`
-  - `set_status` (method, line 85) `def set_status(self, finding_id, status)`
-  - `request_retest` (method, line 97) `def request_retest(self, finding_id)`
-  - `resolve_retest` (method, line 110) `def resolve_retest(self, retest_id, conclusion, evidence)`
-  - `findings_for` (method, line 132) `def findings_for(self, task_id)`
-  - `render_markdown` (method, line 140) `def render_markdown(self, task_id, title)`
-- Imported by: [`cli/commands/artex.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/artex.py), [`skills/lazyown_artex_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_artex_bridge.py), [`tests/test_artex_ports_c04_c10.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_artex_ports_c04_c10.py)
+  - `FindingConfig` (class, line 21) `class FindingConfig`
+  - `severity_order` (method, line 41) `def severity_order(severity, config)`
+  - `status_of` (method, line 50) `def status_of(refs)`
+  - `with_status` (method, line 60) `def with_status(refs, status)`
+  - `traffic_refs_of` (method, line 69) `def traffic_refs_of(refs)`
+  - `with_traffic` (method, line 80) `def with_traffic(refs, traffic_id, role)`
+  - `evidence_version_of` (method, line 95) `def evidence_version_of(refs)`
+  - `with_evidence_version` (method, line 106) `def with_evidence_version(refs, version)`
+  - `StaleEvidence` (class, line 113) `class StaleEvidence(RuntimeError)`
+  - `Finding` (class, line 118) `class Finding`
+  - `RetestRequest` (class, line 132) `class RetestRequest`
+  - `_retest_log` (method, line 142) `def _retest_log(sessions_dir)`
+  - `_read_retests` (method, line 149) `def _read_retests(sessions_dir)`
+  - `record` (method, line 163) `def record(db, workspace_id, host_address, name, severity, summary, poc)`
+  - `set_status` (method, line 178) `def set_status(db, finding_id, status)`
+  - `_open_retest_ids` (method, line 193) `def _open_retest_ids(sessions_dir)`
+  - `has_running_retest` (method, line 207) `def has_running_retest(finding_id, sessions_dir)`
+  - `classify_retest` (method, line 213) `def classify_retest(name, output, config)`
+  - `request_retest` (method, line 232) `def request_retest(db, finding_id, sessions_dir)`
+  - `resolve_retest` (method, line 254) `def resolve_retest(db, retest_id, conclusion, evidence, sessions_dir)`
+  - `bind_traffic` (method, line 284) `def bind_traffic(db, finding_id, traffic_id, role)`
+  - `update_report` (method, line 303) `def update_report(db, finding_id, summary, evidence, expected_version)`
+  - `isolated_retest` (method, line 329) `def isolated_retest(finding_id, verify, sessions_dir)`
+  - `_db_for_retest` (method, line 350) `def _db_for_retest()`
+  - `findings_for` (method, line 356) `def findings_for(db, workspace_id)`
+  - `render_markdown` (method, line 376) `def render_markdown(db, workspace_id, title)`
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/db.py)
+- Imported by: [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_autonomous_ops.py)
 
 ## modules/forensic_cleaner.py
 - Doc: Forensic artifact cleaner — Prefetch, Shimcache, Amcache, MFT/USN cleanup.
@@ -461,39 +476,25 @@ Previous: [KB_modules_p3.md](Agent-KB_modules_p3)
 - Symbols:
   - `extract_cmd2_tools` (function, line 6) `def extract_cmd2_tools(script_path)`
 
-## modules/gpo_abuse.py
-- Doc: GPO abuse module — Group Policy Object manipulation for AD persistence and privilege escalation.
+## modules/goals.py
+- Doc: Goal decomposition round-0 with constraints and proof.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `GPOInfo` (class, line 54) `class GPOInfo`
-  - `GPOAbusePlan` (class, line 83) `class GPOAbusePlan`
-  - `GPOAbuseEngine` (class, line 105) `class GPOAbuseEngine`
-  - `__init__` (method, line 118) `def __init__(self, domain, dc_ip)`
-  - `parse_gpo_list` (method, line 124) `def parse_gpo_list(self, raw_gpo_output)`
-  - `parse_bloodhound_gpos` (method, line 160) `def parse_bloodhound_gpos(self, bloodhound_nodes)`
-  - `plan_scheduled_task` (method, line 182) `def plan_scheduled_task(self, gpo, command, task_name)`
-  - `plan_startup_script` (method, line 208) `def plan_startup_script(self, gpo, script_content, script_name)`
-  - `plan_logon_script` (method, line 238) `def plan_logon_script(self, gpo, command)`
-  - `plan_local_admin_addition` (method, line 266) `def plan_local_admin_addition(self, gpo, username, group)`
-  - `plan_wmi_filter_abuse` (method, line 293) `def plan_wmi_filter_abuse(self, gpo, wmi_query)`
-  - `plan_registry_preference` (method, line 322) `def plan_registry_preference(self, gpo, registry_path, value_name, value_data, value_type)`
-  - `plan_service_installation` (method, line 356) `def plan_service_installation(self, gpo, service_name, binary_path)`
-  - `generate_all_plans` (method, line 382) `def generate_all_plans(self, command, username)`
-  - `detect_risky_gpos` (method, line 406) `def detect_risky_gpos(self)`
-  - `summary` (method, line 434) `def summary(self)`
-- Imported by: [`cli/commands/active_directory.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/active_directory.py)
-
-## modules/gui_askpass.sh
-- Doc: — SUDO_ASKPASS helper for LazyOwn MCP  Used by: sudo -A <script>  (set SUDO_ASKPASS to this...
-- Layer: utility
-- Language: sh
-- Symbols:
-  - `has` (function, line 22)
-  - `try_zenity` (function, line 24)
-  - `try_yad` (function, line 28)
-  - `try_ssh_askpass` (function, line 33)
-  - `try_kdialog` (function, line 40)
+  - `GoalSpec` (class, line 20) `class GoalSpec`
+  - `TaskConstraints` (class, line 29) `class TaskConstraints`
+  - `decompose_rule_based` (method, line 63) `def decompose_rule_based(objective_text, max_goals)`
+  - `load_constraints` (method, line 83) `def load_constraints(payload)`
+  - `constraint_block_text` (method, line 103) `def constraint_block_text(constraints)`
+  - `GoalTracker` (class, line 117) `class GoalTracker`
+  - `blocked` (method, line 35) `def blocked(self, command)`
+  - `__init__` (method, line 120) `def __init__(self, goals)`
+  - `goals` (method, line 125) `def goals(self)`
+  - `prove_goal` (method, line 129) `def prove_goal(self, goal_text, evidence)`
+  - `goal_met` (method, line 140) `def goal_met(self, opt_in)`
+  - `all_achieved` (method, line 148) `def all_achieved(self)`
+  - `open_goals` (method, line 152) `def open_goals(self)`
+- Imported by: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py)
 
 
 Next: [KB_modules_p5.md](Agent-KB_modules_p5)

@@ -1,12 +1,20 @@
 # modules: wizard
 
-*Community 4 | 54 files | cohesion 0.47*
+*Community 5 | 55 files | cohesion 0.46*
 
 ## Definition
 
-This community groups 54 file(s) rooted at `modules` with dominant language py (cohesion 0.47). Central symbols: `AIModel`, `ASTToolExtractor`, `AgentRunner`, `AgentTool`, `AiCommandSet`, `AnthropicModel`, `AuthError`, `BinarySpec`. Core file: [`tests/test_payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_payload_schema.py) (53 symbols). Documented purpose: Interactive command explorer by phase and goal for the LazyOwn shell.  Organizes the 727+ commands into user-friendly categories based on what the operator want.
+This community groups 55 file(s) rooted at `modules` with dominant language py (cohesion 0.46). Central symbols: `AIModel`, `ASTToolExtractor`, `AgentRunner`, `AgentTool`, `AiCommandSet`, `AnthropicModel`, `AuthError`, `BinarySpec`. Core file: [`tests/test_payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_payload_schema.py) (53 symbols). Documented purpose: Interactive command explorer by phase and goal for the LazyOwn shell.  Organizes the 727+ commands into user-friendly categories based on what the operator want.
 
 ## Files
+
+### `modules` (13 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`modules/agent_runner.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/agent_runner.py) | py | utility | 35 | yes |
+| [`modules/agent_tool.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/agent_tool.py) | py | utility | 4 | no |
+| [`modules/ai_model.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_model.py) | py | business_logic | 32 | yes |
 
 ### `core` (12 files)
 
@@ -15,14 +23,6 @@ This community groups 54 file(s) rooted at `modules` with dominant language py (
 | [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/__init__.py) | py | utility | 0 | yes |
 | [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py) | py | utility | 8 | yes |
 | [`core/credentials.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py) | py | utility | 13 | yes |
-
-### `modules` (12 files)
-
-| File | Language | Layer | Symbols | Doc |
-|------|----------|-------|---------|-----|
-| [`modules/agent_runner.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/agent_runner.py) | py | utility | 35 | yes |
-| [`modules/agent_tool.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/agent_tool.py) | py | utility | 4 | no |
-| [`modules/ai_model.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_model.py) | py | business_logic | 32 | yes |
 
 ### `tests` (10 files)
 
@@ -63,7 +63,7 @@ This community groups 54 file(s) rooted at `modules` with dominant language py (
 | [`contrib/legacy/lazydeepseekcli.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/contrib/legacy/lazydeepseekcli.py) | py | presentation | 16 | yes |
 | [`contrib/legacy/lazyllmchat.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/contrib/legacy/lazyllmchat.py) | py | utility | 30 | no |
 
-*... and 34 more files in this community.*
+*... and 35 more files in this community.*
 
 
 ## Key Symbols
@@ -77,10 +77,10 @@ This community groups 54 file(s) rooted at `modules` with dominant language py (
 - `render_search` (method, [`cli/command_explorer.py:260`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/command_explorer.py#L260)) `def render_search(self, query)` - Search commands by keyword across all goals.
 - `AiCommandSet` (class, [`cli/commands/ai.py:70`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L70)) `class AiCommandSet(LazyOwnCommandSet)` - Pending phase module for the Artificial Intelligence commands.
 - `do_ask` (method, [`cli/commands/ai.py:77`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L77)) `def do_ask(self, line)` - Ask the AI a question with current session context pre-loaded.
-- `do_groq` (method, [`cli/commands/ai.py:146`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L146)) `def do_groq(self, line)` - Generate a single-line command through the Groq backend.
-- `do_ai_playbook` (method, [`cli/commands/ai.py:177`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L177)) `def do_ai_playbook(self, line)` - Generate an offensive playbook from Nmap CSV + KB + Ollama.
-- `do_ai_toggle` (method, [`cli/commands/ai.py:284`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L284)) `def do_ai_toggle(self, _arg)` - Toggle the in-process AI assistant on or off.
-- `do_llm_budget` (method, [`cli/commands/ai.py:301`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L301)) `def do_llm_budget(self, line)` - Show the LLM daily cost budget, per call token cap, and current spend.
+- `do_groq` (method, [`cli/commands/ai.py:165`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L165)) `def do_groq(self, line)` - Generate a single-line command through the Groq backend.
+- `do_ai_playbook` (method, [`cli/commands/ai.py:196`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L196)) `def do_ai_playbook(self, line)` - Generate an offensive playbook from Nmap CSV + KB + Ollama.
+- `do_ai_toggle` (method, [`cli/commands/ai.py:303`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L303)) `def do_ai_toggle(self, _arg)` - Toggle the in-process AI assistant on or off.
+- `do_llm_budget` (method, [`cli/commands/ai.py:320`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L320)) `def do_llm_budget(self, line)` - Show the LLM daily cost budget, per call token cap, and current spend.
 - `CrystalBallCommandSet` (class, [`cli/commands/crystal_ball.py:20`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/crystal_ball.py#L20)) `class CrystalBallCommandSet(LazyOwnCommandSet)` - Crystal Ball — privesc vector prediction and ranking.
 - `do_crystal_ball` (method, [`cli/commands/crystal_ball.py:27`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/crystal_ball.py#L27)) `def do_crystal_ball(self, line)` - Analyze linpeas/winpeas output and rank privesc vectors with exact commands.
 - `do_privesc_suggest` (method, [`cli/commands/crystal_ball.py:110`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/crystal_ball.py#L110)) `def do_privesc_suggest(self, line)` - Quick alias for crystal_ball --auto.
@@ -101,16 +101,15 @@ This community groups 54 file(s) rooted at `modules` with dominant language py (
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 125
-- Cross-boundary resolved imports (EXTRACTED): 143
+- Internal resolved imports (EXTRACTED): 126
+- Cross-boundary resolved imports (EXTRACTED): 145
 
 ## Connections
 
-- [EXTRACTED] depends_on community 1 <-> 4 (strength 0.9): Extracted import edge crosses communities: cli/assign.py imports core/payload_schema.py.
-- [EXTRACTED] depends_on community 4 <-> 2 (strength 0.9): Extracted import edge crosses communities: cli/command_explorer.py imports cli/palette.py.
-- [EXTRACTED] depends_on community 4 <-> 6 (strength 0.9): Extracted import edge crosses communities: cli/commands/ai.py imports modules/killchain.py.
-- [EXTRACTED] depends_on community 4 <-> 8 (strength 0.9): Extracted import edge crosses communities: cli/commands/help_ui.py imports cli/engagement_hooks.py.
-- [EXTRACTED] depends_on community 4 <-> 0 (strength 0.9): Extracted import edge crosses communities: cli/commands/recon.py imports modules/intelligence_engine.py.
+- [EXTRACTED] depends_on community 0 <-> 5 (strength 0.9): Extracted import edge crosses communities: cli/assign.py imports core/payload_schema.py.
+- [EXTRACTED] depends_on community 5 <-> 2 (strength 0.9): Extracted import edge crosses communities: cli/command_explorer.py imports cli/palette.py.
+- [EXTRACTED] depends_on community 5 <-> 3 (strength 0.9): Extracted import edge crosses communities: cli/commands/ai.py imports modules/killchain.py.
+- [EXTRACTED] depends_on community 5 <-> 9 (strength 0.9): Extracted import edge crosses communities: cli/commands/help_ui.py imports cli/engagement_hooks.py.
 
 ## Risks
 
@@ -118,7 +117,6 @@ This community groups 54 file(s) rooted at `modules` with dominant language py (
 - [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/banner_config.py) -> [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py) via `subprocess` (2 hops)
 - [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/banner_config.py) -> [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/payload_schema.py) via `subprocess` (3 hops)
 - [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/banner_config.py) -> [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_factory.py) via `subprocess` (4 hops)
-- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/banner_config.py) -> [`core/dependencies.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py) via `subprocess` (5 hops)
 - [layer strict] [`tests/test_help_ui_command_set.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_help_ui_command_set.py) (testing) -> [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/help_ui.py) (presentation)
 - [layer strict] [`tests/test_help_ui_command_set.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_help_ui_command_set.py) (testing) -> [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/help_ui.py) (presentation)
 - [layer strict] [`tests/test_help_ui_command_set.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_help_ui_command_set.py) (testing) -> [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/help_ui.py) (presentation)
@@ -129,7 +127,7 @@ This community groups 54 file(s) rooted at `modules` with dominant language py (
 
 - Why do 6 file(s) lack file-level docs (e.g. [`contrib/legacy/lazyllmchat.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/contrib/legacy/lazyllmchat.py))? What purpose do they serve?
 - What would break if the most connected file in modules: wizard changed?
-- Should modules: wizard be split, given cohesion 0.47?
+- Should modules: wizard be split, given cohesion 0.46?
 
 ## Sources
 
@@ -153,4 +151,4 @@ This community groups 54 file(s) rooted at `modules` with dominant language py (
 - [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py)
 - [`core/credentials.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/credentials.py)
 - [`core/dependencies.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/dependencies.py)
-- *... and 34 more*
+- *... and 35 more*

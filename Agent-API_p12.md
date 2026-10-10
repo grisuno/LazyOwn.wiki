@@ -1,6 +1,37 @@
 # API (page 12 of 20)
 Previous: [API_p11.md](Agent-API_p11)
 
+## modules/lazymasscan.sh
+- `ctrl_c` (function) [`modules/lazymasscan.sh:20`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazymasscan.sh#L20)
+- `extract_ports_info` (function) [`modules/lazymasscan.sh:74`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazymasscan.sh#L74)
+- `run_masscan_script` (function) [`modules/lazymasscan.sh:94`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazymasscan.sh#L94)
+- `print_row` (function) [`modules/lazymasscan.sh:117`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazymasscan.sh#L117)
+
+## modules/lazynmap.sh
+- `cleanup` (function) [`modules/lazynmap.sh:29`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazynmap.sh#L29)
+- `ctrl_c` (function) [`modules/lazynmap.sh:38`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazynmap.sh#L38)
+- `fix_sessions_owner` (function) [`modules/lazynmap.sh:67`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazynmap.sh#L67) -- Best-effort ownership fixup: scans run under sudo leave root-owned files behind, and only root can chown those.
+- `nmaptest` (function) [`modules/lazynmap.sh:122`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazynmap.sh#L122)
+- `discover_network` (function) [`modules/lazynmap.sh:142`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazynmap.sh#L142)
+- `extract_ports_info` (function) [`modules/lazynmap.sh:811`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazynmap.sh#L811)
+- `run_nmap_script` (function) [`modules/lazynmap.sh:837`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazynmap.sh#L837)
+- `print_row` (function) [`modules/lazynmap.sh:870`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazynmap.sh#L870)
+
+## modules/lazyown_bprfuzzer.py
+Depends on: [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/backdoor/server.c), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/security_sanitizers.py)
+- `load_headers_from_file` (function) [`modules/lazyown_bprfuzzer.py:93`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L93) `def load_headers_from_file(file_path)`
+- `load_data_from_file` (function) [`modules/lazyown_bprfuzzer.py:99`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L99) `def load_data_from_file(file_path)`
+- `signal_handler` (function) [`modules/lazyown_bprfuzzer.py:105`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L105) `def signal_handler(sig, frame)`
+- `ProxyHandler.do_GET` (method) [`modules/lazyown_bprfuzzer.py:115`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L115) `def do_GET(self)`
+- `ProxyHandler.do_POST` (method) [`modules/lazyown_bprfuzzer.py:118`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L118) `def do_POST(self)`
+- `ProxyHandler.run_proxy` (method) [`modules/lazyown_bprfuzzer.py:162`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L162) `def run_proxy(port)`
+- `ProxyHandler.edit_file_with_nano` (method) [`modules/lazyown_bprfuzzer.py:169`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L169) `def edit_file_with_nano(content)`
+- `ProxyHandler.send_request` (method) [`modules/lazyown_bprfuzzer.py:179`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L179) `def send_request(url, method, headers, params, data, json_data, proxies, hide_code)` -- Envía una solicitud HTTP y devuelve la respuesta.
+- `ProxyHandler.repeater` (method) [`modules/lazyown_bprfuzzer.py:203`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L203) `def repeater(url, method, headers, params, data, json_data, proxies, hide_code)` -- Funcionalidad de Repeater que permite enviar solicitudes múltiples veces con posibilidad de modificación.
+- `ProxyHandler.lazyfuzz` (method) [`modules/lazyown_bprfuzzer.py:233`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L233) `def lazyfuzz(url, method, headers, params, data, json_data, proxies, wordlist_path, hide_code)` -- Funcionalidad de fuzzing que reemplaza LAZYFUZZ con palabras de una wordlist.
+- `ProxyHandler.parse_arguments` (method) [`modules/lazyown_bprfuzzer.py:278`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L278) `def parse_arguments()` -- Parsear los argumentos de la línea de comandos.
+- `ProxyHandler.main` (method) [`modules/lazyown_bprfuzzer.py:302`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazyown_bprfuzzer.py#L302) `def main()`
+
 ## modules/lazyown_bridge.py
 Depends on: [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/killchain.py)
 Imported by: [`modules/unified_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/unified_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_groq_agents.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`tests/test_bridge_catalog_filtered.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_bridge_catalog_filtered.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_core_modules.py), [`tests/test_exploitgym_gym.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_exploitgym_gym.py)
@@ -219,14 +250,16 @@ Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/1447
 - `LLMBackendNotSupportedError.try_get_llm_backend` (method) [`modules/llm_factory.py:605`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_factory.py#L605) `def try_get_llm_backend(config, backend)` -- Return a backend or ``None`` if construction fails for any reason.
 
 ## modules/llm_pool.py
-Imported by: [`tests/test_artex_ports_c04_c10.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_artex_ports_c04_c10.py)
-- `HealthRegistry.__init__` (method) [`modules/llm_pool.py:47`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L47) `def __init__(self, config)` -- Initialize empty health counters.
-- `HealthRegistry.report_success` (method) [`modules/llm_pool.py:54`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L54) `def report_success(self, member_id)` -- Clear failure state for a member.
-- `HealthRegistry.report_failure` (method) [`modules/llm_pool.py:60`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L60) `def report_failure(self, member_id)` -- Record a failure for a member.
-- `HealthRegistry.healthy` (method) [`modules/llm_pool.py:67`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L67) `def healthy(self, member_id)` -- Return True when a member may serve traffic.
-- `LLMPool.__init__` (method) [`modules/llm_pool.py:80`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L80) `def __init__(self, members, health)` -- Order members by descending rank.
-- `LLMPool.members` (method) [`modules/llm_pool.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L92) `def members(self)` -- Return chain members in order.
-- `LLMPool.complete` (method) [`modules/llm_pool.py:96`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L96) `def complete(self, prompt, max_tokens)` -- Complete a prompt with pre-token failover across members.
+Imported by: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_autonomous_ops.py)
+- `PoolExhausted.shared_registry` (method) [`modules/llm_pool.py:39`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L39) `def shared_registry(config)` -- Return the process-wide health registry (ARTEX Registry parity).
+- `HealthRegistry.__init__` (method) [`modules/llm_pool.py:71`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L71) `def __init__(self, config)` -- Initialize empty health counters.
+- `HealthRegistry.report_success` (method) [`modules/llm_pool.py:79`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L79) `def report_success(self, member_id)` -- Clear failure state for a member.
+- `HealthRegistry.report_failure` (method) [`modules/llm_pool.py:86`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L86) `def report_failure(self, member_id, error)` -- Record a failure; auth/quota errors trip immediately.
+- `HealthRegistry.healthy` (method) [`modules/llm_pool.py:106`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L106) `def healthy(self, member_id)` -- Return True when a member may serve traffic.
+- `LLMPool.__init__` (method) [`modules/llm_pool.py:122`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L122) `def __init__(self, members, health, config)` -- Order members by descending rank (RR within equal rank).
+- `LLMPool.members` (method) [`modules/llm_pool.py:136`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L136) `def members(self)` -- Return chain members in order.
+- `LLMPool.session_key` (method) [`modules/llm_pool.py:140`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L140) `def session_key(self, conversation_id, role, index)` -- Build a sticky session header (ARTEX session_header parity).
+- `LLMPool.complete` (method) [`modules/llm_pool.py:181`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L181) `def complete(self, prompt, max_tokens, session_key, overflow_dir)` -- Complete a prompt with pre-token failover across members.
 
 ## modules/llm_prompts.py
 Depends on: [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/colors.py)
@@ -442,59 +475,6 @@ Imported by: [`cli/commands/opsec_cleanup.py`](https://github.com/grisuno/LazyOw
 - `NetworkOpsecEngine.connection_jitter_schedule` (method) [`modules/network_opsec.py:294`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/network_opsec.py#L294) `def connection_jitter_schedule(self, beacon_interval)` -- Generate a jitter schedule for beacon connections.
 - `NetworkOpsecEngine.canary_detection_setup` (method) [`modules/network_opsec.py:317`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/network_opsec.py#L317) `def canary_detection_setup(self)` -- Set up canary detection for the engagement.
 - `NetworkOpsecEngine.summary` (method) [`modules/network_opsec.py:349`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/network_opsec.py#L349) `def summary(self)`
-
-## modules/nmap2csv.py
-- `dottedquad_to_num` (function) [`modules/nmap2csv.py:126`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L126) `def dottedquad_to_num(ip)` -- Convert decimal dotted quad string IP to long integer
-- `num_to_dottedquad` (function) [`modules/nmap2csv.py:133`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L133) `def num_to_dottedquad(n)` -- Convert long int IP to dotted quad string
-- `unique_match_from_list` (function) [`modules/nmap2csv.py:140`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L140) `def unique_match_from_list(list)` -- Check the list for a potential pattern match
-- `extract_matching_pattern` (function) [`modules/nmap2csv.py:156`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L156) `def extract_matching_pattern(regex, group_name, unfiltered_list)` -- Return the desired group_name from a list of matching patterns
-- `Host.__init__` (method) [`modules/nmap2csv.py:177`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L177) `def __init__(self, ip, fqdn)`
-- `Host.add_port` (method) [`modules/nmap2csv.py:188`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L188) `def add_port(self, port)`
-- `Host.get_ip_num_format` (method) [`modules/nmap2csv.py:192`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L192) `def get_ip_num_format(self)`
-- `Host.get_ip_dotted_format` (method) [`modules/nmap2csv.py:195`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L195) `def get_ip_dotted_format(self)`
-- `Host.get_fqdn` (method) [`modules/nmap2csv.py:198`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L198) `def get_fqdn(self)`
-- `Host.get_rdns_record` (method) [`modules/nmap2csv.py:201`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L201) `def get_rdns_record(self)`
-- `Host.get_port_list` (method) [`modules/nmap2csv.py:204`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L204) `def get_port_list(self)`
-- `Host.get_port_number_list` (method) [`modules/nmap2csv.py:207`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L207) `def get_port_number_list(self)`
-- `Host.get_port_protocol_list` (method) [`modules/nmap2csv.py:216`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L216) `def get_port_protocol_list(self)`
-- `Host.get_port_service_list` (method) [`modules/nmap2csv.py:225`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L225) `def get_port_service_list(self)`
-- `Host.get_port_version_list` (method) [`modules/nmap2csv.py:234`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L234) `def get_port_version_list(self)`
-- `Host.get_port_script_list` (method) [`modules/nmap2csv.py:243`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L243) `def get_port_script_list(self)`
-- `Host.get_os` (method) [`modules/nmap2csv.py:252`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L252) `def get_os(self)`
-- `Host.get_mac_address` (method) [`modules/nmap2csv.py:255`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L255) `def get_mac_address(self)`
-- `Host.get_mac_address_vendor` (method) [`modules/nmap2csv.py:258`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L258) `def get_mac_address_vendor(self)`
-- `Host.get_network_distance` (method) [`modules/nmap2csv.py:261`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L261) `def get_network_distance(self)`
-- `Host.set_fqdn` (method) [`modules/nmap2csv.py:265`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L265) `def set_fqdn(self, fqdn)`
-- `Host.set_rdns_record` (method) [`modules/nmap2csv.py:268`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L268) `def set_rdns_record(self, rdns_record)`
-- `Host.set_os` (method) [`modules/nmap2csv.py:271`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L271) `def set_os(self, os)`
-- `Host.set_mac` (method) [`modules/nmap2csv.py:274`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L274) `def set_mac(self, mac_address, mac_address_vendor)`
-- `Host.set_network_distance` (method) [`modules/nmap2csv.py:278`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L278) `def set_network_distance(self, network_distance)`
-- `Port.__init__` (method) [`modules/nmap2csv.py:283`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L283) `def __init__(self, number, protocol, service, version, script)`
-- `Port.get_number` (method) [`modules/nmap2csv.py:290`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L290) `def get_number(self)`
-- `Port.get_protocol` (method) [`modules/nmap2csv.py:293`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L293) `def get_protocol(self)`
-- `Port.get_service` (method) [`modules/nmap2csv.py:296`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L296) `def get_service(self)`
-- `Port.get_version` (method) [`modules/nmap2csv.py:299`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L299) `def get_version(self)`
-- `Port.get_script` (method) [`modules/nmap2csv.py:302`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L302) `def get_script(self)`
-- `Port.set_service` (method) [`modules/nmap2csv.py:305`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L305) `def set_service(self, service)`
-- `Port.set_version` (method) [`modules/nmap2csv.py:308`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L308) `def set_version(self, version)`
-- `Port.set_script` (method) [`modules/nmap2csv.py:311`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L311) `def set_script(self, script)`
-- `Port.split_grepable_match` (method) [`modules/nmap2csv.py:315`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L315) `def split_grepable_match(raw_string)` -- Split the raw line to a neat Host object
-- `Port.parse` (method) [`modules/nmap2csv.py:362`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L362) `def parse(fd)` -- Parse the data according to several regexes
-- `Port.parse_xml` (method) [`modules/nmap2csv.py:492`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L492) `def parse_xml(xml_file)` -- Parse the XML file
-- `Port.is_format_valid` (method) [`modules/nmap2csv.py:572`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L572) `def is_format_valid(fmt)` -- Check for the supplied custom output format
-- `Port.formatted_item` (method) [`modules/nmap2csv.py:606`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L606) `def formatted_item(host, format_item)` -- return the attribute value related to the host
-- `Port.repeat_attributes` (method) [`modules/nmap2csv.py:639`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L639) `def repeat_attributes(attribute_list)` -- repeat attribute lists to the maximum for the
-- `Port.generate_csv` (method) [`modules/nmap2csv.py:653`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L653) `def generate_csv(fd, results, options)` -- Generate a plain ';' separated csv file with the desired or default attribute format
-- `Port.main` (method) [`modules/nmap2csv.py:688`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L688) `def main()`
-
-## modules/notify.py
-Imported by: [`static/js/chart.min.js`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/chart.min.js), [`tests/test_artex_ports_c04_c10.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_artex_ports_c04_c10.py)
-- `NotifyConfig.severity_rank` (method) [`modules/notify.py:28`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L28) `def severity_rank(severity, config)` -- Return the comparable order for a severity label.
-- `NotifyConfig.mask_secrets` (method) [`modules/notify.py:36`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L36) `def mask_secrets(text, config)` -- Replace known secret prefixes with a redaction marker.
-- `Notifier.__init__` (method) [`modules/notify.py:74`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L74) `def __init__(self, config)` -- Initialize with shared notification constants.
-- `Notifier.should_send` (method) [`modules/notify.py:79`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L79) `def should_send(self, message, channel)` -- Apply event and severity gates for one channel.
-- `Notifier.render` (method) [`modules/notify.py:86`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L86) `def render(self, message)` -- Render masked Markdown text for a message.
-- `Notifier.dispatch` (method) [`modules/notify.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L92) `def dispatch(self, message, channels)` -- Fan out to eligible channels and journal deliveries.
 
 
 Next: [API_p13.md](Agent-API_p13)

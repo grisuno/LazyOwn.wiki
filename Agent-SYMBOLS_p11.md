@@ -3,21 +3,6 @@ Previous: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `decorator` | method | [`modules/collab_bp.py:139`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L139) | `def decorator(f)` |
-| `generate` | method | [`modules/collab_bp.py:424`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L424) | `def generate()` |
-| `get_event_bus` | method | [`modules/collab_bp.py:370`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L370) | `def get_event_bus()` |
-| `get_lock_manager` | method | [`modules/collab_bp.py:374`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L374) | `def get_lock_manager()` |
-| `get_operator_registry` | method | [`modules/collab_bp.py:378`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L378) | `def get_operator_registry()` |
-| `heartbeat` | method | [`modules/collab_bp.py:334`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L334) | `def heartbeat(self, name)` |
-| `history` | method | [`modules/collab_bp.py:537`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L537) | `def history()` |
-| `join` | method | [`modules/collab_bp.py:323`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L323) | `def join(self, name)` |
-| `leave` | method | [`modules/collab_bp.py:340`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L340) | `def leave(self, name)` |
-| `lock` | method | [`modules/collab_bp.py:483`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L483) | `def lock()` |
-| `locks` | method | [`modules/collab_bp.py:522`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L522) | `def locks()` |
-| `login_required` | method | [`modules/collab_bp.py:80`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L80) | `def login_required(f)` |
-| `operators` | method | [`modules/collab_bp.py:458`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L458) | `def operators()` |
-| `publish` | method | [`modules/collab_bp.py:219`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L219) | `def publish(self, event)` |
-| `publish` | method | [`modules/collab_bp.py:470`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L470) | `def publish()` |
 | `publish_event` | method | [`modules/collab_bp.py:382`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L382) | `def publish_event(type, payload, operator)` |
 | `recent` | method | [`modules/collab_bp.py:234`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L234) | `def recent(self, n)` |
 | `release` | method | [`modules/collab_bp.py:279`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/collab_bp.py#L279) | `def release(self, target, operator)` |
@@ -361,6 +346,14 @@ Previous: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)
 | `move_black_pawns` | function | [`modules/eegg.sh:78`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/eegg.sh#L78) | `` |
 | `move_white_pawns` | function | [`modules/eegg.sh:61`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/eegg.sh#L61) | `` |
 | `show_board` | function | [`modules/eegg.sh:40`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/eegg.sh#L40) | `` |
+| `detail_for` | function | [`modules/engage_summary.py:98`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engage_summary.py#L98) | `def detail_for(tool, text, target, sessions_dir)` |
+| `full_output` | function | [`modules/engage_summary.py:51`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engage_summary.py#L51) | `def full_output(step, sessions_dir)` |
+| `held_scan_ports` | function | [`modules/engage_summary.py:64`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engage_summary.py#L64) | `def held_scan_ports(target, sessions_dir)` |
+| `marker_lines` | function | [`modules/engage_summary.py:35`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engage_summary.py#L35) | `def marker_lines(text, limit)` |
+| `next_actions` | function | [`modules/engage_summary.py:150`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engage_summary.py#L150) | `def next_actions(target, sessions_dir, limit)` |
+| `render_markdown` | function | [`modules/engage_summary.py:210`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engage_summary.py#L210) | `def render_markdown(engagement_id, target, shell, steps, next_list, sessions_dir)` |
+| `render_text` | function | [`modules/engage_summary.py:175`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engage_summary.py#L175) | `def render_text(engagement_id, target, shell, steps, sessions_dir)` |
+| `write_report` | function | [`modules/engage_summary.py:247`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engage_summary.py#L247) | `def write_report(engagement_id, target, shell, steps, sessions_dir)` |
 | `CollabNotificationSink` | class | [`modules/engagement_hooks.py:204`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engagement_hooks.py#L204) | `class CollabNotificationSink(INotificationSink)` |
 | `DiscordNotificationSink` | class | [`modules/engagement_hooks.py:311`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engagement_hooks.py#L311) | `class DiscordNotificationSink(_OutboundHTTPSink)` |
 | `EngagementEvent` | class | [`modules/engagement_hooks.py:101`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engagement_hooks.py#L101) | `class EngagementEvent` |
@@ -403,6 +396,17 @@ Previous: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)
 | `publish_shell_obtained` | method | [`modules/engagement_hooks.py:491`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engagement_hooks.py#L491) | `def publish_shell_obtained(client_id, primary_ip, hostname, user, platform, narrator)` |
 | `render_line` | method | [`modules/engagement_hooks.py:143`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engagement_hooks.py#L143) | `def render_line(self)` |
 | `resolve_approval` | method | [`modules/engagement_hooks.py:601`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/engagement_hooks.py#L601) | `def resolve_approval(approval_id, decision, operator)` |
+| `EnrichEngine` | class | [`modules/enrich.py:100`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L100) | `class EnrichEngine` |
+| `EnrichResult` | class | [`modules/enrich.py:30`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L30) | `class EnrichResult` |
+| `__init__` | method | [`modules/enrich.py:103`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L103) | `def __init__(self, max_workers)` |
+| `_run` | method | [`modules/enrich.py:121`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L121) | `def _run(self, target)` |
+| `fetch_http` | method | [`modules/enrich.py:86`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L86) | `def fetch_http(target, timeout)` |
+| `resolve_dns` | method | [`modules/enrich.py:73`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L73) | `def resolve_dns(target, timeout)` |
+| `scan_files_for` | method | [`modules/enrich.py:40`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L40) | `def scan_files_for(sessions_dir, target)` |
+| `shared_engine` | method | [`modules/enrich.py:137`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L137) | `def shared_engine()` |
+| `should_rescan` | method | [`modules/enrich.py:57`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L57) | `def should_rescan(sessions_dir, target, fresh_sec)` |
+| `shutdown` | method | [`modules/enrich.py:128`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L128) | `def shutdown(self, wait)` |
+| `submit` | method | [`modules/enrich.py:108`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/enrich.py#L108) | `def submit(self, target)` |
 | `EntraIDAttackEngine` | class | [`modules/entra_id_attacks.py:81`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/entra_id_attacks.py#L81) | `class EntraIDAttackEngine` |
 | `EntraIDConfig` | class | [`modules/entra_id_attacks.py:57`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/entra_id_attacks.py#L57) | `class EntraIDConfig` |
 | `__init__` | method | [`modules/entra_id_attacks.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/entra_id_attacks.py#L92) | `def __init__(self, config)` |
@@ -492,9 +496,5 @@ Previous: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)
 | `generate_lolbas_execution` | method | [`modules/evasive_payloads.py:284`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/evasive_payloads.py#L284) | `def generate_lolbas_execution(self, payload_url, technique)` |
 | `generate_polymorphic_command` | method | [`modules/evasive_payloads.py:334`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/evasive_payloads.py#L334) | `def generate_polymorphic_command(self, base_cmd, iterations)` |
 | `generate_powershell_obfuscated` | method | [`modules/evasive_payloads.py:138`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/evasive_payloads.py#L138) | `def generate_powershell_obfuscated(self, payload, obfuscation_level)` |
-| `generate_shellcode_loader_powershell` | method | [`modules/evasive_payloads.py:239`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/evasive_payloads.py#L239) | `def generate_shellcode_loader_powershell(self, shellcode_b64, injection_technique)` |
-| `generate_vba_obfuscated` | method | [`modules/evasive_payloads.py:197`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/evasive_payloads.py#L197) | `def generate_vba_obfuscated(self, payload)` |
-| `list_techniques` | method | [`modules/evasive_payloads.py:374`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/evasive_payloads.py#L374) | `def list_techniques(self)` |
-| `CollabBusSink` | class | [`modules/event_bus.py:163`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/event_bus.py#L163) | `class CollabBusSink(Sink)` |
 
 Next: [SYMBOLS_p12.md](Agent-SYMBOLS_p12)

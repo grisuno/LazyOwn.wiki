@@ -3,6 +3,77 @@ Previous: [SYMBOLS_p24.md](Agent-SYMBOLS_p24)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `h` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `h` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `i` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `i` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `i` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `i` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `i` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `i` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `i` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `j` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `jt` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `k` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `k` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `l` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `l` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `l` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `l` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `l` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `l` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `l` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `m` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `m` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `n` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `o` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `o` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `o` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `o` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `ot` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `q` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `q` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `qt` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `r` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `r` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `r` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `r` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `r` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `r` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `r` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `rt` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `s` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `s` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `s` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `st` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `t` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `t` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `t` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `t` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `t` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `t` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `t` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `t` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `t` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `tt` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `u` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `u` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `w` | function | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `w` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `wt` | class | [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/quill-2.0.3.js#L2) | `` |
+| `d` | function | [`static/js/select2-4.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/select2-4.1.0.min.js#L2) | `` |
+| `e` | function | [`static/js/select2-4.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/select2-4.1.0.min.js#L2) | `` |
+| `t` | function | [`static/js/select2-4.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/select2-4.1.0.min.js#L2) | `` |
 | `a` | function | [`static/js/showdown-2.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/showdown-2.1.0.min.js#L2) | `` |
 | `but` | function | [`static/js/showdown-2.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/showdown-2.1.0.min.js#L2) | `` |
 | `must` | function | [`static/js/showdown-2.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/showdown-2.1.0.min.js#L2) | `` |
@@ -425,76 +496,5 @@ Previous: [SYMBOLS_p24.md](Agent-SYMBOLS_p24)
 | `delegate_task_cmd` | method | [`telegram_hermes.py:533`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L533) | `def delegate_task_cmd(update, context)` |
 | `download_file_cmd` | method | [`telegram_hermes.py:647`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L647) | `def download_file_cmd(update, context)` |
 | `execute_command` | method | [`telegram_hermes.py:306`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L306) | `def execute_command(update, context)` |
-| `get_client_id` | method | [`telegram_hermes.py:241`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L241) | `def get_client_id(self, user_id)` |
-| `handle_file_upload` | method | [`telegram_hermes.py:675`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L675) | `def handle_file_upload(update, context)` |
-| `help_cmd` | method | [`telegram_hermes.py:278`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L278) | `def help_cmd(update, context)` |
-| `list_clients` | method | [`telegram_hermes.py:437`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L437) | `def list_clients(update, context)` |
-| `load_payload` | function | [`telegram_hermes.py:177`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L177) | `def load_payload()` |
-| `main` | method | [`telegram_hermes.py:772`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L772) | `def main()` |
-| `register_failed_attempt` | method | [`telegram_hermes.py:192`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L192) | `def register_failed_attempt(self, user_id)` |
-| `run_agent` | method | [`telegram_hermes.py:504`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L504) | `def run_agent(update, context)` |
-| `run_lazyown_command` | function | [`telegram_hermes.py:61`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L61) | `def run_lazyown_command(command, timeout)` |
-| `set_client_id` | method | [`telegram_hermes.py:245`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L245) | `def set_client_id(self, user_id, client_id)` |
-| `sitrep` | method | [`telegram_hermes.py:337`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L337) | `def sitrep(update, context)` |
-| `start` | method | [`telegram_hermes.py:255`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L255) | `def start(update, context)` |
-| `status_cmd` | method | [`telegram_hermes.py:597`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L597) | `def status_cmd(update, context)` |
-| `stop_daemon_cmd` | method | [`telegram_hermes.py:630`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L630) | `def stop_daemon_cmd(update, context)` |
-| `text_command` | method | [`telegram_hermes.py:712`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L712) | `def text_command(update, context)` |
-| `validate_session` | method | [`telegram_hermes.py:229`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/telegram_hermes.py#L229) | `def validate_session(self, user_id)` |
-| `decrypt_data` | function | [`test/config.py:33`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/config.py#L33) | `def decrypt_data(b64_data)` |
-| `encrypt_data` | function | [`test/config.py:24`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/config.py#L24) | `def encrypt_data(data)` |
-| `get_encrypted_command` | function | [`test/test_commands.py:51`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L51) | `def get_encrypted_command()` |
-| `post_result` | function | [`test/test_commands.py:59`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L59) | `def post_result(result_data)` |
-| `send_command_via_web` | function | [`test/test_commands.py:36`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L36) | `def send_command_via_web(command)` |
-| `test_discover` | function | [`test/test_commands.py:110`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L110) | `def test_discover()` |
-| `test_download` | function | [`test/test_commands.py:138`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L138) | `def test_download()` |
-| `test_migrate` | function | [`test/test_commands.py:79`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L79) | `def test_migrate()` |
-| `test_persistence` | function | [`test/test_commands.py:176`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L176) | `def test_persistence()` |
-| `test_portscan` | function | [`test/test_commands.py:99`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L99) | `def test_portscan()` |
-| `test_proxy` | function | [`test/test_commands.py:121`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L121) | `def test_proxy()` |
-| `test_reverse_shell` | function | [`test/test_commands.py:206`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L206) | `def test_reverse_shell()` |
-| `test_shutdown` | function | [`test/test_commands.py:216`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L216) | `def test_shutdown()` |
-| `test_simulate` | function | [`test/test_commands.py:196`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L196) | `def test_simulate()` |
-| `test_softenum` | function | [`test/test_commands.py:186`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L186) | `def test_softenum()` |
-| `test_uac_bypass` | function | [`test/test_commands.py:89`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L89) | `def test_uac_bypass()` |
-| `test_upload` | function | [`test/test_commands.py:159`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py#L159) | `def test_upload()` |
-| `TestFunctions` | class | [`testmeneitor.py:35`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/testmeneitor.py#L35) | `class TestFunctions(TestCase)` |
-| `extract_functions` | function | [`testmeneitor.py:13`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/testmeneitor.py#L13) | `def extract_functions(script_path)` |
-| `run_command_with_timeout` | function | [`testmeneitor.py:54`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/testmeneitor.py#L54) | `def run_command_with_timeout(command, timeout)` |
-| `run_tests_with_bash` | function | [`testmeneitor.py:80`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/testmeneitor.py#L80) | `def run_tests_with_bash(script_path, functions)` |
-| `run_tests_with_script` | function | [`testmeneitor.py:30`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/testmeneitor.py#L30) | `def run_tests_with_script(script_path, functions)` |
-| `_reset_world_model_singleton` | function | [`tests/conftest.py:16`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/conftest.py#L16) | `def _reset_world_model_singleton()` |
-| `test_autonomous_flow_integration` | function | [`tests/integration_autonomous_flow.py:15`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/integration_autonomous_flow.py#L15) | `def test_autonomous_flow_integration()` |
-| `backup_files` | function | [`tests/run_mutation_addon_creator.py:94`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_addon_creator.py#L94) | `def backup_files(mutations, base_dir)` |
-| `main` | function | [`tests/run_mutation_addon_creator.py:140`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_addon_creator.py#L140) | `def main()` |
-| `restore_files` | function | [`tests/run_mutation_addon_creator.py:112`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_addon_creator.py#L112) | `def restore_files(backups, base_dir, mutations)` |
-| `run_tests` | function | [`tests/run_mutation_addon_creator.py:125`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_addon_creator.py#L125) | `def run_tests()` |
-| `_apply_mutation` | function | [`tests/run_mutation_api_authz.py:64`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_api_authz.py#L64) | `def _apply_mutation(source, data)` |
-| `_run_mutation_subprocess` | function | [`tests/run_mutation_api_authz.py:71`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_api_authz.py#L71) | `def _run_mutation_subprocess(test)` |
-| `run` | function | [`tests/run_mutation_api_authz.py:83`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_api_authz.py#L83) | `def run()` |
-| `backup_files` | function | [`tests/run_mutation_artex_ports.py:50`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_artex_ports.py#L50) | `def backup_files(mutations, base_dir)` |
-| `main` | function | [`tests/run_mutation_artex_ports.py:78`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_artex_ports.py#L78) | `def main()` |
-| `restore_files` | function | [`tests/run_mutation_artex_ports.py:60`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_artex_ports.py#L60) | `def restore_files(backups, base_dir, mutations)` |
-| `run_tests` | function | [`tests/run_mutation_artex_ports.py:67`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_artex_ports.py#L67) | `def run_tests()` |
-| `_run_tests` | function | [`tests/run_mutation_c2_route_auth.py:29`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_c2_route_auth.py#L29) | `def _run_tests()` |
-| `main` | function | [`tests/run_mutation_c2_route_auth.py:40`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_c2_route_auth.py#L40) | `def main()` |
-| `_run_tests` | function | [`tests/run_mutation_contract_manifest.py:35`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_contract_manifest.py#L35) | `def _run_tests()` |
-| `main` | function | [`tests/run_mutation_contract_manifest.py:47`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_contract_manifest.py#L47) | `def main()` |
-| `backup_files` | function | [`tests/run_mutation_infra_report.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_infra_report.py#L92) | `def backup_files(mutations, base_dir)` |
-| `main` | function | [`tests/run_mutation_infra_report.py:137`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_infra_report.py#L137) | `def main()` |
-| `restore_files` | function | [`tests/run_mutation_infra_report.py:110`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_infra_report.py#L110) | `def restore_files(backups, base_dir, mutations)` |
-| `run_tests` | function | [`tests/run_mutation_infra_report.py:122`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_infra_report.py#L122) | `def run_tests()` |
-| `backup_files` | function | [`tests/run_mutation_killchain.py:56`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_killchain.py#L56) | `def backup_files(mutations, base_dir)` |
-| `main` | function | [`tests/run_mutation_killchain.py:81`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_killchain.py#L81) | `def main()` |
-| `restore_files` | function | [`tests/run_mutation_killchain.py:65`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_killchain.py#L65) | `def restore_files(backups, base_dir, mutations)` |
-| `run_tests` | function | [`tests/run_mutation_killchain.py:71`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_killchain.py#L71) | `def run_tests()` |
-| `backup_files` | function | [`tests/run_mutation_llm.py:60`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_llm.py#L60) | `def backup_files(mutations, base_dir)` |
-| `main` | function | [`tests/run_mutation_llm.py:84`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_llm.py#L84) | `def main()` |
-| `restore_files` | function | [`tests/run_mutation_llm.py:69`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_llm.py#L69) | `def restore_files(backups, base_dir, mutations)` |
-| `run_tests` | function | [`tests/run_mutation_llm.py:74`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_llm.py#L74) | `def run_tests()` |
-| `_run_tests` | function | [`tests/run_mutation_no_shell.py:25`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_no_shell.py#L25) | `def _run_tests()` |
-| `main` | function | [`tests/run_mutation_no_shell.py:37`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_no_shell.py#L37) | `def main()` |
-| `backup_files` | function | [`tests/run_mutation_opsec.py:59`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_opsec.py#L59) | `def backup_files(mutations, base_dir)` |
-| `main` | function | [`tests/run_mutation_opsec.py:83`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_opsec.py#L83) | `def main()` |
 
 Next: [SYMBOLS_p26.md](Agent-SYMBOLS_p26)

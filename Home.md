@@ -1,15 +1,15 @@
 # Second Brain
 
-*Last synthesized: 2026-10-10 | 914 files | 23 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-10 | 918 files | 23 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on `logging.py`, [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py), `_base.py`. Architecturally it is 6 layers, dominant utility (576 files) across 23 import-based communities. Recorded risk surface: 0 security findings and 21 dependency cycles.
+The codebase centres on `logging.py`, [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py), `_base.py`. Architecturally it is 6 layers, dominant utility (577 files) across 23 import-based communities. Recorded risk surface: 0 security findings and 21 dependency cycles.
 
-Surprising tissue lives between modules: autonomous_daemon, cli/commands, cli: 20 extracted cross-community imports and 0 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
+Surprising tissue lives between cli/commands, modules: lazyown_policy, cli: 20 extracted cross-community imports and 0 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
 Open work clusters around documentation (86% file coverage), 0 security findings, 20 taint paths, and 5 suggested exploration questions in `queries.md`.
 
@@ -17,14 +17,14 @@ Open work clusters around documentation (86% file coverage), 0 security findings
 
 | Metric | Value |
 |--------|-------|
-| Files | 914 |
-| Symbols | 17291 |
-| Resolved imports | 3235 |
+| Files | 918 |
+| Symbols | 17444 |
+| Resolved imports | 3313 |
 | Languages | asm, c, cpp, cs, h, js, lua, php, py, sh |
 | Communities | 23 |
-| Doc coverage | 86% (784/914 files) |
+| Doc coverage | 86% (788/918 files) |
 | Security findings | 0 |
-| Estimated read cost | ~535489 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~539931 tokens (chars/4, offline so $0) |
 | Large files (>256KB, maybe generated) | 7: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), `lazyown_mcp.py`, `mcp_generated_tools.py`, `html2pdf.bundle.min.js`, `vis-network-9.1.2.min.js` (+2 more) |
 
 ## Reading Order
@@ -40,17 +40,17 @@ readmenator query "<question>" --target LazyOwn
 
 ## Concept Wiki
 
-- [modules: autonomous_daemon (142 files, cohesion 0.65)](community_0_modules_autonomous_daemon)
-- [cli/commands (136 files, cohesion 0.59)](community_1_cli_commands)
+- [cli/commands (137 files, cohesion 0.59)](community_0_cli_commands)
+- [modules: lazyown_policy (123 files, cohesion 0.57)](community_1_modules_lazyown_policy)
 - [cli (89 files, cohesion 0.56)](community_2_cli)
-- [lazyc2/security (63 files, cohesion 0.52)](community_3_lazyc2_security)
-- [modules: wizard (54 files, cohesion 0.47)](community_4_modules_wizard)
-- [lazygui/panels (54 files, cohesion 0.94)](community_5_lazygui_panels)
-- [modules: world_model (37 files, cohesion 0.44)](community_6_modules_world_model)
-- [modules: mcp_server (30 files, cohesion 0.70)](community_7_modules_mcp_server)
-- [modules: lazy_rbac (23 files, cohesion 0.41)](community_8_modules_lazy_rbac)
-- [static/js (23 files, cohesion 0.54)](community_9_static_js)
-- [skills/claude_md_orchestrator (13 files, cohesion 0.85)](community_10_skills_claude_md_orchestrator)
+- [modules: autonomous_daemon (71 files, cohesion 0.47)](community_3_modules_autonomous_daemon)
+- [lazyc2/security (63 files, cohesion 0.56)](community_4_lazyc2_security)
+- [modules: wizard (55 files, cohesion 0.46)](community_5_modules_wizard)
+- [lazygui/panels (54 files, cohesion 0.94)](community_6_lazygui_panels)
+- [skills/claude_md_orchestrator (28 files, cohesion 0.75)](community_7_skills_claude_md_orchestrator)
+- [static/js (23 files, cohesion 0.53)](community_8_static_js)
+- [modules: engagement_hooks (16 files, cohesion 0.36)](community_9_modules_engagement_hooks)
+- [modules: opsec_scorer (9 files, cohesion 0.53)](community_10_modules_opsec_scorer)
 - [modules: kerberos_core (7 files, cohesion 0.88)](community_11_modules_kerberos_core)
 - [modules: saas_attacks (7 files, cohesion 0.86)](community_12_modules_saas_attacks)
 - [modules: polymorphic_engine (6 files, cohesion 0.83)](community_13_modules_polymorphic_engine)
@@ -69,23 +69,23 @@ readmenator query "<question>" --target LazyOwn
 | File | Score |
 |------|-------|
 | [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py) | 247.2 |
-| [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py) | 196.1 |
-| [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/_base.py) | 174.7 |
+| [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py) | 194.1 |
+| [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/_base.py) | 172.7 |
 | [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py) | 150.5 (large, maybe generated) |
 | [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py) | 112.3 (large, maybe generated) |
 
 ## Strongest Connections
 
-- 2 -> 1: depends_on (strength 0.9, EXTRACTED)
-- 1 -> 4: depends_on (strength 0.9, EXTRACTED)
-- 3 -> 0: depends_on (strength 0.9, EXTRACTED)
-- 3 -> 8: depends_on (strength 0.9, EXTRACTED)
-- 1 -> 8: depends_on (strength 0.9, EXTRACTED)
 - 2 -> 0: depends_on (strength 0.9, EXTRACTED)
-- 4 -> 2: depends_on (strength 0.9, EXTRACTED)
-- 11 -> 1: depends_on (strength 0.9, EXTRACTED)
-- 4 -> 6: depends_on (strength 0.9, EXTRACTED)
-- 7 -> 1: depends_on (strength 0.9, EXTRACTED)
+- 0 -> 5: depends_on (strength 0.9, EXTRACTED)
+- 4 -> 1: depends_on (strength 0.9, EXTRACTED)
+- 4 -> 9: depends_on (strength 0.9, EXTRACTED)
+- 0 -> 9: depends_on (strength 0.9, EXTRACTED)
+- 2 -> 1: depends_on (strength 0.9, EXTRACTED)
+- 5 -> 2: depends_on (strength 0.9, EXTRACTED)
+- 11 -> 0: depends_on (strength 0.9, EXTRACTED)
+- 5 -> 3: depends_on (strength 0.9, EXTRACTED)
+- 1 -> 0: depends_on (strength 0.9, EXTRACTED)
 
 ## Navigation Tips
 

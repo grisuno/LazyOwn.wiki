@@ -3,6 +3,11 @@ Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `__init__` | method | [`core/errors.py:61`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L61) | `def __init__(self, message, error_code)` |
+| `__init__` | method | [`core/errors.py:81`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L81) | `def __init__(self, message, error_code)` |
+| `__init__` | method | [`core/errors.py:88`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L88) | `def __init__(self, message, error_code)` |
+| `__init__` | method | [`core/errors.py:95`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L95) | `def __init__(self, message, error_code)` |
+| `__init__` | method | [`core/errors.py:102`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L102) | `def __init__(self, message, error_code)` |
 | `__init__` | method | [`core/errors.py:109`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L109) | `def __init__(self, message, error_code)` |
 | `__init__` | method | [`core/errors.py:116`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L116) | `def __init__(self, message, error_code)` |
 | `__init__` | method | [`core/errors.py:123`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L123) | `def __init__(self, message, error_code)` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 | `issue_command` | method | [`lazyc2.py:3792`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L3792) | `def issue_command()` |
 | `killchain_view` | method | [`lazyc2.py:6327`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6327) | `def killchain_view()` |
 | `lazybot` | method | [`lazyc2.py:6118`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6118) | `def lazybot()` |
-| `lazyphishingai` | method | [`lazyc2.py:7037`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7037) | `def lazyphishingai()` |
-| `lazyreport` | method | [`lazyc2.py:6266`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6266) | `def lazyreport()` |
-| `lazyreport_view` | method | [`lazyc2.py:6321`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6321) | `def lazyreport_view()` |
-| `list_campaigns` | method | [`lazyc2.py:6946`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6946) | `def list_campaigns()` |
-| `list_tools` | method | [`lazyc2.py:5383`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5383) | `def list_tools()` |
 
 Next: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)

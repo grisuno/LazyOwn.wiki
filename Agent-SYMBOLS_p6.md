@@ -3,6 +3,11 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_wizard_login_flow` | method | [`cli/wizard.py:786`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L786) | `def _wizard_login_flow()` |
+| `_wizard_register_flow` | method | [`cli/wizard.py:809`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L809) | `def _wizard_register_flow()` |
+| `check_binaries` | method | [`cli/wizard.py:947`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L947) | `def check_binaries(specs, which)` |
+| `run` | method | [`cli/wizard.py:169`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L169) | `def run(params, save)` |
+| `run_non_interactive` | method | [`cli/wizard.py:234`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L234) | `def run_non_interactive(params, save, values)` |
 | `WizardScope` | class | [`cli/wizard_scope.py:31`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard_scope.py#L31) | `class WizardScope` |
 | `WizardScopeConfig` | class | [`cli/wizard_scope.py:17`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard_scope.py#L17) | `class WizardScopeConfig` |
 | `parse_scope` | method | [`cli/wizard_scope.py:38`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard_scope.py#L38) | `def parse_scope(tokens, config)` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 | `TargetError` | class | [`core/errors.py:85`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L85) | `class TargetError(LazyOwnError)` |
 | `ToolError` | class | [`core/errors.py:99`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L99) | `class ToolError(LazyOwnError)` |
 | `ValidationError` | class | [`core/errors.py:134`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L134) | `class ValidationError(LazyOwnError)` |
-| `__init__` | method | [`core/errors.py:61`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L61) | `def __init__(self, message, error_code)` |
-| `__init__` | method | [`core/errors.py:81`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L81) | `def __init__(self, message, error_code)` |
-| `__init__` | method | [`core/errors.py:88`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L88) | `def __init__(self, message, error_code)` |
-| `__init__` | method | [`core/errors.py:95`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L95) | `def __init__(self, message, error_code)` |
-| `__init__` | method | [`core/errors.py:102`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/errors.py#L102) | `def __init__(self, message, error_code)` |
 
 Next: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)

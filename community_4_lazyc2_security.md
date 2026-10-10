@@ -1,14 +1,14 @@
 # lazyc2/security
 
-*Community 3 | 63 files | cohesion 0.52*
+*Community 4 | 63 files | cohesion 0.56*
 
 ## Definition
 
-This community groups 63 file(s) rooted at `tests` with dominant language py (cohesion 0.52). Central symbols: `AESKeyManager`, `AESdecrypt`, `AESencrypt`, `AddonCreatorConfig`, `AddonDraft`, `AddonStore`, `AddonValidationError`, `AddonValidator`. Core file: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py) (263 symbols). Documented purpose: Automatic encryption of sensitive session data on app open/close.  Before this module the operator had to manually run ``lazyenc.py encrypt`` and ``lazyenc.py d.
+This community groups 63 file(s) rooted at `tests` with dominant language py (cohesion 0.56). Central symbols: `AESKeyManager`, `AESdecrypt`, `AESencrypt`, `AddonCreatorConfig`, `AddonDraft`, `AddonStore`, `AddonValidationError`, `AddonValidator`. Core file: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py) (263 symbols). Documented purpose: Automatic encryption of sensitive session data on app open/close.  Before this module the operator had to manually run ``lazyenc.py encrypt`` and ``lazyenc.py d.
 
 ## Files
 
-### `tests` (25 files)
+### `tests` (22 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -22,19 +22,33 @@ This community groups 63 file(s) rooted at `tests` with dominant language py (co
 | [`lazyc2/security/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/__init__.py) | py | utility | 0 | no |
 | [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/command_allowlist.py) | py | utility | 8 | yes |
 
-### `modules` (8 files)
+### `lazyc2/blueprints` (7 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/__init__.py) | py | utility | 0 | yes |
+| [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/addons.py) | py | presentation | 14 | yes |
+
+### `modules` (7 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/beacon_history.py) | py | utility | 7 | yes |
 | [`modules/compliance.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/compliance.py) | py | utility | 25 | yes |
 
-### `lazyc2/blueprints` (6 files)
+### `lazyc2` (4 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/__init__.py) | py | utility | 0 | yes |
-| [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/addons.py) | py | presentation | 14 | yes |
+| [`lazyc2/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/__init__.py) | py | utility | 0 | no |
+| [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/addon_creator.py) | py | utility | 38 | yes |
+
+### `lazyc2/extensions` (4 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/extensions/__init__.py) | py | infrastructure | 0 | yes |
+| [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/extensions/decoy.py) | py | presentation | 1 | yes |
 
 ### `core` (3 files)
 
@@ -43,26 +57,12 @@ This community groups 63 file(s) rooted at `tests` with dominant language py (co
 | [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py) | py | presentation | 31 | yes |
 | [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/crypto.py) | py | utility | 7 | yes |
 
-### `lazyc2/extensions` (3 files)
+### `static/js` (2 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/extensions/__init__.py) | py | infrastructure | 0 | yes |
-| [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/extensions/decoy.py) | py | presentation | 1 | yes |
-
-### `cli/commands` (2 files)
-
-| File | Language | Layer | Symbols | Doc |
-|------|----------|-------|---------|-----|
-| [`cli/commands/campaign.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/campaign.py) | py | utility | 7 | yes |
-| [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py) | py | data_access | 15 | yes |
-
-### `lazyc2` (2 files)
-
-| File | Language | Layer | Symbols | Doc |
-|------|----------|-------|---------|-----|
-| [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/addon_creator.py) | py | utility | 38 | yes |
-| [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/app_factory.py) | py | presentation | 9 | yes |
+| [`static/js/socket.io-4.0.0.min.js`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/socket.io-4.0.0.min.js) | js | utility | 32 | yes |
+| [`static/js/socket.io-4.3.2.min.js`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/socket.io-4.3.2.min.js) | js | utility | 15 | yes |
 
 ### `.` (1 files)
 
@@ -105,42 +105,42 @@ This community groups 63 file(s) rooted at `tests` with dominant language py (co
 - `_derive_key` (method, [`cli/auto_crypto.py:279`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/auto_crypto.py#L279)) `def _derive_key(password, salt)`
 - `build_password_provider_from_cli_login` (method, [`cli/auto_crypto.py:285`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/auto_crypto.py#L285)) `def build_password_provider_from_cli_login()` - Return a password provider that reads the CLI login session.
 - `_provider` (method, [`cli/auto_crypto.py:298`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/auto_crypto.py#L298)) `def _provider()`
-- `CampaignCommandSet` (class, [`cli/commands/campaign.py:36`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/campaign.py#L36)) `class CampaignCommandSet(LazyOwnCommandSet)` - Export and import full campaign packages as portable archives.
-- `do_campaign` (method, [`cli/commands/campaign.py:43`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/campaign.py#L43)) `def do_campaign(self, line)` - Export or import an entire campaign as a portable package.
-- `_gather_campaign_manifest` (method, [`cli/commands/campaign.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/campaign.py#L92)) `def _gather_campaign_manifest(self, name)` - Build a manifest describing the current campaign state.
-- `_campaign_export` (method, [`cli/commands/campaign.py:134`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/campaign.py#L134)) `def _campaign_export(self, name)` - Package the current campaign into a portable .zip archive.
-- `_campaign_import` (method, [`cli/commands/campaign.py:183`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/campaign.py#L183)) `def _campaign_import(self, package_path)` - Restore a campaign from an exported .zip archive.
-- `_campaign_list` (method, [`cli/commands/campaign.py:308`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/campaign.py#L308)) `def _campaign_list(self)` - List exported campaign packages.
-- `_campaign_status` (method, [`cli/commands/campaign.py:340`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/campaign.py#L340)) `def _campaign_status(self)` - Print the live shared campaign state (no export, read-only).
-- `DatabaseCommandSet` (class, [`cli/commands/database.py:24`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L24)) `class DatabaseCommandSet(LazyOwnCommandSet)` - Database commands for campaign state management.
-- `_get_db` (method, [`cli/commands/database.py:30`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L30)) `def _get_db(self)`
-- `_active_workspace` (method, [`cli/commands/database.py:38`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L38)) `def _active_workspace(self)`
-- `do_db_init` (method, [`cli/commands/database.py:55`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L55)) `def do_db_init(self, line)` - Initialize the database (creates schema if not exists).
-- `do_db_workspace` (method, [`cli/commands/database.py:73`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L73)) `def do_db_workspace(self, line)` - Manage workspaces (list, create, switch, delete).
-- `do_db_hosts` (method, [`cli/commands/database.py:122`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L122)) `def do_db_hosts(self, line)` - List or add hosts in the active workspace.
-- `do_db_services` (method, [`cli/commands/database.py:183`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L183)) `def do_db_services(self, line)` - List all services in the active workspace.
-- `do_db_vulns` (method, [`cli/commands/database.py:211`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L211)) `def do_db_vulns(self, line)` - List or add vulnerabilities.
-- `do_db_creds` (method, [`cli/commands/database.py:265`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L265)) `def do_db_creds(self, line)` - List or add credentials.
-- `do_db_loot` (method, [`cli/commands/database.py:309`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L309)) `def do_db_loot(self, line)` - List or add loot items.
-- `do_db_notes` (method, [`cli/commands/database.py:349`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L349)) `def do_db_notes(self, line)` - List or add notes.
+- `ApiAuthzConfig` (class, [`core/api_authz.py:54`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L54)) `class ApiAuthzConfig` - Configuration contract for the API authorization module.
+- `ApiKey` (class, [`core/api_authz.py:75`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L75)) `class ApiKey` - Immutable record of a hashed API key bound to a tenant.
+- `to_dict` (method, [`core/api_authz.py:94`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L94)) `def to_dict(self)`
+- `from_dict` (method, [`core/api_authz.py:107`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L107)) `def from_dict(cls, data)`
+- `is_expired` (method, [`core/api_authz.py:119`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L119)) `def is_expired(self)`
+- `is_retired` (method, [`core/api_authz.py:124`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L124)) `def is_retired(self)`
+- `has_permission` (method, [`core/api_authz.py:127`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L127)) `def has_permission(self, permission)`
+- `has_all_permissions` (method, [`core/api_authz.py:130`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L130)) `def has_all_permissions(self, permissions)`
+- `_hash_secret` (method, [`core/api_authz.py:137`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L137)) `def _hash_secret(secret)` - Return the SHA-256 hex digest of *secret*.
+- `_verify_secret` (method, [`core/api_authz.py:142`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L142)) `def _verify_secret(secret, stored_hash)` - Constant-time comparison of *secret* against *stored_hash*.
+- `_generate_token_bytes` (method, [`core/api_authz.py:147`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L147)) `def _generate_token_bytes(nbytes)` - Return a URL-safe random token string of *nbytes* random bytes.
+- `ApiKeyStore` (class, [`core/api_authz.py:161`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L161)) `class ApiKeyStore` - Persistent store for tenant-scoped API keys.
+- `__init__` (method, [`core/api_authz.py:170`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L170)) `def __init__(self, config)`
+- `config` (method, [`core/api_authz.py:176`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L176)) `def config(self)` - The configuration this store was built with.
+- `_read` (method, [`core/api_authz.py:180`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L180)) `def _read(self)`
+- `_write` (method, [`core/api_authz.py:191`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L191)) `def _write(self, data)`
+- `_grace_deadline` (method, [`core/api_authz.py:197`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L197)) `def _grace_deadline(self, retired_at)` - Return the timestamp after which a retired key stops validating.
+- `_prune_retired` (method, [`core/api_authz.py:201`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py#L201)) `def _prune_retired(self, records)` - Drop retired keys whose grace window has closed.
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 138
-- Cross-boundary resolved imports (EXTRACTED): 153
+- Internal resolved imports (EXTRACTED): 155
+- Cross-boundary resolved imports (EXTRACTED): 144
 
 ## Connections
 
-- [EXTRACTED] depends_on community 3 <-> 0 (strength 0.9): Extracted import edge crosses communities: cli/auto_crypto.py imports core/logging.py.
-- [EXTRACTED] depends_on community 3 <-> 8 (strength 0.9): Extracted import edge crosses communities: cli/auto_crypto.py imports modules/cli_auth.py.
-- [EXTRACTED] depends_on community 3 <-> 1 (strength 0.9): Extracted import edge crosses communities: cli/commands/campaign.py imports cli/commands/_base.py.
-- [EXTRACTED] depends_on community 7 <-> 3 (strength 0.9): Extracted import edge crosses communities: cli/commands/phishing_wizard.py imports modules/phishing_orchestrator.py.
+- [EXTRACTED] depends_on community 4 <-> 1 (strength 0.9): Extracted import edge crosses communities: cli/auto_crypto.py imports core/logging.py.
+- [EXTRACTED] depends_on community 4 <-> 9 (strength 0.9): Extracted import edge crosses communities: cli/auto_crypto.py imports modules/cli_auth.py.
+- [EXTRACTED] depends_on community 0 <-> 4 (strength 0.9): Extracted import edge crosses communities: cli/commands/command_and_control_migrated.py imports modules/listener_manager.py.
+- [EXTRACTED] depends_on community 7 <-> 4 (strength 0.9): Extracted import edge crosses communities: cli/commands/phishing_wizard.py imports modules/phishing_orchestrator.py.
 
 ## Risks
 
+- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/banner_config.py) -> [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lazy_rbac.py) via `subprocess` (2 hops)
 - [layer strict] [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/operations.py) (presentation) -> [`lazyc2/extensions/storage.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/extensions/storage.py) (data_access)
 - [layer strict] [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_addon_creator.py) (testing) -> [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/addons.py) (presentation)
-- [layer strict] [`tests/test_api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_api_authz.py) (testing) -> [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py) (presentation)
 - [layer strict] [`tests/test_api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_api_authz.py) (testing) -> [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py) (presentation)
 - [layer strict] [`tests/test_api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_api_authz.py) (testing) -> [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py) (presentation)
 - [layer strict] [`tests/test_api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_api_authz.py) (testing) -> [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py) (presentation)
@@ -156,30 +156,30 @@ This community groups 63 file(s) rooted at `tests` with dominant language py (co
 
 ## Open Questions
 
-- Why do 3 file(s) lack file-level docs (e.g. [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py))? What purpose do they serve?
+- Why do 4 file(s) lack file-level docs (e.g. [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py))? What purpose do they serve?
 - What would break if the most connected file in lazyc2/security changed?
-- Should lazyc2/security be split, given cohesion 0.52?
+- Should lazyc2/security be split, given cohesion 0.56?
 
 ## Sources
 
 - [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/auto_crypto.py)
-- [`cli/commands/campaign.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/campaign.py)
-- [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py)
 - [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py)
 - [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/crypto.py)
 - [`core/protocols.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/protocols.py)
 - [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py)
+- [`lazyc2/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/__init__.py)
 - [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/addon_creator.py)
 - [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/app_factory.py)
 - [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/__init__.py)
 - [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/addons.py)
 - [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/api.py)
 - [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/api_v1.py)
+- [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/auth.py)
 - [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/operations.py)
 - [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/session_auth.py)
 - [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/extensions/__init__.py)
 - [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/extensions/decoy.py)
 - [`lazyc2/extensions/storage.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/extensions/storage.py)
-- [`lazyc2/security/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/__init__.py)
-- [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/command_allowlist.py)
+- [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/extensions/users.py)
+- [`lazyc2/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/models.py)
 - *... and 43 more*

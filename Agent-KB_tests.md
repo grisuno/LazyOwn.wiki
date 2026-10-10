@@ -40,15 +40,15 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `_run_mutation_subprocess` (function, line 71) `def _run_mutation_subprocess(test)`
   - `run` (function, line 83) `def run()`
 
-## tests/run_mutation_artex_ports.py
+## tests/run_mutation_autonomous_ops.py
 - Doc: Manual mutation runner for the ARTEX port contracts.
 - Layer: testing
 - Language: py
 - Symbols:
-  - `backup_files` (function, line 50) `def backup_files(mutations, base_dir)`
-  - `restore_files` (function, line 60) `def restore_files(backups, base_dir, mutations)`
-  - `run_tests` (function, line 67) `def run_tests()`
-  - `main` (function, line 78) `def main()`
+  - `backup_files` (function, line 59) `def backup_files(mutations, base_dir)`
+  - `restore_files` (function, line 69) `def restore_files(backups, base_dir, mutations)`
+  - `run_tests` (function, line 76) `def run_tests()`
+  - `main` (function, line 87) `def main()`
 
 ## tests/run_mutation_c2_route_auth.py
 - Doc: Mutation gate for C2 route-level auth boundaries.
@@ -481,20 +481,6 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_webhook_rejects_bad_url` (function, line 126) `def test_webhook_rejects_bad_url(api_client)`
   - `test_mutating_endpoints_require_auth` (function, line 134) `def test_mutating_endpoints_require_auth(api_client)`
 - Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/api_authz.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/api_v1.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/beacon_history.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/db.py)
-
-## tests/test_artex_ports_c01_c03.py
-- Doc: BDD scoped tests for ARTEX ports C01-C03.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `test_c01_builtin_rules_block_destructive` (function, line 10) `def test_c01_builtin_rules_block_destructive()`
-  - `test_c01_allow_passthrough_and_audit` (function, line 19) `def test_c01_allow_passthrough_and_audit()`
-  - `test_c01_deny_rule_and_expiry` (function, line 29) `def test_c01_deny_rule_and_expiry()`
-  - `test_c02_record_query_roundtrip` (function, line 44) `def test_c02_record_query_roundtrip(tmp_path)`
-  - `test_c02_path_traversal_blocked` (function, line 57) `def test_c02_path_traversal_blocked(tmp_path)`
-  - `test_c03_tamper_detected` (function, line 68) `def test_c03_tamper_detected(tmp_path)`
-  - `test_c03_put_get_and_gc` (function, line 82) `def test_c03_put_get_and_gc(tmp_path)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/__init__.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/evidence.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/intercept.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/traffic_recorder.py)
 
 
 Next: [KB_tests_p2.md](Agent-KB_tests_p2)

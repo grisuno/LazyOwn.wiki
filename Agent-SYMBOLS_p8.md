@@ -3,6 +3,11 @@ Previous: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `lazyphishingai` | method | [`lazyc2.py:7037`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L7037) | `def lazyphishingai()` |
+| `lazyreport` | method | [`lazyc2.py:6266`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6266) | `def lazyreport()` |
+| `lazyreport_view` | method | [`lazyc2.py:6321`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6321) | `def lazyreport_view()` |
+| `list_campaigns` | method | [`lazyc2.py:6946`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6946) | `def list_campaigns()` |
+| `list_tools` | method | [`lazyc2.py:5383`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L5383) | `def list_tools()` |
 | `listener` | method | [`lazyc2.py:6497`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6497) | `def listener()` |
 | `listener_command` | method | [`lazyc2.py:6609`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6609) | `def listener_command(msg)` |
 | `listener_connect` | method | [`lazyc2.py:6506`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py#L6506) | `def listener_connect()` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)
 | `known_sessions` | method | [`lazygui/services/backend.py:128`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L128) | `def known_sessions(self)` |
 | `known_topology` | method | [`lazygui/services/backend.py:136`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L136) | `def known_topology(self)` |
 | `refresh` | method | [`lazygui/services/backend.py:116`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L116) | `def refresh(self)` |
-| `request_beacon_history` | method | [`lazygui/services/backend.py:158`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L158) | `def request_beacon_history(self, client_id)` |
-| `request_session_state` | method | [`lazygui/services/backend.py:172`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L172) | `def request_session_state(self)` |
-| `request_world_model` | method | [`lazygui/services/backend.py:144`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L144) | `def request_world_model(self)` |
-| `resize_terminal` | method | [`lazygui/services/backend.py:120`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L120) | `def resize_terminal(self, columns, rows)` |
-| `send_command` | method | [`lazygui/services/backend.py:112`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/backend.py#L112) | `def send_command(self, command, target_session)` |
 
 Next: [SYMBOLS_p9.md](Agent-SYMBOLS_p9)

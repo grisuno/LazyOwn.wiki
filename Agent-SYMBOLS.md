@@ -365,11 +365,11 @@ Pages: [SYMBOLS.md](Agent-SYMBOLS), [SYMBOLS_p2.md](Agent-SYMBOLS_p2), [SYMBOLS_
 | `do_kerberoast` | method | [`cli/commands/active_directory.py:277`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/active_directory.py#L277) | `def do_kerberoast(self, line)` |
 | `do_kerberos_ticket` | method | [`cli/commands/active_directory.py:24`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/active_directory.py#L24) | `def do_kerberos_ticket(self, line)` |
 | `AiCommandSet` | class | [`cli/commands/ai.py:70`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L70) | `class AiCommandSet(LazyOwnCommandSet)` |
-| `do_ai_playbook` | method | [`cli/commands/ai.py:177`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L177) | `def do_ai_playbook(self, line)` |
-| `do_ai_toggle` | method | [`cli/commands/ai.py:284`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L284) | `def do_ai_toggle(self, _arg)` |
+| `do_ai_playbook` | method | [`cli/commands/ai.py:196`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L196) | `def do_ai_playbook(self, line)` |
+| `do_ai_toggle` | method | [`cli/commands/ai.py:303`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L303) | `def do_ai_toggle(self, _arg)` |
 | `do_ask` | method | [`cli/commands/ai.py:77`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L77) | `def do_ask(self, line)` |
-| `do_groq` | method | [`cli/commands/ai.py:146`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L146) | `def do_groq(self, line)` |
-| `do_llm_budget` | method | [`cli/commands/ai.py:301`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L301) | `def do_llm_budget(self, line)` |
+| `do_groq` | method | [`cli/commands/ai.py:165`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L165) | `def do_groq(self, line)` |
+| `do_llm_budget` | method | [`cli/commands/ai.py:320`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/ai.py#L320) | `def do_llm_budget(self, line)` |
 | `AntiForensicsCommandSet` | class | [`cli/commands/anti_forensics.py:32`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/anti_forensics.py#L32) | `class AntiForensicsCommandSet(LazyOwnCommandSet)` |
 | `do_clean_ad` | method | [`cli/commands/anti_forensics.py:243`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/anti_forensics.py#L243) | `def do_clean_ad(self, line)` |
 | `do_cover_tracks` | method | [`cli/commands/anti_forensics.py:304`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/anti_forensics.py#L304) | `def do_cover_tracks(self, line)` |
@@ -386,8 +386,6 @@ Pages: [SYMBOLS.md](Agent-SYMBOLS), [SYMBOLS_p2.md](Agent-SYMBOLS_p2), [SYMBOLS_
 | `do_applocker_presentation` | method | [`cli/commands/applocker_bypass.py:298`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/applocker_bypass.py#L298) | `def do_applocker_presentation(self, line)` |
 | `do_applocker_regsvcs` | method | [`cli/commands/applocker_bypass.py:173`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/applocker_bypass.py#L173) | `def do_applocker_regsvcs(self, line)` |
 | `do_applocker_rundll32` | method | [`cli/commands/applocker_bypass.py:269`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/applocker_bypass.py#L269) | `def do_applocker_rundll32(self, line)` |
-| `ArtexCommandSet` | class | [`cli/commands/artex.py:16`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/artex.py#L16) | `class ArtexCommandSet(LazyOwnCommandSet)` |
-| `do_artex` | method | [`cli/commands/artex.py:23`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/artex.py#L23) | `def do_artex(self, line)` |
 | `AuditCommandSet` | class | [`cli/commands/audit.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/audit.py#L92) | `class AuditCommandSet(LazyOwnCommandSet)` |
 | `__init__` | method | [`cli/commands/audit.py:101`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/audit.py#L101) | `def __init__(self)` |
 | `_ensure_completer` | method | [`cli/commands/audit.py:117`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/audit.py#L117) | `def _ensure_completer(self)` |
@@ -496,5 +494,7 @@ Pages: [SYMBOLS.md](Agent-SYMBOLS), [SYMBOLS_p2.md](Agent-SYMBOLS_p2), [SYMBOLS_
 | `do_aws_privesc` | method | [`cli/commands/cloud_attacks.py:125`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/cloud_attacks.py#L125) | `def do_aws_privesc(self, line)` |
 | `do_cross_cloud` | method | [`cli/commands/cloud_attacks.py:387`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/cloud_attacks.py#L387) | `def do_cross_cloud(self, line)` |
 | `do_entra_attack` | method | [`cli/commands/cloud_attacks.py:23`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/cloud_attacks.py#L23) | `def do_entra_attack(self, line)` |
+| `do_gcp_privesc` | method | [`cli/commands/cloud_attacks.py:215`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/cloud_attacks.py#L215) | `def do_gcp_privesc(self, line)` |
+| `do_k8s_attack` | method | [`cli/commands/cloud_attacks.py:302`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/cloud_attacks.py#L302) | `def do_k8s_attack(self, line)` |
 
 Next: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)

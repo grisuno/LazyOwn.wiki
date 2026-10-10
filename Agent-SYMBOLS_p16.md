@@ -3,6 +3,61 @@ Previous: [SYMBOLS_p15.md](Agent-SYMBOLS_p15)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `execute` | method | [`modules/resource_script.py:279`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/resource_script.py#L279) | `def execute(self, script_path)` |
+| `execute_lines` | method | [`modules/resource_script.py:293`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/resource_script.py#L293) | `def execute_lines(self, lines, source)` |
+| `execute_string` | method | [`modules/resource_script.py:327`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/resource_script.py#L327) | `def execute_string(self, script)` |
+| `print` | method | [`modules/resource_script.py:138`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/resource_script.py#L138) | `def print(self, msg)` |
+| `run_command` | method | [`modules/resource_script.py:147`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/resource_script.py#L147) | `def run_command(self, cmd)` |
+| `reverse_shell_exit` | function | [`modules/reverse-shell.c:16`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/reverse-shell.c#L16) | `static void __exit reverse_shell_exit(void)` |
+| `reverse_shell_init` | function | [`modules/reverse-shell.c:12`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/reverse-shell.c#L12) | `static int __init reverse_shell_init(void)` |
+| `DllMain` | function | [`modules/revshell.c:10`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/revshell.c#L10) | `BOOL APIENTRY DllMain(HMODULE hModule, DWORD ul_reason_for_call, LPVOID lpReserved)` |
+| `xlAutoOpen` | function | [`modules/revshell.c:5`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/revshell.c#L5) | `void __cdecl xlAutoOpen()` |
+| `RichDashboard` | class | [`modules/rich_tui.py:66`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L66) | `class RichDashboard` |
+| `__init__` | method | [`modules/rich_tui.py:74`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L74) | `def __init__(self, dashboard_engine, refresh_interval, live)` |
+| `_keyboard_listener` | method | [`modules/rich_tui.py:146`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L146) | `def _keyboard_listener(self)` |
+| `_render` | method | [`modules/rich_tui.py:137`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L137) | `def _render(self)` |
+| `_render_beacons` | method | [`modules/rich_tui.py:372`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L372) | `def _render_beacons(self, snapshot)` |
+| `_render_header` | method | [`modules/rich_tui.py:193`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L193) | `def _render_header(self, snapshot)` |
+| `_render_layout` | method | [`modules/rich_tui.py:168`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L168) | `def _render_layout(self, snapshot)` |
+| `_render_pivots` | method | [`modules/rich_tui.py:337`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L337) | `def _render_pivots(self, snapshot)` |
+| `_render_pivots_beacons` | method | [`modules/rich_tui.py:321`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L321) | `def _render_pivots_beacons(self, snapshot)` |
+| `_render_recommendations` | method | [`modules/rich_tui.py:261`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L261) | `def _render_recommendations(self, snapshot)` |
+| `_render_shortcuts` | method | [`modules/rich_tui.py:413`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L413) | `def _render_shortcuts(self)` |
+| `_render_topology` | method | [`modules/rich_tui.py:221`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L221) | `def _render_topology(self, snapshot)` |
+| `run` | method | [`modules/rich_tui.py:96`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L96) | `def run(self)` |
+| `stop` | method | [`modules/rich_tui.py:132`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rich_tui.py#L132) | `def stop(self)` |
+| `BucketedStateEncoder` | class | [`modules/rl_trainer.py:114`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L114) | `class BucketedStateEncoder(IStateEncoder)` |
+| `EpsilonTracker` | class | [`modules/rl_trainer.py:215`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L215) | `class EpsilonTracker` |
+| `IStateEncoder` | class | [`modules/rl_trainer.py:101`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L101) | `class IStateEncoder(ABC)` |
+| `QValueStore` | class | [`modules/rl_trainer.py:150`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L150) | `class QValueStore` |
+| `RLConfig` | class | [`modules/rl_trainer.py:84`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L84) | `class RLConfig` |
+| `RLTrainer` | class | [`modules/rl_trainer.py:267`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L267) | `class RLTrainer` |
+| `__init__` | method | [`modules/rl_trainer.py:156`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L156) | `def __init__(self, path, optimistic_init)` |
+| `__init__` | method | [`modules/rl_trainer.py:218`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L218) | `def __init__(self, start, minimum, decay, path)` |
+| `__init__` | method | [`modules/rl_trainer.py:284`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L284) | `def __init__(self, config, state_encoder, q_store, epsilon_tracker)` |
+| `_load` | method | [`modules/rl_trainer.py:200`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L200) | `def _load(self)` |
+| `_load` | method | [`modules/rl_trainer.py:250`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L250) | `def _load(self)` |
+| `_penalize` | method | [`modules/rl_trainer.py:407`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L407) | `def _penalize(self, reward, detection_prob)` |
+| `_persist` | method | [`modules/rl_trainer.py:192`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L192) | `def _persist(self)` |
+| `_save` | method | [`modules/rl_trainer.py:241`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L241) | `def _save(self)` |
+| `argmax` | method | [`modules/rl_trainer.py:182`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L182) | `def argmax(self, state, candidates)` |
+| `best_expert_for_state` | method | [`modules/rl_trainer.py:389`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L389) | `def best_expert_for_state(self, state, candidates)` |
+| `encode` | method | [`modules/rl_trainer.py:105`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L105) | `def encode(self, task_type, engagement_phase, recent_reward_ema)` |
+| `encode` | method | [`modules/rl_trainer.py:131`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L131) | `def encode(self, task_type, engagement_phase, recent_reward_ema)` |
+| `encode_state` | method | [`modules/rl_trainer.py:304`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L304) | `def encode_state(self, task_type, engagement_phase, recent_reward_ema)` |
+| `epsilon` | method | [`modules/rl_trainer.py:233`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L233) | `def epsilon(self)` |
+| `epsilon` | method | [`modules/rl_trainer.py:402`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L402) | `def epsilon(self)` |
+| `get` | method | [`modules/rl_trainer.py:168`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L168) | `def get(self, state, action)` |
+| `get_trainer` | method | [`modules/rl_trainer.py:425`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L425) | `def get_trainer(config)` |
+| `max_q` | method | [`modules/rl_trainer.py:176`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L176) | `def max_q(self, state, candidates)` |
+| `q_values_for_state` | method | [`modules/rl_trainer.py:393`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L393) | `def q_values_for_state(self, state, candidates)` |
+| `save` | method | [`modules/rl_trainer.py:188`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L188) | `def save(self)` |
+| `save` | method | [`modules/rl_trainer.py:397`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L397) | `def save(self)` |
+| `select_action` | method | [`modules/rl_trainer.py:313`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L313) | `def select_action(self, state, candidates, force_exploit)` |
+| `set` | method | [`modules/rl_trainer.py:172`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L172) | `def set(self, state, action, value)` |
+| `step` | method | [`modules/rl_trainer.py:236`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L236) | `def step(self)` |
+| `update` | method | [`modules/rl_trainer.py:347`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rl_trainer.py#L347) | `def update(self, state, action, reward, next_state, candidates, detection_prob)` |
+| `BUFFER_SIZE` | macro | [`modules/rootkit/mr.c:32`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rootkit/mr.c#L32) | `#define BUFFER_SIZE` |
 | `Command` | struct | [`modules/rootkit/mr.c:43`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rootkit/mr.c#L43) | `` |
 | `DESIRED_LD_PRELOAD` | macro | [`modules/rootkit/mr.c:34`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rootkit/mr.c#L34) | `#define DESIRED_LD_PRELOAD` |
 | `HIDE_FILE` | macro | [`modules/rootkit/mr.c:36`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/rootkit/mr.c#L36) | `#define HIDE_FILE` |
@@ -441,60 +496,5 @@ Previous: [SYMBOLS_p15.md](Agent-SYMBOLS_p15)
 | `to_hex` | function | [`modules/tel.py:41`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/tel.py#L41) | `def to_hex(byte_list)` |
 | `to_numbers` | function | [`modules/tel.py:36`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/tel.py#L36) | `def to_numbers(hex_str)` |
 | `ThreatModelBuilder` | class | [`modules/threat_model.py:267`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L267) | `class ThreatModelBuilder` |
-| `_add` | method | [`modules/threat_model.py:448`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L448) | `def _add(ioc)` |
-| `_build_assets` | method | [`modules/threat_model.py:318`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L318) | `def _build_assets(self, rows)` |
-| `_build_detection_rules` | method | [`modules/threat_model.py:475`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L475) | `def _build_detection_rules(self, ttps)` |
-| `_build_iocs` | method | [`modules/threat_model.py:444`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L444) | `def _build_iocs(self, rows)` |
-| `_build_purple_team` | method | [`modules/threat_model.py:505`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L505) | `def _build_purple_team(self, ttps, detection_rules)` |
-| `_build_summary` | method | [`modules/threat_model.py:560`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L560) | `def _build_summary(self, rows, assets, ttps)` |
-| `_build_ttps` | method | [`modules/threat_model.py:404`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L404) | `def _build_ttps(self, rows)` |
-| `_compromise_indicators` | method | [`modules/threat_model.py:388`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L388) | `def _compromise_indicators(self, commands)` |
-| `_extract_iocs` | function | [`modules/threat_model.py:245`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L245) | `def _extract_iocs(text, first_seen)` |
-| `_load_csv` | method | [`modules/threat_model.py:305`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L305) | `def _load_csv(self)` |
-| `_risk_score` | method | [`modules/threat_model.py:352`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L352) | `def _risk_score(self, commands, ports)` |
-| `_save` | method | [`modules/threat_model.py:578`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L578) | `def _save(self, model)` |
-| `build` | method | [`modules/threat_model.py:270`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L270) | `def build(self)` |
-| `get_builder` | method | [`modules/threat_model.py:592`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L592) | `def get_builder()` |
-| `load` | method | [`modules/threat_model.py:293`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/threat_model.py#L293) | `def load(self)` |
-| `_call_ai` | function | [`modules/timeline_narrator.py:97`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timeline_narrator.py#L97) | `def _call_ai(api_key, events_text, target)` |
-| `_format_events_for_prompt` | function | [`modules/timeline_narrator.py:77`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timeline_narrator.py#L77) | `def _format_events_for_prompt(events)` |
-| `_load_events` | function | [`modules/timeline_narrator.py:57`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timeline_narrator.py#L57) | `def _load_events(n)` |
-| `_write_timeline` | function | [`modules/timeline_narrator.py:115`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timeline_narrator.py#L115) | `def _write_timeline(narrative, event_count, target)` |
-| `load_timeline` | function | [`modules/timeline_narrator.py:165`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timeline_narrator.py#L165) | `def load_timeline()` |
-| `narrate` | function | [`modules/timeline_narrator.py:130`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timeline_narrator.py#L130) | `def narrate(api_key, force)` |
-| `FileTimestamps` | class | [`modules/timestomper.py:51`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L51) | `class FileTimestamps` |
-| `TimestompConfig` | class | [`modules/timestomper.py:24`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L24) | `class TimestompConfig` |
-| `Timestomper` | class | [`modules/timestomper.py:69`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L69) | `class Timestomper` |
-| `__init__` | method | [`modules/timestomper.py:106`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L106) | `def __init__(self, config)` |
-| `_pick_reference` | method | [`modules/timestomper.py:269`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L269) | `def _pick_reference(self, path, platform)` |
-| `generate_random_timestamps` | method | [`modules/timestomper.py:280`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L280) | `def generate_random_timestamps(self, reference_ts, window_days)` |
-| `linux_timestomp_commands` | method | [`modules/timestomper.py:200`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L200) | `def linux_timestomp_commands(self)` |
-| `macos_timestomp_commands` | method | [`modules/timestomper.py:241`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L241) | `def macos_timestomp_commands(self)` |
-| `summary` | method | [`modules/timestomper.py:326`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L326) | `def summary(self)` |
-| `verify_timestamps` | method | [`modules/timestomper.py:300`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L300) | `def verify_timestamps(self, target_paths)` |
-| `windows_timestomp_c` | method | [`modules/timestomper.py:152`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L152) | `def windows_timestomp_c(self)` |
-| `windows_timestomp_powershell` | method | [`modules/timestomper.py:110`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py#L110) | `def windows_timestomp_powershell(self)` |
-| `extract_tools_from_source` | function | [`modules/tool_extractor.py:6`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/tool_extractor.py#L6) | `def extract_tools_from_source(file_path, class_name, prefix)` |
-| `OnlineFeedbackLoop` | class | [`modules/toposwarm_bridge.py:273`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L273) | `class OnlineFeedbackLoop` |
-| `RoutedCall` | class | [`modules/toposwarm_bridge.py:71`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L71) | `class RoutedCall` |
-| `TopoSwarmBridge` | class | [`modules/toposwarm_bridge.py:424`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L424) | `class TopoSwarmBridge` |
-| `__init__` | method | [`modules/toposwarm_bridge.py:296`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L296) | `def __init__(self, maxsize)` |
-| `__init__` | method | [`modules/toposwarm_bridge.py:432`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L432) | `def __init__(self)` |
-| `_hook` | method | [`modules/toposwarm_bridge.py:508`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L508) | `def _hook(m, i, o)` |
-| `_keyword_route` | method | [`modules/toposwarm_bridge.py:202`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L202) | `def _keyword_route(prompt)` |
-| `_load_toposwarm_modules` | method | [`modules/toposwarm_bridge.py:241`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L241) | `def _load_toposwarm_modules()` |
-| `_neural_route` | method | [`modules/toposwarm_bridge.py:493`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L493) | `def _neural_route(self, prompt)` |
-| `_try_load` | method | [`modules/toposwarm_bridge.py:452`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L452) | `def _try_load(self)` |
-| `available` | method | [`modules/toposwarm_bridge.py:444`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L444) | `def available(self)` |
-| `execute_via_orchestrator` | method | [`modules/toposwarm_bridge.py:613`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L613) | `def execute_via_orchestrator(self, prompt, no_model)` |
-| `feedback` | method | [`modules/toposwarm_bridge.py:318`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L318) | `def feedback(self, result_id, good, comment, routing_head)` |
-| `feedback` | method | [`modules/toposwarm_bridge.py:562`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L562) | `def feedback(self, result_id, good, comment)` |
-| `get_bridge` | method | [`modules/toposwarm_bridge.py:645`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L645) | `def get_bridge()` |
-| `lazyown_command` | method | [`modules/toposwarm_bridge.py:81`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L81) | `def lazyown_command(self)` |
-| `load_feedback_for_training` | method | [`modules/toposwarm_bridge.py:389`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L389) | `def load_feedback_for_training(self)` |
-| `model_loaded` | method | [`modules/toposwarm_bridge.py:449`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L449) | `def model_loaded(self)` |
-| `pending_count` | method | [`modules/toposwarm_bridge.py:379`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L379) | `def pending_count(self)` |
-| `register` | method | [`modules/toposwarm_bridge.py:303`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L303) | `def register(self, result, hidden)` |
-| `route` | method | [`modules/toposwarm_bridge.py:586`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py#L586) | `def route(self, prompt)` |
 
 Next: [SYMBOLS_p17.md](Agent-SYMBOLS_p17)

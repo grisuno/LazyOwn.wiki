@@ -3,8 +3,6 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `do_gcp_privesc` | method | [`cli/commands/cloud_attacks.py:215`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/cloud_attacks.py#L215) | `def do_gcp_privesc(self, line)` |
-| `do_k8s_attack` | method | [`cli/commands/cloud_attacks.py:302`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/cloud_attacks.py#L302) | `def do_k8s_attack(self, line)` |
 | `do_saas_enum` | method | [`cli/commands/cloud_attacks.py:470`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/cloud_attacks.py#L470) | `def do_saas_enum(self, line)` |
 | `CollaborationCommandSet` | class | [`cli/commands/collaboration.py:20`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/collaboration.py#L20) | `class CollaborationCommandSet(LazyOwnCommandSet)` |
 | `_get_collab` | method | [`cli/commands/collaboration.py:26`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/collaboration.py#L26) | `def _get_collab(self)` |
@@ -109,21 +107,22 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 | `do_daemon_pause` | method | [`cli/commands/daemon_ctl.py:63`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/daemon_ctl.py#L63) | `def do_daemon_pause(self, line)` |
 | `do_daemon_resume` | method | [`cli/commands/daemon_ctl.py:82`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/daemon_ctl.py#L82) | `def do_daemon_resume(self, line)` |
 | `do_daemon_veto` | method | [`cli/commands/daemon_ctl.py:97`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/daemon_ctl.py#L97) | `def do_daemon_veto(self, line)` |
-| `DatabaseCommandSet` | class | [`cli/commands/database.py:24`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L24) | `class DatabaseCommandSet(LazyOwnCommandSet)` |
-| `_active_workspace` | method | [`cli/commands/database.py:38`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L38) | `def _active_workspace(self)` |
-| `_get_db` | method | [`cli/commands/database.py:30`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L30) | `def _get_db(self)` |
-| `do_db_creds` | method | [`cli/commands/database.py:265`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L265) | `def do_db_creds(self, line)` |
-| `do_db_export` | method | [`cli/commands/database.py:425`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L425) | `def do_db_export(self, line)` |
-| `do_db_hosts` | method | [`cli/commands/database.py:122`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L122) | `def do_db_hosts(self, line)` |
-| `do_db_import` | method | [`cli/commands/database.py:387`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L387) | `def do_db_import(self, line)` |
-| `do_db_init` | method | [`cli/commands/database.py:55`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L55) | `def do_db_init(self, line)` |
-| `do_db_loot` | method | [`cli/commands/database.py:309`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L309) | `def do_db_loot(self, line)` |
-| `do_db_notes` | method | [`cli/commands/database.py:349`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L349) | `def do_db_notes(self, line)` |
-| `do_db_services` | method | [`cli/commands/database.py:183`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L183) | `def do_db_services(self, line)` |
-| `do_db_status` | method | [`cli/commands/database.py:459`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L459) | `def do_db_status(self, line)` |
-| `do_db_vulns` | method | [`cli/commands/database.py:211`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L211) | `def do_db_vulns(self, line)` |
-| `do_db_workspace` | method | [`cli/commands/database.py:73`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L73) | `def do_db_workspace(self, line)` |
-| `shlex_split` | method | [`cli/commands/database.py:476`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L476) | `def shlex_split(text)` |
+| `DatabaseCommandSet` | class | [`cli/commands/database.py:27`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L27) | `class DatabaseCommandSet(LazyOwnCommandSet)` |
+| `_active_workspace` | method | [`cli/commands/database.py:41`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L41) | `def _active_workspace(self)` |
+| `_get_db` | method | [`cli/commands/database.py:33`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L33) | `def _get_db(self)` |
+| `do_db_creds` | method | [`cli/commands/database.py:351`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L351) | `def do_db_creds(self, line)` |
+| `do_db_export` | method | [`cli/commands/database.py:511`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L511) | `def do_db_export(self, line)` |
+| `do_db_hosts` | method | [`cli/commands/database.py:125`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L125) | `def do_db_hosts(self, line)` |
+| `do_db_import` | method | [`cli/commands/database.py:473`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L473) | `def do_db_import(self, line)` |
+| `do_db_init` | method | [`cli/commands/database.py:58`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L58) | `def do_db_init(self, line)` |
+| `do_db_loot` | method | [`cli/commands/database.py:395`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L395) | `def do_db_loot(self, line)` |
+| `do_db_notes` | method | [`cli/commands/database.py:435`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L435) | `def do_db_notes(self, line)` |
+| `do_db_services` | method | [`cli/commands/database.py:186`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L186) | `def do_db_services(self, line)` |
+| `do_db_status` | method | [`cli/commands/database.py:545`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L545) | `def do_db_status(self, line)` |
+| `do_db_vulns` | method | [`cli/commands/database.py:214`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L214) | `def do_db_vulns(self, line)` |
+| `do_db_workspace` | method | [`cli/commands/database.py:76`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L76) | `def do_db_workspace(self, line)` |
+| `do_retest` | method | [`cli/commands/database.py:268`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L268) | `def do_retest(self, line)` |
+| `shlex_split` | method | [`cli/commands/database.py:562`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/database.py#L562) | `def shlex_split(text)` |
 | `DemoCommandSet` | class | [`cli/commands/demo.py:22`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/demo.py#L22) | `class DemoCommandSet(LazyOwnCommandSet)` |
 | `do_demo` | method | [`cli/commands/demo.py:29`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/demo.py#L29) | `def do_demo(self, line)` |
 | `DiagnosticsCommandSet` | class | [`cli/commands/diagnostics.py:23`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/diagnostics.py#L23) | `class DiagnosticsCommandSet(LazyOwnCommandSet)` |
@@ -421,19 +420,19 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 | `_build_playbook_run_parser` | function | [`cli/commands/mcp_bridge.py:124`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L124) | `def _build_playbook_run_parser()` |
 | `_build_rag_query_parser` | function | [`cli/commands/mcp_bridge.py:84`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L84) | `def _build_rag_query_parser()` |
 | `_build_threat_model_parser` | function | [`cli/commands/mcp_bridge.py:111`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L111) | `def _build_threat_model_parser()` |
-| `_delegate` | method | [`cli/commands/mcp_bridge.py:513`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L513) | `def _delegate(self, command, line)` |
+| `_delegate` | method | [`cli/commands/mcp_bridge.py:554`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L554) | `def _delegate(self, command, line)` |
 | `_executor` | method | [`cli/commands/mcp_bridge.py:467`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L467) | `def _executor(command, host)` |
-| `_refresh_aliases` | method | [`cli/commands/mcp_bridge.py:521`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L521) | `def _refresh_aliases(self)` |
+| `_refresh_aliases` | method | [`cli/commands/mcp_bridge.py:562`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L562) | `def _refresh_aliases(self)` |
 | `do_auto_loop` | method | [`cli/commands/mcp_bridge.py:481`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L481) | `def do_auto_loop(self, line)` |
 | `do_auto_populate` | method | [`cli/commands/mcp_bridge.py:146`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L146) | `def do_auto_populate(self, args)` |
-| `do_campaign_sitrep` | method | [`cli/commands/mcp_bridge.py:504`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L504) | `def do_campaign_sitrep(self, line)` |
+| `do_campaign_sitrep` | method | [`cli/commands/mcp_bridge.py:545`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L545) | `def do_campaign_sitrep(self, line)` |
 | `do_facts_show` | method | [`cli/commands/mcp_bridge.py:253`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L253) | `def do_facts_show(self, args)` |
 | `do_parquet_query` | method | [`cli/commands/mcp_bridge.py:308`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L308) | `def do_parquet_query(self, args)` |
 | `do_playbook_run` | method | [`cli/commands/mcp_bridge.py:423`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L423) | `def do_playbook_run(self, args)` |
 | `do_rag_query` | method | [`cli/commands/mcp_bridge.py:278`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L278) | `def do_rag_query(self, args)` |
-| `do_session_state` | method | [`cli/commands/mcp_bridge.py:499`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L499) | `def do_session_state(self, line)` |
+| `do_session_state` | method | [`cli/commands/mcp_bridge.py:540`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L540) | `def do_session_state(self, line)` |
 | `do_threat_model` | method | [`cli/commands/mcp_bridge.py:370`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L370) | `def do_threat_model(self, args)` |
-| `do_timeline` | method | [`cli/commands/mcp_bridge.py:509`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L509) | `def do_timeline(self, line)` |
+| `do_timeline` | method | [`cli/commands/mcp_bridge.py:550`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/mcp_bridge.py#L550) | `def do_timeline(self, line)` |
 | `MiscMigratedCommandSet` | class | [`cli/commands/misc_migrated.py:86`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/misc_migrated.py#L86) | `class MiscMigratedCommandSet(LazyOwnCommandSet)` |
 | `__getattr__` | method | [`cli/commands/misc_migrated.py:1228`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/misc_migrated.py#L1228) | `def __getattr__(name)` |
 | `_handle_killchain_auto` | method | [`cli/commands/misc_migrated.py:152`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/misc_migrated.py#L152) | `def _handle_killchain_auto(self, spec)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 | `do_rrhost` | method | [`cli/commands/nethelpers.py:254`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/nethelpers.py#L254) | `def do_rrhost(self, line)` |
 | `OpsecCleanupCommandSet` | class | [`cli/commands/opsec_cleanup.py:19`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/opsec_cleanup.py#L19) | `class OpsecCleanupCommandSet(LazyOwnCommandSet)` |
 | `do_auditd_disable` | method | [`cli/commands/opsec_cleanup.py:445`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/opsec_cleanup.py#L445) | `def do_auditd_disable(self, line)` |
+| `do_forensic_clean` | method | [`cli/commands/opsec_cleanup.py:162`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/opsec_cleanup.py#L162) | `def do_forensic_clean(self, line)` |
 
 Next: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)

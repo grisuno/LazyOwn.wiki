@@ -3,6 +3,7 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_has_rhost` | method | [`cli/protips.py:51`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/protips.py#L51) | `def _has_rhost(ctx)` |
 | `_last_cmd_is` | method | [`cli/protips.py:67`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/protips.py#L67) | `def _last_cmd_is(ctx)` |
 | `_os_linux` | method | [`cli/protips.py:43`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/protips.py#L43) | `def _os_linux(ctx)` |
 | `_os_windows` | method | [`cli/protips.py:47`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/protips.py#L47) | `def _os_windows(ctx)` |
@@ -48,6 +49,7 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `_summarize` | method | [`cli/reasoning_stream.py:148`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/reasoning_stream.py#L148) | `def _summarize(kind, payload)` |
 | `_truncate` | method | [`cli/reasoning_stream.py:141`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/reasoning_stream.py#L141) | `def _truncate(text, limit)` |
 | `event_to_entry` | method | [`cli/reasoning_stream.py:183`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/reasoning_stream.py#L183) | `def event_to_entry(event)` |
+| `latest_hint` | method | [`cli/reasoning_stream.py:229`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/reasoning_stream.py#L229) | `def latest_hint(events_path)` |
 | `latest_reasoning` | method | [`cli/reasoning_stream.py:216`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/reasoning_stream.py#L216) | `def latest_reasoning(path, limit)` |
 | `read_raw_events` | method | [`cli/reasoning_stream.py:91`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/reasoning_stream.py#L91) | `def read_raw_events(path, limit)` |
 | `CategoryResolver` | class | [`cli/recommendation.py:192`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/recommendation.py#L192) | `class CategoryResolver` |
@@ -402,44 +404,47 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `render_session_start` | method | [`cli/tips_engine.py:406`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tips_engine.py#L406) | `def render_session_start(self, phase, os_id)` |
 | `reset_session` | method | [`cli/tips_engine.py:453`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tips_engine.py#L453) | `def reset_session(self)` |
 | `set_enabled` | method | [`cli/tips_engine.py:224`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tips_engine.py#L224) | `def set_enabled(self, value)` |
-| `ToastBus` | class | [`cli/toast_bus.py:352`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L352) | `class ToastBus` |
+| `ToastBus` | class | [`cli/toast_bus.py:416`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L416) | `class ToastBus` |
 | `ToastConfig` | class | [`cli/toast_bus.py:42`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L42) | `class ToastConfig` |
-| `ToastEvent` | class | [`cli/toast_bus.py:80`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L80) | `class ToastEvent` |
-| `ToastFormatter` | class | [`cli/toast_bus.py:278`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L278) | `class ToastFormatter` |
-| `ToastReader` | class | [`cli/toast_bus.py:173`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L173) | `class ToastReader` |
-| `ToastState` | class | [`cli/toast_bus.py:91`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L91) | `class ToastState` |
-| `__init__` | method | [`cli/toast_bus.py:99`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L99) | `def __init__(self, config, root)` |
-| `__init__` | method | [`cli/toast_bus.py:176`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L176) | `def __init__(self, config, root)` |
-| `__init__` | method | [`cli/toast_bus.py:281`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L281) | `def __init__(self, config, theme)` |
-| `__init__` | method | [`cli/toast_bus.py:359`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L359) | `def __init__(self, config, state, reader, formatter, console)` |
-| `_budget` | method | [`cli/toast_bus.py:445`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L445) | `def _budget(payload, config)` |
-| `_build_event` | method | [`cli/toast_bus.py:237`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L237) | `def _build_event(self, line, source, offset)` |
-| `_coerce_str` | method | [`cli/toast_bus.py:258`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L258) | `def _coerce_str(value)` |
-| `_console_width` | method | [`cli/toast_bus.py:333`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L333) | `def _console_width(self)` |
-| `_ensure_loaded` | method | [`cli/toast_bus.py:152`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L152) | `def _ensure_loaded(self)` |
-| `_is_truthy` | method | [`cli/toast_bus.py:423`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L423) | `def _is_truthy(value, config, default)` |
-| `_parse` | method | [`cli/toast_bus.py:222`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L222) | `def _parse(self, text, source, base_offset)` |
-| `_role_for` | method | [`cli/toast_bus.py:340`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L340) | `def _role_for(self, severity)` |
-| `_summary` | method | [`cli/toast_bus.py:266`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L266) | `def _summary(record)` |
-| `_truncate` | method | [`cli/toast_bus.py:346`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L346) | `def _truncate(self, value)` |
-| `build_default_bus` | method | [`cli/toast_bus.py:460`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L460) | `def build_default_bus(payload, sessions_dir, console)` |
-| `build_toast_renderable` | method | [`cli/toast_bus.py:638`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L638) | `def build_toast_renderable(events, payload, width, config)` |
-| `collect` | method | [`cli/toast_bus.py:374`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L374) | `def collect(self)` |
-| `emit_toast` | method | [`cli/toast_bus.py:549`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L549) | `def emit_toast(message, severity, event_type, sessions_dir, config)` |
-| `flush` | method | [`cli/toast_bus.py:134`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L134) | `def flush(self)` |
-| `format` | method | [`cli/toast_bus.py:286`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L286) | `def format(self, event)` |
-| `format_many` | method | [`cli/toast_bus.py:298`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L298) | `def format_many(self, events, width)` |
-| `get` | method | [`cli/toast_bus.py:118`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L118) | `def get(self, name)` |
-| `mark_all_seen` | method | [`cli/toast_bus.py:415`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L415) | `def mark_all_seen(self)` |
-| `path` | method | [`cli/toast_bus.py:114`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L114) | `def path(self)` |
-| `read_recent_toasts` | method | [`cli/toast_bus.py:594`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L594) | `def read_recent_toasts(sessions_dir, limit, config)` |
-| `read_unseen` | method | [`cli/toast_bus.py:191`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L191) | `def read_unseen(self, name, start_offset)` |
-| `render` | method | [`cli/toast_bus.py:386`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L386) | `def render(self, enabled)` |
-| `render_toasts` | method | [`cli/toast_bus.py:525`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L525) | `def render_toasts(payload, sessions_dir, console, bus_factory)` |
-| `reset` | method | [`cli/toast_bus.py:129`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L129) | `def reset(self)` |
-| `root` | method | [`cli/toast_bus.py:187`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L187) | `def root(self)` |
-| `set` | method | [`cli/toast_bus.py:123`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L123) | `def set(self, name, offset)` |
-| `toasts_enabled` | method | [`cli/toast_bus.py:437`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L437) | `def toasts_enabled(payload, config)` |
+| `ToastEvent` | class | [`cli/toast_bus.py:83`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L83) | `class ToastEvent` |
+| `ToastFormatter` | class | [`cli/toast_bus.py:289`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L289) | `class ToastFormatter` |
+| `ToastReader` | class | [`cli/toast_bus.py:176`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L176) | `class ToastReader` |
+| `ToastState` | class | [`cli/toast_bus.py:94`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L94) | `class ToastState` |
+| `__init__` | method | [`cli/toast_bus.py:102`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L102) | `def __init__(self, config, root)` |
+| `__init__` | method | [`cli/toast_bus.py:179`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L179) | `def __init__(self, config, root)` |
+| `__init__` | method | [`cli/toast_bus.py:292`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L292) | `def __init__(self, config, theme)` |
+| `__init__` | method | [`cli/toast_bus.py:423`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L423) | `def __init__(self, config, state, reader, formatter, console)` |
+| `_budget` | method | [`cli/toast_bus.py:509`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L509) | `def _budget(payload, config)` |
+| `_build_event` | method | [`cli/toast_bus.py:240`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L240) | `def _build_event(self, line, source, offset)` |
+| `_coerce_str` | method | [`cli/toast_bus.py:261`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L261) | `def _coerce_str(value)` |
+| `_console_width` | method | [`cli/toast_bus.py:397`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L397) | `def _console_width(self)` |
+| `_ensure_loaded` | method | [`cli/toast_bus.py:155`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L155) | `def _ensure_loaded(self)` |
+| `_is_truthy` | method | [`cli/toast_bus.py:487`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L487) | `def _is_truthy(value, config, default)` |
+| `_parse` | method | [`cli/toast_bus.py:225`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L225) | `def _parse(self, text, source, base_offset)` |
+| `_role_for` | method | [`cli/toast_bus.py:404`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L404) | `def _role_for(self, severity)` |
+| `_summary` | method | [`cli/toast_bus.py:269`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L269) | `def _summary(record)` |
+| `_truncate` | method | [`cli/toast_bus.py:410`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L410) | `def _truncate(self, value)` |
+| `build_default_bus` | method | [`cli/toast_bus.py:524`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L524) | `def build_default_bus(payload, sessions_dir, console)` |
+| `build_toast_renderable` | method | [`cli/toast_bus.py:702`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L702) | `def build_toast_renderable(events, payload, width, config)` |
+| `collect` | method | [`cli/toast_bus.py:438`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L438) | `def collect(self)` |
+| `digest_line` | method | [`cli/toast_bus.py:337`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L337) | `def digest_line(dropped)` |
+| `emit_toast` | method | [`cli/toast_bus.py:613`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L613) | `def emit_toast(message, severity, event_type, sessions_dir, config)` |
+| `flush` | method | [`cli/toast_bus.py:137`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L137) | `def flush(self)` |
+| `format` | method | [`cli/toast_bus.py:297`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L297) | `def format(self, event)` |
+| `format_many` | method | [`cli/toast_bus.py:345`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L345) | `def format_many(self, events, width)` |
+| `format_prominent` | method | [`cli/toast_bus.py:319`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L319) | `def format_prominent(self, event)` |
+| `get` | method | [`cli/toast_bus.py:121`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L121) | `def get(self, name)` |
+| `is_prominent` | method | [`cli/toast_bus.py:309`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L309) | `def is_prominent(self, event)` |
+| `mark_all_seen` | method | [`cli/toast_bus.py:479`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L479) | `def mark_all_seen(self)` |
+| `path` | method | [`cli/toast_bus.py:117`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L117) | `def path(self)` |
+| `read_recent_toasts` | method | [`cli/toast_bus.py:658`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L658) | `def read_recent_toasts(sessions_dir, limit, config)` |
+| `read_unseen` | method | [`cli/toast_bus.py:194`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L194) | `def read_unseen(self, name, start_offset)` |
+| `render` | method | [`cli/toast_bus.py:450`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L450) | `def render(self, enabled)` |
+| `render_toasts` | method | [`cli/toast_bus.py:589`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L589) | `def render_toasts(payload, sessions_dir, console, bus_factory)` |
+| `reset` | method | [`cli/toast_bus.py:132`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L132) | `def reset(self)` |
+| `root` | method | [`cli/toast_bus.py:190`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L190) | `def root(self)` |
+| `set` | method | [`cli/toast_bus.py:126`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L126) | `def set(self, name, offset)` |
+| `toasts_enabled` | method | [`cli/toast_bus.py:501`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/toast_bus.py#L501) | `def toasts_enabled(payload, config)` |
 | `_cycle` | function | [`cli/tui_theme.py:65`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tui_theme.py#L65) | `def _cycle(payload, direction)` |
 | `_format_listing` | function | [`cli/tui_theme.py:45`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tui_theme.py#L45) | `def _format_listing(current)` |
 | `_set_theme` | function | [`cli/tui_theme.py:30`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/tui_theme.py#L30) | `def _set_theme(payload, name)` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `_rotate_default_secrets` | method | [`cli/wizard.py:300`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L300) | `def _rotate_default_secrets(params, save)` |
 | `_spec_long_help` | method | [`cli/wizard.py:404`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L404) | `def _spec_long_help(key)` |
 | `_warn` | method | [`cli/wizard.py:1165`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L1165) | `def _warn(msg)` |
-| `_wizard_login_flow` | method | [`cli/wizard.py:786`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L786) | `def _wizard_login_flow()` |
-| `_wizard_register_flow` | method | [`cli/wizard.py:809`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L809) | `def _wizard_register_flow()` |
-| `check_binaries` | method | [`cli/wizard.py:947`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L947) | `def check_binaries(specs, which)` |
-| `run` | method | [`cli/wizard.py:169`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L169) | `def run(params, save)` |
-| `run_non_interactive` | method | [`cli/wizard.py:234`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py#L234) | `def run_non_interactive(params, save, values)` |
 
 Next: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)

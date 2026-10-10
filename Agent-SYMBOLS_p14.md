@@ -3,6 +3,40 @@ Previous: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `on_modified` | method | [`modules/lilsplunky.py:331`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lilsplunky.py#L331) | `def on_modified(self, event)` |
+| `parse_args` | method | [`modules/lilsplunky.py:446`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lilsplunky.py#L446) | `def parse_args()` |
+| `process_file` | method | [`modules/lilsplunky.py:257`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lilsplunky.py#L257) | `def process_file(self, file_path)` |
+| `search_logs` | method | [`modules/lilsplunky.py:382`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lilsplunky.py#L382) | `def search_logs(query, file_path)` |
+| `simple_parse_log_line` | function | [`modules/lilsplunky.py:69`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lilsplunky.py#L69) | `def simple_parse_log_line(line, file_path)` |
+| `start_monitoring` | method | [`modules/lilsplunky.py:413`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lilsplunky.py#L413) | `def start_monitoring(log_dir, mode)` |
+| `store_event` | function | [`modules/lilsplunky.py:108`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/lilsplunky.py#L108) | `def store_event(event_data)` |
+| `LinuxAdvancedConfig` | class | [`modules/linux_advanced_payloads.py:64`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L64) | `class LinuxAdvancedConfig` |
+| `LinuxAdvancedPayloadFactory` | class | [`modules/linux_advanced_payloads.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L92) | `class LinuxAdvancedPayloadFactory` |
+| `__init__` | method | [`modules/linux_advanced_payloads.py:105`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L105) | `def __init__(self, config, output_dir)` |
+| `_ip_to_hex` | method | [`modules/linux_advanced_payloads.py:305`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L305) | `def _ip_to_hex(ip_str)` |
+| `compile_c_source` | method | [`modules/linux_advanced_payloads.py:707`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L707) | `def compile_c_source(self, source, output_name, shared)` |
+| `generate_all` | method | [`modules/linux_advanced_payloads.py:749`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L749) | `def generate_all(self)` |
+| `generate_ebpf_payload` | method | [`modules/linux_advanced_payloads.py:235`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L235) | `def generate_ebpf_payload(self)` |
+| `generate_kernel_module` | method | [`modules/linux_advanced_payloads.py:519`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L519) | `def generate_kernel_module(self)` |
+| `generate_ld_preload_rootkit` | method | [`modules/linux_advanced_payloads.py:110`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L110) | `def generate_ld_preload_rootkit(self)` |
+| `generate_motd_backdoor` | method | [`modules/linux_advanced_payloads.py:689`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L689) | `def generate_motd_backdoor(self)` |
+| `generate_pam_backdoor` | method | [`modules/linux_advanced_payloads.py:311`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L311) | `def generate_pam_backdoor(self)` |
+| `generate_process_masquerade` | method | [`modules/linux_advanced_payloads.py:632`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L632) | `def generate_process_masquerade(self)` |
+| `generate_ssh_persistence` | method | [`modules/linux_advanced_payloads.py:458`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L458) | `def generate_ssh_persistence(self)` |
+| `generate_systemd_persistence` | method | [`modules/linux_advanced_payloads.py:398`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L398) | `def generate_systemd_persistence(self)` |
+| `generate_udev_persistence` | method | [`modules/linux_advanced_payloads.py:676`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L676) | `def generate_udev_persistence(self)` |
+| `list_hook_functions` | method | [`modules/linux_advanced_payloads.py:793`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L793) | `def list_hook_functions()` |
+| `list_persistence_methods` | method | [`modules/linux_advanced_payloads.py:797`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/linux_advanced_payloads.py#L797) | `def list_persistence_methods()` |
+| `Listener` | class | [`modules/listener_manager.py:141`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L141) | `class Listener` |
+| `ListenerManager` | class | [`modules/listener_manager.py:172`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L172) | `class ListenerManager` |
+| `__init__` | method | [`modules/listener_manager.py:179`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L179) | `def __init__(self, app, sessions_dir, payload)` |
+| `_bind_address` | method | [`modules/listener_manager.py:191`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L191) | `def _bind_address(self, port)` |
+| `_collect_listener_bind_candidates` | function | [`modules/listener_manager.py:35`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L35) | `def _collect_listener_bind_candidates(payload)` |
+| `_listeners_path` | method | [`modules/listener_manager.py:201`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L201) | `def _listeners_path(self)` |
+| `_load` | method | [`modules/listener_manager.py:204`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L204) | `def _load(self)` |
+| `_probe_listener_bind` | function | [`modules/listener_manager.py:72`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L72) | `def _probe_listener_bind(address, port)` |
+| `_resolve_listener_bind_address` | function | [`modules/listener_manager.py:110`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L110) | `def _resolve_listener_bind_address(payload, port)` |
+| `_save` | method | [`modules/listener_manager.py:217`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L217) | `def _save(self)` |
 | `_stop` | method | [`modules/listener_manager.py:331`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L331) | `def _stop(self, listener)` |
 | `add` | method | [`modules/listener_manager.py:229`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L229) | `def add(self, port, ssl, listener_id)` |
 | `from_dict` | method | [`modules/listener_manager.py:162`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/listener_manager.py#L162) | `def from_dict(cls, data)` |
@@ -97,18 +131,23 @@ Previous: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)
 | `load_payload` | method | [`modules/llm_factory.py:229`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_factory.py#L229) | `def load_payload(payload_path)` |
 | `model_config_key` | method | [`modules/llm_factory.py:167`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_factory.py#L167) | `def model_config_key(backend)` |
 | `try_get_llm_backend` | method | [`modules/llm_factory.py:605`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_factory.py#L605) | `def try_get_llm_backend(config, backend)` |
-| `HealthRegistry` | class | [`modules/llm_pool.py:44`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L44) | `class HealthRegistry` |
-| `LLMPool` | class | [`modules/llm_pool.py:77`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L77) | `class LLMPool` |
+| `HealthRegistry` | class | [`modules/llm_pool.py:64`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L64) | `class HealthRegistry` |
+| `LLMPool` | class | [`modules/llm_pool.py:119`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L119) | `class LLMPool` |
 | `PoolConfig` | class | [`modules/llm_pool.py:18`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L18) | `class PoolConfig` |
-| `PoolExhausted` | class | [`modules/llm_pool.py:28`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L28) | `class PoolExhausted(RuntimeError)` |
-| `PoolMember` | class | [`modules/llm_pool.py:33`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L33) | `class PoolMember` |
-| `__init__` | method | [`modules/llm_pool.py:47`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L47) | `def __init__(self, config)` |
-| `__init__` | method | [`modules/llm_pool.py:80`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L80) | `def __init__(self, members, health)` |
-| `complete` | method | [`modules/llm_pool.py:96`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L96) | `def complete(self, prompt, max_tokens)` |
-| `healthy` | method | [`modules/llm_pool.py:67`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L67) | `def healthy(self, member_id)` |
-| `members` | method | [`modules/llm_pool.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L92) | `def members(self)` |
-| `report_failure` | method | [`modules/llm_pool.py:60`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L60) | `def report_failure(self, member_id)` |
-| `report_success` | method | [`modules/llm_pool.py:54`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L54) | `def report_success(self, member_id)` |
+| `PoolExhausted` | class | [`modules/llm_pool.py:31`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L31) | `class PoolExhausted(RuntimeError)` |
+| `PoolMember` | class | [`modules/llm_pool.py:53`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L53) | `class PoolMember` |
+| `__init__` | method | [`modules/llm_pool.py:71`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L71) | `def __init__(self, config)` |
+| `__init__` | method | [`modules/llm_pool.py:122`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L122) | `def __init__(self, members, health, config)` |
+| `_backoff_for` | method | [`modules/llm_pool.py:98`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L98) | `def _backoff_for(self, failures)` |
+| `_ordered` | method | [`modules/llm_pool.py:146`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L146) | `def _ordered(self)` |
+| `_truncate` | method | [`modules/llm_pool.py:162`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L162) | `def _truncate(self, text, overflow_dir)` |
+| `complete` | method | [`modules/llm_pool.py:181`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L181) | `def complete(self, prompt, max_tokens, session_key, overflow_dir)` |
+| `healthy` | method | [`modules/llm_pool.py:106`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L106) | `def healthy(self, member_id)` |
+| `members` | method | [`modules/llm_pool.py:136`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L136) | `def members(self)` |
+| `report_failure` | method | [`modules/llm_pool.py:86`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L86) | `def report_failure(self, member_id, error)` |
+| `report_success` | method | [`modules/llm_pool.py:79`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L79) | `def report_success(self, member_id)` |
+| `session_key` | method | [`modules/llm_pool.py:140`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L140) | `def session_key(self, conversation_id, role, index)` |
+| `shared_registry` | method | [`modules/llm_pool.py:39`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_pool.py#L39) | `def shared_registry(config)` |
 | `KnowledgeStore` | class | [`modules/llm_prompts.py:286`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_prompts.py#L286) | `class KnowledgeStore` |
 | `LlmPromptConfig` | class | [`modules/llm_prompts.py:111`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_prompts.py#L111) | `class LlmPromptConfig` |
 | `__init__` | method | [`modules/llm_prompts.py:289`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_prompts.py#L289) | `def __init__(self, path)` |
@@ -416,17 +455,19 @@ Previous: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)
 | `set_version` | method | [`modules/nmap2csv.py:308`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L308) | `def set_version(self, version)` |
 | `split_grepable_match` | method | [`modules/nmap2csv.py:315`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L315) | `def split_grepable_match(raw_string)` |
 | `unique_match_from_list` | function | [`modules/nmap2csv.py:140`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nmap2csv.py#L140) | `def unique_match_from_list(list)` |
-| `Channel` | class | [`modules/notify.py:57`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L57) | `class Channel` |
-| `Notifier` | class | [`modules/notify.py:71`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L71) | `class Notifier` |
+| `Channel` | class | [`modules/notify.py:105`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L105) | `class Channel` |
+| `Notifier` | class | [`modules/notify.py:123`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L123) | `class Notifier` |
 | `NotifyConfig` | class | [`modules/notify.py:15`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L15) | `class NotifyConfig` |
-| `NotifyMessage` | class | [`modules/notify.py:46`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L46) | `class NotifyMessage` |
-| `__init__` | method | [`modules/notify.py:74`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L74) | `def __init__(self, config)` |
-| `__post_init__` | method | [`modules/notify.py:65`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L65) | `def __post_init__(self)` |
-| `dispatch` | method | [`modules/notify.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L92) | `def dispatch(self, message, channels)` |
-| `mask_secrets` | method | [`modules/notify.py:36`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L36) | `def mask_secrets(text, config)` |
-| `render` | method | [`modules/notify.py:86`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L86) | `def render(self, message)` |
-| `severity_rank` | method | [`modules/notify.py:28`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L28) | `def severity_rank(severity, config)` |
-| `should_send` | method | [`modules/notify.py:79`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L79) | `def should_send(self, message, channel)` |
+| `NotifyMessage` | class | [`modules/notify.py:92`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L92) | `class NotifyMessage` |
+| `__init__` | method | [`modules/notify.py:126`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L126) | `def __init__(self, config)` |
+| `__post_init__` | method | [`modules/notify.py:117`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L117) | `def __post_init__(self)` |
+| `dispatch` | method | [`modules/notify.py:163`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L163) | `def dispatch(self, message, channels)` |
+| `flush_digest` | method | [`modules/notify.py:179`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L179) | `def flush_digest(self, max_age_sec)` |
+| `mask_secrets` | method | [`modules/notify.py:39`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L39) | `def mask_secrets(text, config)` |
+| `render` | method | [`modules/notify.py:157`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L157) | `def render(self, message)` |
+| `severity_rank` | method | [`modules/notify.py:31`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L31) | `def severity_rank(severity, config)` |
+| `should_send` | method | [`modules/notify.py:134`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L134) | `def should_send(self, message, channel)` |
+| `url_allowed` | method | [`modules/notify.py:57`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py#L57) | `def url_allowed(url)` |
 | `build_parser` | function | [`modules/nuclei_templates_sync.py:238`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nuclei_templates_sync.py#L238) | `def build_parser()` |
 | `canonical_dest` | function | [`modules/nuclei_templates_sync.py:48`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nuclei_templates_sync.py#L48) | `def canonical_dest(subdir)` |
 | `clone_templates` | function | [`modules/nuclei_templates_sync.py:84`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/nuclei_templates_sync.py#L84) | `def clone_templates(repo, staging)` |
@@ -455,46 +496,5 @@ Previous: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)
 | `_EmailExtractor` | class | [`modules/obs_parser.py:318`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L318) | `class _EmailExtractor(Extractor)` |
 | `_ErrorExtractor` | class | [`modules/obs_parser.py:334`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L334) | `class _ErrorExtractor(Extractor)` |
 | `_ExtractorRegistry` | class | [`modules/obs_parser.py:103`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L103) | `class _ExtractorRegistry` |
-| `_HashExtractor` | class | [`modules/obs_parser.py:257`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L257) | `class _HashExtractor(Extractor)` |
-| `_IPExtractor` | class | [`modules/obs_parser.py:127`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L127) | `class _IPExtractor(Extractor)` |
-| `_PathExtractor` | class | [`modules/obs_parser.py:219`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L219) | `class _PathExtractor(Extractor)` |
-| `_ServiceVersionExtractor` | class | [`modules/obs_parser.py:193`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L193) | `class _ServiceVersionExtractor(Extractor)` |
-| `_SuccessDetector` | class | [`modules/obs_parser.py:390`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L390) | `class _SuccessDetector` |
-| `_UsernameExtractor` | class | [`modules/obs_parser.py:235`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L235) | `class _UsernameExtractor(Extractor)` |
-| `__init__` | method | [`modules/obs_parser.py:106`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L106) | `def __init__(self)` |
-| `__init__` | method | [`modules/obs_parser.py:431`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L431) | `def __init__(self)` |
-| `by_type` | method | [`modules/obs_parser.py:83`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L83) | `def by_type(self, ftype)` |
-| `extract` | method | [`modules/obs_parser.py:99`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L99) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:134`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L134) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:175`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L175) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:198`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L198) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:224`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L224) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:245`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L245) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:271`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L271) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:288`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L288) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:305`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L305) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:323`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L323) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:345`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L345) | `def extract(self, text, host)` |
-| `extract` | method | [`modules/obs_parser.py:367`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L367) | `def extract(self, text, host)` |
-| `get_parser` | method | [`modules/obs_parser.py:500`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L500) | `def get_parser()` |
-| `has` | method | [`modules/obs_parser.py:86`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L86) | `def has(self, ftype)` |
-| `is_success` | method | [`modules/obs_parser.py:407`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L407) | `def is_success(self, text)` |
-| `parse` | method | [`modules/obs_parser.py:454`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L454) | `def parse(self, output, host, tool)` |
-| `parse` | method | [`modules/obs_parser.py:508`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L508) | `def parse(output, host, tool)` |
-| `register` | method | [`modules/obs_parser.py:109`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L109) | `def register(self, extractor)` |
-| `register` | method | [`modules/obs_parser.py:450`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L450) | `def register(self, extractor)` |
-| `run_all` | method | [`modules/obs_parser.py:112`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/obs_parser.py#L112) | `def run_all(self, text, host)` |
-| `OpEvent` | class | [`modules/operation.py:52`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L52) | `class OpEvent` |
-| `Operation` | class | [`modules/operation.py:79`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L79) | `class Operation` |
-| `OperationManager` | class | [`modules/operation.py:180`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L180) | `class OperationManager` |
-| `OperationStatus` | class | [`modules/operation.py:42`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L42) | `class OperationStatus(StrEnum)` |
-| `OperationStep` | class | [`modules/operation.py:63`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L63) | `class OperationStep` |
-| `__init__` | method | [`modules/operation.py:183`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L183) | `def __init__(self)` |
-| `create` | method | [`modules/operation.py:206`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L206) | `def create(self, name, target, apt_name, description)` |
-| `from_dict` | method | [`modules/operation.py:116`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L116) | `def from_dict(cls, d)` |
-| `get` | method | [`modules/operation.py:199`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L199) | `def get(self, op_id)` |
-| `get_manager` | method | [`modules/operation.py:471`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L471) | `def get_manager()` |
-| `list` | method | [`modules/operation.py:187`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L187) | `def list(self)` |
-| `log_event` | method | [`modules/operation.py:143`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/operation.py#L143) | `def log_event(self, step_index, step_name, status, summary, findings_count, error)` |
 
 Next: [SYMBOLS_p15.md](Agent-SYMBOLS_p15)

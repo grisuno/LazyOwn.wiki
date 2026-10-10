@@ -3,9 +3,10 @@ Previous: [INDEX.md](Agent-INDEX)
 
 | File | Purpose | Subsystem | Symbols | Used by |
 |------|---------|-----------|---------|---------|
+| [`modules/payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/payload_factory.py) | Native payload generation framework — stagers, stages, singles, formats. | modules | 32 | 6 |
 | [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/phishing_orchestrator.py) | Smart Phishing Campaign Orchestrator. | modules | 23 | 3 |
 | [`modules/pipeline_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/pipeline_engine.py) | modules/pipeline_engine.py — Declarative YAML pipelines for LazyOwn | modules | 80 | 5 |
-| [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/planner.py) | Fact-based planner — decides the next ability to run. | modules | 14 | 1 |
+| [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/planner.py) | Fact-based planner — decides the next ability to run. | modules | 28 | 5 |
 | [`modules/playbook_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/playbook_engine.py) | modules/playbook_engine.py | modules | 31 | 6 |
 | [`modules/playbook_executor.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/playbook_executor.py) | Playbook Executor — bridges MITRE ATT&CK playbooks to the pipeline engine. | modules | 25 | 0 |
 | [`modules/polymorphic_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/polymorphic_engine.py) | Polymorphic code generation engine — shellcode mutation and obfuscation. | modules | 19 | 1 |
@@ -50,9 +51,10 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`modules/timestomper.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/timestomper.py) | Filesystem timestomping — MACB timestamp manipulation for stealth. | modules | 12 | 1 |
 | [`modules/tmp.sh`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/tmp.sh) | - | modules | 0 | 0 |
 | [`modules/tool_extractor.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/tool_extractor.py) | extract_tools_from_source: Extrae AgentTool desde archivos Python (ideal para cmd2) | modules | 1 | 0 |
+| [`modules/toolset.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toolset.py) | Typed tool sets per agent role with shell allowlists. | modules | 5 | 1 |
 | [`modules/toposwarm_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/toposwarm_bridge.py) | modules/toposwarm_bridge.py | modules | 22 | 5 |
 | [`modules/traffic_morpher.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/traffic_morpher.py) | C2 traffic obfuscation: domain fronting, protocol mimicking, and traffic shaping. | modules | 11 | 1 |
-| [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/traffic_recorder.py) | HTTP traffic recorder with file-tree storage and SQLite index. | modules | 10 | 2 |
+| [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/traffic_recorder.py) | HTTP traffic recorder with file-tree storage and SQLite index. | modules | 10 | 3 |
 | [`modules/ttp_coverage.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ttp_coverage.py) | TTP coverage matrix — real-time MITRE ATT&CK technique tracking. | modules | 13 | 1 |
 | [`modules/unified_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/unified_bridge.py) | UnifiedBridge — single API over all LazyOwn bridges and routing engines. | modules | 27 | 1 |
 | [`modules/unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/unified_dashboard.py) | Unified campaign dashboard — combines all state sources into one view. | modules | 15 | 2 |
@@ -68,7 +70,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`modules/win_rootkit/win_ring3_rootkit.c`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/win_rootkit/win_ring3_rootkit.c) | initPIDArray: Función para inicializar el arreglo de PIDs | win_rootkit | 27 | 0 |
 | [`modules/win_rootkit/win_ring3_rootkit.cpp`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/win_rootkit/win_ring3_rootkit.cpp) | - | win_rootkit | 9 | 0 |
 | [`modules/wineconfig.sh`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/wineconfig.sh) | - | modules | 0 | 0 |
-| [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/world_model.py) | modules/world_model.py | modules | 61 | 28 |
+| [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/world_model.py) | modules/world_model.py | modules | 61 | 29 |
 | [`modules/yaml_generator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/yaml_generator.py) | load_payload: Carga las variables desde payload.json | modules | 8 | 0 |
 | [`modules/yara_scanner.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/yara_scanner.py) | YARA integration for malware classification and IOC scanning. | modules | 16 | 2 |
 | [`mutate.sh`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/mutate.sh) | - | root | 0 | 0 |
@@ -133,7 +135,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`scripts/validate_agent_contract.sh`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/scripts/validate_agent_contract.sh) | CI validation of the AGENTS.md branching model and coding standards. | scripts | 5 | 0 |
 | [`setup.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/setup.py) | Compatibility shim for legacy ``python setup.py`` invocations. | root | 0 | 0 |
 | [`skills/aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/aci_planner.py) | Autonomous Campaign Intelligence (ACI) Planner | skills | 42 | 2 |
-| [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py) | skills/autonomous_daemon.py — LazyOwn Autonomous Execution Daemon | skills | 132 | 12 |
+| [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py) | skills/autonomous_daemon.py — LazyOwn Autonomous Execution Daemon | skills | 148 | 15 |
 | [`skills/autonomous_replay.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_replay.py) | Deterministic replay of past autonomous-daemon runs. | skills | 19 | 2 |
 | [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/__init__.py) | Public API for the claude_md_orchestrator skill. | claude_md_orchestrator | 0 | 0 |
 | [`skills/claude_md_orchestrator/bdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/bdd_agent.py) | Behavior-Driven Development agent. | claude_md_orchestrator | 8 | 0 |
@@ -162,7 +164,6 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/hermes-lazyown/mcp_server.py) | Hermes-native MCP server for LazyOwn. | hermes-lazyown | 28 | 0 |
 | [`skills/hermes-lazyown/output_compactor.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/hermes-lazyown/output_compactor.py) | Phase-aware output compaction for the Hermes-LazyOwn integration. | hermes-lazyown | 20 | 1 |
 | [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/hive_mind.py) | skills/hive_mind.py — LazyOwn Borg Hive Mind | skills | 107 | 5 |
-| [`skills/lazyown_artex_bridge.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_artex_bridge.py) | MCP bridge functions for the ten ARTEX port contracts. | skills | 6 | 0 |
 | [`skills/lazyown_automapper.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_automapper.py) | LazyOwn MCP Auto-Mapper | skills | 23 | 1 |
 | [`skills/lazyown_campaign.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_campaign.py) | LazyOwn CampaignStore | skills | 26 | 1 |
 | [`skills/lazyown_claudemd.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_claudemd.py) | LazyOwn CLAUDE.md Hierarchical Loader (Claude Code style)  4-level hierarchy (highest → lowest... | skills | 8 | 2 |
@@ -175,7 +176,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py) | LazyOwn MCP Server Exposes LazyOwn framework capabilities as MCP tools for Claude Code and... | skills | 105 | 8 |
 | [`skills/lazyown_mcp_helpers.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp_helpers.py) | LazyOwn MCP helper functions — pure logic, no MCP server imports. | skills | 21 | 2 |
 | [`skills/lazyown_mcp_opencode.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp_opencode.py) | LazyOwn MCP OpenCode bridge. | skills | 3 | 0 |
-| [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_objective.py) | LazyOwn Objective Store | skills | 35 | 5 |
+| [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_objective.py) | LazyOwn Objective Store | skills | 36 | 7 |
 | [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_parquet_db.py) | LazyOwn Parquet Knowledge Base | skills | 21 | 7 |
 | [`skills/lazyown_permissions.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_permissions.py) | LazyOwn Permission System — Deny-First Rule Evaluation (Claude Code style)  Deny rules ALWAYS... | skills | 16 | 2 |
 | [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_policy.py) | LazyOwn Policy Engine | skills | 126 | 9 |
@@ -229,7 +230,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tests/integration_autonomous_flow.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/integration_autonomous_flow.py) | test_autonomous_flow_integration: Simulates a simplified autonomous flow to verify module... | tests | 1 | 0 |
 | [`tests/run_mutation_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_addon_creator.py) | Manual mutation testing runner for the LazyAddon creator contract. | tests | 4 | 0 |
 | [`tests/run_mutation_api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_api_authz.py) | Mutation testing runner for core.api_authz and core.logging. | tests | 3 | 0 |
-| [`tests/run_mutation_artex_ports.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_artex_ports.py) | Manual mutation runner for the ARTEX port contracts. | tests | 4 | 0 |
+| [`tests/run_mutation_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_autonomous_ops.py) | Manual mutation runner for the ARTEX port contracts. | tests | 4 | 0 |
 | [`tests/run_mutation_c2_route_auth.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_c2_route_auth.py) | Mutation gate for C2 route-level auth boundaries. | tests | 2 | 0 |
 | [`tests/run_mutation_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_contract_manifest.py) | Mutation gate for the contract manifest drift checker. | tests | 2 | 0 |
 | [`tests/run_mutation_infra_report.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/run_mutation_infra_report.py) | Mutation runner for the disposable infra and reporting contracts. | tests | 4 | 0 |
@@ -248,10 +249,9 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tests/test_api_authz.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_api_authz.py) | Tests for ``core.api_authz`` — tenant-bound API authorization. | tests | 48 | 0 |
 | [`tests/test_api_key_resolution.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_api_key_resolution.py) | API-key resolution contract tests. | tests | 9 | 0 |
 | [`tests/test_api_v1.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_api_v1.py) | Integration tests for the versioned C2 REST API (``/api/v1``). | tests | 13 | 0 |
-| [`tests/test_artex_ports_c01_c03.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_artex_ports_c01_c03.py) | BDD scoped tests for ARTEX ports C01-C03. | tests | 7 | 0 |
-| [`tests/test_artex_ports_c04_c10.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_artex_ports_c04_c10.py) | BDD scoped tests for ARTEX ports C04-C10. | tests | 8 | 0 |
 | [`tests/test_attack_surface_addons.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_attack_surface_addons.py) | tests/test_attack_surface_addons.py  BDD: Validate cloud, supply-chain, and web attack-surface... | tests | 76 | 0 |
 | [`tests/test_auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_auto_crypto.py) | Tests for cli.auto_crypto — automatic session data encryption. | tests | 13 | 0 |
+| [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_autonomous_ops.py) | BDD scoped tests for integrated autonomous operations C04-C10. | tests | 17 | 0 |
 | [`tests/test_autonomous_replay.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_autonomous_replay.py) | Tests for `[`skills/autonomous_replay.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_replay.py)`. | tests | 18 | 0 |
 | [`tests/test_autosuggest.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_autosuggest.py) | Unit tests for cli.autosuggest. | tests | 41 | 0 |
 | [`tests/test_banner_config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_banner_config.py) | Tests for cli/banner_config.py — registry, settings, renderer, wizard. | tests | 45 | 0 |
@@ -296,6 +296,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tests/test_csrf_policy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_csrf_policy.py) | TDD tests for the CSRF policy contract. | tests | 24 | 0 |
 | [`tests/test_daemon_control.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_daemon_control.py) | Unit tests for skills.daemon_control. | tests | 29 | 0 |
 | [`tests/test_daemon_ctl_command_set.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_daemon_ctl_command_set.py) | Daemon command set extraction tests. | tests | 9 | 0 |
+| [`tests/test_daemon_loop.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_daemon_loop.py) | BDD tests for the integrated autonomous loop in the daemon. | tests | 30 | 0 |
 | [`tests/test_dashboard_routes.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_dashboard_routes.py) | Integration tests for dashboard_bp loot and timeline routes. | tests | 29 | 0 |
 | [`tests/test_dashboard_tui.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_dashboard_tui.py) | Tests for cli/dashboard_tui.py. | tests | 23 | 0 |
 | [`tests/test_db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_db.py) | Tests for modules.db — LazyOwnDB SQLite layer. | tests | 13 | 0 |
@@ -304,7 +305,9 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tests/test_docs_drift_contract.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_docs_drift_contract.py) | Docs drift workflow contract tests. | tests | 11 | 0 |
 | [`tests/test_doctor.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_doctor.py) | tests/test_doctor.py  Tests for the preflight environment health check in ``cli.doctor``. | tests | 34 | 0 |
 | [`tests/test_encoding_command_set.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_encoding_command_set.py) | Encoding command set extraction tests. | tests | 9 | 0 |
+| [`tests/test_engage_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engage_gates.py) | BDD tests for gates and transcripts in the live engage path. | tests | 28 | 0 |
 | [`tests/test_engage_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engage_orchestrator.py) | tests/test_engage_orchestrator.py  Coverage for the engage feature added in... | tests | 77 | 0 |
+| [`tests/test_engage_summary.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engage_summary.py) | Tests for modules/engage_summary.py. | tests | 10 | 0 |
 | [`tests/test_engagement_and_ping.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engagement_and_ping.py) | tests/test_engagement_and_ping.py | tests | 40 | 0 |
 | [`tests/test_engagement_command_gate.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engagement_command_gate.py) | Tests for the command-recording gate of cli/engagement_hooks.py. | tests | 18 | 0 |
 | [`tests/test_engagement_elo_and_methodology.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_engagement_elo_and_methodology.py) | Tests for the ELO + karma + methodology extensions of cli/engagement_hooks.py. | tests | 43 | 0 |
@@ -382,6 +385,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tests/test_resource_script.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_resource_script.py) | Tests for modules/resource_script.py — ScriptContext and ResourceScriptEngine. | tests | 32 | 0 |
 | [`tests/test_safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_safe_subprocess.py) | TDD tests for the safe subprocess runner contract. | tests | 11 | 0 |
 | [`tests/test_safe_subprocess_behavior.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_safe_subprocess_behavior.py) | BDD behavior scenarios for the safe subprocess contract. | tests | 3 | 0 |
+| [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_safety_gates.py) | BDD scoped tests for safety gates C01-C03. | tests | 8 | 0 |
 | [`tests/test_scope_bound_auto_gate.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_scope_bound_auto_gate.py) | tests/test_scope_bound_auto_gate.py  Coverage for the fully autonomous engage mode ("real auto... | tests | 37 | 0 |
 | [`tests/test_scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_scope_guard.py) | Test suite for cli/scope_guard.py. | tests | 43 | 0 |
 | [`tests/test_scope_guard_integration.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_scope_guard_integration.py) | Integration tests for the scope guard wired into LazyOwnShell. | tests | 24 | 0 |
@@ -406,7 +410,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tests/test_themes.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_themes.py) | Tests for cli/themes.py. | tests | 6 | 0 |
 | [`tests/test_timeline_browser.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_timeline_browser.py) | Tests for cli/timeline_browser.py. | tests | 8 | 0 |
 | [`tests/test_tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_tips_engine.py) | Tests for cli.tips_engine — unified post-command suggestion engine. | tests | 67 | 0 |
-| [`tests/test_toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_toast_bus.py) | Tests for cli/toast_bus.py. | tests | 14 | 0 |
+| [`tests/test_toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_toast_bus.py) | Tests for cli/toast_bus.py. | tests | 18 | 0 |
 | [`tests/test_trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_trusted_proxy.py) | TDD tests for the trusted proxy resolver contract. | tests | 11 | 0 |
 | [`tests/test_tui_splash.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_tui_splash.py) | Tests for cli.splash — the animated first-run overlay. | tests | 17 | 0 |
 | [`tests/test_tui_style.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_tui_style.py) | Tests for the cli/style semantic token layer. | tests | 8 | 0 |
@@ -423,5 +427,5 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tools/gen_demo_gifs.py) | Generate LazyOwn demo GIFs without external services. | tools | 3 | 1 |
 | [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tools/gen_demo_gifs_extra.py) | Additional LazyOwn demo GIFs. | tools | 1 | 0 |
 | [`user_split.sh`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/user_split.sh) | - | root | 0 | 0 |
-| [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py) | Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Creation date: 09/06/2024... | root | 121 | 80 |
+| [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py) | Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Creation date: 09/06/2024... | root | 121 | 79 |
 

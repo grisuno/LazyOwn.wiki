@@ -1,10 +1,10 @@
 # static/js
 
-*Community 9 | 23 files | cohesion 0.54*
+*Community 8 | 23 files | cohesion 0.53*
 
 ## Definition
 
-This community groups 23 file(s) rooted at `static/js` with dominant language py (cohesion 0.54). Central symbols: `A`, `As`, `B`, `BackgroundSize`, `BezierCurve`, `Bk`, `Bounds`, `Break`. Core file: [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/html2pdf.bundle.min.js) (695 symbols). Documented purpose: Pretty-print the live payload for the operator.  Tier 2.5 replaces ``do_show``'s unordered, unaligned dump with a stable, deterministic rendering. Output is pla.
+This community groups 23 file(s) rooted at `static/js` with dominant language py (cohesion 0.53). Central symbols: `A`, `As`, `B`, `BackgroundSize`, `BezierCurve`, `Bk`, `Bounds`, `Break`. Core file: [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/html2pdf.bundle.min.js) (695 symbols). Documented purpose: Pretty-print the live payload for the operator.  Tier 2.5 replaces ``do_show``'s unordered, unaligned dump with a stable, deterministic rendering. Output is pla.
 
 ## Files
 
@@ -36,7 +36,7 @@ This community groups 23 file(s) rooted at `static/js` with dominant language py
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/colors.py) | py | utility | 3 | no |
-| [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py) | py | utility | 11 | yes |
+| [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/notify.py) | py | utility | 13 | yes |
 
 ### `.` (1 files)
 
@@ -107,11 +107,11 @@ This community groups 23 file(s) rooted at `static/js` with dominant language py
 ## Internal vs External Edges
 
 - Internal resolved imports (EXTRACTED): 90
-- Cross-boundary resolved imports (EXTRACTED): 103
+- Cross-boundary resolved imports (EXTRACTED): 106
 
 ## Connections
 
-- [EXTRACTED] depends_on community 1 <-> 9 (strength 0.9): Extracted import edge crosses communities: cli/commands/misc_migrated.py imports cli/show.py.
+- [EXTRACTED] depends_on community 0 <-> 8 (strength 0.9): Extracted import edge crosses communities: cli/commands/misc_migrated.py imports cli/show.py.
 
 ## Risks
 
@@ -123,7 +123,7 @@ This community groups 23 file(s) rooted at `static/js` with dominant language py
 
 - Why do 11 file(s) lack file-level docs (e.g. [`contrib/legacy/lazybinenc.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/contrib/legacy/lazybinenc.py))? What purpose do they serve?
 - What would break if the most connected file in static/js changed?
-- Should static/js be split, given cohesion 0.54?
+- Should static/js be split, given cohesion 0.53?
 
 ## Sources
 

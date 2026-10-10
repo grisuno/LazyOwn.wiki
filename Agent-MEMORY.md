@@ -2,20 +2,20 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 914 files at commit `1447b977a397`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
+Generated from 918 files at commit `1447b977a397`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
 - What it is: curl -fsSL https://raw.githubusercontent.com/grisuno/LazyOwn/main/bootstrap.sh -o /tmp/bootstrap.sh \ ([`README.md:17`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/README.md#L17))
-- Domain vocabulary (term, files): `command` (375), `modules` (355), `all` (332), `file` (328), `not` (317), `own` (310), `lazy` (306), `cli` (290), `json` (284), `path` (279), `run` (277), `name` (273), `set` (268), `one` (255), `commands` (253)
-- Subsystem `modules: autonomous_daemon`: 142 files, core [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py): skills/autonomous_daemon.py — LazyOwn Autonomous Execution Daemon
-- Subsystem `cli/commands`: 136 files, core [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py): Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Creation date: 09/06/2024...
+- Domain vocabulary (term, files): `command` (378), `modules` (358), `all` (333), `file` (330), `not` (320), `own` (310), `lazy` (306), `cli` (290), `run` (284), `json` (284), `path` (283), `name` (275), `set` (269), `one` (260), `without` (257)
+- Subsystem `cli/commands`: 137 files, core [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py): Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Creation date: 09/06/2024...
+- Subsystem `modules: lazyown_policy`: 123 files, core [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_policy.py): LazyOwn Policy Engine
 - Subsystem `cli`: 89 files, core [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyown.py): lazyown  Author: Gris Iscomeback Email: grisiscomeback at gmail dot com Creation Date...
+- Subsystem `modules: autonomous_daemon`: 71 files, core [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py): skills/autonomous_daemon.py — LazyOwn Autonomous Execution Daemon
 - Subsystem `lazyc2/security`: 63 files, core [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py): is_insecure_credential: Check for weak or default credentials
-- Subsystem `modules: wizard`: 54 files, core [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py): Guided first-run setup wizard for the LazyOwn framework.
+- Subsystem `modules: wizard`: 55 files, core [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/wizard.py): Guided first-run setup wizard for the LazyOwn framework.
 - Subsystem `lazygui/panels`: 54 files, core [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazygui/services/teamserver_backend.py): Teamserver backend with Socket.IO real-time and full HTTP API coverage.
-- Subsystem `modules: world_model`: 37 files, core [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/world_model.py): modules/world_model.py
-- Subsystem `modules: mcp_server`: 30 files, core [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/hermes-lazyown/mcp_server.py): Hermes-native MCP server for LazyOwn.
+- Subsystem `skills/claude_md_orchestrator`: 28 files, core [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py): Data models for the claude_md_orchestrator skill.
 - Business rules that the code cannot show live in section 7: record them there.
 
 ## 2. Workflow
@@ -75,11 +75,11 @@ Declared:
 - [About repository security advisories](https://docs.github.com/en/code-security/security-advisories/about-repository-security-advisories) ([`SECURITY.md:41`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/SECURITY.md#L41))
 
 Measured baseline:
-- py: 792 files, 15346 symbols; docstrings on 49% of symbols; functions snake_case (99%); types PascalCase (100%); median file 232 lines, max 11599.
+- py: 796 files, 15499 symbols; docstrings on 50% of symbols; functions snake_case (99%); types PascalCase (100%); median file 236 lines, max 11599.
 - sh: 57 files, 202 symbols; docstrings on 41% of symbols; functions snake_case (100%); median file 73 lines, max 1532.
 - lua: 26 files, 45 symbols; docstrings on 0% of symbols; functions snake_case (98%); median file 72 lines, max 261.
 - js: 19 files, 1355 symbols; docstrings on 41% of symbols; functions snake_case (44%); types PascalCase (18%); median file 6 lines, max 9358.
-- Tests: 210 files under ., modules, poc_tui; follow the existing naming (e.g. `test_lazyencoder_decoder.py`).
+- Tests: 213 files under ., modules, poc_tui; follow the existing naming (e.g. `test_lazyencoder_decoder.py`).
 
 ## 5. Minimum deliverables
 

@@ -52,7 +52,7 @@ Pages: [KB_modules.md](Agent-KB_modules), [KB_modules_p2.md](Agent-KB_modules_p2
 ## modules/__init__.py
 - Layer: utility
 - Language: py
-- Imported by: [`tests/test_artex_ports_c01_c03.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_artex_ports_c01_c03.py), [`tests/test_security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_security_sanitizers.py)
+- Imported by: [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_autonomous_ops.py), [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_safety_gates.py), [`tests/test_security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_security_sanitizers.py)
 
 ## modules/adcs_attacks.py
 - Doc: Active Directory Certificate Services (AD CS) attack module.
@@ -263,6 +263,7 @@ Pages: [KB_modules.md](Agent-KB_modules), [KB_modules_p2.md](Agent-KB_modules_p2
   - `ExplorationNode` (class, line 50) `class ExplorationNode`
   - `Anchor` (class, line 63) `class Anchor`
   - `AssetGraph` (class, line 70) `class AssetGraph`
+  - `coverage_for` (method, line 214) `def coverage_for(db, workspace_id, scope)`
   - `__init__` (method, line 73) `def __init__(self, config)`
   - `upsert_asset` (method, line 82) `def upsert_asset(self, asset_type, value, parent_key, company)`
   - `add_node` (method, line 108) `def add_node(self, task_id, kind, text, parent_id, payload)`
@@ -272,7 +273,8 @@ Pages: [KB_modules.md](Agent-KB_modules), [KB_modules_p2.md](Agent-KB_modules_p2
   - `assets_for_node` (method, line 145) `def assets_for_node(self, exploration_id)`
   - `nodes_for_asset` (method, line 151) `def nodes_for_asset(self, key)`
   - `coverage` (method, line 157) `def coverage(self, task_id)`
-- Imported by: [`cli/commands/artex.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/artex.py), [`tests/test_artex_ports_c04_c10.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_artex_ports_c04_c10.py)
+  - `mirror_to_campaign` (method, line 170) `def mirror_to_campaign(self, db, world_model, workspace_id)`
+- Imported by: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_autonomous_ops.py)
 
 ## modules/atomic_enricher.py
 - Doc: — Enrich techniques.parquet with structured derived columns.
@@ -380,77 +382,48 @@ Pages: [KB_modules.md](Agent-KB_modules), [KB_modules_p2.md](Agent-KB_modules_p2
   - `AutonomousExploitEngine` (class, line 100) `class AutonomousExploitEngine`
   - `__init__` (method, line 113) `def __init__(self)`
   - `get_instance` (method, line 133) `def get_instance(cls)`
-  - `hunt` (method, line 144) `def hunt(self, target, max_exploits)`
-  - `retry_with_credentials` (method, line 181) `def retry_with_credentials(self, target, credentials)`
-  - `_credential_aware_rank` (method, line 238) `def _credential_aware_rank(self, profile, credentials)`
-  - `_filter_placeholder_creds` (method, line 281) `def _filter_placeholder_creds(credentials)`
-  - `profile` (method, line 325) `def profile(self, target)`
-  - `rank_exploits` (method, line 386) `def rank_exploits(self, profile)`
-  - `execute_candidate` (method, line 409) `def execute_candidate(self, candidate, profile)`
-  - `_match_exploit_db` (method, line 451) `def _match_exploit_db(self, service, product, version)`
-  - `_heuristic_match` (method, line 489) `def _heuristic_match(self, service, product, version)`
-  - `_match_by_port` (method, line 959) `def _match_by_port(self, port, os_type)`
-  - `_scorer` (method, line 1016) `def _scorer(self, exploit, service, product, version)`
-  - `_run_exploit` (method, line 1056) `def _run_exploit(self, candidate, profile)`
-  - `_resolve_port` (method, line 1085) `def _resolve_port(self, candidate, profile)`
-  - `_build_command_chain` (method, line 1102) `def _build_command_chain(self, candidate, profile)`
-  - `_check_success` (method, line 1234) `def _check_success(self, output, candidate)`
-  - `_detect_shell` (method, line 1327) `def _detect_shell(self, output)`
-  - `_determine_access_level` (method, line 1355) `def _determine_access_level(self, ip, credentials)`
-  - `_register_session` (method, line 1385) `def _register_session(self, ip, output)`
-  - `_load_payload_config` (method, line 1413) `def _load_payload_config(self)`
-  - `_load_world_model` (method, line 1424) `def _load_world_model(self, target)`
-  - `_detect_os_from_payload` (method, line 1521) `def _detect_os_from_payload(self)`
-  - `_load_from_nmap_xml` (method, line 1539) `def _load_from_nmap_xml(self, target)`
-  - `_get_os_type` (method, line 1618) `def _get_os_type(self, profile)`
-  - `_apply_stealth_delay` (method, line 1634) `def _apply_stealth_delay(self)`
-  - `scan_vulnerabilities` (method, line 1645) `def scan_vulnerabilities(self, profile)`
-  - `_parse_nse_output` (method, line 1671) `def _parse_nse_output(self, target_ip)`
-  - `_extract_cves_from_text` (method, line 1706) `def _extract_cves_from_text(self, text)`
-  - `_match_service_banners` (method, line 1754) `def _match_service_banners(self, profile)`
-  - `_check_known_cves` (method, line 1934) `def _check_known_cves(self, profile)`
-  - `chain_privesc` (method, line 1960) `def chain_privesc(self, profile, session_id)`
-  - `_run_linux_privesc_checks` (method, line 1988) `def _run_linux_privesc_checks(self, profile, session_id)`
-  - `_run_windows_privesc_checks` (method, line 2057) `def _run_windows_privesc_checks(self, profile, session_id)`
-  - `_match_privesc_techniques` (method, line 2100) `def _match_privesc_techniques(self, findings, os_type)`
-  - `_execute_privesc` (method, line 2290) `def _execute_privesc(self, technique, profile, session_id)`
-  - `trigger_pivot` (method, line 2390) `def trigger_pivot(self, profile, session_id)`
-  - `_discover_internal_interfaces` (method, line 2455) `def _discover_internal_interfaces(self, profile)`
-  - `enable_stealth` (method, line 2516) `def enable_stealth(self, stealth_level)`
-  - `_get_stealth_scan_flags` (method, line 2561) `def _get_stealth_scan_flags(self)`
-  - `full_auto_pwn` (method, line 2580) `def full_auto_pwn(cls, target, enable_pivot, enable_privesc, stealth)`
-  - `_is_placeholder` (method, line 296) `def _is_placeholder(value)`
+  - `hunt` (method, line 144) `def hunt(self, target, max_exploits, profile)`
+  - `retry_with_credentials` (method, line 183) `def retry_with_credentials(self, target, credentials)`
+  - `_credential_aware_rank` (method, line 240) `def _credential_aware_rank(self, profile, credentials)`
+  - `_filter_placeholder_creds` (method, line 283) `def _filter_placeholder_creds(credentials)`
+  - `profile` (method, line 327) `def profile(self, target)`
+  - `rank_exploits` (method, line 388) `def rank_exploits(self, profile)`
+  - `execute_candidate` (method, line 411) `def execute_candidate(self, candidate, profile)`
+  - `_match_exploit_db` (method, line 453) `def _match_exploit_db(self, service, product, version)`
+  - `_heuristic_match` (method, line 491) `def _heuristic_match(self, service, product, version)`
+  - `_match_by_port` (method, line 961) `def _match_by_port(self, port, os_type)`
+  - `_scorer` (method, line 1018) `def _scorer(self, exploit, service, product, version)`
+  - `_run_exploit` (method, line 1058) `def _run_exploit(self, candidate, profile)`
+  - `_resolve_port` (method, line 1087) `def _resolve_port(self, candidate, profile)`
+  - `_build_command_chain` (method, line 1104) `def _build_command_chain(self, candidate, profile)`
+  - `_check_success` (method, line 1236) `def _check_success(self, output, candidate)`
+  - `_detect_shell` (method, line 1329) `def _detect_shell(self, output)`
+  - `_determine_access_level` (method, line 1357) `def _determine_access_level(self, ip, credentials)`
+  - `_register_session` (method, line 1387) `def _register_session(self, ip, output)`
+  - `_load_payload_config` (method, line 1415) `def _load_payload_config(self)`
+  - `_load_world_model` (method, line 1426) `def _load_world_model(self, target)`
+  - `_detect_os_from_payload` (method, line 1523) `def _detect_os_from_payload(self)`
+  - `_load_from_nmap_xml` (method, line 1541) `def _load_from_nmap_xml(self, target)`
+  - `_get_os_type` (method, line 1620) `def _get_os_type(self, profile)`
+  - `_apply_stealth_delay` (method, line 1636) `def _apply_stealth_delay(self)`
+  - `scan_vulnerabilities` (method, line 1647) `def scan_vulnerabilities(self, profile)`
+  - `_parse_nse_output` (method, line 1673) `def _parse_nse_output(self, target_ip)`
+  - `_extract_cves_from_text` (method, line 1708) `def _extract_cves_from_text(self, text)`
+  - `_match_service_banners` (method, line 1756) `def _match_service_banners(self, profile)`
+  - `_check_known_cves` (method, line 1936) `def _check_known_cves(self, profile)`
+  - `chain_privesc` (method, line 1962) `def chain_privesc(self, profile, session_id)`
+  - `_run_linux_privesc_checks` (method, line 1990) `def _run_linux_privesc_checks(self, profile, session_id)`
+  - `_run_windows_privesc_checks` (method, line 2059) `def _run_windows_privesc_checks(self, profile, session_id)`
+  - `_match_privesc_techniques` (method, line 2102) `def _match_privesc_techniques(self, findings, os_type)`
+  - `_execute_privesc` (method, line 2292) `def _execute_privesc(self, technique, profile, session_id)`
+  - `trigger_pivot` (method, line 2392) `def trigger_pivot(self, profile, session_id)`
+  - `_discover_internal_interfaces` (method, line 2457) `def _discover_internal_interfaces(self, profile)`
+  - `enable_stealth` (method, line 2518) `def enable_stealth(self, stealth_level)`
+  - `_get_stealth_scan_flags` (method, line 2563) `def _get_stealth_scan_flags(self)`
+  - `full_auto_pwn` (method, line 2582) `def full_auto_pwn(cls, target, enable_pivot, enable_privesc, stealth)`
+  - `_is_placeholder` (method, line 298) `def _is_placeholder(value)`
 - Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_exec.py), [`modules/auto_pivot.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/auto_pivot.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/db.py)
 - Imported by: [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/pwn.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/session_ops.py), [`modules/ai_exploit_chain.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/ai_exploit_chain.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py), [`tests/test_phase1_data_gaps.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_phase1_data_gaps.py)
-
-## modules/autonomous_loop.py
-- Doc: Event-driven planner with single-intent workers and shared todos.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `LoopConfig` (class, line 18) `class LoopConfig`
-  - `Intent` (class, line 30) `class Intent`
-  - `TodoItem` (class, line 43) `class TodoItem`
-  - `TodoList` (class, line 51) `class TodoList`
-  - `PlannerState` (class, line 93) `class PlannerState`
-  - `AutonomousLoop` (class, line 152) `class AutonomousLoop`
-  - `__init__` (method, line 54) `def __init__(self)`
-  - `todo_add` (method, line 59) `def todo_add(self, name, requires)`
-  - `todo_done` (method, line 66) `def todo_done(self, name)`
-  - `next_ready` (method, line 78) `def next_ready(self)`
-  - `snapshot` (method, line 87) `def snapshot(self)`
-  - `__init__` (method, line 96) `def __init__(self)`
-  - `todos` (method, line 102) `def todos(self, task_id)`
-  - `plan` (method, line 111) `def plan(self, task_id, directions, config)`
-  - `claim` (method, line 131) `def claim(self, worker, config)`
-  - `complete` (method, line 142) `def complete(self, intent_id)`
-  - `__init__` (method, line 155) `def __init__(self, config)`
-  - `state` (method, line 163) `def state(self)`
-  - `plan` (method, line 167) `def plan(self, task_id, directions)`
-  - `claim` (method, line 171) `def claim(self, worker)`
-  - `complete` (method, line 175) `def complete(self, intent_id, facts)`
-  - `facts_for` (method, line 184) `def facts_for(self, intent_id)`
-- Imported by: [`tests/test_artex_ports_c04_c10.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_artex_ports_c04_c10.py)
 
 ## modules/aws_attacks.py
 - Doc: AWS privilege escalation — IAM enumeration, Lambda backdoors, STS role chaining.
@@ -491,6 +464,28 @@ Pages: [KB_modules.md](Agent-KB_modules), [KB_modules_p2.md](Agent-KB_modules_p2
   - `from_payload_file` (method, line 408) `def from_payload_file(cls, path)`
 - Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/config.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py), [`modules/c2_profile_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/c2_profile_engine.py), [`modules/sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/sleep_obfuscation.py), [`modules/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/socks_proxy.py)
 - Imported by: [`cli/commands/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/bof_registry.py), [`tests/test_beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_beacon_config_builder.py)
+
+## modules/beacon_history.py
+- Doc: Persistent beacon command/result history storage.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `BeaconHistoryConfig` (class, line 28) `class BeaconHistoryConfig`
+  - `sanitize_client_id` (method, line 70) `def sanitize_client_id(client_id)`
+  - `append_record` (method, line 82) `def append_record(record, config)`
+  - `read_records` (method, line 116) `def read_records(client_id, config)`
+  - `records_path` (method, line 145) `def records_path(client_id, config)`
+  - `sessions_dir` (method, line 39) `def sessions_dir(self)`
+  - `records_path` (method, line 43) `def records_path(self, client_id)`
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/logging.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/api_v1.py), [`tests/test_api_v1.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_api_v1.py), [`tests/test_beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_beacon_history.py), [`tests/test_security_lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_security_lazyc2.py)
+
+## modules/bin2img.py
+- Layer: utility
+- Language: py
+- Symbols:
+  - `binario_a_imagen` (function, line 7) `def binario_a_imagen(binario, imagen_input, imagen_output, block_size)`
+  - `main` (function, line 54) `def main()`
 
 
 Next: [KB_modules_p2.md](Agent-KB_modules_p2)
