@@ -7,7 +7,7 @@
 - Symbols:
   - `encrypt_data` (function, line 24) `def encrypt_data(data)`
   - `decrypt_data` (function, line 33) `def decrypt_data(b64_data)`
-- Imported by: [`test/test_commands.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/test_commands.py)
+- Imported by: [`test/test_commands.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/test_commands.py)
 
 ## test/test_commands.py
 - Doc: send_command_via_web: Simula enviar un comando vía interfaz web /issue_command con autenticación...
@@ -29,4 +29,4 @@
   - `test_simulate` (function, line 196) `def test_simulate()`
   - `test_reverse_shell` (function, line 206) `def test_reverse_shell()`
   - `test_shutdown` (function, line 216) `def test_shutdown()`
-- Depends on: [`test/config.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/test/config.py)
+- Depends on: [`test/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/test/config.py)

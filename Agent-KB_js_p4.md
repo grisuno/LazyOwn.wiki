@@ -141,7 +141,7 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `did` (class, line 48)
   - `did` (class, line 48)
   - `as` (class, line 48)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazyown-docker/init.sh)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyown-docker/init.sh)
 
 ## static/js/vis-network.min.js
 - Doc: as: @license vis.js is dual licensed under both  1.
@@ -283,7 +283,7 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `did` (class, line 48)
   - `did` (class, line 48)
   - `as` (class, line 48)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazyown-docker/init.sh)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyown-docker/init.sh)
 
 ## static/js/xterm-addon-fit-0.7.0.js
 - Layer: utility
@@ -364,5 +364,5 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `a` (class, line 1)
   - `n` (class, line 1)
   - `d` (class, line 1)
-- Depends on: [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazyown-docker/init.sh), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/modules/colors.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/claude_md_orchestrator/parser.py)
+- Depends on: [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyown-docker/init.sh), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/colors.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/parser.py)
 

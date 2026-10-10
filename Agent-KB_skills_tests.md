@@ -97,7 +97,7 @@
   - `run` (method, line 145) `def run(self, command, timeout)`
   - `select` (method, line 304) `def select(self, target, phase, context)`
   - `select` (method, line 344) `def select(self, target, phase, context)`
-- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/autonomous_daemon.py)
+- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py)
 
 ## skills/tests/test_facts.py
 - Doc: Tests for lazyown_facts.py — parsers and FactStore.
@@ -141,7 +141,7 @@
   - `test_ingest_xml` (method, line 390) `def test_ingest_xml(self, tmp_path)`
   - `test_ingest_text_crackmapexec` (method, line 416) `def test_ingest_text_crackmapexec(self, tmp_path)`
   - `test_dedup_creds` (method, line 429) `def test_dedup_creds(self, tmp_path)`
-- Depends on: [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_facts.py)
+- Depends on: [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_facts.py)
 
 ## skills/tests/test_harness_e2e.py
 - Doc: End-to-end test for the Claude Code-style harness layer.
@@ -158,7 +158,7 @@
   - `test_metrics` (function, line 300) `def test_metrics(tmp)`
   - `test_integration` (function, line 332) `def test_integration(tmp)`
   - `main` (function, line 391) `def main()`
-- Depends on: [`skills/lazyown_claudemd.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_claudemd.py), [`skills/lazyown_context.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_context.py), [`skills/lazyown_hooks.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_hooks.py), [`skills/lazyown_permissions.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_permissions.py), [`skills/lazyown_session.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_session.py)
+- Depends on: [`skills/lazyown_claudemd.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_claudemd.py), [`skills/lazyown_context.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_context.py), [`skills/lazyown_hooks.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_hooks.py), [`skills/lazyown_permissions.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_permissions.py), [`skills/lazyown_session.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_session.py)
 
 ## skills/tests/test_hive_mind.py
 - Doc: skills/tests/test_hive_mind.py — Tests for hive_mind.py (SOLID refactoring)  All file I/O uses...
@@ -260,7 +260,7 @@
   - `test_list_all_includes_history` (method, line 844) `def test_list_all_includes_history(self)`
   - `test_mcp_hive_recover_no_interrupted` (method, line 862) `def test_mcp_hive_recover_no_interrupted(self)`
   - `_instant_run` (method, line 405) `def _instant_run(self_inner)`
-- Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/hive_mind.py)
+- Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/hive_mind.py)
 
 ## skills/tests/test_mcp_smoke.py
 - Doc: Smoke test for the MCP server: verify all 131 tools are registered.
@@ -272,7 +272,7 @@
   - `test_mcp_wellknown_symbols` (function, line 47) `def test_mcp_wellknown_symbols(mcp)`
   - `test_list_tools_returns_tools` (function, line 61) `def test_list_tools_returns_tools(mcp)`
   - `main` (function, line 92) `def main()`
-- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_mcp.py)
+- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_mcp.py)
 
 ## skills/tests/test_objectives.py
 - Doc: Tests for lazyown_objective.py — ObjectiveStore and SoulUpdater.
@@ -307,7 +307,7 @@
   - `test_soul_updater_patch_replaces_existing` (method, line 274) `def test_soul_updater_patch_replaces_existing(self, tmp_path)`
   - `test_soul_updater_empty_creds_noop` (method, line 285) `def test_soul_updater_empty_creds_noop(self, tmp_path)`
   - `test_soul_updater_appends_new_section` (method, line 293) `def test_soul_updater_appends_new_section(self, tmp_path)`
-- Depends on: [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_objective.py)
+- Depends on: [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_objective.py)
 
 ## skills/tests/test_parquet_db.py
 - Doc: Tests for lazyown_parquet_db.py — ParquetDB.
@@ -347,4 +347,4 @@
   - `test_stable_id_deterministic` (method, line 402) `def test_stable_id_deterministic(self)`
   - `test_stable_id_different_inputs` (method, line 408) `def test_stable_id_different_inputs(self)`
   - `test_stable_id_length` (method, line 414) `def test_stable_id_length(self)`
-- Depends on: [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_parquet_db.py)
+- Depends on: [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_parquet_db.py)

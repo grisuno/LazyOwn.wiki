@@ -1,5 +1,13 @@
 # Subsystem: tools
 
+## tools/contract_check.py
+- Doc: Contract conformance checker for single-file ARTEX port modules.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `check_file` (function, line 19) `def check_file(path)`
+  - `main` (function, line 46) `def main(argv)`
+
 ## tools/extract_cluster.py
 - Doc: Extract a named cluster of do_* methods from a CommandSet module.
 - Layer: utility
@@ -18,7 +26,7 @@
   - `font` (function, line 14) `def font(size)`
   - `render` (function, line 22) `def render(lines, path, hold)`
   - `main` (function, line 70) `def main()`
-- Imported by: [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/tools/gen_demo_gifs_extra.py)
+- Imported by: [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tools/gen_demo_gifs_extra.py)
 
 ## tools/gen_demo_gifs_extra.py
 - Doc: Additional LazyOwn demo GIFs.
@@ -26,4 +34,4 @@
 - Language: py
 - Symbols:
   - `main` (function, line 49) `def main()`
-- Depends on: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/tools/gen_demo_gifs.py)
+- Depends on: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tools/gen_demo_gifs.py)

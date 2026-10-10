@@ -32,7 +32,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_lateral_signals_produce_decisions` (method, line 132) `def test_lateral_signals_produce_decisions(self)`
   - `test_data_signals_produce_decisions` (method, line 146) `def test_data_signals_produce_decisions(self)`
   - `test_decisions_sorted_by_priority` (method, line 161) `def test_decisions_sorted_by_priority(self)`
-- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/modules/reactive_engine.py)
+- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/reactive_engine.py)
 
 ## tests/test_reasoning_stream.py
 - Doc: Tests for cli/reasoning_stream.py.
@@ -52,7 +52,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_format_size_threshold` (function, line 117) `def test_format_size_threshold()`
   - `test_truncate_adds_ellipsis` (function, line 122) `def test_truncate_adds_ellipsis()`
   - `test_latest_reasoning_end_to_end` (function, line 127) `def test_latest_reasoning_end_to_end(tmp_path)`
-- Depends on: [`cli/reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/cli/reasoning_stream.py)
+- Depends on: [`cli/reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/reasoning_stream.py)
 
 ## tests/test_recommendation.py
 - Doc: Behaviour tests for the unified recommendation engine and its signals.
@@ -95,7 +95,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `suggest_next` (method, line 161) `def suggest_next(self, recent_commands, limit)`
   - `get_recommendations` (method, line 169) `def get_recommendations(self, target)`
   - `__init__` (method, line 179) `def __init__(self, kind, name, reason)`
-- Depends on: [`cli/recommendation.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/cli/recommendation.py), [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/cli/recommendation_signals.py)
+- Depends on: [`cli/recommendation.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/recommendation.py), [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/recommendation_signals.py)
 
 ## tests/test_recon_plan.py
 - Doc: Spec coverage for :mod:`cli.recon_plan`.
@@ -136,7 +136,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_renders_one_line_per_item` (method, line 389) `def test_renders_one_line_per_item(self)`
   - `test_renders_friendly_message_when_empty` (method, line 406) `def test_renders_friendly_message_when_empty(self)`
   - `print` (method, line 386) `def print(self, line)`
-- Depends on: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/cli/exploration.py), [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/cli/recon_plan.py)
+- Depends on: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/exploration.py), [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/recon_plan.py)
 
 ## tests/test_report_banners_endpoints.py
 - Doc: Tests for /report and /banners endpoints error handling.
@@ -213,7 +213,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_undefined_macro_raises` (method, line 253) `def test_undefined_macro_raises(self)`
   - `test_unset_variable` (method, line 258) `def test_unset_variable(self)`
   - `test_nested_if` (method, line 267) `def test_nested_if(self)`
-- Depends on: [`modules/resource_script.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/modules/resource_script.py)
+- Depends on: [`modules/resource_script.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/resource_script.py)
 
 ## tests/test_safe_subprocess.py
 - Doc: TDD tests for the safe subprocess runner contract.
@@ -231,7 +231,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_allowed_is_audited` (method, line 84) `def test_allowed_is_audited(self, tmp_path)`
   - `test_empty_reason_rejected` (method, line 94) `def test_empty_reason_rejected(self)`
   - `test_failed_command_returns_nonzero` (method, line 99) `def test_failed_command_returns_nonzero(self)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/core/safe_subprocess.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_subprocess.py)
 
 ## tests/test_safe_subprocess_behavior.py
 - Doc: BDD behavior scenarios for the safe subprocess contract.
@@ -241,7 +241,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_given_argv_when_run_then_executes_without_audit` (function, line 12) `def test_given_argv_when_run_then_executes_without_audit(tmp_path)`
   - `test_given_shell_without_allow_when_called_then_denied` (function, line 22) `def test_given_shell_without_allow_when_called_then_denied(tmp_path)`
   - `test_given_shell_with_allow_and_reason_when_called_then_executes` (function, line 36) `def test_given_shell_with_allow_and_reason_when_called_then_executes(tmp_path)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/core/safe_subprocess.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_subprocess.py)
 
 ## tests/test_scope_bound_auto_gate.py
 - Doc: tests/test_scope_bound_auto_gate.py  Coverage for the fully autonomous engage mode ("real auto...
@@ -285,7 +285,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `run` (method, line 197) `def run(self)`
   - `__init__` (method, line 212) `def __init__(self, target, max_switches_per_step, approval_gate)`
   - `run` (method, line 216) `def run(self)`
-- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/skills/lazyown_policy.py)
+- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/lazyown_policy.py)
 
 ## tests/test_scope_guard.py
 - Doc: Test suite for cli/scope_guard.py.
@@ -335,7 +335,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_decision_is_value_object` (method, line 187) `def test_decision_is_value_object(self)`
   - `test_categories_exist_in_utils` (method, line 197) `def test_categories_exist_in_utils(self)`
   - `boom` (method, line 180) `def boom(_name)`
-- Depends on: [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/cli/scope_guard.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/utils.py)
+- Depends on: [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/scope_guard.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py)
 
 ## tests/test_scope_guard_integration.py
 - Doc: Integration tests for the scope guard wired into LazyOwnShell.
@@ -366,7 +366,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_build_offensive_from_categories` (method, line 139) `def test_build_offensive_from_categories(self)`
   - `_do_offensive` (method, line 144) `def _do_offensive()`
   - `_do_benign` (method, line 147) `def _do_benign()`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/core/console.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/lazyown.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/console.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyown.py)
 
 ## tests/test_security_hardening.py
 - Doc: SDD+TDD+BDD tests for security hardening contracts.
@@ -409,7 +409,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_openssl_conf_uses_setdefault` (method, line 361) `def test_openssl_conf_uses_setdefault(self)`
   - `test_check_auth_returns_false_for_wrong_credentials` (method, line 380) `def test_check_auth_returns_false_for_wrong_credentials(self)`
   - `test_hmac_module_imported_in_lazyc2` (method, line 390) `def test_hmac_module_imported_in_lazyc2(self)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/core/safe_subprocess.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/f888cc8541c00c91109fe7af7a3ec5228be576b4/modules/db.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/core/safe_subprocess.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/db.py)
 
 ## tests/test_security_hardening_v2.py
 - Doc: SDD+TDD+BDD tests for security hardening batch v2.
