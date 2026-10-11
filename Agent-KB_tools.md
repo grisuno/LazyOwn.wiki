@@ -26,7 +26,7 @@
   - `font` (function, line 14) `def font(size)`
   - `render` (function, line 22) `def render(lines, path, hold)`
   - `main` (function, line 70) `def main()`
-- Imported by: [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tools/gen_demo_gifs_extra.py)
+- Imported by: [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tools/gen_demo_gifs_extra.py)
 
 ## tools/gen_demo_gifs_extra.py
 - Doc: Additional LazyOwn demo GIFs.
@@ -34,4 +34,4 @@
 - Language: py
 - Symbols:
   - `main` (function, line 49) `def main()`
-- Depends on: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tools/gen_demo_gifs.py)
+- Depends on: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tools/gen_demo_gifs.py)

@@ -4,7 +4,7 @@
 - Doc: Public API for the claude_md_orchestrator skill.
 - Layer: utility
 - Language: py
-- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/orchestrator.py)
+- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/orchestrator.py)
 
 ## skills/claude_md_orchestrator/bdd_agent.py
 - Doc: Behavior-Driven Development agent.
@@ -19,7 +19,7 @@
   - `_ensure_init` (method, line 130) `def _ensure_init(config)`
   - `_run_pytest` (method, line 138) `def _run_pytest(test_path, cwd)`
   - `run` (method, line 151) `def run(contract, spec, suite, config)`
-- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/tdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/tdd_agent.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/validators.py)
+- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/tdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/tdd_agent.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/validators.py)
 
 ## skills/claude_md_orchestrator/boy_scout.py
 - Doc: Boy Scout refactor pass.
@@ -31,21 +31,21 @@
   - `_render_proposal` (method, line 73) `def _render_proposal(contract, findings)`
   - `run` (method, line 90) `def run(state, config)`
   - `write_report` (method, line 110) `def write_report(report, config)`
-- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/validators.py)
+- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/validators.py)
 
 ## skills/claude_md_orchestrator/cicd_agent.py
 - Doc: CI and CD agent.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `CicdResult` (class, line 70) `class CicdResult`
-  - `_slug` (method, line 90) `def _slug(contract)`
-  - `_git` (method, line 96) `def _git()`
-  - `_ensure_branch` (method, line 107) `def _ensure_branch(contract, config)`
-  - `_render_pipeline` (method, line 133) `def _render_pipeline(contract, spec, config)`
-  - `_render_pr_body` (method, line 143) `def _render_pr_body(contract, spec, report)`
-  - `run` (method, line 176) `def run(contract, spec, report, config)`
-- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py)
+  - `CicdResult` (class, line 71) `class CicdResult`
+  - `_slug` (method, line 91) `def _slug(contract)`
+  - `_git` (method, line 97) `def _git()`
+  - `_ensure_branch` (method, line 108) `def _ensure_branch(contract, config)`
+  - `_render_pipeline` (method, line 134) `def _render_pipeline(contract, spec, config)`
+  - `_render_pr_body` (method, line 144) `def _render_pr_body(contract, spec, report)`
+  - `run` (method, line 177) `def run(contract, spec, report, config)`
+- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py)
 
 ## skills/claude_md_orchestrator/config.py
 - Doc: Centralized configuration for the claude_md_orchestrator skill.
@@ -67,7 +67,7 @@
   - `docs_dir` (method, line 142) `def docs_dir(self)`
   - `logs_dir` (method, line 146) `def logs_dir(self)`
   - `log_path` (method, line 150) `def log_path(self)`
-- Imported by: [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/__init__.py), [`skills/claude_md_orchestrator/bdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/bdd_agent.py), [`skills/claude_md_orchestrator/boy_scout.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/boy_scout.py), [`skills/claude_md_orchestrator/cicd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/cicd_agent.py), [`skills/claude_md_orchestrator/documentation_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/documentation_agent.py), [`skills/claude_md_orchestrator/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/orchestrator.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/parser.py), [`skills/claude_md_orchestrator/reviewer_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/reviewer_agent.py), [`skills/claude_md_orchestrator/sdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/sdd_agent.py), [`skills/claude_md_orchestrator/tdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/tdd_agent.py)
+- Imported by: [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/__init__.py), [`skills/claude_md_orchestrator/bdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/bdd_agent.py), [`skills/claude_md_orchestrator/boy_scout.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/boy_scout.py), [`skills/claude_md_orchestrator/cicd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/cicd_agent.py), [`skills/claude_md_orchestrator/documentation_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/documentation_agent.py), [`skills/claude_md_orchestrator/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/orchestrator.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/parser.py), [`skills/claude_md_orchestrator/reviewer_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/reviewer_agent.py), [`skills/claude_md_orchestrator/sdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/sdd_agent.py), [`skills/claude_md_orchestrator/tdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/tdd_agent.py)
 
 ## skills/claude_md_orchestrator/documentation_agent.py
 - Doc: Documentation agent.
@@ -81,7 +81,7 @@
   - `_render` (method, line 68) `def _render(contract, spec, report)`
   - `_wrap` (method, line 118) `def _wrap(body)`
   - `run` (method, line 123) `def run(contract, spec, report, config)`
-- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py)
+- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py)
 
 ## skills/claude_md_orchestrator/models.py
 - Doc: Data models for the claude_md_orchestrator skill.
@@ -120,8 +120,8 @@
   - `from_dict` (method, line 450) `def from_dict(cls, data)`
   - `save` (method, line 459) `def save(self, path)`
   - `load` (method, line 467) `def load(cls, path)`
-- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/enum.py)
-- Imported by: [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/__init__.py), [`skills/claude_md_orchestrator/bdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/bdd_agent.py), [`skills/claude_md_orchestrator/boy_scout.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/boy_scout.py), [`skills/claude_md_orchestrator/cicd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/cicd_agent.py), [`skills/claude_md_orchestrator/documentation_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/documentation_agent.py), [`skills/claude_md_orchestrator/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/orchestrator.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/parser.py), [`skills/claude_md_orchestrator/reviewer_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/reviewer_agent.py), [`skills/claude_md_orchestrator/sdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/sdd_agent.py), [`skills/claude_md_orchestrator/tdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/tdd_agent.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/validators.py)
+- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/cli/commands/enum.py)
+- Imported by: [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/__init__.py), [`skills/claude_md_orchestrator/bdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/bdd_agent.py), [`skills/claude_md_orchestrator/boy_scout.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/boy_scout.py), [`skills/claude_md_orchestrator/cicd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/cicd_agent.py), [`skills/claude_md_orchestrator/documentation_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/documentation_agent.py), [`skills/claude_md_orchestrator/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/orchestrator.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/parser.py), [`skills/claude_md_orchestrator/reviewer_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/reviewer_agent.py), [`skills/claude_md_orchestrator/sdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/sdd_agent.py), [`skills/claude_md_orchestrator/tdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/tdd_agent.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/validators.py)
 
 ## skills/claude_md_orchestrator/orchestrator.py
 - Doc: Orchestrator that wires the agents into a deterministic pipeline.
@@ -149,8 +149,8 @@
   - `_build_parser` (method, line 324) `def _build_parser()`
   - `_load_seed_contracts` (method, line 365) `def _load_seed_contracts(args, options)`
   - `main` (method, line 393) `def main(argv)`
-- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/parser.py)
-- Imported by: [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/__init__.py)
+- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/parser.py)
+- Imported by: [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/__init__.py)
 
 ## skills/claude_md_orchestrator/parser.py
 - Doc: Parser that turns a CLAUDE.md into actionable contracts.
@@ -170,8 +170,8 @@
   - `load_contracts` (method, line 225) `def load_contracts(config, seeds)`
   - `__post_init__` (method, line 51) `def __post_init__(self)`
   - `flush_body` (method, line 97) `def flush_body()`
-- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py)
-- Imported by: [`pwntomate.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/pwntomate.py), [`skills/claude_md_orchestrator/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/orchestrator.py), [`static/js/xterm.js`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/static/js/xterm.js), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/utils.py)
+- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py)
+- Imported by: [`pwntomate.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/pwntomate.py), [`skills/claude_md_orchestrator/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/orchestrator.py), [`static/js/xterm.js`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/static/js/xterm.js), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/utils.py)
 
 ## skills/claude_md_orchestrator/reviewer_agent.py
 - Doc: Code Reviewer and Quality Assurance agent.
@@ -188,7 +188,7 @@
   - `_run_pytest` (method, line 160) `def _run_pytest(targets, cwd)`
   - `run` (method, line 171) `def run(state, config)`
   - `write_report` (method, line 225) `def write_report(report, config)`
-- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/validators.py)
+- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/validators.py)
 
 ## skills/claude_md_orchestrator/sdd_agent.py
 - Doc: Spec-Driven Development agent.
@@ -201,7 +201,7 @@
   - `_render_yaml` (method, line 130) `def _render_yaml(spec)`
   - `_ask_llm` (method, line 148) `def _ask_llm(contract, backend)`
   - `run` (method, line 204) `def run(contract, config)`
-- Depends on: [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/modules/llm_factory.py), [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/validators.py)
+- Depends on: [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/modules/llm_factory.py), [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/validators.py)
 
 ## skills/claude_md_orchestrator/tdd_agent.py
 - Doc: Test-Driven Development agent.
@@ -215,8 +215,8 @@
   - `_run_pytest` (method, line 154) `def _run_pytest(test_path, cwd)`
   - `run` (method, line 175) `def run(contract, spec, config)`
   - `read_test_source` (method, line 228) `def read_test_source(test_path)`
-- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/validators.py)
-- Imported by: [`skills/claude_md_orchestrator/bdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/bdd_agent.py)
+- Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/validators.py)
+- Imported by: [`skills/claude_md_orchestrator/bdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/bdd_agent.py)
 
 ## skills/claude_md_orchestrator/validators.py
 - Doc: DoD validators for every artifact the orchestrator produces.
@@ -238,5 +238,5 @@
   - `check_spec` (method, line 350) `def check_spec(spec, min_sad_paths)`
   - `passed` (method, line 76) `def passed(self)`
   - `blocks` (method, line 80) `def blocks(self)`
-- Depends on: [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/models.py)
-- Imported by: [`skills/claude_md_orchestrator/bdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/bdd_agent.py), [`skills/claude_md_orchestrator/boy_scout.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/boy_scout.py), [`skills/claude_md_orchestrator/reviewer_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/reviewer_agent.py), [`skills/claude_md_orchestrator/sdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/sdd_agent.py), [`skills/claude_md_orchestrator/tdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/skills/claude_md_orchestrator/tdd_agent.py)
+- Depends on: [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/models.py)
+- Imported by: [`skills/claude_md_orchestrator/bdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/bdd_agent.py), [`skills/claude_md_orchestrator/boy_scout.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/boy_scout.py), [`skills/claude_md_orchestrator/reviewer_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/reviewer_agent.py), [`skills/claude_md_orchestrator/sdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/sdd_agent.py), [`skills/claude_md_orchestrator/tdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/skills/claude_md_orchestrator/tdd_agent.py)

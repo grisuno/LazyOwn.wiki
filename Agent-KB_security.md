@@ -3,7 +3,7 @@
 ## lazyc2/security/__init__.py
 - Layer: utility
 - Language: py
-- Imported by: [`tests/test_security_lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_security_lazyc2.py)
+- Imported by: [`tests/test_security_lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_security_lazyc2.py)
 
 ## lazyc2/security/command_allowlist.py
 - Doc: Command allowlist policy for the LazyOwn C2 ``/api/run`` endpoint.
@@ -18,14 +18,14 @@
   - `allowed` (method, line 94) `def allowed(self)`
   - `check` (method, line 98) `def check(self, command)`
   - `_audit` (method, line 126) `def _audit(self, decision, command)`
-- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/cli/commands/enum.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`tests/test_command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_command_allowlist.py), [`tests/test_command_allowlist_behavior.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_command_allowlist_behavior.py)
+- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/cli/commands/enum.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2.py), [`tests/test_command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_command_allowlist.py), [`tests/test_command_allowlist_behavior.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_command_allowlist_behavior.py)
 
 ## lazyc2/security/constants.py
 - Doc: Security constants and validation patterns for the LazyOwn C2 web layer.
 - Layer: utility
 - Language: py
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`lazyc2/security/html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/html_sanitizer.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/services.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/validators.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2.py), [`lazyc2/security/html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/security/html_sanitizer.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/security/services.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/security/validators.py)
 
 ## lazyc2/security/cors.py
 - Doc: CORS origin allowlist policy for the LazyOwn C2 web layer.
@@ -47,7 +47,7 @@
   - `_clean` (method, line 175) `def _clean(candidates)`
   - `_dev_fallback_origins` (method, line 185) `def _dev_fallback_origins(self)`
   - `_dev_fallback` (method, line 193) `def _dev_fallback(self)`
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`tests/test_cors_behavior.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_cors_behavior.py), [`tests/test_cors_policy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_cors_policy.py), [`tests/test_cors_socketio_regression.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_cors_socketio_regression.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2.py), [`tests/test_cors_behavior.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_cors_behavior.py), [`tests/test_cors_policy.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_cors_policy.py), [`tests/test_cors_socketio_regression.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_cors_socketio_regression.py)
 
 ## lazyc2/security/csrf.py
 - Doc: CSRF protection policy for the LazyOwn C2 web layer.
@@ -65,7 +65,7 @@
   - `is_exempt` (method, line 147) `def is_exempt(self, path)`
   - `extract_token` (method, line 163) `def extract_token(self, request)`
   - `check_request` (method, line 182) `def check_request(self, session_id, request)`
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/blueprints/addons.py), [`tests/test_csrf_behavior.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_csrf_behavior.py), [`tests/test_csrf_policy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_csrf_policy.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2.py), [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/blueprints/addons.py), [`tests/test_csrf_behavior.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_csrf_behavior.py), [`tests/test_csrf_policy.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_csrf_policy.py)
 
 ## lazyc2/security/html_sanitizer.py
 - Doc: HTML sanitizer backed by ``bleach`` for the LazyOwn C2 web layer.
@@ -74,8 +74,8 @@
 - Symbols:
   - `_strip_dangerous_blocks` (function, line 62) `def _strip_dangerous_blocks(raw_html)`
   - `sanitize_html` (function, line 78) `def sanitize_html(raw_html, allowed_tags, allowed_attributes)`
-- Depends on: [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/constants.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`tests/test_html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_html_sanitizer.py)
+- Depends on: [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/security/constants.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2.py), [`tests/test_html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_html_sanitizer.py)
 
 ## lazyc2/security/https_redirect.py
 - Doc: HTTPS redirect policy for the LazyOwn C2 web layer.
@@ -87,7 +87,7 @@
   - `__init__` (method, line 51) `def __init__(self, env, enabled)`
   - `enabled` (method, line 56) `def enabled(self)`
   - `evaluate` (method, line 60) `def evaluate(self, request)`
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`tests/test_https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_https_redirect.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2.py), [`tests/test_https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_https_redirect.py)
 
 ## lazyc2/security/services.py
 - Doc: Security services for the LazyOwn C2 web layer.
@@ -110,8 +110,8 @@
   - `get_or_generate` (method, line 161) `def get_or_generate(self)`
   - `__init__` (method, line 189) `def __init__(self, max_size_bytes)`
   - `validate` (method, line 192) `def validate(self, content_length)`
-- Depends on: [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/constants.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/validators.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/app_factory.py), [`tests/test_security_lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_security_lazyc2.py)
+- Depends on: [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/security/constants.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/security/validators.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2.py), [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/app_factory.py), [`tests/test_security_lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_security_lazyc2.py)
 
 ## lazyc2/security/trusted_proxy.py
 - Doc: Trusted proxy resolver for the LazyOwn C2 web layer.
@@ -123,7 +123,7 @@
   - `trusted_count` (method, line 53) `def trusted_count(self)`
   - `client_ip` (method, line 57) `def client_ip(self, remote_addr, x_forwarded_for)`
   - `is_operator` (method, line 80) `def is_operator(self, ip)`
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`tests/test_trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_trusted_proxy.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2.py), [`tests/test_trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_trusted_proxy.py)
 
 ## lazyc2/security/validators.py
 - Doc: Input validators for the LazyOwn C2 web layer.
@@ -139,5 +139,5 @@
   - `validate_upload_size` (function, line 134) `def validate_upload_size(content_length)`
   - `validate_file_path_within_base` (function, line 150) `def validate_file_path_within_base(file_path, base_dir)`
   - `resolve_contained_file_path` (function, line 174) `def resolve_contained_file_path(raw_url, base_dir)`
-- Depends on: [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/constants.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/lazyc2/security/services.py), [`tests/test_security_lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_security_lazyc2.py), [`tests/test_short_url_file_containment.py`](https://github.com/grisuno/LazyOwn/blob/1447b977a3977cc62b955136c6f4a022cda855cb/tests/test_short_url_file_containment.py)
+- Depends on: [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/security/constants.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2.py), [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/blueprints/phishing.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/security/services.py), [`tests/test_security_lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_security_lazyc2.py), [`tests/test_short_url_file_containment.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_short_url_file_containment.py)
