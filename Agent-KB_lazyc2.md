@@ -3,7 +3,7 @@
 ## lazyc2/__init__.py
 - Layer: utility
 - Language: py
-- Imported by: [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/blueprints/auth.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/extensions/users.py)
+- Imported by: [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/blueprints/auth.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/extensions/users.py)
 
 ## lazyc2/addon_creator.py
 - Doc: LazyAddon creator contract for the LazyOwn C2 web interface.
@@ -48,7 +48,7 @@
   - `load` (method, line 951) `def load(self, name)`
   - `delete` (method, line 974) `def delete(self, name)`
   - `list_all` (method, line 990) `def list_all(self)`
-- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/blueprints/addons.py), [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_addon_creator.py), [`tests/test_placeholder_coverage.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/tests/test_placeholder_coverage.py)
+- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/blueprints/addons.py), [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/tests/test_addon_creator.py), [`tests/test_placeholder_coverage.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/tests/test_placeholder_coverage.py)
 
 ## lazyc2/app_factory.py
 - Doc: Flask application factory for the LazyOwn C2 server.
@@ -64,7 +64,7 @@
   - `_handle_405` (function, line 156) `def _handle_405(_error)`
   - `_handle_exception` (function, line 160) `def _handle_exception(error)`
   - `_add_security_headers` (function, line 167) `def _add_security_headers(response)`
-- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/core/api_authz.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/blueprints/__init__.py), [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/extensions/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/lazyc2/security/services.py)
+- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/api_authz.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/blueprints/__init__.py), [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/extensions/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/security/services.py)
 
 ## lazyc2/models.py
 - Doc: C2 data models extracted from lazyc2.py.
@@ -73,10 +73,10 @@
 - Symbols:
   - `User` (class, line 16) `class User(UserMixin)`
   - `__init__` (method, line 17) `def __init__(self, user_data)`
-- Depends on: [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/modules/lazy_rbac.py)
+- Depends on: [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/lazy_rbac.py)
 
 ## lazyc2/state.py
 - Doc: Global C2 server state — namespace for shared mutable objects.
 - Layer: utility
 - Language: py
-- Imported by: [`static/js/jquery-3.5.1.slim.min.js`](https://github.com/grisuno/LazyOwn/blob/269ed7778347af4d74406d8df8af7ab6e0b91222/static/js/jquery-3.5.1.slim.min.js)
+- Imported by: [`static/js/jquery-3.5.1.slim.min.js`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/static/js/jquery-3.5.1.slim.min.js)
