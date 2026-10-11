@@ -59,7 +59,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_model_slots_registered_with_factory_defaults` (method, line 299) `def test_model_slots_registered_with_factory_defaults(self)`
   - `test_provider_key_slots_sensitive` (method, line 313) `def test_provider_key_slots_sensitive(self)`
   - `test_ollama_host_registered` (method, line 319) `def test_ollama_host_registered(self)`
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/assign.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/payload_schema.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/llm_factory.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/assign.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/payload_schema.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/llm_factory.py)
 
 ## tests/test_phase1_data_gaps.py
 - Doc: Phase 1 data-gap closure: SDD + TDD + BDD tests.
@@ -121,7 +121,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_credential_aware_rank_boosts_credential_reuse` (method, line 526) `def test_credential_aware_rank_boosts_credential_reuse(self)`
   - `test_credential_aware_rank_handles_empty_creds` (method, line 543) `def test_credential_aware_rank_handles_empty_creds(self)`
   - `test_recon_to_world_model_to_recommendation` (method, line 563) `def test_recon_to_world_model_to_recommendation(self, world_model, parser)`
-- Depends on: [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/recommendation_signals.py), [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/autonomous_exploit_engine.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/obs_parser.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/world_model.py)
+- Depends on: [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/recommendation_signals.py), [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/autonomous_exploit_engine.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/obs_parser.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/world_model.py)
 
 ## tests/test_phase_labels.py
 - Doc: Tests for cli.phase_labels — canonical phase display labels contract.
@@ -133,7 +133,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_phase_label_keys_cover_command_index_phases` (function, line 26) `def test_phase_label_keys_cover_command_index_phases()`
   - `test_contextual_help_reuses_canonical_labels` (function, line 32) `def test_contextual_help_reuses_canonical_labels()`
   - `test_tips_engine_reuses_canonical_labels` (function, line 38) `def test_tips_engine_reuses_canonical_labels()`
-- Depends on: [`cli/contextual_help.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/contextual_help.py), [`cli/phase_labels.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/phase_labels.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/tips_engine.py)
+- Depends on: [`cli/contextual_help.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/contextual_help.py), [`cli/phase_labels.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/phase_labels.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/tips_engine.py)
 
 ## tests/test_pipeline_engine.py
 - Doc: tests/test_pipeline_engine.py  Coverage for Pillar 3 (declarative pipelines)...
@@ -205,7 +205,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_example_pipelines_validate` (method, line 769) `def test_example_pipelines_validate(self)`
   - `__init__` (method, line 370) `def __init__(self)`
   - `narrate` (method, line 373) `def narrate(self, kind, target, message, payload, severity)`
-- Depends on: [`modules/pipeline_engine.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/pipeline_engine.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/skills/autonomous_daemon.py)
+- Depends on: [`modules/pipeline_engine.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/pipeline_engine.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/skills/autonomous_daemon.py)
 
 ## tests/test_placeholder_coverage.py
 - Doc: Placeholder coverage across every registry that resolves ``{tokens}``.
@@ -220,7 +220,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_addon_tokens_resolve` (function, line 74) `def test_addon_tokens_resolve()`
   - `test_addon_tokens_resolve_at_runtime` (function, line 94) `def test_addon_tokens_resolve_at_runtime()`
   - `test_required_params_exist_live` (function, line 118) `def test_required_params_exist_live()`
-- Depends on: [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/payload_schema.py), [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/lazyc2/addon_creator.py)
+- Depends on: [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/payload_schema.py), [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/lazyc2/addon_creator.py)
 
 ## tests/test_plugin_loader_safety.py
 - Doc: Marketplace placeholder substitution must be shell-safe.
@@ -252,7 +252,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_corrupt_store_reads_empty` (function, line 79) `def test_corrupt_store_reads_empty(tmp_path)`
   - `test_format_rating` (function, line 85) `def test_format_rating()`
   - `test_read_metadata_tier` (function, line 91) `def test_read_metadata_tier(tmp_path)`
-- Depends on: [`cli/plugin_tiers.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/plugin_tiers.py)
+- Depends on: [`cli/plugin_tiers.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/plugin_tiers.py)
 
 ## tests/test_profiles.py
 - Doc: Tests for runtime install profiles (``core.profiles``).
@@ -270,7 +270,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_light_lock_is_a_subset_of_full_lock` (method, line 79) `def test_light_lock_is_a_subset_of_full_lock()`
   - `test_light_lock_drops_analytics_and_ai` (method, line 88) `def test_light_lock_drops_analytics_and_ai()`
   - `__init__` (method, line 27) `def __init__(self, import_name)`
-- Depends on: [`core/profiles.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/profiles.py)
+- Depends on: [`core/profiles.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/profiles.py)
 
 ## tests/test_prompt_readline_markers.py
 - Doc: Regression tests for readline marker handling in the Neon Box prompt.
@@ -285,7 +285,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_render_prompt_raw_has_no_markers` (function, line 70) `def test_render_prompt_raw_has_no_markers()`
   - `test_strip_readline_markers_restores_raw` (function, line 79) `def test_strip_readline_markers_restores_raw()`
   - `test_stripped_prompt_matches_box_shape` (function, line 87) `def test_stripped_prompt_matches_box_shape()`
-- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/banner_config.py)
+- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/banner_config.py)
 
 ## tests/test_prompt_refresh.py
 - Doc: Contract tests for live prompt refresh after a payload change.
@@ -301,7 +301,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_render_prompt_includes_rhost` (function, line 65) `def test_render_prompt_includes_rhost()`
   - `test_no_bracket_replace_hack` (function, line 71) `def test_no_bracket_replace_hack()`
   - `test_rhost_commands_use_refresh_prompt` (function, line 78) `def test_rhost_commands_use_refresh_prompt()`
-- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/banner_config.py), [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/_base.py)
+- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/banner_config.py), [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/commands/_base.py)
 
 ## tests/test_pwntomate_tools.py
 - Doc: Regression guard for pwntomate tool templates (tools/*.tool).
@@ -346,10 +346,10 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `__init__` (method, line 47) `def __init__(self)`
   - `list_tools` (method, line 50) `def list_tools(self)`
   - `call_tool` (method, line 53) `def call_tool(self)`
-- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/skills/lazyown_mcp.py)
+- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/skills/lazyown_mcp.py)
 
 ## tests/test_reactive_engine_semantic.py
-- Doc: Tests for the semantic context advisor in `[`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/reactive_engine.py)`.
+- Doc: Tests for the semantic context advisor in `[`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/reactive_engine.py)`.
 - Layer: testing
 - Language: py
 - Symbols:
@@ -366,7 +366,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `query` (method, line 41) `def query(self, text, n)`
   - `_ExplodingRAG` (class, line 188) `class _ExplodingRAG`
   - `query` (method, line 191) `def query(self, text, n)`
-- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/reactive_engine.py)
+- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/reactive_engine.py)
 
 ## tests/test_reactive_hints.py
 - Doc: Tests for cli/reactive_hints.py.
@@ -404,7 +404,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_exception_in_advisor_does_not_propagate` (method, line 142) `def test_exception_in_advisor_does_not_propagate(self)`
   - `test_all_skip_commands_are_skipped` (method, line 149) `def test_all_skip_commands_are_skipped(self, advisor_with_three_hints)`
   - `test_limit_is_passed_to_advisor` (method, line 155) `def test_limit_is_passed_to_advisor(self, advisor_with_three_hints)`
-- Depends on: [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/reactive_hints.py)
+- Depends on: [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/reactive_hints.py)
 
 ## tests/test_reactive_hints_expanded.py
 - Doc: Tests for cli.reactive_hints — expanded kill-chain tables.
@@ -438,7 +438,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_os_windows_detection` (method, line 169) `def test_os_windows_detection(self)`
   - `test_after_trigger` (method, line 175) `def test_after_trigger(self)`
   - `test_phase_in_trigger` (method, line 181) `def test_phase_in_trigger(self)`
-- Depends on: [`cli/protips.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/protips.py), [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/reactive_hints.py)
+- Depends on: [`cli/protips.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/protips.py), [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/reactive_hints.py)
 
 ## tests/test_reactive_lateral_data.py
 - Doc: Tests for new reactive engine matchers.
@@ -471,7 +471,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_lateral_signals_produce_decisions` (method, line 132) `def test_lateral_signals_produce_decisions(self)`
   - `test_data_signals_produce_decisions` (method, line 146) `def test_data_signals_produce_decisions(self)`
   - `test_decisions_sorted_by_priority` (method, line 161) `def test_decisions_sorted_by_priority(self)`
-- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/reactive_engine.py)
+- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/reactive_engine.py)
 
 ## tests/test_reasoning_stream.py
 - Doc: Tests for cli/reasoning_stream.py.
@@ -491,7 +491,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_format_size_threshold` (function, line 117) `def test_format_size_threshold()`
   - `test_truncate_adds_ellipsis` (function, line 122) `def test_truncate_adds_ellipsis()`
   - `test_latest_reasoning_end_to_end` (function, line 127) `def test_latest_reasoning_end_to_end(tmp_path)`
-- Depends on: [`cli/reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/reasoning_stream.py)
+- Depends on: [`cli/reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/reasoning_stream.py)
 
 
 Next: [KB_tests_p12.md](Agent-KB_tests_p12)
