@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 55 file(s) rooted at `static/js` with dominant language py (cohesion 0.42). Central symbols: `A`, `As`, `B`, `BUFFER`, `BackgroundSize`, `Be`, `BeaconConfig`, `BeaconConfigBuilder`. Core file: [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/static/js/html2pdf.bundle.min.js) (695 symbols). Documented purpose: ``assign`` business logic.  Extracted from :class:`LazyOwnShell.do_assign` so the persistence and validation behaviour can be unit-tested without booting the cm.
+This community groups 55 file(s) rooted at `static/js` with dominant language py (cohesion 0.42). Central symbols: `A`, `As`, `B`, `BUFFER`, `BackgroundSize`, `Be`, `BeaconConfig`, `BeaconConfigBuilder`. Core file: [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/static/js/html2pdf.bundle.min.js) (695 symbols). Documented purpose: ``assign`` business logic.  Extracted from :class:`LazyOwnShell.do_assign` so the persistence and validation behaviour can be unit-tested without booting the cm.
 
 ## Files
 
@@ -12,112 +12,112 @@ This community groups 55 file(s) rooted at `static/js` with dominant language py
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`static/js/3d-force-graph-1.73.4.min.js`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/static/js/3d-force-graph-1.73.4.min.js) | js | utility | 176 | yes |
-| [`static/js/bootstrap-4.5.2.min.js`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/static/js/bootstrap-4.5.2.min.js) | js | infrastructure | 7 | yes |
-| [`static/js/bootstrap-5.3.0.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/static/js/bootstrap-5.3.0.bundle.min.js) | js | infrastructure | 28 | yes |
+| [`static/js/3d-force-graph-1.73.4.min.js`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/static/js/3d-force-graph-1.73.4.min.js) | js | utility | 176 | yes |
+| [`static/js/bootstrap-4.5.2.min.js`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/static/js/bootstrap-4.5.2.min.js) | js | infrastructure | 7 | yes |
+| [`static/js/bootstrap-5.3.0.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/static/js/bootstrap-5.3.0.bundle.min.js) | js | infrastructure | 28 | yes |
 
 ### `tests` (11 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_aes_key_propagation.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/tests/test_aes_key_propagation.py) | py | testing | 12 | yes |
-| [`tests/test_beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/tests/test_beacon_config_builder.py) | py | testing | 16 | yes |
-| [`tests/test_bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/tests/test_bof_registry.py) | py | testing | 51 | yes |
+| [`tests/test_aes_key_propagation.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/tests/test_aes_key_propagation.py) | py | testing | 12 | yes |
+| [`tests/test_beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/tests/test_beacon_config_builder.py) | py | testing | 16 | yes |
+| [`tests/test_bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/tests/test_bof_registry.py) | py | testing | 51 | yes |
 
 ### `modules` (8 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`modules/auto_purple.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/auto_purple.py) | py | utility | 40 | yes |
-| [`modules/beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/beacon_config_builder.py) | py | infrastructure | 14 | yes |
-| [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/bof_registry.py) | py | utility | 43 | yes |
+| [`modules/auto_purple.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/auto_purple.py) | py | utility | 40 | yes |
+| [`modules/beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/beacon_config_builder.py) | py | infrastructure | 14 | yes |
+| [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/bof_registry.py) | py | utility | 43 | yes |
 
 ### `cli/commands` (7 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`cli/commands/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py) | py | utility | 12 | yes |
-| [`cli/commands/c2_profile.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/c2_profile.py) | py | utility | 5 | yes |
+| [`cli/commands/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py) | py | utility | 12 | yes |
+| [`cli/commands/c2_profile.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/c2_profile.py) | py | utility | 5 | yes |
 
 ### `core` (6 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/config.py) | py | infrastructure | 17 | yes |
-| [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/defaults.py) | py | utility | 8 | yes |
+| [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/config.py) | py | infrastructure | 17 | yes |
+| [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/defaults.py) | py | utility | 8 | yes |
 
 ### `cli` (4 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/assign.py) | py | utility | 1 | yes |
-| [`cli/session_resumer.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/session_resumer.py) | py | utility | 6 | yes |
+| [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/assign.py) | py | utility | 1 | yes |
+| [`cli/session_resumer.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/session_resumer.py) | py | utility | 6 | yes |
 
 ### `.` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`key.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/key.py) | py | utility | 1 | no |
+| [`key.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/key.py) | py | utility | 1 | no |
 
 ### `contrib/legacy` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`contrib/legacy/lazybinenc.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/contrib/legacy/lazybinenc.py) | py | utility | 2 | no |
+| [`contrib/legacy/lazybinenc.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/contrib/legacy/lazybinenc.py) | py | utility | 2 | no |
 
 ### `lazyc2` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`lazyc2/state.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/state.py) | py | utility | 0 | yes |
+| [`lazyc2/state.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/lazyc2/state.py) | py | utility | 0 | yes |
 
 ### `lazyc2/blueprints` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/blueprints/api.py) | py | presentation | 10 | yes |
+| [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/lazyc2/blueprints/api.py) | py | presentation | 10 | yes |
 
 ### `lazyown-docker` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyown-docker/init.sh) | sh | utility | 0 | no |
+| [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/lazyown-docker/init.sh) | sh | utility | 0 | no |
 
 *... and 35 more files in this community.*
 
 
 ## Key Symbols
 
-- `apply_assign` (function, [`cli/assign.py:36`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/assign.py#L36)) `def apply_assign(params, key, value)` - Validate, mutate and persist a single payload assignment.
-- `BofMarketplaceCommandSet` (class, [`cli/commands/bof_registry.py:29`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L29)) `class BofMarketplaceCommandSet(LazyOwnCommandSet)` - BOF marketplace: search, install, info, list, run BOFs on beacons.
-- `_ensure_staging_dir` (method, [`cli/commands/bof_registry.py:36`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L36)) `def _ensure_staging_dir()` - Create and return the BOF staging directory path.
-- `_find_bof_object` (method, [`cli/commands/bof_registry.py:42`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L42)) `def _find_bof_object(bof_name)` - Find a compiled .o file for a BOF across all known source trees.
-- `_stage_bof` (method, [`cli/commands/bof_registry.py:71`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L71)) `def _stage_bof(self, bof_name)` - Find a compiled BOF object and stage it to sessions/temp_uploads/bofs/.
-- `_queue_command_on_c2` (method, [`cli/commands/bof_registry.py:89`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L89)) `def _queue_command_on_c2(self, client_id, command)` - Send a command to a connected beacon via the C2's issue_command endpoint.
-- `do_bof_search` (method, [`cli/commands/bof_registry.py:142`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L142)) `def do_bof_search(self, line)` - Search the BOF catalog by keyword.
-- `do_bof_info` (method, [`cli/commands/bof_registry.py:163`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L163)) `def do_bof_info(self, line)` - Show detailed information about a BOF.
-- `do_bof_install` (method, [`cli/commands/bof_registry.py:196`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L196)) `def do_bof_install(self, line)` - Install and compile a BOF, staging it for beacon delivery.
-- `do_bof_run` (method, [`cli/commands/bof_registry.py:226`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L226)) `def do_bof_run(self, line)` - Execute a BOF on a connected beacon.
-- `do_bof_uninstall` (method, [`cli/commands/bof_registry.py:267`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L267)) `def do_bof_uninstall(self, line)` - Uninstall a BOF and remove its staged file.
-- `do_bof_list` (method, [`cli/commands/bof_registry.py:289`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L289)) `def do_bof_list(self, line)` - List all installed and staged BOFs.
-- `do_bof_catalog` (method, [`cli/commands/bof_registry.py:321`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py#L321)) `def do_bof_catalog(self, line)` - List all BOFs available in the curated catalog.
-- `C2ProfileCommandSet` (class, [`cli/commands/c2_profile.py:18`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/c2_profile.py#L18)) `class C2ProfileCommandSet(LazyOwnCommandSet)` - Extended C2 profile commands: TLS, DNS, SMB, WebSocket profiles.
-- `do_c2_profiles` (method, [`cli/commands/c2_profile.py:25`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/c2_profile.py#L25)) `def do_c2_profiles(self, line)` - List all available C2 transport profiles.
-- `do_c2_tls` (method, [`cli/commands/c2_profile.py:50`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/c2_profile.py#L50)) `def do_c2_tls(self, line)` - Display the current TLS C2 profile.
-- `do_c2_dns` (method, [`cli/commands/c2_profile.py:69`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/c2_profile.py#L69)) `def do_c2_dns(self, line)` - Configure or display the DNS beacon profile.
-- `do_c2_rotate` (method, [`cli/commands/c2_profile.py:90`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/c2_profile.py#L90)) `def do_c2_rotate(self, line)` - Rotate to the next C2 transport profile in the rotation queue.
-- `DefaultsCommandSet` (class, [`cli/commands/defaults.py:38`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/defaults.py#L38)) `class DefaultsCommandSet(LazyOwnCommandSet)` - Inspect and override build-time default constants.
-- `do_defaults` (method, [`cli/commands/defaults.py:45`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/defaults.py#L45)) `def do_defaults(self, line)` - Show or override build-time defaults (TOML + payload.json).
-- `_show` (method, [`cli/commands/defaults.py:60`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/defaults.py#L60)) `def _show(self, section)` - Print TOML defaults alongside live payload values.
-- `_set` (method, [`cli/commands/defaults.py:77`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/defaults.py#L77)) `def _set(self, name, value)` - Persist an override into payload.json via the assign path.
-- `_build_exec_parser` (function, [`cli/commands/purple_team.py:29`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/purple_team.py#L29)) `def _build_exec_parser()`
-- `_build_test_parser` (function, [`cli/commands/purple_team.py:67`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/purple_team.py#L67)) `def _build_test_parser()`
-- `_build_config_parser` (function, [`cli/commands/purple_team.py:92`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/purple_team.py#L92)) `def _build_config_parser()`
-- `_build_history_parser` (function, [`cli/commands/purple_team.py:106`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/purple_team.py#L106)) `def _build_history_parser()`
-- `PurpleTeamCommandSet` (class, [`cli/commands/purple_team.py:124`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/purple_team.py#L124)) `class PurpleTeamCommandSet(LazyOwnCommandSet)` - Purple team orchestration commands for the LazyOwn shell.
-- `_get_loop` (method, [`cli/commands/purple_team.py:130`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/purple_team.py#L130)) `def _get_loop(self)` - Build a PurpleTeamLoop from payload.json config.
-- `do_purple_exec` (method, [`cli/commands/purple_team.py:144`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/purple_team.py#L144)) `def do_purple_exec(self, line)` - Execute a red action and measure if LazyOwnBT detects it.
-- `do_purple_test` (method, [`cli/commands/purple_team.py:203`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/purple_team.py#L203)) `def do_purple_test(self, args)` - Test if LazyOwnBT would detect a command (no execution).
+- `apply_assign` (function, [`cli/assign.py:36`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/assign.py#L36)) `def apply_assign(params, key, value)` - Validate, mutate and persist a single payload assignment.
+- `BofMarketplaceCommandSet` (class, [`cli/commands/bof_registry.py:29`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L29)) `class BofMarketplaceCommandSet(LazyOwnCommandSet)` - BOF marketplace: search, install, info, list, run BOFs on beacons.
+- `_ensure_staging_dir` (method, [`cli/commands/bof_registry.py:36`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L36)) `def _ensure_staging_dir()` - Create and return the BOF staging directory path.
+- `_find_bof_object` (method, [`cli/commands/bof_registry.py:42`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L42)) `def _find_bof_object(bof_name)` - Find a compiled .o file for a BOF across all known source trees.
+- `_stage_bof` (method, [`cli/commands/bof_registry.py:71`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L71)) `def _stage_bof(self, bof_name)` - Find a compiled BOF object and stage it to sessions/temp_uploads/bofs/.
+- `_queue_command_on_c2` (method, [`cli/commands/bof_registry.py:89`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L89)) `def _queue_command_on_c2(self, client_id, command)` - Send a command to a connected beacon via the C2's issue_command endpoint.
+- `do_bof_search` (method, [`cli/commands/bof_registry.py:142`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L142)) `def do_bof_search(self, line)` - Search the BOF catalog by keyword.
+- `do_bof_info` (method, [`cli/commands/bof_registry.py:163`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L163)) `def do_bof_info(self, line)` - Show detailed information about a BOF.
+- `do_bof_install` (method, [`cli/commands/bof_registry.py:196`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L196)) `def do_bof_install(self, line)` - Install and compile a BOF, staging it for beacon delivery.
+- `do_bof_run` (method, [`cli/commands/bof_registry.py:226`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L226)) `def do_bof_run(self, line)` - Execute a BOF on a connected beacon.
+- `do_bof_uninstall` (method, [`cli/commands/bof_registry.py:267`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L267)) `def do_bof_uninstall(self, line)` - Uninstall a BOF and remove its staged file.
+- `do_bof_list` (method, [`cli/commands/bof_registry.py:289`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L289)) `def do_bof_list(self, line)` - List all installed and staged BOFs.
+- `do_bof_catalog` (method, [`cli/commands/bof_registry.py:321`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py#L321)) `def do_bof_catalog(self, line)` - List all BOFs available in the curated catalog.
+- `C2ProfileCommandSet` (class, [`cli/commands/c2_profile.py:18`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/c2_profile.py#L18)) `class C2ProfileCommandSet(LazyOwnCommandSet)` - Extended C2 profile commands: TLS, DNS, SMB, WebSocket profiles.
+- `do_c2_profiles` (method, [`cli/commands/c2_profile.py:25`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/c2_profile.py#L25)) `def do_c2_profiles(self, line)` - List all available C2 transport profiles.
+- `do_c2_tls` (method, [`cli/commands/c2_profile.py:50`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/c2_profile.py#L50)) `def do_c2_tls(self, line)` - Display the current TLS C2 profile.
+- `do_c2_dns` (method, [`cli/commands/c2_profile.py:69`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/c2_profile.py#L69)) `def do_c2_dns(self, line)` - Configure or display the DNS beacon profile.
+- `do_c2_rotate` (method, [`cli/commands/c2_profile.py:90`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/c2_profile.py#L90)) `def do_c2_rotate(self, line)` - Rotate to the next C2 transport profile in the rotation queue.
+- `DefaultsCommandSet` (class, [`cli/commands/defaults.py:38`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/defaults.py#L38)) `class DefaultsCommandSet(LazyOwnCommandSet)` - Inspect and override build-time default constants.
+- `do_defaults` (method, [`cli/commands/defaults.py:45`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/defaults.py#L45)) `def do_defaults(self, line)` - Show or override build-time defaults (TOML + payload.json).
+- `_show` (method, [`cli/commands/defaults.py:60`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/defaults.py#L60)) `def _show(self, section)` - Print TOML defaults alongside live payload values.
+- `_set` (method, [`cli/commands/defaults.py:77`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/defaults.py#L77)) `def _set(self, name, value)` - Persist an override into payload.json via the assign path.
+- `_build_exec_parser` (function, [`cli/commands/purple_team.py:29`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/purple_team.py#L29)) `def _build_exec_parser()`
+- `_build_test_parser` (function, [`cli/commands/purple_team.py:67`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/purple_team.py#L67)) `def _build_test_parser()`
+- `_build_config_parser` (function, [`cli/commands/purple_team.py:92`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/purple_team.py#L92)) `def _build_config_parser()`
+- `_build_history_parser` (function, [`cli/commands/purple_team.py:106`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/purple_team.py#L106)) `def _build_history_parser()`
+- `PurpleTeamCommandSet` (class, [`cli/commands/purple_team.py:124`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/purple_team.py#L124)) `class PurpleTeamCommandSet(LazyOwnCommandSet)` - Purple team orchestration commands for the LazyOwn shell.
+- `_get_loop` (method, [`cli/commands/purple_team.py:130`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/purple_team.py#L130)) `def _get_loop(self)` - Build a PurpleTeamLoop from payload.json config.
+- `do_purple_exec` (method, [`cli/commands/purple_team.py:144`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/purple_team.py#L144)) `def do_purple_exec(self, line)` - Execute a red action and measure if LazyOwnBT detects it.
+- `do_purple_test` (method, [`cli/commands/purple_team.py:203`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/purple_team.py#L203)) `def do_purple_test(self, args)` - Test if LazyOwnBT would detect a command (no execution).
 
 ## Internal vs External Edges
 
@@ -130,48 +130,48 @@ This community groups 55 file(s) rooted at `static/js` with dominant language py
 
 ## Risks
 
-- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/banner_config.py) -> [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/config.py) via `subprocess` (2 hops)
-- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/banner_config.py) -> [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/payload_schema.py) via `subprocess` (3 hops)
-- [layer strict] [`tests/test_core_defaults.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/tests/test_core_defaults.py) (testing) -> [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/blueprints/api.py) (presentation)
-- [layer strict] [`tests/test_security_hardening_v5.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/tests/test_security_hardening_v5.py) (testing) -> [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/blueprints/api.py) (presentation)
-- [dataflow UNCHECKED_ALLOC] [`modules/exp.c:218`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L218) `spray_keyring_list_overwrite_purpose` `id_buffer`: Result of allocator stored in `id_buffer` is never checked against NULL.
-- [dataflow DEAD_STORE] [`modules/exp.c:274`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L274) `awake_partial_keys` `keylen`: `keylen` assigned at line 274 but never read afterwards.
-- [dataflow UNCHECKED_ALLOC] [`modules/exp.c:313`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L313) `unshare_setup` `temp`: Result of allocator stored in `temp` is never checked against NULL.
-- [dataflow DEAD_STORE] [`modules/exp.c:340`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L340) `set_stable_table_and_set` `set_id`: `set_id` assigned at line 340 but never read afterwards.
-- [dataflow DEAD_STORE] [`modules/exp.c:344`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L344) `set_stable_table_and_set` `exprid`: `exprid` assigned at line 344 but never read afterwards.
-- [dataflow DEAD_STORE] [`modules/exp.c:371`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L371) `set_stable_table_and_set` `seq`: `seq` assigned at line 371 but never read afterwards.
-- [dataflow DEAD_STORE] [`modules/exp.c:356`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L356) `set_stable_table_and_set` `table_seq`: `table_seq` assigned at line 356 but never read afterwards.
-- [dataflow DEAD_STORE] [`modules/exp.c:406`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L406) `set_trigger_set_and_overwrite` `exprid`: `exprid` assigned at line 406 but never read afterwards.
-- [dataflow DEAD_STORE] [`modules/exp.c:423`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L423) `set_trigger_set_and_overwrite` `seq`: `seq` assigned at line 423 but never read afterwards.
-- [dataflow DEAD_STORE] [`modules/exp.c:453`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L453) `spray_mqueue` `unresolved`: `unresolved` assigned at line 453 but never read afterwards.
-- [dataflow DEAD_STORE] [`modules/exp.c:455`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/modules/exp.c#L455) `spray_mqueue` `priority`: `priority` assigned at line 455 but never read afterwards.
+- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/banner_config.py) -> [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/config.py) via `subprocess` (2 hops)
+- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/banner_config.py) -> [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/payload_schema.py) via `subprocess` (3 hops)
+- [layer strict] [`tests/test_core_defaults.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/tests/test_core_defaults.py) (testing) -> [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/lazyc2/blueprints/api.py) (presentation)
+- [layer strict] [`tests/test_security_hardening_v5.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/tests/test_security_hardening_v5.py) (testing) -> [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/lazyc2/blueprints/api.py) (presentation)
+- [dataflow UNCHECKED_ALLOC] [`modules/exp.c:218`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L218) `spray_keyring_list_overwrite_purpose` `id_buffer`: Result of allocator stored in `id_buffer` is never checked against NULL.
+- [dataflow DEAD_STORE] [`modules/exp.c:274`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L274) `awake_partial_keys` `keylen`: `keylen` assigned at line 274 but never read afterwards.
+- [dataflow UNCHECKED_ALLOC] [`modules/exp.c:313`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L313) `unshare_setup` `temp`: Result of allocator stored in `temp` is never checked against NULL.
+- [dataflow DEAD_STORE] [`modules/exp.c:340`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L340) `set_stable_table_and_set` `set_id`: `set_id` assigned at line 340 but never read afterwards.
+- [dataflow DEAD_STORE] [`modules/exp.c:344`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L344) `set_stable_table_and_set` `exprid`: `exprid` assigned at line 344 but never read afterwards.
+- [dataflow DEAD_STORE] [`modules/exp.c:371`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L371) `set_stable_table_and_set` `seq`: `seq` assigned at line 371 but never read afterwards.
+- [dataflow DEAD_STORE] [`modules/exp.c:356`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L356) `set_stable_table_and_set` `table_seq`: `table_seq` assigned at line 356 but never read afterwards.
+- [dataflow DEAD_STORE] [`modules/exp.c:406`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L406) `set_trigger_set_and_overwrite` `exprid`: `exprid` assigned at line 406 but never read afterwards.
+- [dataflow DEAD_STORE] [`modules/exp.c:423`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L423) `set_trigger_set_and_overwrite` `seq`: `seq` assigned at line 423 but never read afterwards.
+- [dataflow DEAD_STORE] [`modules/exp.c:453`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L453) `spray_mqueue` `unresolved`: `unresolved` assigned at line 453 but never read afterwards.
+- [dataflow DEAD_STORE] [`modules/exp.c:455`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/modules/exp.c#L455) `spray_mqueue` `priority`: `priority` assigned at line 455 but never read afterwards.
 
 ## Open Questions
 
-- Why do 8 file(s) lack file-level docs (e.g. [`contrib/legacy/lazybinenc.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/contrib/legacy/lazybinenc.py))? What purpose do they serve?
+- Why do 8 file(s) lack file-level docs (e.g. [`contrib/legacy/lazybinenc.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/contrib/legacy/lazybinenc.py))? What purpose do they serve?
 - What would break if the most connected file in static/js changed?
 - Should static/js be split, given cohesion 0.42?
 
 ## Sources
 
-- [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/assign.py)
-- [`cli/commands/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/bof_registry.py)
-- [`cli/commands/c2_profile.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/c2_profile.py)
-- [`cli/commands/defaults.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/defaults.py)
-- [`cli/commands/purple_team.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/purple_team.py)
-- [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/session_ops.py)
-- [`cli/commands/sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/sleep_obfuscation.py)
-- [`cli/commands/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/commands/socks_proxy.py)
-- [`cli/session_resumer.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/session_resumer.py)
-- [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/show.py)
-- [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/cli/style.py)
-- [`contrib/legacy/lazybinenc.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/contrib/legacy/lazybinenc.py)
-- [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/config.py)
-- [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/defaults.py)
-- [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/payload_schema.py)
-- [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/process.py)
-- [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/prompt.py)
-- [`core/protocols.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/core/protocols.py)
-- [`key.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/key.py)
-- [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/a922d093bdbfa2fc4ca32fd34e7d7e401c97eca3/lazyc2/blueprints/api.py)
+- [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/assign.py)
+- [`cli/commands/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/bof_registry.py)
+- [`cli/commands/c2_profile.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/c2_profile.py)
+- [`cli/commands/defaults.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/defaults.py)
+- [`cli/commands/purple_team.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/purple_team.py)
+- [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/session_ops.py)
+- [`cli/commands/sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/sleep_obfuscation.py)
+- [`cli/commands/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/commands/socks_proxy.py)
+- [`cli/session_resumer.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/session_resumer.py)
+- [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/show.py)
+- [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/cli/style.py)
+- [`contrib/legacy/lazybinenc.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/contrib/legacy/lazybinenc.py)
+- [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/config.py)
+- [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/defaults.py)
+- [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/payload_schema.py)
+- [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/process.py)
+- [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/prompt.py)
+- [`core/protocols.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/core/protocols.py)
+- [`key.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/key.py)
+- [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/b56baeef6aea927085aec3464d663c06b1160a7c/lazyc2/blueprints/api.py)
 - *... and 35 more*
