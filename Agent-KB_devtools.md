@@ -6,10 +6,10 @@
 - Language: py
 - Symbols:
   - `AuditConfig` (class, line 25) `class AuditConfig`
-  - `argparser_commands` (method, line 40) `def argparser_commands(config)`
-  - `audit` (method, line 65) `def audit(config)`
-  - `main` (method, line 105) `def main(argv)`
-- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/lazyown.py)
+  - `argparser_commands` (function, line 40) `def argparser_commands(config)`
+  - `audit` (function, line 65) `def audit(config)`
+  - `main` (function, line 105) `def main(argv)`
+- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown.py)
 
 ## scripts/devtools/core_smoke.py
 - Doc: Smoke check for the public surfaces documented in CORE.md.
@@ -17,7 +17,7 @@
 - Language: py
 - Symbols:
   - `SmokeConfig` (class, line 20) `class SmokeConfig`
-  - `check_surfaces` (method, line 64) `def check_surfaces(config)`
-  - `check_calls` (method, line 81) `def check_calls()`
-  - `main` (method, line 118) `def main()`
-- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/hardening.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/payload_schema.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/db.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/killchain.py), [`modules/payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/payload_factory.py)
+  - `check_surfaces` (function, line 64) `def check_surfaces(config)`
+  - `check_calls` (function, line 81) `def check_calls()`
+  - `main` (function, line 118) `def main()`
+- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/hardening.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/payload_schema.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/db.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/killchain.py), [`modules/payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/payload_factory.py)

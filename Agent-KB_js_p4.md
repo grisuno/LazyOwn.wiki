@@ -1,16 +1,47 @@
 # Subsystem: js (page 4 of 4)
 Previous: [KB_js_p3.md](Agent-KB_js_p3)
 
+## static/js/socket.io-4.3.2.min.js
+- Doc: as: !
+- Layer: utility
+- Language: js
+- Symbols:
+  - `o` (function, line 6)
+  - `e` (function, line 6)
+  - `r` (function, line 6)
+  - `n` (function, line 6)
+  - `n` (function, line 6)
+  - `n` (function, line 6)
+  - `e` (function, line 6)
+  - `o` (function, line 6)
+  - `s` (function, line 6)
+  - `f` (function, line 6)
+  - `wt` (function, line 6)
+  - `h` (function, line 6)
+  - `Et` (function, line 6)
+  - `Nt` (function, line 6)
+  - `as` (class, line 6)
+- Depends on: [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2/blueprints/auth.py)
+
+## static/js/tippy-6.js
+- Layer: utility
+- Language: js
+- Symbols:
+  - `e` (function, line 1)
+  - `r` (function, line 1)
+  - `u` (function, line 1)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/show.py)
+
 ## static/js/vis-network-9.1.2.min.js
 - Doc: as: @license vis.js is dual licensed under both  1.
 - Layer: utility
 - Language: js
 - Symbols:
-  - `Pc` (function, line 32)
+  - `Pc` (function, line 33)
   - `or` (function, line 33)
   - `in` (function, line 33)
   - `does` (function, line 33)
-  - `rO` (function, line 47)
+  - `rO` (function, line 48)
   - `g` (function, line 48)
   - `g` (function, line 48)
   - `has` (function, line 48)
@@ -141,18 +172,18 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `did` (class, line 48)
   - `did` (class, line 48)
   - `as` (class, line 48)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/lazyown-docker/init.sh)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown-docker/init.sh)
 
 ## static/js/vis-network.min.js
 - Doc: as: @license vis.js is dual licensed under both  1.
 - Layer: utility
 - Language: js
 - Symbols:
-  - `Pc` (function, line 32)
+  - `Pc` (function, line 33)
   - `or` (function, line 33)
   - `in` (function, line 33)
   - `does` (function, line 33)
-  - `rO` (function, line 47)
+  - `rO` (function, line 48)
   - `g` (function, line 48)
   - `g` (function, line 48)
   - `has` (function, line 48)
@@ -283,7 +314,7 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `did` (class, line 48)
   - `did` (class, line 48)
   - `as` (class, line 48)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/lazyown-docker/init.sh)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown-docker/init.sh)
 
 ## static/js/xterm-addon-fit-0.7.0.js
 - Layer: utility
@@ -364,5 +395,5 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `a` (class, line 1)
   - `n` (class, line 1)
   - `d` (class, line 1)
-- Depends on: [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/lazyown-docker/init.sh), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/colors.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/skills/claude_md_orchestrator/parser.py)
+- Depends on: [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown-docker/init.sh), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/colors.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/claude_md_orchestrator/parser.py)
 

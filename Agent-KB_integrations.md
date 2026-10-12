@@ -4,7 +4,7 @@
 - Doc: LazyOwn integrations — bridges to external platforms and tools.
 - Layer: utility
 - Language: py
-- Depends on: [`modules/integrations/misp_export.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/integrations/misp_export.py), [`modules/integrations/nuclei_bridge.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/integrations/nuclei_bridge.py), [`modules/integrations/searchsploit.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/integrations/searchsploit.py)
+- Depends on: [`modules/integrations/misp_export.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/integrations/misp_export.py), [`modules/integrations/nuclei_bridge.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/integrations/nuclei_bridge.py), [`modules/integrations/searchsploit.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/integrations/searchsploit.py)
 
 ## modules/integrations/misp_export.py
 - Doc: modules/integrations/misp_export.py
@@ -22,8 +22,8 @@
   - `ServiceMapper` (class, line 218) `class ServiceMapper(FindingMapper)`
   - `MISPExporter` (class, line 254) `class MISPExporter`
   - `_DictFinding` (class, line 451) `class _DictFinding`
-  - `get_exporter` (method, line 469) `def get_exporter()`
-  - `_main` (method, line 482) `def _main()`
+  - `get_exporter` (function, line 469) `def get_exporter()`
+  - `_main` (function, line 482) `def _main()`
   - `map` (method, line 90) `def map(self, finding)`
   - `map` (method, line 106) `def map(self, finding)`
   - `_is_ip` (method, line 118) `def _is_ip(finding)`
@@ -49,8 +49,8 @@
   - `_dict_to_findings` (method, line 403) `def _dict_to_findings(data)`
   - `_map_finding` (method, line 443) `def _map_finding(self, finding)`
   - `__init__` (method, line 454) `def __init__(self, data)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/logging.py)
-- Imported by: [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/integrations/__init__.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/skills/lazyown_mcp.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/tests/test_core_modules.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/logging.py)
+- Imported by: [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/integrations/__init__.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_mcp.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_modules.py)
 
 ## modules/integrations/nuclei_bridge.py
 - Doc: modules/integrations/nuclei_bridge.py
@@ -62,8 +62,8 @@
   - `LocalTemplateIndex` (class, line 104) `class LocalTemplateIndex(TemplateSelector)`
   - `NucleiRunner` (class, line 279) `class NucleiRunner`
   - `NucleiBridge` (class, line 389) `class NucleiBridge`
-  - `get_bridge` (method, line 443) `def get_bridge()`
-  - `_main` (method, line 456) `def _main()`
+  - `get_bridge` (function, line 443) `def get_bridge()`
+  - `_main` (function, line 456) `def _main()`
   - `select` (method, line 91) `def select(self, services, cves)`
   - `__init__` (method, line 114) `def __init__(self, templates_dir)`
   - `select` (method, line 121) `def select(self, services, cves)`
@@ -86,8 +86,8 @@
   - `list_templates` (method, line 427) `def list_templates(self, services, cves)`
   - `_F` (class, line 483) `class _F`
   - `__init__` (method, line 484) `def __init__(self, ftype, value)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/logging.py)
-- Imported by: [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/integrations/__init__.py), [`modules/integrations/nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/integrations/nuclei_parser.py), [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/intelligence_engine.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/logging.py)
+- Imported by: [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/integrations/__init__.py), [`modules/integrations/nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/integrations/nuclei_parser.py), [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/intelligence_engine.py)
 
 ## modules/integrations/nuclei_parser.py
 - Doc: Nuclei JSON output parser — feeds scan results into DB, WorldModel, and recommender.
@@ -111,8 +111,8 @@
   - `_recommend_for_finding` (method, line 468) `def _recommend_for_finding(self, finding, rhost)`
   - `_finding_to_dict` (method, line 504) `def _finding_to_dict(finding)`
   - `_summarize` (method, line 517) `def _summarize(findings)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/logging.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/db.py), [`modules/integrations/nuclei_bridge.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/integrations/nuclei_bridge.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/world_model.py)
-- Imported by: [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/intelligence_engine.py), [`tests/test_nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/tests/test_nuclei_parser.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/logging.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/db.py), [`modules/integrations/nuclei_bridge.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/integrations/nuclei_bridge.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/world_model.py)
+- Imported by: [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/intelligence_engine.py), [`tests/test_nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_nuclei_parser.py)
 
 ## modules/integrations/searchsploit.py
 - Doc: modules/integrations/searchsploit.py
@@ -124,10 +124,10 @@
   - `SearchsploitCLI` (class, line 93) `class SearchsploitCLI(ExploitSource)`
   - `ExploitDBAPI` (class, line 193) `class ExploitDBAPI(ExploitSource)`
   - `SearchsploitClient` (class, line 271) `class SearchsploitClient`
-  - `get_client` (method, line 333) `def get_client()`
-  - `search_cve` (method, line 341) `def search_cve(cve_id)`
-  - `search_service` (method, line 346) `def search_service(name, version)`
-  - `_main` (method, line 356) `def _main()`
+  - `get_client` (function, line 333) `def get_client()`
+  - `search_cve` (function, line 341) `def search_cve(cve_id)`
+  - `search_service` (function, line 346) `def search_service(name, version)`
+  - `_main` (function, line 356) `def _main()`
   - `search_cve` (method, line 80) `def search_cve(self, cve_id)`
   - `search_service` (method, line 84) `def search_service(self, name, version)`
   - `__init__` (method, line 102) `def __init__(self)`
@@ -146,5 +146,5 @@
   - `search_cve` (method, line 286) `def search_cve(self, cve_id)`
   - `search_service` (method, line 293) `def search_service(self, name, version)`
   - `enrich_findings` (method, line 300) `def enrich_findings(self, findings)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/core/logging.py)
-- Imported by: [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/modules/integrations/__init__.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/tests/test_core_modules.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/logging.py)
+- Imported by: [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/integrations/__init__.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_modules.py)

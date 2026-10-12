@@ -1,500 +1,500 @@
-# Symbols (page 25 of 38)
+# Symbols (page 25 of 40)
 Previous: [SYMBOLS_p24.md](Agent-SYMBOLS_p24)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `_classCallCheck` | function | [`static/js/html2pdf.bundle.min.js:5905`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5905) | `` |
-| `_classCallCheck` | function | [`static/js/html2pdf.bundle.min.js:6517`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6517) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:246`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L246) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:581`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L581) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:839`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L839) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:934`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L934) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:1054`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1054) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:1113`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1113) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:2624`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2624) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:3014`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3014) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:3195`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3195) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:3982`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3982) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:4524`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4524) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:4763`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4763) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:4927`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4927) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:5505`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5505) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:5896`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5896) | `` |
-| `_createClass` | function | [`static/js/html2pdf.bundle.min.js:6496`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6496) | `` |
-| `_eachEntry` | function | [`static/js/html2pdf.bundle.min.js:7895`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7895) | `` |
-| `_enumerate` | function | [`static/js/html2pdf.bundle.min.js:7889`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7889) | `` |
-| `_finally` | function | [`static/js/html2pdf.bundle.min.js:8484`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8484) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:497`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L497) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:939`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L939) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:1061`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1061) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:1122`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1122) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:1331`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1331) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:1379`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1379) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:1727`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1727) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:1784`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1784) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:2249`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2249) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:2359`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2359) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:2487`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2487) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:3206`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3206) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:3869`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3869) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:3909`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3909) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:4098`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4098) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:4215`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4215) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:4579`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4579) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:4770`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4770) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:4829`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4829) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:5065`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5065) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:5520`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5520) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:5830`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5830) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:5903`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5903) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:6515`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6515) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:7100`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7100) | `` |
-| `_interopRequireDefault` | function | [`static/js/html2pdf.bundle.min.js:7224`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7224) | `` |
-| `_lineBreakAtIndex` | function | [`static/js/html2pdf.bundle.min.js:3457`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3457) | `` |
-| `_lineBreakAtIndex` | function | [`static/js/html2pdf.bundle.min.js:3457`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3457) | `` |
-| `_loadImage` | function | [`static/js/html2pdf.bundle.min.js:6129`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6129) | `` |
-| `_loadImage` | function | [`static/js/html2pdf.bundle.min.js:6129`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6129) | `` |
-| `_parseBounds` | function | [`static/js/html2pdf.bundle.min.js:6645`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6645) | `` |
-| `_parseMetrics` | function | [`static/js/html2pdf.bundle.min.js:4945`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4945) | `` |
-| `_path` | function | [`static/js/html2pdf.bundle.min.js:5641`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5641) | `` |
-| `_settledAt` | function | [`static/js/html2pdf.bundle.min.js:7922`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7922) | `` |
-| `_slicedToArray` | function | [`static/js/html2pdf.bundle.min.js:244`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L244) | `` |
-| `_slicedToArray` | function | [`static/js/html2pdf.bundle.min.js:1779`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1779) | `` |
-| `_slicedToArray` | function | [`static/js/html2pdf.bundle.min.js:3197`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3197) | `` |
-| `_slicedToArray` | function | [`static/js/html2pdf.bundle.min.js:5048`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5048) | `` |
-| `_slicedToArray` | function | [`static/js/html2pdf.bundle.min.js:5503`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5503) | `` |
-| `_slicedToArray` | function | [`static/js/html2pdf.bundle.min.js:6161`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6161) | `` |
-| `_slicedToArray` | function | [`static/js/html2pdf.bundle.min.js:6494`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6494) | `` |
-| `_slicedToArray` | function | [`static/js/html2pdf.bundle.min.js:7071`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7071) | `` |
-| `_toConsumableArray` | function | [`static/js/html2pdf.bundle.min.js:3208`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3208) | `` |
-| `_willSettleAt` | function | [`static/js/html2pdf.bundle.min.js:7941`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7941) | `` |
-| `a` | function | [`static/js/html2pdf.bundle.min.js:146`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L146) | `` |
-| `addColorStops` | function | [`static/js/html2pdf.bundle.min.js:589`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L589) | `` |
-| `addColorStops` | function | [`static/js/html2pdf.bundle.min.js:589`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L589) | `` |
-| `addImage` | function | [`static/js/html2pdf.bundle.min.js:6022`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6022) | `` |
-| `addOtherToken` | function | [`static/js/html2pdf.bundle.min.js:6442`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6442) | `` |
-| `addOtherToken` | function | [`static/js/html2pdf.bundle.min.js:6442`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6442) | `` |
-| `all` | function | [`static/js/html2pdf.bundle.min.js:8000`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8000) | `` |
-| `angle` | function | [`static/js/html2pdf.bundle.min.js:5179`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5179) | `` |
-| `appendResult` | function | [`static/js/html2pdf.bundle.min.js:1611`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1611) | `` |
-| `appendResult` | function | [`static/js/html2pdf.bundle.min.js:1611`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1611) | `` |
-| `appendShadow` | function | [`static/js/html2pdf.bundle.min.js:2388`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2388) | `` |
-| `appendShadow` | function | [`static/js/html2pdf.bundle.min.js:2388`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2388) | `` |
-| `appendValue` | function | [`static/js/html2pdf.bundle.min.js:2376`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2376) | `` |
-| `appendValue` | function | [`static/js/html2pdf.bundle.min.js:2376`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2376) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:248`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L248) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:587`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L587) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:841`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L841) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:942`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L942) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:1012`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1012) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:1033`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1033) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:1064`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1064) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:1125`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1125) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:1382`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1382) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:2626`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2626) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:3018`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3018) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:3211`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3211) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:3912`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3912) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:3988`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3988) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:4046`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4046) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:4582`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4582) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:4773`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4773) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:4931`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4931) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:5068`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5068) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:5523`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5523) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:5906`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5906) | `` |
-| `as` | class | [`static/js/html2pdf.bundle.min.js:6518`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6518) | `` |
-| `as` | function | [`static/js/html2pdf.bundle.min.js:8131`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8131) | `` |
-| `asap` | function | [`static/js/html2pdf.bundle.min.js:7417`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7417) | `` |
-| `asap` | function | [`static/js/html2pdf.bundle.min.js:7417`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7417) | `` |
-| `attemptVertx` | function | [`static/js/html2pdf.bundle.min.js:7512`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7512) | `` |
-| `backgroundImageSize` | function | [`static/js/html2pdf.bundle.min.js:5639`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5639) | `` |
-| `backgroundImageSize` | function | [`static/js/html2pdf.bundle.min.js:5652`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5652) | `` |
-| `backgroundPaintingArea` | function | [`static/js/html2pdf.bundle.min.js:5592`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5592) | `` |
-| `backgroundPositioningArea` | function | [`static/js/html2pdf.bundle.min.js:5638`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5638) | `` |
-| `backgroundPositioningArea` | function | [`static/js/html2pdf.bundle.min.js:5651`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5651) | `` |
-| `bounds` | function | [`static/js/html2pdf.bundle.min.js:3956`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3956) | `` |
-| `breakWords` | function | [`static/js/html2pdf.bundle.min.js:3872`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3872) | `` |
-| `breaker` | function | [`static/js/html2pdf.bundle.min.js:3873`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3873) | `` |
-| `buffer` | function | [`static/js/html2pdf.bundle.min.js:3088`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3088) | `` |
-| `c` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L62) | `` |
-| `c` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L62) | `` |
-| `c` | function | [`static/js/html2pdf.bundle.min.js:115`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L115) | `` |
-| `calculateBackgroundPosition` | function | [`static/js/html2pdf.bundle.min.js:1493`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1493) | `` |
-| `calculateBackgroundRepeatPath` | function | [`static/js/html2pdf.bundle.min.js:1497`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1497) | `` |
-| `calculateBackgroundSize` | function | [`static/js/html2pdf.bundle.min.js:1426`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1426) | `` |
-| `calculateBackgroungPaintingArea` | function | [`static/js/html2pdf.bundle.min.js:1465`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1465) | `` |
-| `calculateBackgroungPositioningArea` | function | [`static/js/html2pdf.bundle.min.js:1475`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1475) | `` |
-| `calculateBorderBoxPath` | function | [`static/js/html2pdf.bundle.min.js:1230`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1230) | `` |
-| `calculateContentBox` | function | [`static/js/html2pdf.bundle.min.js:1163`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1163) | `` |
-| `calculateGradientBackgroundSize` | function | [`static/js/html2pdf.bundle.min.js:1455`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1455) | `` |
-| `calculateGradientDirection` | function | [`static/js/html2pdf.bundle.min.js:5234`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5234) | `` |
-| `calculateGradientDirection` | function | [`static/js/html2pdf.bundle.min.js:5234`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5234) | `` |
-| `calculateLengthFromValueWithUnit` | function | [`static/js/html2pdf.bundle.min.js:986`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L986) | `` |
-| `calculatePaddingBox` | function | [`static/js/html2pdf.bundle.min.js:1159`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1159) | `` |
-| `calculatePaddingBoxPath` | function | [`static/js/html2pdf.bundle.min.js:1234`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1234) | `` |
-| `calculateRadius` | function | [`static/js/html2pdf.bundle.min.js:5323`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5323) | `` |
-| `calculateRadius` | function | [`static/js/html2pdf.bundle.min.js:5323`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5323) | `` |
-| `callback` | function | [`static/js/html2pdf.bundle.min.js:5547`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5547) | `` |
-| `callback` | function | [`static/js/html2pdf.bundle.min.js:5547`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5547) | `` |
-| `callback` | function | [`static/js/html2pdf.bundle.min.js:5591`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5591) | `` |
-| `callback` | function | [`static/js/html2pdf.bundle.min.js:5591`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5591) | `` |
-| `cannotReturnOwn` | function | [`static/js/html2pdf.bundle.min.js:7618`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7618) | `` |
-| `capitalize` | function | [`static/js/html2pdf.bundle.min.js:4027`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4027) | `` |
-| `catchExternal` | function | [`static/js/html2pdf.bundle.min.js:9024`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L9024) | `` |
-| `checkPageSize` | function | [`static/js/html2pdf.bundle.min.js:8665`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8665) | `` |
-| `child` | function | [`static/js/html2pdf.bundle.min.js:854`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L854) | `` |
-| `clip` | function | [`static/js/html2pdf.bundle.min.js:623`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L623) | `` |
-| `cloneCanvasContents` | function | [`static/js/html2pdf.bundle.min.js:6837`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6837) | `` |
-| `cloneCanvasContents` | function | [`static/js/html2pdf.bundle.min.js:6837`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6837) | `` |
-| `cloneNode` | function | [`static/js/html2pdf.bundle.min.js:6709`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6709) | `` |
-| `cloneNode` | function | [`static/js/html2pdf.bundle.min.js:7332`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7332) | `` |
-| `cloneNode` | function | [`static/js/html2pdf.bundle.min.js:7332`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7332) | `` |
-| `cloneWindow` | function | [`static/js/html2pdf.bundle.min.js:6990`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6990) | `` |
-| `clonedChild` | function | [`static/js/html2pdf.bundle.min.js:6570`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6570) | `` |
-| `codePoints` | function | [`static/js/html2pdf.bundle.min.js:3730`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3730) | `` |
-| `codePoints` | function | [`static/js/html2pdf.bundle.min.js:3767`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3767) | `` |
-| `codePointsToCharacterClasses` | function | [`static/js/html2pdf.bundle.min.js:3323`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3323) | `` |
-| `commonjsRequire` | function | [`static/js/html2pdf.bundle.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L13) | `` |
-| `contains` | function | [`static/js/html2pdf.bundle.min.js:899`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L899) | `` |
-| `contentAfter` | function | [`static/js/html2pdf.bundle.min.js:6740`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6740) | `` |
-| `contentBefore` | function | [`static/js/html2pdf.bundle.min.js:6726`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6726) | `` |
-| `contentBox` | function | [`static/js/html2pdf.bundle.min.js:5562`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5562) | `` |
-| `convert` | function | [`static/js/html2pdf.bundle.min.js:8582`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8582) | `` |
-| `copyCSSStyles` | function | [`static/js/html2pdf.bundle.min.js:907`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L907) | `` |
-| `counters` | function | [`static/js/html2pdf.bundle.min.js:6725`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6725) | `` |
-| `create` | function | [`static/js/html2pdf.bundle.min.js:970`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L970) | `` |
-| `createAdditiveCounter` | function | [`static/js/html2pdf.bundle.min.js:4326`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4326) | `` |
-| `createAdditiveCounter` | function | [`static/js/html2pdf.bundle.min.js:4326`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4326) | `` |
-| `createCJKCounter` | function | [`static/js/html2pdf.bundle.min.js:4376`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4376) | `` |
-| `createCJKCounter` | function | [`static/js/html2pdf.bundle.min.js:4376`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4376) | `` |
-| `createCommonjsModule` | function | [`static/js/html2pdf.bundle.min.js:21`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L21) | `` |
-| `createCounterStyleFromRange` | function | [`static/js/html2pdf.bundle.min.js:4354`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4354) | `` |
-| `createCounterStyleFromRange` | function | [`static/js/html2pdf.bundle.min.js:4354`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4354) | `` |
-| `createCounterStyleFromSymbols` | function | [`static/js/html2pdf.bundle.min.js:4362`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4362) | `` |
-| `createCounterStyleFromSymbols` | function | [`static/js/html2pdf.bundle.min.js:4362`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4362) | `` |
-| `createCounterStyleWithSymbolResolver` | function | [`static/js/html2pdf.bundle.min.js:4340`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4340) | `` |
-| `createCounterStyleWithSymbolResolver` | function | [`static/js/html2pdf.bundle.min.js:4340`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4340) | `` |
-| `createCounterText` | function | [`static/js/html2pdf.bundle.min.js:4408`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4408) | `` |
-| `createElement` | function | [`static/js/html2pdf.bundle.min.js:7315`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7315) | `` |
-| `createElement` | function | [`static/js/html2pdf.bundle.min.js:7315`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7315) | `` |
-| `createElementClone` | function | [`static/js/html2pdf.bundle.min.js:6627`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6627) | `` |
-| `createForeignObjectSVG` | function | [`static/js/html2pdf.bundle.min.js:2667`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2667) | `` |
-| `createIframeContainer` | function | [`static/js/html2pdf.bundle.min.js:6952`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6952) | `` |
-| `createIframeContainer` | function | [`static/js/html2pdf.bundle.min.js:6952`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6952) | `` |
-| `createPathFromCurves` | function | [`static/js/html2pdf.bundle.min.js:1201`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1201) | `` |
-| `createPathFromCurves` | function | [`static/js/html2pdf.bundle.min.js:1201`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1201) | `` |
-| `createPseudoHideStyles` | function | [`static/js/html2pdf.bundle.min.js:6897`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6897) | `` |
-| `createPseudoHideStyles` | function | [`static/js/html2pdf.bundle.min.js:6897`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6897) | `` |
-| `createStyleSheetFontsFromText` | function | [`static/js/html2pdf.bundle.min.js:6813`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6813) | `` |
-| `createStyleSheetFontsFromText` | function | [`static/js/html2pdf.bundle.min.js:6813`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6813) | `` |
-| `createStyles` | function | [`static/js/html2pdf.bundle.min.js:6901`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6901) | `` |
-| `createStyles` | function | [`static/js/html2pdf.bundle.min.js:6901`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6901) | `` |
-| `createTrieFromBase64` | function | [`static/js/html2pdf.bundle.min.js:3087`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3087) | `` |
-| `createsRealStackingContext` | function | [`static/js/html2pdf.bundle.min.js:4905`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4905) | `` |
-| `createsRealStackingContext` | function | [`static/js/html2pdf.bundle.min.js:4905`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4905) | `` |
-| `createsStackingContext` | function | [`static/js/html2pdf.bundle.min.js:4909`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4909) | `` |
-| `createsStackingContext` | function | [`static/js/html2pdf.bundle.min.js:4909`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4909) | `` |
-| `cssFormattedClasses` | function | [`static/js/html2pdf.bundle.min.js:3705`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3705) | `` |
-| `cssFormattedClasses` | function | [`static/js/html2pdf.bundle.min.js:3705`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3705) | `` |
-| `d` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L62) | `` |
-| `d` | function | [`static/js/html2pdf.bundle.min.js:201`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L201) | `` |
-| `d` | function | [`static/js/html2pdf.bundle.min.js:5308`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5308) | `` |
-| `decode` | function | [`static/js/html2pdf.bundle.min.js:2948`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2948) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:246`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L246) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:581`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L581) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:839`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L839) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:934`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L934) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:1054`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1054) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:1113`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1113) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:2624`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2624) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:3014`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3014) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:3195`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3195) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:3982`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3982) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:4524`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4524) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:4763`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4763) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:4927`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4927) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:5505`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5505) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:5896`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5896) | `` |
-| `defineProperties` | function | [`static/js/html2pdf.bundle.min.js:6496`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6496) | `` |
-| `distance` | function | [`static/js/html2pdf.bundle.min.js:903`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L903) | `` |
-| `drawImage` | function | [`static/js/html2pdf.bundle.min.js:642`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L642) | `` |
-| `drawShape` | function | [`static/js/html2pdf.bundle.min.js:647`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L647) | `` |
-| `e` | function | [`static/js/html2pdf.bundle.min.js:27`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L27) | `` |
-| `error` | function | [`static/js/html2pdf.bundle.min.js:876`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L876) | `` |
-| `error` | function | [`static/js/html2pdf.bundle.min.js:9029`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L9029) | `` |
-| `failure` | function | [`static/js/html2pdf.bundle.min.js:8372`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8372) | `` |
-| `fill` | function | [`static/js/html2pdf.bundle.min.js:654`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L654) | `` |
-| `findAuthor` | function | [`static/js/html2pdf.bundle.min.js:8419`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8419) | `` |
-| `findCorner` | function | [`static/js/html2pdf.bundle.min.js:5303`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5303) | `` |
-| `findCorner` | function | [`static/js/html2pdf.bundle.min.js:5303`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5303) | `` |
-| `flush` | function | [`static/js/html2pdf.bundle.min.js:7498`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7498) | `` |
-| `formatCounterValue` | function | [`static/js/html2pdf.bundle.min.js:6465`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6465) | `` |
-| `formatCounterValue` | function | [`static/js/html2pdf.bundle.min.js:6465`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6465) | `` |
-| `format_as_string` | function | [`static/js/html2pdf.bundle.min.js:9058`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L9058) | `` |
-| `foundBooks` | function | [`static/js/html2pdf.bundle.min.js:8370`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8370) | `` |
-| `from` | function | [`static/js/html2pdf.bundle.min.js:8616`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8616) | `` |
-| `fromArray` | function | [`static/js/html2pdf.bundle.min.js:286`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L286) | `` |
-| `fromArray` | function | [`static/js/html2pdf.bundle.min.js:286`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L286) | `` |
-| `fromClientRect` | function | [`static/js/html2pdf.bundle.min.js:1147`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1147) | `` |
-| `fromCodePoint` | function | [`static/js/html2pdf.bundle.min.js:2910`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2910) | `` |
-| `fromTextNode` | function | [`static/js/html2pdf.bundle.min.js:4001`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4001) | `` |
-| `fulfill` | function | [`static/js/html2pdf.bundle.min.js:7717`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7717) | `` |
-| `generateIframeKey` | function | [`static/js/html2pdf.bundle.min.js:6917`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6917) | `` |
-| `generateIframeKey` | function | [`static/js/html2pdf.bundle.min.js:6917`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6917) | `` |
-| `get` | function | [`static/js/html2pdf.bundle.min.js:3121`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3121) | `` |
-| `get` | function | [`static/js/html2pdf.bundle.min.js:3820`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3820) | `` |
-| `get` | function | [`static/js/html2pdf.bundle.min.js:3826`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3826) | `` |
-| `get` | function | [`static/js/html2pdf.bundle.min.js:3835`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3835) | `` |
-| `get` | function | [`static/js/html2pdf.bundle.min.js:3853`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3853) | `` |
-| `get` | function | [`static/js/html2pdf.bundle.min.js:3859`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3859) | `` |
-| `get` | function | [`static/js/html2pdf.bundle.min.js:6102`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6102) | `` |
-| `get` | function | [`static/js/html2pdf.bundle.min.js:8890`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8890) | `` |
-| `getAbsoluteValue` | function | [`static/js/html2pdf.bundle.min.js:965`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L965) | `` |
-| `getClipPaths` | function | [`static/js/html2pdf.bundle.min.js:4666`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4666) | `` |
-| `getCurvePoints` | function | [`static/js/html2pdf.bundle.min.js:1290`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1290) | `` |
-| `getCurvePoints` | function | [`static/js/html2pdf.bundle.min.js:1290`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1290) | `` |
-| `getIframeDocumentElement` | function | [`static/js/html2pdf.bundle.min.js:6923`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6923) | `` |
-| `getIframeDocumentElement` | function | [`static/js/html2pdf.bundle.min.js:6923`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6923) | `` |
-| `getImage` | function | [`static/js/html2pdf.bundle.min.js:4730`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4730) | `` |
-| `getImage` | function | [`static/js/html2pdf.bundle.min.js:4730`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4730) | `` |
-| `getInputBorderRadius` | function | [`static/js/html2pdf.bundle.min.js:4125`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4125) | `` |
-| `getInputValue` | function | [`static/js/html2pdf.bundle.min.js:4179`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4179) | `` |
-| `getInputValue` | function | [`static/js/html2pdf.bundle.min.js:4179`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4179) | `` |
-| `getJSON` | function | [`static/js/html2pdf.bundle.min.js:8193`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8193) | `` |
-| `getListOwner` | function | [`static/js/html2pdf.bundle.min.js:4223`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4223) | `` |
-| `getMetrics` | function | [`static/js/html2pdf.bundle.min.js:4995`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4995) | `` |
-| `getOpacity` | function | [`static/js/html2pdf.bundle.min.js:4788`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4788) | `` |
-| `getOrigin` | function | [`static/js/html2pdf.bundle.min.js:6064`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6064) | `` |
-| `getQuote` | function | [`static/js/html2pdf.bundle.min.js:6453`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6453) | `` |
-| `getQuote` | function | [`static/js/html2pdf.bundle.min.js:6453`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6453) | `` |
-| `getRangeBounds` | function | [`static/js/html2pdf.bundle.min.js:3965`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3965) | `` |
-| `getRangeBounds` | function | [`static/js/html2pdf.bundle.min.js:3965`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3965) | `` |
-| `getRealParentStackingContext` | function | [`static/js/html2pdf.bundle.min.js:4793`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4793) | `` |
-| `getRootFontSize` | function | [`static/js/html2pdf.bundle.min.js:981`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L981) | `` |
-| `getRootFontSize` | function | [`static/js/html2pdf.bundle.min.js:981`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L981) | `` |
-| `getSheetFonts` | function | [`static/js/html2pdf.bundle.min.js:6776`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6776) | `` |
-| `getSheetFonts` | function | [`static/js/html2pdf.bundle.min.js:6776`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6776) | `` |
-| `getTarget` | function | [`static/js/html2pdf.bundle.min.js:660`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L660) | `` |
-| `getThen` | function | [`static/js/html2pdf.bundle.min.js:7622`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7622) | `` |
-| `getType` | function | [`static/js/html2pdf.bundle.min.js:8617`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8617) | `` |
-| `getWrapperBounds` | function | [`static/js/html2pdf.bundle.min.js:3950`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3950) | `` |
-| `getWrapperBounds` | function | [`static/js/html2pdf.bundle.min.js:3950`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3950) | `` |
-| `gradient` | function | [`static/js/html2pdf.bundle.min.js:5656`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5656) | `` |
-| `h` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L62) | `` |
-| `handleForeignThenable` | function | [`static/js/html2pdf.bundle.min.js:7639`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7639) | `` |
-| `handleMaybeThenable` | function | [`static/js/html2pdf.bundle.min.js:7682`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7682) | `` |
-| `handleOwnThenable` | function | [`static/js/html2pdf.bundle.min.js:7668`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7668) | `` |
-| `handler` | function | [`static/js/html2pdf.bundle.min.js:8203`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8203) | `` |
-| `hasResourceInCache` | function | [`static/js/html2pdf.bundle.min.js:6017`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6017) | `` |
-| `hex3` | function | [`static/js/html2pdf.bundle.min.js:251`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L251) | `` |
-| `hex3` | function | [`static/js/html2pdf.bundle.min.js:251`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L251) | `` |
-| `hex6` | function | [`static/js/html2pdf.bundle.min.js:260`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L260) | `` |
-| `hex6` | function | [`static/js/html2pdf.bundle.min.js:260`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L260) | `` |
-| `html2canvas` | function | [`static/js/html2pdf.bundle.min.js:7227`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7227) | `` |
-| `html2canvas` | function | [`static/js/html2pdf.bundle.min.js:7227`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7227) | `` |
-| `html2pdf` | function | [`static/js/html2pdf.bundle.min.js:9342`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L9342) | `` |
-| `html2pdf` | function | [`static/js/html2pdf.bundle.min.js:9342`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L9342) | `` |
-| `i` | function | [`static/js/html2pdf.bundle.min.js:201`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L201) | `` |
-| `iframeLoader` | function | [`static/js/html2pdf.bundle.min.js:6974`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6974) | `` |
-| `iframeLoader` | function | [`static/js/html2pdf.bundle.min.js:6974`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6974) | `` |
-| `imageLoadHandler` | function | [`static/js/html2pdf.bundle.min.js:6025`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6025) | `` |
-| `imageLoadHandler` | function | [`static/js/html2pdf.bundle.min.js:6025`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6025) | `` |
-| `initNode` | function | [`static/js/html2pdf.bundle.min.js:6907`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6907) | `` |
-| `initNode` | function | [`static/js/html2pdf.bundle.min.js:6907`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6907) | `` |
-| `initializePromise` | function | [`static/js/html2pdf.bundle.min.js:7831`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7831) | `` |
-| `inlineAllImages` | function | [`static/js/html2pdf.bundle.min.js:6544`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6544) | `` |
-| `inlineBreakOpportunities` | function | [`static/js/html2pdf.bundle.min.js:3729`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3729) | `` |
-| `inlineFonts` | function | [`static/js/html2pdf.bundle.min.js:6581`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6581) | `` |
-| `inlineFormElement` | function | [`static/js/html2pdf.bundle.min.js:4160`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4160) | `` |
-| `inlineFormElement` | function | [`static/js/html2pdf.bundle.min.js:4160`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4160) | `` |
-| `inlineImage` | function | [`static/js/html2pdf.bundle.min.js:5950`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5950) | `` |
-| `inlineInputElement` | function | [`static/js/html2pdf.bundle.min.js:4129`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4129) | `` |
-| `inlineListItemElement` | function | [`static/js/html2pdf.bundle.min.js:4240`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4240) | `` |
-| `inlinePseudoElement` | function | [`static/js/html2pdf.bundle.min.js:6853`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6853) | `` |
-| `inlinePseudoElement` | function | [`static/js/html2pdf.bundle.min.js:6853`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6853) | `` |
-| `inlineSelectElement` | function | [`static/js/html2pdf.bundle.min.js:4144`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4144) | `` |
-| `inlineTextAreaElement` | function | [`static/js/html2pdf.bundle.min.js:4140`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4140) | `` |
-| `invokeCallback` | function | [`static/js/html2pdf.bundle.min.js:7791`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7791) | `` |
-| `isAbsolutelyPositioned` | function | [`static/js/html2pdf.bundle.min.js:4684`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4684) | `` |
-| `isAdjacentWithSpaceIgnored` | function | [`static/js/html2pdf.bundle.min.js:3395`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3395) | `` |
-| `isAdjacentWithSpaceIgnored` | function | [`static/js/html2pdf.bundle.min.js:3395`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3395) | `` |
-| `isBlobImage` | function | [`static/js/html2pdf.bundle.min.js:6121`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6121) | `` |
-| `isBlobImage` | function | [`static/js/html2pdf.bundle.min.js:6121`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6121) | `` |
-| `isBodyWithTransparentRoot` | function | [`static/js/html2pdf.bundle.min.js:4913`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4913) | `` |
-| `isBodyWithTransparentRoot` | function | [`static/js/html2pdf.bundle.min.js:4913`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4913) | `` |
-| `isFloating` | function | [`static/js/html2pdf.bundle.min.js:4694`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4694) | `` |
-| `isFunction` | function | [`static/js/html2pdf.bundle.min.js:7395`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7395) | `` |
-| `isGreenPixel` | function | [`static/js/html2pdf.bundle.min.js:2791`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2791) | `` |
-| `isGreenPixel` | function | [`static/js/html2pdf.bundle.min.js:2791`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2791) | `` |
-| `isInFlow` | function | [`static/js/html2pdf.bundle.min.js:4674`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4674) | `` |
-| `isInlineBase64Image` | function | [`static/js/html2pdf.bundle.min.js:6118`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6118) | `` |
-| `isInlineBase64Image` | function | [`static/js/html2pdf.bundle.min.js:6118`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6118) | `` |
-| `isInlineBlockOrInlineTable` | function | [`static/js/html2pdf.bundle.min.js:4719`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4719) | `` |
-| `isInlineImage` | function | [`static/js/html2pdf.bundle.min.js:6115`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6115) | `` |
-| `isInlineImage` | function | [`static/js/html2pdf.bundle.min.js:6115`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6115) | `` |
-| `isInlineLevel` | function | [`static/js/html2pdf.bundle.min.js:4714`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4714) | `` |
-| `isPercentage` | function | [`static/js/html2pdf.bundle.min.js:960`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L960) | `` |
-| `isPositioned` | function | [`static/js/html2pdf.bundle.min.js:4689`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4689) | `` |
-| `isPositionedWithZIndex` | function | [`static/js/html2pdf.bundle.min.js:4709`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4709) | `` |
-| `isRootElement` | function | [`static/js/html2pdf.bundle.min.js:4699`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4699) | `` |
-| `isSVG` | function | [`static/js/html2pdf.bundle.min.js:6125`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6125) | `` |
-| `isSVG` | function | [`static/js/html2pdf.bundle.min.js:6125`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6125) | `` |
-| `isSameOrigin` | function | [`static/js/html2pdf.bundle.min.js:6059`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6059) | `` |
-| `isTransformed` | function | [`static/js/html2pdf.bundle.min.js:4704`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4704) | `` |
-| `isTransparent` | function | [`static/js/html2pdf.bundle.min.js:314`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L314) | `` |
-| `isVisible` | function | [`static/js/html2pdf.bundle.min.js:4679`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4679) | `` |
-| `j` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L62) | `` |
-| `lerp` | function | [`static/js/html2pdf.bundle.min.js:1066`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1066) | `` |
-| `lerp` | function | [`static/js/html2pdf.bundle.min.js:1066`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1066) | `` |
-| `lineBreakAtIndex` | function | [`static/js/html2pdf.bundle.min.js:3686`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3686) | `` |
-| `listOwner` | function | [`static/js/html2pdf.bundle.min.js:4642`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4642) | `` |
-| `listStyleImage` | function | [`static/js/html2pdf.bundle.min.js:2215`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2215) | `` |
-| `loadCanvas` | function | [`static/js/html2pdf.bundle.min.js:6010`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6010) | `` |
-| `loadImage` | function | [`static/js/html2pdf.bundle.min.js:5922`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5922) | `` |
-| `loadSerializedSVG` | function | [`static/js/html2pdf.bundle.min.js:2686`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2686) | `` |
-| `log` | function | [`static/js/html2pdf.bundle.min.js:862`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L862) | `` |
-| `makePromise` | function | [`static/js/html2pdf.bundle.min.js:7848`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7848) | `` |
-| `n` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L62) | `` |
-| `n` | function | [`static/js/html2pdf.bundle.min.js:94`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L94) | `` |
-| `n` | function | [`static/js/html2pdf.bundle.min.js:201`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L201) | `` |
-| `namedColor` | function | [`static/js/html2pdf.bundle.min.js:290`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L290) | `` |
-| `namedColor` | function | [`static/js/html2pdf.bundle.min.js:290`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L290) | `` |
-| `needsNew` | function | [`static/js/html2pdf.bundle.min.js:8133`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8133) | `` |
-| `needsResolver` | function | [`static/js/html2pdf.bundle.min.js:8129`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8129) | `` |
-| `next` | function | [`static/js/html2pdf.bundle.min.js:3780`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3780) | `` |
-| `nextId` | function | [`static/js/html2pdf.bundle.min.js:7844`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7844) | `` |
-| `noop` | function | [`static/js/html2pdf.bundle.min.js:7606`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7606) | `` |
-| `o` | function | [`static/js/html2pdf.bundle.min.js:201`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L201) | `` |
-| `objType` | function | [`static/js/html2pdf.bundle.min.js:7309`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7309) | `` |
-| `objType` | function | [`static/js/html2pdf.bundle.min.js:7309`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7309) | `` |
-| `objectOrFunction` | function | [`static/js/html2pdf.bundle.min.js:7391`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7391) | `` |
-| `of` | class | [`static/js/html2pdf.bundle.min.js:3353`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3353) | `` |
-| `onload` | function | [`static/js/html2pdf.bundle.min.js:2744`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2744) | `` |
-| `onload` | function | [`static/js/html2pdf.bundle.min.js:2744`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2744) | `` |
-| `output` | function | [`static/js/html2pdf.bundle.min.js:8785`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8785) | `` |
-| `outputImg` | function | [`static/js/html2pdf.bundle.min.js:8812`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8812) | `` |
-| `outputPdf` | function | [`static/js/html2pdf.bundle.min.js:8795`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8795) | `` |
-| `p` | function | [`static/js/html2pdf.bundle.min.js:217`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L217) | `` |
-| `paddingBox` | function | [`static/js/html2pdf.bundle.min.js:1476`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1476) | `` |
-| `pagebreak_loop` | function | [`static/js/html2pdf.bundle.min.js:9213`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L9213) | `` |
-| `parseAngle` | function | [`static/js/html2pdf.bundle.min.js:5018`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5018) | `` |
-| `parseBackgoundPosition` | function | [`static/js/html2pdf.bundle.min.js:1586`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1586) | `` |
-| `parseBackgoundPosition` | function | [`static/js/html2pdf.bundle.min.js:1586`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1586) | `` |
-| `parseBackground` | function | [`static/js/html2pdf.bundle.min.js:1511`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1511) | `` |
-| `parseBackgroundClip` | function | [`static/js/html2pdf.bundle.min.js:1520`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1520) | `` |
-| `parseBackgroundClip` | function | [`static/js/html2pdf.bundle.min.js:1520`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1520) | `` |
-| `parseBackgroundImage` | function | [`static/js/html2pdf.bundle.min.js:1600`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1600) | `` |
-| `parseBackgroundImages` | function | [`static/js/html2pdf.bundle.min.js:1557`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1557) | `` |
-| `parseBackgroundImages` | function | [`static/js/html2pdf.bundle.min.js:1557`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1557) | `` |
-| `parseBackgroundOrigin` | function | [`static/js/html2pdf.bundle.min.js:1530`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1530) | `` |
-| `parseBackgroundOrigin` | function | [`static/js/html2pdf.bundle.min.js:1530`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1530) | `` |
-| `parseBackgroundRepeat` | function | [`static/js/html2pdf.bundle.min.js:1540`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1540) | `` |
-| `parseBackgroundRepeat` | function | [`static/js/html2pdf.bundle.min.js:1540`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1540) | `` |
-| `parseBackgroundSize` | function | [`static/js/html2pdf.bundle.min.js:1582`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1582) | `` |
-| `parseBackgroundSize` | function | [`static/js/html2pdf.bundle.min.js:1582`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1582) | `` |
-| `parseBorder` | function | [`static/js/html2pdf.bundle.min.js:1754`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1754) | `` |
-| `parseBorderRadius` | function | [`static/js/html2pdf.bundle.min.js:1789`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1789) | `` |
-| `parseBorderStyle` | function | [`static/js/html2pdf.bundle.min.js:1746`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1746) | `` |
-| `parseBorderStyle` | function | [`static/js/html2pdf.bundle.min.js:1746`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1746) | `` |
-| `parseBoundCurves` | function | [`static/js/html2pdf.bundle.min.js:1238`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1238) | `` |
-| `parseBounds` | function | [`static/js/html2pdf.bundle.min.js:1155`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1155) | `` |
-| `parseCSSFloat` | function | [`static/js/html2pdf.bundle.min.js:1933`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1933) | `` |
-| `parseColorStops` | function | [`static/js/html2pdf.bundle.min.js:5129`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5129) | `` |
-| `parseColorStops` | function | [`static/js/html2pdf.bundle.min.js:5129`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5129) | `` |
-| `parseContent` | function | [`static/js/html2pdf.bundle.min.js:6295`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6295) | `` |
-| `parseCounterReset` | function | [`static/js/html2pdf.bundle.min.js:6182`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6182) | `` |
-| `parseDisplay` | function | [`static/js/html2pdf.bundle.min.js:1912`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1912) | `` |
-| `parseDisplayValue` | function | [`static/js/html2pdf.bundle.min.js:1843`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1843) | `` |
-| `parseDisplayValue` | function | [`static/js/html2pdf.bundle.min.js:1843`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1843) | `` |
-| `parseDocumentSize` | function | [`static/js/html2pdf.bundle.min.js:1173`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1173) | `` |
-| `parseFont` | function | [`static/js/html2pdf.bundle.min.js:1970`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1970) | `` |
-| `parseFontWeight` | function | [`static/js/html2pdf.bundle.min.js:1958`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1958) | `` |
-| `parseFontWeight` | function | [`static/js/html2pdf.bundle.min.js:1958`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1958) | `` |
-| `parseGradient` | function | [`static/js/html2pdf.bundle.min.js:5112`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5112) | `` |
-| `parseLetterSpacing` | function | [`static/js/html2pdf.bundle.min.js:1994`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1994) | `` |
-| `parseLine` | function | [`static/js/html2pdf.bundle.min.js:519`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L519) | `` |
-| `parseLine` | function | [`static/js/html2pdf.bundle.min.js:519`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L519) | `` |
-| `parseLineBreak` | function | [`static/js/html2pdf.bundle.min.js:2015`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2015) | `` |
-| `parseLinearGradient` | function | [`static/js/html2pdf.bundle.min.js:5178`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5178) | `` |
-| `parseLinearGradient` | function | [`static/js/html2pdf.bundle.min.js:5178`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5178) | `` |
-| `parseListStyle` | function | [`static/js/html2pdf.bundle.min.js:2214`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2214) | `` |
-| `parseListStylePosition` | function | [`static/js/html2pdf.bundle.min.js:2223`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2223) | `` |
-| `parseListStylePosition` | function | [`static/js/html2pdf.bundle.min.js:2223`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2223) | `` |
-| `parseListStyleType` | function | [`static/js/html2pdf.bundle.min.js:2100`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2100) | `` |
-| `parseMargin` | function | [`static/js/html2pdf.bundle.min.js:2254`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2254) | `` |
-| `parseNodeTree` | function | [`static/js/html2pdf.bundle.min.js:4845`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4845) | `` |
-| `parseNodeTree` | function | [`static/js/html2pdf.bundle.min.js:4845`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4845) | `` |
-| `parseOverflow` | function | [`static/js/html2pdf.bundle.min.js:2275`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2275) | `` |
-| `parseOverflowWrap` | function | [`static/js/html2pdf.bundle.min.js:2303`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2303) | `` |
-| `parsePadding` | function | [`static/js/html2pdf.bundle.min.js:1343`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1343) | `` |
-| `parsePathForBorder` | function | [`static/js/html2pdf.bundle.min.js:1187`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1187) | `` |
-| `parsePercentageAngle` | function | [`static/js/html2pdf.bundle.min.js:5292`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5292) | `` |
-| `parsePercentageAngle` | function | [`static/js/html2pdf.bundle.min.js:5292`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5292) | `` |
-| `parsePosition` | function | [`static/js/html2pdf.bundle.min.js:2330`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2330) | `` |
-| `parseRadialGradient` | function | [`static/js/html2pdf.bundle.min.js:5193`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5193) | `` |
-| `parseRadialGradient` | function | [`static/js/html2pdf.bundle.min.js:5193`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5193) | `` |
-| `parseSideOrCorner` | function | [`static/js/html2pdf.bundle.min.js:5254`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5254) | `` |
-| `parseSideOrCorner` | function | [`static/js/html2pdf.bundle.min.js:5254`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5254) | `` |
-| `parseTextBounds` | function | [`static/js/html2pdf.bundle.min.js:3921`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3921) | `` |
-| `parseTextDecoration` | function | [`static/js/html2pdf.bundle.min.js:553`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L553) | `` |
-| `parseTextDecorationLine` | function | [`static/js/html2pdf.bundle.min.js:531`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L531) | `` |
-| `parseTextDecorationLine` | function | [`static/js/html2pdf.bundle.min.js:531`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L531) | `` |
-| `parseTextDecorationStyle` | function | [`static/js/html2pdf.bundle.min.js:539`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L539) | `` |
-| `parseTextDecorationStyle` | function | [`static/js/html2pdf.bundle.min.js:539`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L539) | `` |
-| `parseTextShadow` | function | [`static/js/html2pdf.bundle.min.js:2364`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2364) | `` |
-| `parseTextTransform` | function | [`static/js/html2pdf.bundle.min.js:2460`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2460) | `` |
-| `parseTopRight` | function | [`static/js/html2pdf.bundle.min.js:5250`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5250) | `` |
-| `parseTopRight` | function | [`static/js/html2pdf.bundle.min.js:5250`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5250) | `` |
-| `parseTransform` | function | [`static/js/html2pdf.bundle.min.js:2496`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2496) | `` |
-| `parseTransformMatrix` | function | [`static/js/html2pdf.bundle.min.js:2527`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2527) | `` |
-| `parseTransformMatrix` | function | [`static/js/html2pdf.bundle.min.js:2527`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2527) | `` |
-| `parseTransformOrigin` | function | [`static/js/html2pdf.bundle.min.js:2517`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2517) | `` |
-| `parseTransformOrigin` | function | [`static/js/html2pdf.bundle.min.js:2517`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2517) | `` |
-| `parseVisibility` | function | [`static/js/html2pdf.bundle.min.js:2559`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2559) | `` |
-| `parseWordBreak` | function | [`static/js/html2pdf.bundle.min.js:2586`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2586) | `` |
-| `parseZIndex` | function | [`static/js/html2pdf.bundle.min.js:2607`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2607) | `` |
-| `path` | function | [`static/js/html2pdf.bundle.min.js:666`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L666) | `` |
-| `polyUint16Array` | function | [`static/js/html2pdf.bundle.min.js:2982`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2982) | `` |
-| `polyUint32Array` | function | [`static/js/html2pdf.bundle.min.js:2991`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2991) | `` |
-| `polyfill` | function | [`static/js/html2pdf.bundle.min.js:8515`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8515) | `` |
-| `popCounters` | function | [`static/js/html2pdf.bundle.min.js:6208`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6208) | `` |
-| `position` | function | [`static/js/html2pdf.bundle.min.js:1571`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L1571) | `` |
-| `position` | function | [`static/js/html2pdf.bundle.min.js:5640`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5640) | `` |
-| `position` | function | [`static/js/html2pdf.bundle.min.js:5653`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5653) | `` |
-| `prerequisites` | function | [`static/js/html2pdf.bundle.min.js:8662`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8662) | `` |
-| `prerequisites` | function | [`static/js/html2pdf.bundle.min.js:8696`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8696) | `` |
-| `prerequisites` | function | [`static/js/html2pdf.bundle.min.js:8719`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8719) | `` |
-| `prerequisites` | function | [`static/js/html2pdf.bundle.min.js:8733`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8733) | `` |
-| `prerequisites` | function | [`static/js/html2pdf.bundle.min.js:8796`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8796) | `` |
-| `prerequisites` | function | [`static/js/html2pdf.bundle.min.js:8813`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8813) | `` |
-| `prerequisites` | function | [`static/js/html2pdf.bundle.min.js:8837`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8837) | `` |
-| `previousNonSpaceClassType` | function | [`static/js/html2pdf.bundle.min.js:3444`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3444) | `` |
-| `previousNonSpaceClassType` | function | [`static/js/html2pdf.bundle.min.js:3444`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L3444) | `` |
-| `publish` | function | [`static/js/html2pdf.bundle.min.js:7756`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7756) | `` |
-| `publishRejection` | function | [`static/js/html2pdf.bundle.min.js:7709`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7709) | `` |
-| `q` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L62) | `` |
-| `r` | function | [`static/js/html2pdf.bundle.min.js:70`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L70) | `` |
-| `r` | function | [`static/js/html2pdf.bundle.min.js:70`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L70) | `` |
-| `r` | function | [`static/js/html2pdf.bundle.min.js:115`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L115) | `` |
-| `r` | function | [`static/js/html2pdf.bundle.min.js:201`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L201) | `` |
-| `race` | function | [`static/js/html2pdf.bundle.min.js:8069`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8069) | `` |
-| `ready` | function | [`static/js/html2pdf.bundle.min.js:6072`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L6072) | `` |
-| `rectangle` | function | [`static/js/html2pdf.bundle.min.js:691`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L691) | `` |
-| `reformatInputBounds` | function | [`static/js/html2pdf.bundle.min.js:4149`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L4149) | `` |
-| `reject` | function | [`static/js/html2pdf.bundle.min.js:7730`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7730) | `` |
-| `reject` | function | [`static/js/html2pdf.bundle.min.js:8121`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L8121) | `` |
-| `rejectPromise` | function | [`static/js/html2pdf.bundle.min.js:7836`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7836) | `` |
-| `render` | function | [`static/js/html2pdf.bundle.min.js:608`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L608) | `` |
-| `render` | function | [`static/js/html2pdf.bundle.min.js:2637`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L2637) | `` |
-| `render` | function | [`static/js/html2pdf.bundle.min.js:5748`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5748) | `` |
-| `renderBackgroundGradient` | function | [`static/js/html2pdf.bundle.min.js:5650`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5650) | `` |
-| `renderBackgroundImage` | function | [`static/js/html2pdf.bundle.min.js:5622`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5622) | `` |
-| `renderBackgroundRepeat` | function | [`static/js/html2pdf.bundle.min.js:5635`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5635) | `` |
-| `renderBorder` | function | [`static/js/html2pdf.bundle.min.js:5672`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5672) | `` |
-| `renderElement` | function | [`static/js/html2pdf.bundle.min.js:7103`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L7103) | `` |
-| `renderLinearGradient` | function | [`static/js/html2pdf.bundle.min.js:697`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L697) | `` |
-| `renderNode` | function | [`static/js/html2pdf.bundle.min.js:5536`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5536) | `` |
-| `renderNodeBackgroundAndBorders` | function | [`static/js/html2pdf.bundle.min.js:5582`](https://github.com/grisuno/LazyOwn/blob/c9f1075674893e4385e7710c137622cfcd8a5384/static/js/html2pdf.bundle.min.js#L5582) | `` |
+| `test_next_pending_priority` | method | [`skills/tests/test_objectives.py:99`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L99) | `def test_next_pending_priority(self, tmp_path)` |
+| `test_objectives_persist_on_disk` | method | [`skills/tests/test_objectives.py:156`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L156) | `def test_objectives_persist_on_disk(self, tmp_path)` |
+| `test_soul_updater_appends_new_section` | method | [`skills/tests/test_objectives.py:293`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L293) | `def test_soul_updater_appends_new_section(self, tmp_path)` |
+| `test_soul_updater_credentials_hash` | method | [`skills/tests/test_objectives.py:231`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L231) | `def test_soul_updater_credentials_hash(self, tmp_path)` |
+| `test_soul_updater_credentials_username_only` | method | [`skills/tests/test_objectives.py:241`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L241) | `def test_soul_updater_credentials_username_only(self, tmp_path)` |
+| `test_soul_updater_empty_creds_noop` | method | [`skills/tests/test_objectives.py:285`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L285) | `def test_soul_updater_empty_creds_noop(self, tmp_path)` |
+| `test_soul_updater_patch_line` | method | [`skills/tests/test_objectives.py:205`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L205) | `def test_soul_updater_patch_line(self, tmp_path)` |
+| `test_soul_updater_patch_replaces_existing` | method | [`skills/tests/test_objectives.py:274`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L274) | `def test_soul_updater_patch_replaces_existing(self, tmp_path)` |
+| `test_soul_updater_section` | method | [`skills/tests/test_objectives.py:223`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L223) | `def test_soul_updater_section(self, tmp_path)` |
+| `test_soul_updater_section_access` | method | [`skills/tests/test_objectives.py:257`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L257) | `def test_soul_updater_section_access(self, tmp_path)` |
+| `test_soul_updater_section_os` | method | [`skills/tests/test_objectives.py:249`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L249) | `def test_soul_updater_section_os(self, tmp_path)` |
+| `test_soul_updater_target_line` | method | [`skills/tests/test_objectives.py:216`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L216) | `def test_soul_updater_target_line(self, tmp_path)` |
+| `test_soul_updater_vulnerabilities` | method | [`skills/tests/test_objectives.py:265`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L265) | `def test_soul_updater_vulnerabilities(self, tmp_path)` |
+| `test_ttl_expiry` | method | [`skills/tests/test_objectives.py:74`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L74) | `def test_ttl_expiry(self, tmp_path)` |
+| `TestParquetDBAnnotate` | class | [`skills/tests/test_parquet_db.py:177`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L177) | `class TestParquetDBAnnotate` |
+| `TestParquetDBQueryKnowledge` | class | [`skills/tests/test_parquet_db.py:351`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L351) | `class TestParquetDBQueryKnowledge` |
+| `TestParquetDBQuerySession` | class | [`skills/tests/test_parquet_db.py:276`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L276) | `class TestParquetDBQuerySession` |
+| `TestParquetDBSync` | class | [`skills/tests/test_parquet_db.py:91`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L91) | `class TestParquetDBSync` |
+| `TestStableId` | class | [`skills/tests/test_parquet_db.py:401`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L401) | `class TestStableId` |
+| `_make_db` | function | [`skills/tests/test_parquet_db.py:67`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L67) | `def _make_db(tmp_path)` |
+| `_setup_two_phases` | method | [`skills/tests/test_parquet_db.py:277`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L277) | `def _setup_two_phases(self, tmp_path)` |
+| `_setup_with_one_row` | method | [`skills/tests/test_parquet_db.py:178`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L178) | `def _setup_with_one_row(self, tmp_path)` |
+| `_write_csv` | function | [`skills/tests/test_parquet_db.py:56`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L56) | `def _write_csv(path, rows)` |
+| `test_annotate` | method | [`skills/tests/test_parquet_db.py:198`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L198) | `def test_annotate(self, tmp_path)` |
+| `test_annotate_category` | method | [`skills/tests/test_parquet_db.py:208`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L208) | `def test_annotate_category(self, tmp_path)` |
+| `test_annotate_missing_id` | method | [`skills/tests/test_parquet_db.py:217`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L217) | `def test_annotate_missing_id(self, tmp_path)` |
+| `test_annotate_rich_explicit_finding_type` | method | [`skills/tests/test_parquet_db.py:265`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L265) | `def test_annotate_rich_explicit_finding_type(self, tmp_path)` |
+| `test_annotate_rich_finding_type_credential` | method | [`skills/tests/test_parquet_db.py:223`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L223) | `def test_annotate_rich_finding_type_credential(self, tmp_path)` |
+| `test_annotate_rich_finding_type_hash` | method | [`skills/tests/test_parquet_db.py:243`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L243) | `def test_annotate_rich_finding_type_hash(self, tmp_path)` |
+| `test_annotate_rich_finding_type_vulnerability` | method | [`skills/tests/test_parquet_db.py:233`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L233) | `def test_annotate_rich_finding_type_vulnerability(self, tmp_path)` |
+| `test_annotate_rich_output_snippet_truncated` | method | [`skills/tests/test_parquet_db.py:256`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L256) | `def test_annotate_rich_output_snippet_truncated(self, tmp_path)` |
+| `test_query_knowledge_keyword_binarios` | method | [`skills/tests/test_parquet_db.py:390`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L390) | `def test_query_knowledge_keyword_binarios(self, tmp_path)` |
+| `test_query_knowledge_no_match` | method | [`skills/tests/test_parquet_db.py:370`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L370) | `def test_query_knowledge_no_match(self, tmp_path)` |
+| `test_query_knowledge_session_parquet` | method | [`skills/tests/test_parquet_db.py:352`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L352) | `def test_query_knowledge_session_parquet(self, tmp_path)` |
+| `test_query_session_empty` | method | [`skills/tests/test_parquet_db.py:328`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L328) | `def test_query_session_empty(self, tmp_path)` |
+| `test_query_session_filter` | method | [`skills/tests/test_parquet_db.py:306`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L306) | `def test_query_session_filter(self, tmp_path)` |
+| `test_query_session_no_filter` | method | [`skills/tests/test_parquet_db.py:322`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L322) | `def test_query_session_no_filter(self, tmp_path)` |
+| `test_query_session_scanning_filter` | method | [`skills/tests/test_parquet_db.py:314`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L314) | `def test_query_session_scanning_filter(self, tmp_path)` |
+| `test_query_session_target_filter` | method | [`skills/tests/test_parquet_db.py:334`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L334) | `def test_query_session_target_filter(self, tmp_path)` |
+| `test_schema_cols` | method | [`skills/tests/test_parquet_db.py:155`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L155) | `def test_schema_cols(self, tmp_path)` |
+| `test_stable_id_deterministic` | method | [`skills/tests/test_parquet_db.py:402`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L402) | `def test_stable_id_deterministic(self)` |
+| `test_stable_id_different_inputs` | method | [`skills/tests/test_parquet_db.py:408`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L408) | `def test_stable_id_different_inputs(self)` |
+| `test_stable_id_length` | method | [`skills/tests/test_parquet_db.py:414`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L414) | `def test_stable_id_length(self)` |
+| `test_sync_from_csv` | method | [`skills/tests/test_parquet_db.py:92`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L92) | `def test_sync_from_csv(self, tmp_path)` |
+| `test_sync_idempotent` | method | [`skills/tests/test_parquet_db.py:140`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L140) | `def test_sync_idempotent(self, tmp_path)` |
+| `test_sync_missing_csv` | method | [`skills/tests/test_parquet_db.py:170`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L170) | `def test_sync_missing_csv(self, tmp_path)` |
+| `test_sync_skips_empty_command` | method | [`skills/tests/test_parquet_db.py:121`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_parquet_db.py#L121) | `def test_sync_skips_empty_command(self, tmp_path)` |
+| `AutonomousAgent` | class | [`skills/toposwarm_autonomous.py:309`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L309) | `class AutonomousAgent` |
+| `PentestState` | class | [`skills/toposwarm_autonomous.py:127`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L127) | `class PentestState` |
+| `__init__` | method | [`skills/toposwarm_autonomous.py:310`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L310) | `def __init__(self, state, no_model, verbose, effort, max_phases, json_out)` |
+| `_enum_goals` | function | [`skills/toposwarm_autonomous.py:286`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L286) | `def _enum_goals(state)` |
+| `_execute_goal` | method | [`skills/toposwarm_autonomous.py:347`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L347) | `def _execute_goal(self, goal, phase_name)` |
+| `_load_payload` | function | [`skills/toposwarm_autonomous.py:479`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L479) | `def _load_payload()` |
+| `_parse_output` | function | [`skills/toposwarm_autonomous.py:181`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L181) | `def _parse_output(output, state, phase_name)` |
+| `_phase_goals` | function | [`skills/toposwarm_autonomous.py:233`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L233) | `def _phase_goals(phase_idx, state, effort)` |
+| `_run_phase` | method | [`skills/toposwarm_autonomous.py:386`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L386) | `def _run_phase(self, phase_idx)` |
+| `_save_state` | method | [`skills/toposwarm_autonomous.py:418`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L418) | `def _save_state(self)` |
+| `add_finding` | method | [`skills/toposwarm_autonomous.py:145`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L145) | `def add_finding(self, phase_name, text)` |
+| `main` | function | [`skills/toposwarm_autonomous.py:489`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L489) | `def main(argv)` |
+| `run` | method | [`skills/toposwarm_autonomous.py:432`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L432) | `def run(self, start_phase)` |
+| `summary` | method | [`skills/toposwarm_autonomous.py:149`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L149) | `def summary(self)` |
+| `to_dict` | method | [`skills/toposwarm_autonomous.py:160`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/toposwarm_autonomous.py#L160) | `def to_dict(self)` |
+| `BackendRegistry` | class | [`skills/unified_orchestrator.py:300`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L300) | `class BackendRegistry` |
+| `DaemonBackend` | class | [`skills/unified_orchestrator.py:408`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L408) | `class DaemonBackend` |
+| `EventBus` | class | [`skills/unified_orchestrator.py:224`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L224) | `class EventBus` |
+| `GoalValidator` | class | [`skills/unified_orchestrator.py:806`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L806) | `class GoalValidator` |
+| `HiveBackend` | class | [`skills/unified_orchestrator.py:605`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L605) | `class HiveBackend` |
+| `IOrchestratorBackend` | class | [`skills/unified_orchestrator.py:210`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L210) | `class IOrchestratorBackend(Protocol)` |
+| `OrchestratorConfig` | class | [`skills/unified_orchestrator.py:51`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L51) | `class OrchestratorConfig` |
+| `OrchestratorGoal` | class | [`skills/unified_orchestrator.py:143`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L143) | `class OrchestratorGoal` |
+| `OrchestratorResult` | class | [`skills/unified_orchestrator.py:174`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L174) | `class OrchestratorResult` |
+| `RouterPolicy` | class | [`skills/unified_orchestrator.py:340`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L340) | `class RouterPolicy` |
+| `SwanBackend` | class | [`skills/unified_orchestrator.py:706`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L706) | `class SwanBackend` |
+| `UnifiedOrchestrator` | class | [`skills/unified_orchestrator.py:871`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L871) | `class UnifiedOrchestrator` |
+| `__init__` | method | [`skills/unified_orchestrator.py:233`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L233) | `def __init__(self, config, root)` |
+| `__init__` | method | [`skills/unified_orchestrator.py:303`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L303) | `def __init__(self, backends)` |
+| `__init__` | method | [`skills/unified_orchestrator.py:347`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L347) | `def __init__(self, config, registry)` |
+| `__init__` | method | [`skills/unified_orchestrator.py:413`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L413) | `def __init__(self, config, factory, payload)` |
+| `__init__` | method | [`skills/unified_orchestrator.py:610`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L610) | `def __init__(self, config, factory)` |
+| `__init__` | method | [`skills/unified_orchestrator.py:711`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L711) | `def __init__(self, config, factory)` |
+| `__init__` | method | [`skills/unified_orchestrator.py:814`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L814) | `def __init__(self, config)` |
+| `__init__` | method | [`skills/unified_orchestrator.py:874`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L874) | `def __init__(self, config, registry, router, validator, bus)` |
+| `_artefacts` | method | [`skills/unified_orchestrator.py:585`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L585) | `def _artefacts(raw)` |
+| `_artefacts` | method | [`skills/unified_orchestrator.py:795`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L795) | `def _artefacts(swan_result)` |
+| `_build` | method | [`skills/unified_orchestrator.py:513`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L513) | `def _build(self, goal, target)` |
+| `_build` | method | [`skills/unified_orchestrator.py:677`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L677) | `def _build(self)` |
+| `_build` | method | [`skills/unified_orchestrator.py:772`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L772) | `def _build(self, api_key)` |
+| `_emit` | method | [`skills/unified_orchestrator.py:948`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L948) | `def _emit(self, result, mode, goal)` |
+| `_import_class` | method | [`skills/unified_orchestrator.py:535`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L535) | `def _import_class()` |
+| `_import_factory` | method | [`skills/unified_orchestrator.py:687`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L687) | `def _import_factory()` |
+| `_import_factory` | method | [`skills/unified_orchestrator.py:779`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L779) | `def _import_factory()` |
+| `_keyword_score` | method | [`skills/unified_orchestrator.py:404`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L404) | `def _keyword_score(text, keywords)` |
+| `_make_result` | function | [`skills/unified_orchestrator.py:968`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L968) | `def _make_result(request_id, backend, status, summary, artefacts, events, duration, raw)` |
+| `_new_request_id` | function | [`skills/unified_orchestrator.py:963`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L963) | `def _new_request_id()` |
+| `_score` | method | [`skills/unified_orchestrator.py:367`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L367) | `def _score(self, goal, backend)` |
+| `_summarise` | method | [`skills/unified_orchestrator.py:541`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L541) | `def _summarise(raw, target)` |
+| `_summarise` | method | [`skills/unified_orchestrator.py:698`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L698) | `def _summarise(tasks, synthesis)` |
+| `_summarise` | method | [`skills/unified_orchestrator.py:785`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L785) | `def _summarise(swan_result)` |
+| `_target_from_metadata` | method | [`skills/unified_orchestrator.py:502`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L502) | `def _target_from_metadata(self, goal)` |
+| `available` | method | [`skills/unified_orchestrator.py:215`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L215) | `def available(self)` |
+| `available` | method | [`skills/unified_orchestrator.py:335`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L335) | `def available(self)` |
+| `available` | method | [`skills/unified_orchestrator.py:435`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L435) | `def available(self)` |
+| `available` | method | [`skills/unified_orchestrator.py:619`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L619) | `def available(self)` |
+| `available` | method | [`skills/unified_orchestrator.py:720`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L720) | `def available(self)` |
+| `backends` | method | [`skills/unified_orchestrator.py:890`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L890) | `def backends(self)` |
+| `build_default_orchestrator` | function | [`skills/unified_orchestrator.py:995`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L995) | `def build_default_orchestrator(payload, sessions_dir)` |
+| `choose` | method | [`skills/unified_orchestrator.py:352`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L352) | `def choose(self, goal)` |
+| `effective_target` | method | [`skills/unified_orchestrator.py:489`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L489) | `def effective_target(self, goal)` |
+| `emit` | method | [`skills/unified_orchestrator.py:256`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L256) | `def emit(self, event)` |
+| `execute` | method | [`skills/unified_orchestrator.py:894`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L894) | `def execute(self, goal, mode, phase, task_type, target, drones, timeout, api_key, metadata)` |
+| `from_payload` | method | [`skills/unified_orchestrator.py:111`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L111) | `def from_payload(cls, payload)` |
+| `get` | method | [`skills/unified_orchestrator.py:331`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L331) | `def get(self, name)` |
+| `names` | method | [`skills/unified_orchestrator.py:327`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L327) | `def names(self)` |
+| `path` | method | [`skills/unified_orchestrator.py:252`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L252) | `def path(self)` |
+| `run` | method | [`skills/unified_orchestrator.py:219`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L219) | `def run(self, goal)` |
+| `run` | method | [`skills/unified_orchestrator.py:445`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L445) | `def run(self, goal)` |
+| `run` | method | [`skills/unified_orchestrator.py:629`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L629) | `def run(self, goal)` |
+| `run` | method | [`skills/unified_orchestrator.py:730`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L730) | `def run(self, goal)` |
+| `to_dict` | method | [`skills/unified_orchestrator.py:197`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L197) | `def to_dict(self)` |
+| `validate` | method | [`skills/unified_orchestrator.py:818`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L818) | `def validate(self, goal, mode, phase, task_type, target, drones, timeout, api_key, metadata)` |
+| `with_defaults` | method | [`skills/unified_orchestrator.py:156`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/unified_orchestrator.py#L156) | `def with_defaults(self, config)` |
+| `main` | function | [`skills/update_knowledge.py:40`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/update_knowledge.py#L40) | `def main(argv)` |
+| `SecureSessionManager` | class | [`slack_c2_bot.py:28`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L28) | `class SecureSessionManager` |
+| `__init__` | method | [`slack_c2_bot.py:29`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L29) | `def __init__(self)` |
+| `capture_shell_output` | function | [`slack_c2_bot.py:95`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L95) | `def capture_shell_output(cmd)` |
+| `check_lockout` | method | [`slack_c2_bot.py:42`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L42) | `def check_lockout(self, user_id)` |
+| `check_rate_limit` | method | [`slack_c2_bot.py:52`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L52) | `def check_rate_limit(self, user_id)` |
+| `cmd_addcli` | function | [`slack_c2_bot.py:177`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L177) | `def cmd_addcli(ack, respond, command)` |
+| `cmd_clients` | function | [`slack_c2_bot.py:195`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L195) | `def cmd_clients(ack, respond, command)` |
+| `cmd_download` | function | [`slack_c2_bot.py:209`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L209) | `def cmd_download(ack, respond, command)` |
+| `create_session` | method | [`slack_c2_bot.py:63`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L63) | `def create_session(self, user_id)` |
+| `get_client` | method | [`slack_c2_bot.py:85`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L85) | `def get_client(self, user_id)` |
+| `handle_file` | function | [`slack_c2_bot.py:240`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L240) | `def handle_file(event, say, logger)` |
+| `handle_message` | function | [`slack_c2_bot.py:113`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L113) | `def handle_message(event, say, logger)` |
+| `mentioned` | function | [`slack_c2_bot.py:252`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L252) | `def mentioned(ack, say, event)` |
+| `register_failed_attempt` | method | [`slack_c2_bot.py:34`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L34) | `def register_failed_attempt(self, user_id)` |
+| `set_client` | method | [`slack_c2_bot.py:81`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L81) | `def set_client(self, user_id, client_id)` |
+| `validate_session` | method | [`slack_c2_bot.py:71`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/slack_c2_bot.py#L71) | `def validate_session(self, user_id)` |
+| `As` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Be` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Cs` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Do` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Ds` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Ef` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `Fp` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `Fs` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Gd` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `Ge` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Gs` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `He` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Hh` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `I` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `In` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Ir` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Is` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Jh` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Jo` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Jp` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `Js` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Ke` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Kp` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `Lo` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Ls` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Md` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `Mi` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Mn` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Ne` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Oe` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `On` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Pi` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Ps` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Qp` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `Sn` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Te` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Us` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Ve` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Vh` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Vr` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `We` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Wo` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Wr` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Ws` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Xe` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Xo` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Xp` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `Yi` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Ys` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Zi` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Zn` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `Zp` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `_r` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `_s` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `a` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `ao` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `as` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `as` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `b` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `bi` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `bp` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `c` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `c` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `cf` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `co` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `coefficient` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `cr` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `di` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `differentBody` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `er` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `es` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `fn` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `fr` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `g` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `gi` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `h` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `hh` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `hr` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `i` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `insert` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `insertBodies` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `io` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `is` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `is` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `isSamePosition` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `je` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `js` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `ks` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `l` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `l` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `ld` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `lr` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `ls` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `mi` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `ml` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `n` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `n` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `n` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `n` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `n` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `n` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `n` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `n` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `newNode` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `nr` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `ns` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `oe` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `or` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `pd` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `r` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `r` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `r` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `r` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `r` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `ra` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `resetBoundingBox` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `ro` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `s` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `s` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `s` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `si` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `signature` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `signature` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `signature` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `t` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `t` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `t` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `t` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `t` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `t` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `tf` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `that` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `u` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `u` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `update` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `updateBoundingBox` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `uu` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `v` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `ve` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `vs` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `xi` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `xr` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `y` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `y` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `y` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `ye` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `yi` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `ze` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `zs` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `d` | function | [`static/js/bootstrap-4.5.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-4.5.2.min.js#L6) | `` |
+| `h` | function | [`static/js/bootstrap-4.5.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-4.5.2.min.js#L6) | `` |
+| `i` | function | [`static/js/bootstrap-4.5.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-4.5.2.min.js#L6) | `` |
+| `i` | function | [`static/js/bootstrap-4.5.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-4.5.2.min.js#L6) | `` |
+| `n` | function | [`static/js/bootstrap-4.5.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-4.5.2.min.js#L6) | `` |
+| `r` | function | [`static/js/bootstrap-4.5.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-4.5.2.min.js#L6) | `` |
+| `s` | function | [`static/js/bootstrap-4.5.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-4.5.2.min.js#L6) | `` |
+| `K` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `M` | function | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `Ni` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `Nn` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `Ti` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `Ui` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `W` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `Y` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `_n` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `a` | function | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `ci` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `dn` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `ft` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `h` | function | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `i` | function | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `i` | function | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `ln` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `n` | function | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `n` | function | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `n` | function | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `o` | function | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `pi` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `q` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `r` | function | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `rt` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `vi` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `xn` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `zi` | class | [`static/js/bootstrap-5.3.0.bundle.min.js:6`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/bootstrap-5.3.0.bundle.min.js#L6) | `` |
+| `As` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Ge` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Ho` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Jt` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Rn` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Ro` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Se` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `So` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Ss` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Tn` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Ts` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Ue` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Wa` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Xs` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Yn` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `_a` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `_n` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `_o` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `a` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `a` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `a` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `a` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `bn` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `bo` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `ca` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `cs` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `d` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `de` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `does` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `e` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `e` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `e` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `e` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `e` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `e` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `e` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `en` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `extends` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `g` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `h` | function | [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L7) | `` |
+| `hs` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `i` | function | [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L7) | `` |
+| `i` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `i` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `it` | function | [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L7) | `` |
+| `js` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `l` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `m` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `n` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `n` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `o` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `o` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `o` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `o` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `on` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `oo` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `p` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `p` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `r` | function | [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L7) | `` |
+| `r` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `s` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `s` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `s` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `s` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `s` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `s` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `s` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `s` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `sn` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `t` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `tn` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `wa` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `xt` | class | [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L7) | `` |
+| `y` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `y` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `ya` | class | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `ye` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `yt` | function | [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/chart.min.js#L13) | `` |
+| `Cn` | function | [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L2) | `` |
+| `Fi` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `Ho` | class | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `Jo` | class | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `Tr` | function | [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L2) | `` |
+| `as` | class | [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L2) | `` |
+| `as` | class | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `b` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `c` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `e` | function | [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L2) | `` |
+| `e` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `f` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `h` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `h` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `ha` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `i` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `l` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `n` | function | [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L2) | `` |
+| `n` | function | [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L2) | `` |
+| `n` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `o` | function | [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L2) | `` |
+| `o` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `or` | class | [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L2) | `` |
+| `r` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `s` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `sa` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `t` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `ti` | function | [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L2) | `` |
+| `u` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `v` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `y` | function | [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/force-graph-1.43.5.min.js#L5) | `` |
+| `B` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L62) | `` |
+| `BackgroundSize` | function | [`static/js/html2pdf.bundle.min.js:1408`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1408) | `` |
+| `BackgroundSize` | function | [`static/js/html2pdf.bundle.min.js:1408`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1408) | `` |
+| `BezierCurve` | function | [`static/js/html2pdf.bundle.min.js:1070`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1070) | `` |
+| `BezierCurve` | function | [`static/js/html2pdf.bundle.min.js:1071`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1071) | `` |
+| `Bounds` | function | [`static/js/html2pdf.bundle.min.js:1136`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1136) | `` |
+| `Break` | function | [`static/js/html2pdf.bundle.min.js:3746`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L3746) | `` |
+| `Break` | function | [`static/js/html2pdf.bundle.min.js:3747`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L3747) | `` |
+| `C` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L62) | `` |
+| `C` | function | [`static/js/html2pdf.bundle.min.js:78`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L78) | `` |
+| `CanvasRenderer` | function | [`static/js/html2pdf.bundle.min.js:599`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L599) | `` |
+| `CanvasRenderer` | function | [`static/js/html2pdf.bundle.min.js:600`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L600) | `` |
+| `Circle` | function | [`static/js/html2pdf.bundle.min.js:4048`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L4048) | `` |
+| `Circle` | function | [`static/js/html2pdf.bundle.min.js:4048`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L4048) | `` |
+| `Color` | function | [`static/js/html2pdf.bundle.min.js:295`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L295) | `` |
+| `Color` | function | [`static/js/html2pdf.bundle.min.js:296`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L296) | `` |
+| `D` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L62) | `` |
+| `DocumentCloner` | function | [`static/js/html2pdf.bundle.min.js:6523`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L6523) | `` |
+| `E` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L62) | `` |
+| `Enumerator` | function | [`static/js/html2pdf.bundle.min.js:7860`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L7860) | `` |
+| `Enumerator` | function | [`static/js/html2pdf.bundle.min.js:7861`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L7861) | `` |
+| `F` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L62) | `` |
+| `FontMetrics` | function | [`static/js/html2pdf.bundle.min.js:4936`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L4936) | `` |
+| `ForeignObjectRenderer` | function | [`static/js/html2pdf.bundle.min.js:2628`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L2628) | `` |
+| `ForeignObjectRenderer` | function | [`static/js/html2pdf.bundle.min.js:2629`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L2629) | `` |
 
 Next: [SYMBOLS_p26.md](Agent-SYMBOLS_p26)
