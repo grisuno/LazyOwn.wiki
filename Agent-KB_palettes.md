@@ -6,41 +6,41 @@
 - Language: py
 - Symbols:
   - `builtin_palettes` (function, line 23) `def builtin_palettes()`
-- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazygui/theme/tokens.py)
-- Imported by: [`lazygui/theme/manager.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazygui/theme/manager.py)
+- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/lazygui/theme/tokens.py)
+- Imported by: [`lazygui/theme/manager.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/lazygui/theme/manager.py)
 
 ## lazygui/theme/palettes/catppuccin_mocha.py
 - Doc: Catppuccin Mocha palette - warm pastel dark theme.
 - Layer: utility
 - Language: py
-- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazygui/theme/tokens.py)
+- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/lazygui/theme/tokens.py)
 
 ## lazygui/theme/palettes/cobalt_clone.py
 - Doc: Cobalt Clone palette - homage to the classic command-and-control look.
 - Layer: utility
 - Language: py
-- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazygui/theme/tokens.py)
+- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/lazygui/theme/tokens.py)
 
 ## lazygui/theme/palettes/gruvbox_dark.py
 - Doc: Gruvbox Dark palette - retro warm contrast theme.
 - Layer: utility
 - Language: py
-- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazygui/theme/tokens.py)
+- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/lazygui/theme/tokens.py)
 
 ## lazygui/theme/palettes/solarized_light.py
 - Doc: Solarized Light palette - low-contrast daylight option.
 - Layer: utility
 - Language: py
-- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazygui/theme/tokens.py)
+- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/lazygui/theme/tokens.py)
 
 ## lazygui/theme/palettes/tactical_green.py
 - Doc: Tactical Green palette - the LazyOwn signature look.
 - Layer: utility
 - Language: py
-- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazygui/theme/tokens.py)
+- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/lazygui/theme/tokens.py)
 
 ## lazygui/theme/palettes/tokyo_night.py
 - Doc: Tokyo Night palette - balanced dark blue theme.
 - Layer: utility
 - Language: py
-- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazygui/theme/tokens.py)
+- Depends on: [`lazygui/theme/tokens.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/lazygui/theme/tokens.py)

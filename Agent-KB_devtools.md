@@ -9,7 +9,7 @@
   - `argparser_commands` (function, line 40) `def argparser_commands(config)`
   - `audit` (function, line 65) `def audit(config)`
   - `main` (function, line 105) `def main(argv)`
-- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown.py)
+- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/lazyown.py)
 
 ## scripts/devtools/core_smoke.py
 - Doc: Smoke check for the public surfaces documented in CORE.md.
@@ -20,4 +20,4 @@
   - `check_surfaces` (function, line 64) `def check_surfaces(config)`
   - `check_calls` (function, line 81) `def check_calls()`
   - `main` (function, line 118) `def main()`
-- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/hardening.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/payload_schema.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/db.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/killchain.py), [`modules/payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/payload_factory.py)
+- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/core/hardening.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/core/payload_schema.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/modules/db.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/modules/killchain.py), [`modules/payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/modules/payload_factory.py)
