@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p23.md](Agent-SYMBOLS_p23)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `_gen_report` | function | [`skills/mcp_generated_tools.py:4522`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/mcp_generated_tools.py#L4522) | `def _gen_report(arguments, tool_name, _cmd)` |
 | `_gen_resource` | function | [`skills/mcp_generated_tools.py:4530`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/mcp_generated_tools.py#L4530) | `def _gen_resource(arguments, tool_name, _cmd)` |
 | `_gen_responder` | function | [`skills/mcp_generated_tools.py:4538`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/mcp_generated_tools.py#L4538) | `def _gen_responder(arguments, tool_name, _cmd)` |
 | `_gen_rev` | function | [`skills/mcp_generated_tools.py:4546`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/mcp_generated_tools.py#L4546) | `def _gen_rev(arguments, tool_name, _cmd)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p23.md](Agent-SYMBOLS_p23)
 | `test_list_pending_empty` | method | [`skills/tests/test_objectives.py:146`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L146) | `def test_list_pending_empty(self, tmp_path)` |
 | `test_next_pending_fifo_same_priority` | method | [`skills/tests/test_objectives.py:109`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L109) | `def test_next_pending_fifo_same_priority(self, tmp_path)` |
 | `test_next_pending_none_when_empty` | method | [`skills/tests/test_objectives.py:151`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L151) | `def test_next_pending_none_when_empty(self, tmp_path)` |
+| `test_next_pending_priority` | method | [`skills/tests/test_objectives.py:99`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L99) | `def test_next_pending_priority(self, tmp_path)` |
 
 Next: [SYMBOLS_p25.md](Agent-SYMBOLS_p25)

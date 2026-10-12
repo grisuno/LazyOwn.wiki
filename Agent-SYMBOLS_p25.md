@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p24.md](Agent-SYMBOLS_p24)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `test_next_pending_priority` | method | [`skills/tests/test_objectives.py:99`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L99) | `def test_next_pending_priority(self, tmp_path)` |
 | `test_objectives_persist_on_disk` | method | [`skills/tests/test_objectives.py:156`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L156) | `def test_objectives_persist_on_disk(self, tmp_path)` |
 | `test_soul_updater_appends_new_section` | method | [`skills/tests/test_objectives.py:293`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L293) | `def test_soul_updater_appends_new_section(self, tmp_path)` |
 | `test_soul_updater_credentials_hash` | method | [`skills/tests/test_objectives.py:231`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_objectives.py#L231) | `def test_soul_updater_credentials_hash(self, tmp_path)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p24.md](Agent-SYMBOLS_p24)
 | `FontMetrics` | function | [`static/js/html2pdf.bundle.min.js:4936`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L4936) | `` |
 | `ForeignObjectRenderer` | function | [`static/js/html2pdf.bundle.min.js:2628`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L2628) | `` |
 | `ForeignObjectRenderer` | function | [`static/js/html2pdf.bundle.min.js:2629`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L2629) | `` |
+| `I` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L62) | `` |
 
 Next: [SYMBOLS_p26.md](Agent-SYMBOLS_p26)

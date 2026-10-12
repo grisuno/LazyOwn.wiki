@@ -1,10 +1,10 @@
 # orphans
 
-*Community 23 | 215 files | cohesion 0.00*
+*Community 23 | 216 files | cohesion 0.00*
 
 ## Definition
 
-This community groups 215 file(s) rooted at `modules` with dominant language py (cohesion 0.00). Central symbols: `AMS1patch_E_ACCESSDENIED`, `AMS1patch_E_HANDLE`, `AMS1patch_E_OUTOFMEMORY`, `AMS1patch_OpenSession_jne`, `AMS1patch_OpenSession_ret`, `AMS1patch_RastaMouse`, `AMS1patch_ScanBuffer_ret`, `ATTACKERS_IP`. Core file: [`skills/mcp_generated_tools.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/mcp_generated_tools.py) (645 symbols). Documented purpose: Build and drive LazyOwn inside its Docker sandbox (Debian container).  LazyOwn is a Linux-targeted cmd2 shell; it does not run natively on a non-Linux host (Lin.
+This community groups 216 file(s) rooted at `modules` with dominant language py (cohesion 0.00). Central symbols: `AMS1patch_E_ACCESSDENIED`, `AMS1patch_E_HANDLE`, `AMS1patch_E_OUTOFMEMORY`, `AMS1patch_OpenSession_jne`, `AMS1patch_OpenSession_ret`, `AMS1patch_RastaMouse`, `AMS1patch_ScanBuffer_ret`, `ATTACKERS_IP`. Core file: [`skills/mcp_generated_tools.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/mcp_generated_tools.py) (645 symbols). Documented purpose: Build and drive LazyOwn inside its Docker sandbox (Debian container).  LazyOwn is a Linux-targeted cmd2 shell; it does not run natively on a non-Linux host (Lin.
 
 ## Files
 
@@ -14,7 +14,7 @@ This community groups 215 file(s) rooted at `modules` with dominant language py 
 |------|----------|-------|---------|-----|
 | [`modules/49803.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/49803.py) | py | utility | 3 | yes |
 
-### `tests` (42 files)
+### `tests` (43 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -128,7 +128,7 @@ This community groups 215 file(s) rooted at `modules` with dominant language py 
 |------|----------|-------|---------|-----|
 | [`skills/hermes-lazyown/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/hermes-lazyown/__init__.py) | py | utility | 0 | yes |
 
-*... and 195 more files in this community.*
+*... and 196 more files in this community.*
 
 
 ## Key Symbols
@@ -212,4 +212,4 @@ This community groups 215 file(s) rooted at `modules` with dominant language py 
 - [`contrib/legacy/lazymitmap.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazymitmap.py)
 - [`contrib/legacy/lazynetbios.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazynetbios.py)
 - [`contrib/legacy/lazyntlrelayx.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazyntlrelayx.py)
-- *... and 195 more*
+- *... and 196 more*

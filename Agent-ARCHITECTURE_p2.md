@@ -2,7 +2,6 @@
 Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 
 ## Internal Dependencies (continued)
-- [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/recommendation_signals.py) -> [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/recon_plan.py)
 - [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/recommendation_signals.py) -> [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/logging.py)
 - [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/recommendation_signals.py) -> [`modules/apt_playbooks.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/apt_playbooks.py)
 - [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/recommendation_signals.py) -> [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_policy.py)
@@ -496,5 +495,6 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`modules/c2_profile_engine.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/c2_profile_engine.py) -> [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/logging.py)
 - [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/cli_auth.py) -> [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/engagement_hooks.py)
 - [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/cli_auth.py) -> [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/config.py)
+- [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/cli_auth.py) -> [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_rbac.py)
 
 Next: [ARCHITECTURE_p3.md](Agent-ARCHITECTURE_p3)

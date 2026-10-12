@@ -2,7 +2,6 @@
 Previous: [ARCHITECTURE_p3.md](Agent-ARCHITECTURE_p3)
 
 ## Internal Dependencies (continued)
-- [`skills/tests/test_facts.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_facts.py) -> [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_facts.py)
 - [`skills/tests/test_harness_e2e.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_harness_e2e.py) -> [`skills/lazyown_claudemd.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_claudemd.py)
 - [`skills/tests/test_harness_e2e.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_harness_e2e.py) -> [`skills/lazyown_context.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_context.py)
 - [`skills/tests/test_harness_e2e.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/tests/test_harness_e2e.py) -> [`skills/lazyown_hooks.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_hooks.py)
@@ -496,5 +495,6 @@ Previous: [ARCHITECTURE_p3.md](Agent-ARCHITECTURE_p3)
 - [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_safety_gates.py) -> [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/evidence.py)
 - [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_safety_gates.py) -> [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/intercept.py)
 - [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_safety_gates.py) -> [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/traffic_recorder.py)
+- [`tests/test_scope_bound_auto_gate.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_scope_bound_auto_gate.py) -> [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/autonomous_daemon.py)
 
 Next: [ARCHITECTURE_p5.md](Agent-ARCHITECTURE_p5)

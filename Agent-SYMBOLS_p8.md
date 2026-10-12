@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `__init__` | method | [`lazy_sentinel4.py:545`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazy_sentinel4.py#L545) | `def __init__(self)` |
 | `chunk_text` | method | [`lazy_sentinel4.py:361`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazy_sentinel4.py#L361) | `def chunk_text(self, text, chunk_size)` |
 | `complete_rag_add` | method | [`lazy_sentinel4.py:699`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazy_sentinel4.py#L699) | `def complete_rag_add(self, text, line, begidx, endidx)` |
 | `complete_rag_bulk_add` | method | [`lazy_sentinel4.py:706`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazy_sentinel4.py#L706) | `def complete_rag_bulk_add(self, text, line, begidx, endidx)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)
 | `_origin_matches` | function | [`lazyc2/security/cors.py:197`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2/security/cors.py#L197) | `def _origin_matches(allowed, candidate)` |
 | `_scheme_of` | function | [`lazyc2/security/cors.py:221`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2/security/cors.py#L221) | `def _scheme_of(origin)` |
 | `_socketio_ports` | method | [`lazyc2/security/cors.py:157`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2/security/cors.py#L157) | `def _socketio_ports(self)` |
+| `env` | method | [`lazyc2/security/cors.py:85`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2/security/cors.py#L85) | `def env(self)` |
 
 Next: [SYMBOLS_p9.md](Agent-SYMBOLS_p9)

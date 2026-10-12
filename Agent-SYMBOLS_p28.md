@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p27.md](Agent-SYMBOLS_p27)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `l` | function | [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/vis-network-9.1.2.min.js#L33) | `` |
 | `l` | function | [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/vis-network-9.1.2.min.js#L48) | `` |
 | `lE` | function | [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/vis-network-9.1.2.min.js#L33) | `` |
 | `lO` | function | [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/vis-network-9.1.2.min.js#L48) | `` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p27.md](Agent-SYMBOLS_p27)
 | `TestParseAddonForm` | class | [`tests/test_addon_creator.py:460`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_addon_creator.py#L460) | `class TestParseAddonForm` |
 | `TestTemplateSanity` | class | [`tests/test_addon_creator.py:805`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_addon_creator.py#L805) | `class TestTemplateSanity` |
 | `TestValidator` | class | [`tests/test_addon_creator.py:117`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_addon_creator.py#L117) | `class TestValidator` |
+| `TestYamlRenderer` | class | [`tests/test_addon_creator.py:263`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_addon_creator.py#L263) | `class TestYamlRenderer` |
 
 Next: [SYMBOLS_p29.md](Agent-SYMBOLS_p29)

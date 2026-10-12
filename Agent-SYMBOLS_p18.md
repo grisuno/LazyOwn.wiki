@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p17.md](Agent-SYMBOLS_p17)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `run_command` | method | [`modules/resource_script.py:147`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/resource_script.py#L147) | `def run_command(self, cmd)` |
 | `reverse_shell_exit` | function | [`modules/reverse-shell.c:16`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/reverse-shell.c#L16) | `static void __exit reverse_shell_exit(void)` |
 | `reverse_shell_init` | function | [`modules/reverse-shell.c:12`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/reverse-shell.c#L12) | `static int __init reverse_shell_init(void)` |
 | `DllMain` | function | [`modules/revshell.c:10`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/revshell.c#L10) | `BOOL APIENTRY DllMain(HMODULE hModule, DWORD ul_reason_for_call, LPVOID lpReserved)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p17.md](Agent-SYMBOLS_p17)
 | `to_hex` | function | [`modules/tel.py:41`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/tel.py#L41) | `def to_hex(byte_list)` |
 | `to_numbers` | function | [`modules/tel.py:36`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/tel.py#L36) | `def to_numbers(hex_str)` |
 | `ThreatModelBuilder` | class | [`modules/threat_model.py:267`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/threat_model.py#L267) | `class ThreatModelBuilder` |
+| `_add` | function | [`modules/threat_model.py:448`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/threat_model.py#L448) | `def _add(ioc)` |
 
 Next: [SYMBOLS_p19.md](Agent-SYMBOLS_p19)

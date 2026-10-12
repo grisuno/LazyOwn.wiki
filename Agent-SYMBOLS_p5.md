@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `_engagement_phase_to_cli` | function | [`cli/ops_commands.py:292`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/ops_commands.py#L292) | `def _engagement_phase_to_cli(phase_value)` |
 | `_glob_count` | function | [`cli/ops_commands.py:375`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/ops_commands.py#L375) | `def _glob_count(sessions_dir, pattern)` |
 | `_highlight_match` | function | [`cli/ops_commands.py:265`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/ops_commands.py#L265) | `def _highlight_match(line, rx)` |
 | `_host_label` | function | [`cli/ops_commands.py:864`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/ops_commands.py#L864) | `def _host_label(node)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `on_mount` | method | [`cli/surface_tui.py:161`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/surface_tui.py#L161) | `def on_mount(self)` |
 | `on_tree_node_selected` | method | [`cli/surface_tui.py:176`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/surface_tui.py#L176) | `def on_tree_node_selected(self, event)` |
 | `render_json` | function | [`cli/surface_tui.py:92`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/surface_tui.py#L92) | `def render_json(graph, sessions_dir, payload_path)` |
+| `render_static` | function | [`cli/surface_tui.py:65`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/surface_tui.py#L65) | `def render_static(graph, sessions_dir, payload_path, console)` |
 
 Next: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)

@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p36.md](Agent-SYMBOLS_p36)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_get_existing_payload` | method | [`tests/test_payload_factory.py:89`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_payload_factory.py#L89) | `def test_get_existing_payload(self)` |
+| `test_get_nonexistent_returns_none` | method | [`tests/test_payload_factory.py:95`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_payload_factory.py#L95) | `def test_get_nonexistent_returns_none(self)` |
 | `test_list_all` | method | [`tests/test_payload_factory.py:75`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_payload_factory.py#L75) | `def test_list_all(self)` |
 | `test_list_filter_by_platform` | method | [`tests/test_payload_factory.py:82`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_payload_factory.py#L82) | `def test_list_filter_by_platform(self)` |
 | `test_list_formats` | method | [`tests/test_payload_factory.py:150`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_payload_factory.py#L150) | `def test_list_formats(self)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p36.md](Agent-SYMBOLS_p36)
 | `test_missing_keys_fail_closed_without_keyerror` | method | [`tests/test_require_guards.py:29`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_require_guards.py#L29) | `def test_missing_keys_fail_closed_without_keyerror(self, capsys)` |
 | `test_present_valid_values_pass` | method | [`tests/test_require_guards.py:22`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_require_guards.py#L22) | `def test_present_valid_values_pass(self, capsys)` |
 | `TestResourceScript` | class | [`tests/test_resource_script.py:10`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_resource_script.py#L10) | `class TestResourceScript` |
-| `_execute` | method | [`tests/test_resource_script.py:14`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_resource_script.py#L14) | `def _execute(script)` |
-| `test_break` | method | [`tests/test_resource_script.py:197`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_resource_script.py#L197) | `def test_break(self)` |
 
 Next: [SYMBOLS_p38.md](Agent-SYMBOLS_p38)

@@ -2,12 +2,12 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 999 files at commit `c3388686e509`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
+Generated from 1000 files at commit `c3388686e509`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
 - What it is: curl -fsSL https://raw.githubusercontent.com/grisuno/LazyOwn/main/bootstrap.sh -o /tmp/bootstrap.sh \ ([`README.md:17`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/README.md#L17))
-- Domain vocabulary (term, files): `command` (407), `modules` (382), `lazy` (372), `file` (355), `all` (351), `not` (344), `own` (331), `path` (317), `cli` (316), `run` (315), `json` (308), `one` (307), `name` (302), `without` (290), `set` (288)
+- Domain vocabulary (term, files): `command` (408), `modules` (382), `lazy` (373), `file` (356), `all` (351), `not` (344), `own` (331), `cli` (317), `path` (316), `run` (315), `json` (308), `one` (308), `name` (303), `without` (290), `set` (289)
 - Subsystem `modules: lazyc2`: 146 files, core [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2.py): is_insecure_credential: Check for weak or default credentials
 - Subsystem `cli/commands`: 137 files, core [`utils.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/utils.py): Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Creation date: 09/06/2024...
 - Subsystem `modules: autonomous_daemon`: 116 files, core [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/autonomous_daemon.py): skills/autonomous_daemon.py — LazyOwn Autonomous Execution Daemon
@@ -75,11 +75,11 @@ Declared:
 - [About repository security advisories](https://docs.github.com/en/code-security/security-advisories/about-repository-security-advisories) ([`SECURITY.md:41`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/SECURITY.md#L41))
 
 Measured baseline:
-- py: 875 files, 17207 symbols; docstrings on 52% of symbols; functions snake_case (99%); types PascalCase (100%); median file 228 lines, max 12311.
+- py: 876 files, 17209 symbols; docstrings on 52% of symbols; functions snake_case (99%); types PascalCase (100%); median file 228 lines, max 12311.
 - sh: 57 files, 202 symbols; docstrings on 41% of symbols; functions snake_case (100%); median file 73 lines, max 1539.
 - lua: 26 files, 45 symbols; docstrings on 0% of symbols; functions snake_case (98%); median file 72 lines, max 261.
 - js: 21 files, 1606 symbols; docstrings on 49% of symbols; functions snake_case (46%); types PascalCase (26%); median file 6 lines, max 9358.
-- Tests: 261 files under ., modules, poc_tui; follow the existing naming (e.g. `test_lazyencoder_decoder.py`).
+- Tests: 262 files under ., modules, poc_tui; follow the existing naming (e.g. `test_lazyencoder_decoder.py`).
 
 ## 5. Minimum deliverables
 

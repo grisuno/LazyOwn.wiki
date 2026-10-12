@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p34.md](Agent-SYMBOLS_p34)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_StuckEngine` | class | [`tests/test_lazy_runner.py:816`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py#L816) | `class _StuckEngine` |
+| `__init__` | method | [`tests/test_lazy_runner.py:215`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py#L215) | `def __init__(self)` |
 | `__init__` | method | [`tests/test_lazy_runner.py:600`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py#L600) | `def __init__(self)` |
 | `__init__` | method | [`tests/test_lazy_runner.py:651`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py#L651) | `def __init__(self)` |
 | `__init__` | method | [`tests/test_lazy_runner.py:702`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py#L702) | `def __init__(self)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p34.md](Agent-SYMBOLS_p34)
 | `bridge` | function | [`tests/test_loop_ai_bridge.py:25`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_loop_ai_bridge.py#L25) | `def bridge(monkeypatch)` |
 | `publish` | method | [`tests/test_loop_ai_bridge.py:39`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_loop_ai_bridge.py#L39) | `def publish(self, event)` |
 | `store` | function | [`tests/test_loop_ai_bridge.py:15`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_loop_ai_bridge.py#L15) | `def store(tmp_path, monkeypatch)` |
-| `test_activity_log_publishes_to_bridge` | function | [`tests/test_loop_ai_bridge.py:52`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_loop_ai_bridge.py#L52) | `def test_activity_log_publishes_to_bridge(store, bridge, monkeypatch)` |
-| `test_annotate_detection_uses_oracle` | function | [`tests/test_loop_ai_bridge.py:62`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_loop_ai_bridge.py#L62) | `def test_annotate_detection_uses_oracle(bridge, monkeypatch)` |
 
 Next: [SYMBOLS_p36.md](Agent-SYMBOLS_p36)

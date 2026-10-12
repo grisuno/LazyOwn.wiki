@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p31.md](Agent-SYMBOLS_p31)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `TestCommandBridgeOnecmd` | class | [`tests/test_core_command_bridge.py:51`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_command_bridge.py#L51) | `class TestCommandBridgeOnecmd` |
+| `_reset_bridge_singleton` | function | [`tests/test_core_command_bridge.py:16`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_command_bridge.py#L16) | `def _reset_bridge_singleton()` |
 | `call_onecmd` | function | [`tests/test_core_command_bridge.py:81`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_command_bridge.py#L81) | `def call_onecmd()` |
 | `test_empty_command_returns_empty` | method | [`tests/test_core_command_bridge.py:99`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_command_bridge.py#L99) | `def test_empty_command_returns_empty(self)` |
 | `test_empty_command_returns_empty_string` | method | [`tests/test_core_command_bridge.py:54`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_command_bridge.py#L54) | `def test_empty_command_returns_empty_string(self)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p31.md](Agent-SYMBOLS_p31)
 | `_ScriptedRunner` | class | [`tests/test_engage_gates.py:23`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_engage_gates.py#L23) | `class _ScriptedRunner` |
 | `__init__` | method | [`tests/test_engage_gates.py:26`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_engage_gates.py#L26) | `def __init__(self, scripted)` |
 | `__init__` | method | [`tests/test_engage_gates.py:47`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_engage_gates.py#L47) | `def __init__(self)` |
-| `_approved_gate` | function | [`tests/test_engage_gates.py:56`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_engage_gates.py#L56) | `def _approved_gate()` |
-| `_orch` | function | [`tests/test_engage_gates.py:74`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_engage_gates.py#L74) | `def _orch(target, scripted, plan, guard)` |
 
 Next: [SYMBOLS_p33.md](Agent-SYMBOLS_p33)

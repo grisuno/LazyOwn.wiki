@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `_tier_label` | method | [`cli/commands/marketplace.py:82`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/marketplace.py#L82) | `def _tier_label(self, name, tiers)` |
 | `_tiers` | method | [`cli/commands/marketplace.py:74`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/marketplace.py#L74) | `def _tiers(self)` |
 | `do_marketplace` | method | [`cli/commands/marketplace.py:104`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/marketplace.py#L104) | `def do_marketplace(self, line)` |
 | `do_marketplace_config` | method | [`cli/commands/marketplace.py:426`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/marketplace.py#L426) | `def do_marketplace_config(self, line)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)
 | `do_hud` | method | [`cli/commands/ux.py:46`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/ux.py#L46) | `def do_hud(self, line)` |
 | `do_suggest` | method | [`cli/commands/ux.py:261`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/ux.py#L261) | `def do_suggest(self, line)` |
 | `do_toast` | method | [`cli/commands/ux.py:167`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/ux.py#L167) | `def do_toast(self, line)` |
+| `do_undo` | method | [`cli/commands/ux.py:85`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/ux.py#L85) | `def do_undo(self, line)` |
 
 Next: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)

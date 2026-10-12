@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p33.md](Agent-SYMBOLS_p33)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `OrchestratorGoalValidationSpec` | class | [`tests/test_improvements_spec.py:404`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_improvements_spec.py#L404) | `class OrchestratorGoalValidationSpec(TestCase)` |
+| `RouterPolicySpec` | class | [`tests/test_improvements_spec.py:477`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_improvements_spec.py#L477) | `class RouterPolicySpec(TestCase)` |
 | `StatusBarConfigSpec` | class | [`tests/test_improvements_spec.py:183`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_improvements_spec.py#L183) | `class StatusBarConfigSpec(TestCase)` |
 | `StatusBarFactorySpec` | class | [`tests/test_improvements_spec.py:395`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_improvements_spec.py#L395) | `class StatusBarFactorySpec(TestCase)` |
 | `StatusBarManagerSpec` | class | [`tests/test_improvements_spec.py:278`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_improvements_spec.py#L278) | `class StatusBarManagerSpec(TestCase)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p33.md](Agent-SYMBOLS_p33)
 | `_Shell` | class | [`tests/test_lazy_runner.py:1444`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py#L1444) | `class _Shell` |
 | `_SlowEngine` | class | [`tests/test_lazy_runner.py:648`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py#L648) | `class _SlowEngine` |
 | `_Stub` | class | [`tests/test_lazy_runner.py:582`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py#L582) | `class _Stub` |
-| `_StuckEngine` | class | [`tests/test_lazy_runner.py:816`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py#L816) | `class _StuckEngine` |
-| `__init__` | method | [`tests/test_lazy_runner.py:215`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py#L215) | `def __init__(self)` |
 
 Next: [SYMBOLS_p35.md](Agent-SYMBOLS_p35)

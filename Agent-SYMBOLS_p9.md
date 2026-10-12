@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `env` | method | [`lazyc2/security/cors.py:85`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2/security/cors.py#L85) | `def env(self)` |
 | `is_allowed` | method | [`lazyc2/security/cors.py:136`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2/security/cors.py#L136) | `def is_allowed(self, origin)` |
 | `origins_for_socketio` | method | [`lazyc2/security/cors.py:110`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2/security/cors.py#L110) | `def origins_for_socketio(self)` |
 | `resolve_origins` | method | [`lazyc2/security/cors.py:89`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2/security/cors.py#L89) | `def resolve_origins(self)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)
 | `_load_adversaries` | method | [`lazyown.py:4821`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown.py#L4821) | `def _load_adversaries(self)` |
 | `_load_extended_params` | method | [`lazyown.py:744`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown.py#L744) | `def _load_extended_params(self)` |
 | `_maybe_chain_prompt` | method | [`lazyown.py:1072`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown.py#L1072) | `def _maybe_chain_prompt(self, cmd, phase)` |
+| `_parse_adversary_args` | method | [`lazyown.py:4835`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown.py#L4835) | `def _parse_adversary_args(self, line)` |
 
 Next: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)

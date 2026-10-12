@@ -2,7 +2,6 @@
 Previous: [ARCHITECTURE_p4.md](Agent-ARCHITECTURE_p4)
 
 ## Internal Dependencies (continued)
-- [`tests/test_scope_bound_auto_gate.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_scope_bound_auto_gate.py) -> [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/autonomous_daemon.py)
 - [`tests/test_scope_bound_auto_gate.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_scope_bound_auto_gate.py) -> [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_policy.py)
 - [`tests/test_scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_scope_guard.py) -> [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/scope_guard.py)
 - [`tests/test_scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_scope_guard.py) -> [`utils.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/utils.py)

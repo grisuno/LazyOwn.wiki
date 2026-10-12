@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `render_static` | function | [`cli/surface_tui.py:65`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/surface_tui.py#L65) | `def render_static(graph, sessions_dir, payload_path, console)` |
 | `Theme` | class | [`cli/themes.py:31`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/themes.py#L31) | `class Theme` |
 | `get_theme` | function | [`cli/themes.py:222`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/themes.py#L222) | `def get_theme(name)` |
 | `theme_from_payload` | function | [`cli/themes.py:238`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/themes.py#L238) | `def theme_from_payload(payload)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 | `execute_exploit` | function | [`contrib/legacy/lazypwnkit.py:37`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazypwnkit.py#L37) | `def execute_exploit(cmd)` |
 | `main` | function | [`contrib/legacy/lazypwnkit.py:79`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazypwnkit.py#L79) | `def main()` |
 | `rmrf` | function | [`contrib/legacy/lazypwnkit.py:8`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazypwnkit.py#L8) | `def rmrf(path)` |
+| `parse_hash_file` | function | [`contrib/legacy/lazyreversentlmv2.py:11`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazyreversentlmv2.py#L11) | `def parse_hash_file(file_path)` |
 
 Next: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)

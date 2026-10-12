@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p21.md](Agent-SYMBOLS_p21)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `ToolDefinition` | class | [`skills/lazyown_facts.py:1016`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_facts.py#L1016) | `class ToolDefinition` |
 | `VulnerabilityFact` | class | [`skills/lazyown_facts.py:107`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_facts.py#L107) | `class VulnerabilityFact` |
 | `__init__` | method | [`skills/lazyown_facts.py:677`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_facts.py#L677) | `def __init__(self, cfg)` |
 | `_cmd_clean` | function | [`skills/lazyown_facts.py:1065`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_facts.py#L1065) | `def _cmd_clean(_args)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p21.md](Agent-SYMBOLS_p21)
 | `resolution_for` | method | [`skills/lazyown_policy.py:1576`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_policy.py#L1576) | `def resolution_for(self, approval_id)` |
 | `run` | method | [`skills/lazyown_policy.py:1934`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_policy.py#L1934) | `def run(self)` |
 | `to_dict` | method | [`skills/lazyown_policy.py:357`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_policy.py#L357) | `def to_dict(self)` |
+| `unknown` | method | [`skills/lazyown_policy.py:317`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_policy.py#L317) | `def unknown(cls, tier)` |
 
 Next: [SYMBOLS_p23.md](Agent-SYMBOLS_p23)

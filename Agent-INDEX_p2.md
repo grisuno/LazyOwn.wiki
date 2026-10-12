@@ -317,6 +317,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tests/test_command_allowlist_behavior.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_allowlist_behavior.py) | BDD behavior scenarios for the command allowlist contract. | tests | 3 | 0 |
 | [`tests/test_command_chain.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_chain.py) | Tests for cli/command_chain.py. | tests | 24 | 0 |
 | [`tests/test_command_form.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_form.py) | Tests for cli/command_form.py. | tests | 13 | 0 |
+| [`tests/test_command_namespace_uniqueness.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_namespace_uniqueness.py) | Cross-CommandSet command-name uniqueness contract.  cmd2 refuses to register a second... | tests | 3 | 0 |
 | [`tests/test_command_palette.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_palette.py) | Command palette test suite. | tests | 238 | 0 |
 | [`tests/test_command_set_migration.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_set_migration.py) | Tests for the completed migration of ``LazyOwnShell`` commands. | tests | 42 | 0 |
 | [`tests/test_conditional_hooks_extended.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_conditional_hooks_extended.py) | Tests for extended HookEngine trigger matching. | tests | 17 | 0 |
@@ -495,6 +496,5 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tests/test_tui_style.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_tui_style.py) | Tests for the cli/style semantic token layer. | tests | 8 | 0 |
 | [`tests/test_tui_theme_command.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_tui_theme_command.py) | Tests for the cli.tui_theme command logic. | tests | 19 | 0 |
 | [`tests/test_tui_themes.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_tui_themes.py) | Tests for the four new themes added on top of the original four. | tests | 15 | 0 |
-| [`tests/test_unified_bridge_delegate.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_unified_bridge_delegate.py) | Contract tests for UnifiedBridge.delegate agent polling. | tests | 9 | 0 |
 
 Next: [INDEX_p3.md](Agent-INDEX_p3)

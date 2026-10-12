@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p30.md](Agent-SYMBOLS_p30)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `command_src` | method | [`tests/test_collab_and_onboarding.py:474`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_collab_and_onboarding.py#L474) | `def command_src(self)` |
 | `html` | method | [`tests/test_collab_and_onboarding.py:432`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_collab_and_onboarding.py#L432) | `def html(self)` |
 | `lm` | method | [`tests/test_collab_and_onboarding.py:283`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_collab_and_onboarding.py#L283) | `def lm(self)` |
 | `reg` | method | [`tests/test_collab_and_onboarding.py:334`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_collab_and_onboarding.py#L334) | `def reg(self)` |
@@ -130,6 +129,9 @@ Previous: [SYMBOLS_p30.md](Agent-SYMBOLS_p30)
 | `test_overrides_empty_when_values_match_payload` | function | [`tests/test_command_form.py:84`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_form.py#L84) | `def test_overrides_empty_when_values_match_payload()` |
 | `test_overrides_lists_diverging_field_payload_pairs` | function | [`tests/test_command_form.py:70`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_form.py#L70) | `def test_overrides_lists_diverging_field_payload_pairs()` |
 | `test_verb_line_returns_just_verb_without_extras` | function | [`tests/test_command_form.py:96`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_form.py#L96) | `def test_verb_line_returns_just_verb_without_extras()` |
+| `_command_definitions` | function | [`tests/test_command_namespace_uniqueness.py:28`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_namespace_uniqueness.py#L28) | `def _command_definitions()` |
+| `_is_command_set` | function | [`tests/test_command_namespace_uniqueness.py:19`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_namespace_uniqueness.py#L19) | `def _is_command_set(node)` |
+| `test_no_command_defined_by_two_command_sets` | function | [`tests/test_command_namespace_uniqueness.py:42`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_namespace_uniqueness.py#L42) | `def test_no_command_defined_by_two_command_sets()` |
 | `PaletteSuiteConfig` | class | [`tests/test_command_palette.py:43`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_palette.py#L43) | `class PaletteSuiteConfig` |
 | `TestBaseTemplateOverlay` | class | [`tests/test_command_palette.py:1920`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_palette.py#L1920) | `class TestBaseTemplateOverlay` |
 | `TestBaseTemplateOverlayTelemetry` | class | [`tests/test_command_palette.py:2225`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_palette.py#L2225) | `class TestBaseTemplateOverlayTelemetry` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p30.md](Agent-SYMBOLS_p30)
 | `test_utils_no_inline_xor` | method | [`tests/test_core.py:321`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core.py#L321) | `def test_utils_no_inline_xor(self)` |
 | `TestCommandBridgeInitialization` | class | [`tests/test_core_command_bridge.py:25`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_command_bridge.py#L25) | `class TestCommandBridgeInitialization` |
 | `TestCommandBridgeOneCmdAlias` | class | [`tests/test_core_command_bridge.py:96`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_command_bridge.py#L96) | `class TestCommandBridgeOneCmdAlias` |
-| `TestCommandBridgeOnecmd` | class | [`tests/test_core_command_bridge.py:51`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_command_bridge.py#L51) | `class TestCommandBridgeOnecmd` |
-| `_reset_bridge_singleton` | function | [`tests/test_core_command_bridge.py:16`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_core_command_bridge.py#L16) | `def _reset_bridge_singleton()` |
 
 Next: [SYMBOLS_p32.md](Agent-SYMBOLS_p32)

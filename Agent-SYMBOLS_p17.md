@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p16.md](Agent-SYMBOLS_p16)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `Operation` | class | [`modules/operation.py:79`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/operation.py#L79) | `class Operation` |
 | `OperationManager` | class | [`modules/operation.py:180`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/operation.py#L180) | `class OperationManager` |
 | `OperationStatus` | class | [`modules/operation.py:42`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/operation.py#L42) | `class OperationStatus(StrEnum)` |
 | `OperationStep` | class | [`modules/operation.py:63`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/operation.py#L63) | `class OperationStep` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p16.md](Agent-SYMBOLS_p16)
 | `execute_lines` | method | [`modules/resource_script.py:293`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/resource_script.py#L293) | `def execute_lines(self, lines, source)` |
 | `execute_string` | method | [`modules/resource_script.py:327`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/resource_script.py#L327) | `def execute_string(self, script)` |
 | `print` | method | [`modules/resource_script.py:138`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/resource_script.py#L138) | `def print(self, msg)` |
+| `run_command` | method | [`modules/resource_script.py:147`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/resource_script.py#L147) | `def run_command(self, cmd)` |
 
 Next: [SYMBOLS_p18.md](Agent-SYMBOLS_p18)

@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `phase_labels` | method | [`modules/killchain.py:164`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/killchain.py#L164) | `def phase_labels()` |
 | `phase_rich_colors` | method | [`modules/killchain.py:174`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/killchain.py#L174) | `def phase_rich_colors()` |
 | `phases` | method | [`modules/killchain.py:159`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/killchain.py#L159) | `def phases()` |
 | `phases_for_display` | method | [`modules/killchain.py:384`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/killchain.py#L384) | `def phases_for_display()` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)
 | `update_finding_report` | method | [`modules/lazy_loop.py:7274`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_loop.py#L7274) | `def update_finding_report(self, task_id, finding_id, report)` |
 | `update_report` | method | [`modules/lazy_loop.py:5740`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_loop.py#L5740) | `def update_report(self, finding_id, report)` |
 | `usage` | method | [`modules/lazy_loop.py:1993`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_loop.py#L1993) | `def usage(self, task_id)` |
+| `usage` | method | [`modules/lazy_loop.py:6223`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_loop.py#L6223) | `def usage(self)` |
 
 Next: [SYMBOLS_p15.md](Agent-SYMBOLS_p15)

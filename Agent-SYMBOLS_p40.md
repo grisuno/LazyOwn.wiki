@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p39.md](Agent-SYMBOLS_p39)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_invalid_provider_keeps_current` | method | [`tests/test_wizard_llm.py:76`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_wizard_llm.py#L76) | `def test_invalid_provider_keeps_current(self, monkeypatch)` |
+| `test_key_kept_when_blank` | method | [`tests/test_wizard_llm.py:102`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_wizard_llm.py#L102) | `def test_key_kept_when_blank(self, monkeypatch)` |
 | `test_long_value_masked_with_tail` | method | [`tests/test_wizard_llm.py:50`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_wizard_llm.py#L50) | `def test_long_value_masked_with_tail(self)` |
 | `test_model_override_stored_in_provider_slot` | method | [`tests/test_wizard_llm.py:80`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_wizard_llm.py#L80) | `def test_model_override_stored_in_provider_slot(self, monkeypatch)` |
 | `test_model_shown_in_value` | method | [`tests/test_wizard_llm.py:146`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_wizard_llm.py#L146) | `def test_model_shown_in_value(self)` |

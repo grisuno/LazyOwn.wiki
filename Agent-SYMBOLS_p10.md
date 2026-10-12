@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p9.md](Agent-SYMBOLS_p9)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `_parse_adversary_args` | method | [`lazyown.py:4835`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown.py#L4835) | `def _parse_adversary_args(self, line)` |
 | `_parse_bool_setting` | function | [`lazyown.py:211`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown.py#L211) | `def _parse_bool_setting(value)` |
 | `_patch_template_if_needed` | method | [`lazyown.py:4844`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown.py#L4844) | `def _patch_template_if_needed(self, adversary, path, replacements)` |
 | `_persist` | function | [`lazyown.py:690`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyown.py#L690) | `def _persist(name, _old, _new)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p9.md](Agent-SYMBOLS_p9)
 | `_build_js_payload` | function | [`modules/bitm_engine.py:151`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/bitm_engine.py#L151) | `def _build_js_payload(payload_name, lhost, lport)` |
 | `_check_tool` | function | [`modules/bitm_engine.py:168`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/bitm_engine.py#L168) | `def _check_tool(tool)` |
 | `_ensure_bitm_dir` | function | [`modules/bitm_engine.py:103`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/bitm_engine.py#L103) | `def _ensure_bitm_dir()` |
+| `_get_default_interface` | function | [`modules/bitm_engine.py:195`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/bitm_engine.py#L195) | `def _get_default_interface()` |
 
 Next: [SYMBOLS_p11.md](Agent-SYMBOLS_p11)

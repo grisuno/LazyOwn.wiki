@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `_get_default_interface` | function | [`modules/bitm_engine.py:195`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/bitm_engine.py#L195) | `def _get_default_interface()` |
 | `_get_gateway_ip` | function | [`modules/bitm_engine.py:234`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/bitm_engine.py#L234) | `def _get_gateway_ip()` |
 | `_load_state` | function | [`modules/bitm_engine.py:134`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/bitm_engine.py#L134) | `def _load_state()` |
 | `_recommend_method` | function | [`modules/bitm_engine.py:180`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/bitm_engine.py#L180) | `def _recommend_method()` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)
 | `enumerate_from_uac_flags` | method | [`modules/delegation_attacks.py:104`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/delegation_attacks.py#L104) | `def enumerate_from_uac_flags(self, accounts)` |
 | `find_constrained_targets` | method | [`modules/delegation_attacks.py:189`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/delegation_attacks.py#L189) | `def find_constrained_targets(self)` |
 | `find_dc_targets` | method | [`modules/delegation_attacks.py:205`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/delegation_attacks.py#L205) | `def find_dc_targets(self)` |
+| `find_rbcd_targets` | method | [`modules/delegation_attacks.py:197`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/delegation_attacks.py#L197) | `def find_rbcd_targets(self)` |
 
 Next: [SYMBOLS_p12.md](Agent-SYMBOLS_p12)

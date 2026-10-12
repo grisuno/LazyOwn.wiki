@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p26.md](Agent-SYMBOLS_p26)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `parseDisplayValue` | function | [`static/js/html2pdf.bundle.min.js:1843`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1843) | `` |
 | `parseDocumentSize` | function | [`static/js/html2pdf.bundle.min.js:1173`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1173) | `` |
 | `parseFont` | function | [`static/js/html2pdf.bundle.min.js:1970`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1970) | `` |
 | `parseFontWeight` | function | [`static/js/html2pdf.bundle.min.js:1958`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1958) | `` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p26.md](Agent-SYMBOLS_p26)
 | `kk` | function | [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/vis-network-9.1.2.min.js#L33) | `` |
 | `ku` | function | [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/vis-network-9.1.2.min.js#L33) | `` |
 | `kw` | function | [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/vis-network-9.1.2.min.js#L33) | `` |
+| `l` | function | [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/vis-network-9.1.2.min.js#L33) | `` |
 
 Next: [SYMBOLS_p28.md](Agent-SYMBOLS_p28)

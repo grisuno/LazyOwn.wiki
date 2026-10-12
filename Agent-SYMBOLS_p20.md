@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p19.md](Agent-SYMBOLS_p19)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `get_aliases` | method | [`poc_tui/app.py:119`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/poc_tui/app.py#L119) | `def get_aliases(self)` |
 | `get_commands` | method | [`poc_tui/app.py:106`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/poc_tui/app.py#L106) | `def get_commands(self)` |
 | `import_shell_class` | method | [`poc_tui/app.py:53`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/poc_tui/app.py#L53) | `def import_shell_class(self)` |
 | `main` | function | [`poc_tui/app.py:629`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/poc_tui/app.py#L629) | `def main()` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p19.md](Agent-SYMBOLS_p19)
 | `from_dict` | method | [`skills/claude_md_orchestrator/models.py:280`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/claude_md_orchestrator/models.py#L280) | `def from_dict(cls, data)` |
 | `from_dict` | method | [`skills/claude_md_orchestrator/models.py:333`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/claude_md_orchestrator/models.py#L333) | `def from_dict(cls, data)` |
 | `from_dict` | method | [`skills/claude_md_orchestrator/models.py:402`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/claude_md_orchestrator/models.py#L402) | `def from_dict(cls, data)` |
+| `from_dict` | method | [`skills/claude_md_orchestrator/models.py:450`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/claude_md_orchestrator/models.py#L450) | `def from_dict(cls, data)` |
 
 Next: [SYMBOLS_p21.md](Agent-SYMBOLS_p21)

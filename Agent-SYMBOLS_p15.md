@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p14.md](Agent-SYMBOLS_p14)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `usage` | method | [`modules/lazy_loop.py:6223`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_loop.py#L6223) | `def usage(self)` |
 | `verify` | method | [`modules/lazy_loop.py:5798`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_loop.py#L5798) | `def verify(self)` |
 | `wait` | method | [`modules/lazy_loop.py:2245`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_loop.py#L2245) | `def wait(self, item_id, timeout_sec)` |
 | `wake_task` | function | [`modules/lazy_loop.py:300`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_loop.py#L300) | `def wake_task(task_id)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p14.md](Agent-SYMBOLS_p14)
 | `ask` | method | [`modules/llm_client.py:79`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/llm_client.py#L79) | `def ask(self, prompt)` |
 | `ask` | function | [`modules/llm_client.py:251`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/llm_client.py#L251) | `def ask(prompt)` |
 | `classify` | method | [`modules/llm_client.py:125`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/llm_client.py#L125) | `def classify(self, output)` |
+| `classify` | function | [`modules/llm_client.py:263`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/llm_client.py#L263) | `def classify(output)` |
 
 Next: [SYMBOLS_p16.md](Agent-SYMBOLS_p16)

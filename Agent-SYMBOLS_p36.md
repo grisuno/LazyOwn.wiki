@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p35.md](Agent-SYMBOLS_p35)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_activity_log_publishes_to_bridge` | function | [`tests/test_loop_ai_bridge.py:52`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_loop_ai_bridge.py#L52) | `def test_activity_log_publishes_to_bridge(store, bridge, monkeypatch)` |
+| `test_annotate_detection_uses_oracle` | function | [`tests/test_loop_ai_bridge.py:62`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_loop_ai_bridge.py#L62) | `def test_annotate_detection_uses_oracle(bridge, monkeypatch)` |
 | `test_llm_pool_prefers_moe_expert_and_records_outcome` | function | [`tests/test_loop_ai_bridge.py:108`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_loop_ai_bridge.py#L108) | `def test_llm_pool_prefers_moe_expert_and_records_outcome(store, bridge, monkeypatch)` |
 | `test_planner_uses_swan_when_available` | function | [`tests/test_loop_ai_bridge.py:133`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_loop_ai_bridge.py#L133) | `def test_planner_uses_swan_when_available(store, bridge, monkeypatch)` |
 | `test_publish_loop_event_skips_stream_kinds` | function | [`tests/test_loop_ai_bridge.py:34`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_loop_ai_bridge.py#L34) | `def test_publish_loop_event_skips_stream_kinds(bridge, monkeypatch)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p35.md](Agent-SYMBOLS_p35)
 | `test_formats_list` | method | [`tests/test_payload_factory.py:173`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_payload_factory.py#L173) | `def test_formats_list(self)` |
 | `test_generate_native_payload` | method | [`tests/test_payload_factory.py:99`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_payload_factory.py#L99) | `def test_generate_native_payload(self)` |
 | `test_generates_powershell` | method | [`tests/test_payload_factory.py:65`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_payload_factory.py#L65) | `def test_generates_powershell(self)` |
-| `test_get_existing_payload` | method | [`tests/test_payload_factory.py:89`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_payload_factory.py#L89) | `def test_get_existing_payload(self)` |
-| `test_get_nonexistent_returns_none` | method | [`tests/test_payload_factory.py:95`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_payload_factory.py#L95) | `def test_get_nonexistent_returns_none(self)` |
 
 Next: [SYMBOLS_p37.md](Agent-SYMBOLS_p37)

@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p25.md](Agent-SYMBOLS_p25)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `I` | function | [`static/js/html2pdf.bundle.min.js:62`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L62) | `` |
 | `Length` | function | [`static/js/html2pdf.bundle.min.js:949`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L949) | `` |
 | `Length` | function | [`static/js/html2pdf.bundle.min.js:950`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L950) | `` |
 | `LineBreaker` | function | [`static/js/html2pdf.bundle.min.js:3766`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L3766) | `` |
@@ -495,6 +494,7 @@ Previous: [SYMBOLS_p25.md](Agent-SYMBOLS_p25)
 | `parseContent` | function | [`static/js/html2pdf.bundle.min.js:6295`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L6295) | `` |
 | `parseCounterReset` | function | [`static/js/html2pdf.bundle.min.js:6182`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L6182) | `` |
 | `parseDisplay` | function | [`static/js/html2pdf.bundle.min.js:1912`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1912) | `` |
+| `parseDisplayValue` | function | [`static/js/html2pdf.bundle.min.js:1843`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1843) | `` |
 | `parseDisplayValue` | function | [`static/js/html2pdf.bundle.min.js:1843`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/static/js/html2pdf.bundle.min.js#L1843) | `` |
 
 Next: [SYMBOLS_p27.md](Agent-SYMBOLS_p27)

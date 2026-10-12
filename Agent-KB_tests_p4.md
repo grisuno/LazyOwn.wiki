@@ -238,6 +238,15 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `runner` (function, line 151) `def runner(context)`
 - Depends on: [`cli/command_form.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/command_form.py)
 
+## tests/test_command_namespace_uniqueness.py
+- Doc: Cross-CommandSet command-name uniqueness contract.  cmd2 refuses to register a second...
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_is_command_set` (function, line 19) `def _is_command_set(node)`
+  - `_command_definitions` (function, line 28) `def _command_definitions()`
+  - `test_no_command_defined_by_two_command_sets` (function, line 42) `def test_no_command_defined_by_two_command_sets()`
+
 ## tests/test_command_palette.py
 - Doc: Command palette test suite.
 - Layer: testing

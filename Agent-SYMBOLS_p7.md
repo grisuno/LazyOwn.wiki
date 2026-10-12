@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `parse_hash_file` | function | [`contrib/legacy/lazyreversentlmv2.py:11`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazyreversentlmv2.py#L11) | `def parse_hash_file(file_path)` |
 | `reverse_shell` | function | [`contrib/legacy/lazyreversentlmv2.py:58`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazyreversentlmv2.py#L58) | `def reverse_shell(target_ip, username, domain, lmhash, nthash, callback_ip, callback_port)` |
 | `highlight_term` | function | [`contrib/legacy/lazysearch.py:29`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazysearch.py#L29) | `def highlight_term(text, term)` |
 | `main` | function | [`contrib/legacy/lazysearch.py:44`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/contrib/legacy/lazysearch.py#L44) | `def main()` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 | `__init__` | method | [`lazy_sentinel4.py:274`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazy_sentinel4.py#L274) | `def __init__(self, alert_type, details, severity)` |
 | `__init__` | method | [`lazy_sentinel4.py:303`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazy_sentinel4.py#L303) | `def __init__(self, lazysentinel)` |
 | `__init__` | method | [`lazy_sentinel4.py:341`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazy_sentinel4.py#L341) | `def __init__(self, app, popup_queue, watch_dir, excluded_files, min_file_size)` |
+| `__init__` | method | [`lazy_sentinel4.py:545`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazy_sentinel4.py#L545) | `def __init__(self)` |
 
 Next: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)

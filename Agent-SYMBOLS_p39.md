@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p38.md](Agent-SYMBOLS_p38)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_falls_back_to_loopback` | method | [`tests/test_security_sanitizers.py:172`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_security_sanitizers.py#L172) | `def test_falls_back_to_loopback(self, cfg)` |
+| `test_file_exists_false_on_invalid` | method | [`tests/test_security_sanitizers.py:155`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_security_sanitizers.py#L155) | `def test_file_exists_false_on_invalid(self, cfg, tmp_path)` |
 | `test_from_payload_accepts_known_keys` | method | [`tests/test_security_sanitizers.py:44`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_security_sanitizers.py#L44) | `def test_from_payload_accepts_known_keys(self)` |
 | `test_from_payload_drops_wrong_types` | method | [`tests/test_security_sanitizers.py:56`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_security_sanitizers.py#L56) | `def test_from_payload_drops_wrong_types(self)` |
 | `test_invalid_name_rejected` | method | [`tests/test_security_sanitizers.py:102`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_security_sanitizers.py#L102) | `def test_invalid_name_rejected(self, cfg)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p38.md](Agent-SYMBOLS_p38)
 | `test_empty_returns_not_set` | method | [`tests/test_wizard_llm.py:46`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_wizard_llm.py#L46) | `def test_empty_returns_not_set(self)` |
 | `test_existing_key_prompt_shows_mask` | method | [`tests/test_wizard_llm.py:106`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_wizard_llm.py#L106) | `def test_existing_key_prompt_shows_mask(self, monkeypatch)` |
 | `test_invalid_backend_missing_with_fix_hint` | method | [`tests/test_wizard_llm.py:141`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_wizard_llm.py#L141) | `def test_invalid_backend_missing_with_fix_hint(self)` |
-| `test_invalid_provider_keeps_current` | method | [`tests/test_wizard_llm.py:76`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_wizard_llm.py#L76) | `def test_invalid_provider_keeps_current(self, monkeypatch)` |
-| `test_key_kept_when_blank` | method | [`tests/test_wizard_llm.py:102`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_wizard_llm.py#L102) | `def test_key_kept_when_blank(self, monkeypatch)` |
 
 Next: [SYMBOLS_p40.md](Agent-SYMBOLS_p40)

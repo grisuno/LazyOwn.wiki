@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p32.md](Agent-SYMBOLS_p32)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_approved_gate` | function | [`tests/test_engage_gates.py:56`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_engage_gates.py#L56) | `def _approved_gate()` |
+| `_orch` | function | [`tests/test_engage_gates.py:74`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_engage_gates.py#L74) | `def _orch(target, scripted, plan, guard)` |
 | `name` | method | [`tests/test_engage_gates.py:39`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_engage_gates.py#L39) | `def name(self)` |
 | `narrate` | method | [`tests/test_engage_gates.py:51`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_engage_gates.py#L51) | `def narrate(self, kind)` |
 | `narrate` | method | [`tests/test_engage_gates.py:249`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_engage_gates.py#L249) | `def narrate(self, kind, message)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p32.md](Agent-SYMBOLS_p32)
 | `FactoryWiringSpec` | class | [`tests/test_improvements_spec.py:996`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_improvements_spec.py#L996) | `class FactoryWiringSpec(TestCase)` |
 | `GraphifyAvailabilitySpec` | class | [`tests/test_improvements_spec.py:745`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_improvements_spec.py#L745) | `class GraphifyAvailabilitySpec(TestCase)` |
 | `LiveShellBehaviourSpec` | class | [`tests/test_improvements_spec.py:844`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_improvements_spec.py#L844) | `class LiveShellBehaviourSpec(TestCase)` |
-| `OrchestratorGoalValidationSpec` | class | [`tests/test_improvements_spec.py:404`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_improvements_spec.py#L404) | `class OrchestratorGoalValidationSpec(TestCase)` |
-| `RouterPolicySpec` | class | [`tests/test_improvements_spec.py:477`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_improvements_spec.py#L477) | `class RouterPolicySpec(TestCase)` |
 
 Next: [SYMBOLS_p34.md](Agent-SYMBOLS_p34)

@@ -186,6 +186,7 @@ Previous: [ARCHITECTURE_p6.md](Agent-ARCHITECTURE_p6)
 - [`tests/test_command_allowlist_behavior.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_allowlist_behavior.py) -> __future__, json, pathlib
 - [`tests/test_command_chain.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_chain.py) -> __future__, pathlib, pytest, sys
 - [`tests/test_command_form.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_form.py) -> __future__, pathlib, sys
+- [`tests/test_command_namespace_uniqueness.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_namespace_uniqueness.py) -> __future__, ast, collections, pathlib
 - [`tests/test_command_palette.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_palette.py) -> __future__, ast, builtins, collections.abc, dataclasses, json, pathlib, pytest, re, scripts.build_command_index, sys, typing
 - [`tests/test_command_set_migration.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_command_set_migration.py) -> __future__, ast, cmd2, pathlib, pytest, re
 - [`tests/test_conditional_hooks_extended.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_conditional_hooks_extended.py) -> __future__, pathlib, pytest, tempfile

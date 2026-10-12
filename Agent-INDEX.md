@@ -66,7 +66,7 @@ Pages: [INDEX.md](Agent-INDEX), [INDEX_p2.md](Agent-INDEX_p2), [INDEX_p3.md](Age
 | [`cli/commands/lab.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/lab.py) | Lab environment commands -- spin up vulnerable practice targets. | commands | 21 | 2 |
 | [`cli/commands/lateral.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/lateral.py) | Lateral Movement command set (pending). | commands | 9 | 0 |
 | [`cli/commands/lateral_migrated.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/lateral_migrated.py) | lateral commands migrated from lazyown.py. | commands | 23 | 0 |
-| [`cli/commands/lazyloop.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/lazyloop.py) | Lazy queue and misc command set. | commands | 13 | 2 |
+| [`cli/commands/lazyloop.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/lazyloop.py) | Lazy queue and misc command set. | commands | 12 | 2 |
 | [`cli/commands/lazyops.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/lazyops.py) | Lazy autonomous loop commands (single orchestrator, lazy_* surface). | commands | 66 | 4 |
 | [`cli/commands/marketplace.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/marketplace.py) | Plugin/addon marketplace commands. | commands | 18 | 0 |
 | [`cli/commands/mcp_bridge.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/mcp_bridge.py) | MCP verb bridge — one command language for operators and agents. | commands | 20 | 1 |
@@ -336,7 +336,7 @@ Pages: [INDEX.md](Agent-INDEX), [INDEX_p2.md](Agent-INDEX_p2), [INDEX_p3.md](Age
 | [`modules/CVE-2018-15133.php`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/CVE-2018-15133.php) | - | modules | 0 | 0 |
 | [`modules/CVE-2023-28432.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/CVE-2023-28432.py) | - | modules | 1 | 0 |
 | [`modules/LazyOwnExplorer.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/LazyOwnExplorer.py) | Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación... | modules | 23 | 0 |
-| [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/__init__.py) | - | modules | 0 | 15 |
+| [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/__init__.py) | - | modules | 0 | 14 |
 | [`modules/adcs_attacks.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/adcs_attacks.py) | Active Directory Certificate Services (AD CS) attack module. | modules | 14 | 1 |
 | [`modules/agent_runner.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/agent_runner.py) | LazyOwn AI Agent - Ultimate Edition Mejoras: Anti-Hang (Timeout), Gestión de Memoria, Validación... | modules | 37 | 3 |
 | [`modules/ai_exploit_chain.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/ai_exploit_chain.py) | AI-Driven Exploit Chaining Engine. | modules | 11 | 2 |

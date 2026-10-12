@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p37.md](Agent-SYMBOLS_p37)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_execute` | method | [`tests/test_resource_script.py:14`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_resource_script.py#L14) | `def _execute(script)` |
+| `test_break` | method | [`tests/test_resource_script.py:197`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_resource_script.py#L197) | `def test_break(self)` |
 | `test_builtin_timestamp` | method | [`tests/test_resource_script.py:53`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_resource_script.py#L53) | `def test_builtin_timestamp(self)` |
 | `test_comment` | method | [`tests/test_resource_script.py:219`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_resource_script.py#L219) | `def test_comment(self)` |
 | `test_continue` | method | [`tests/test_resource_script.py:208`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_resource_script.py#L208) | `def test_continue(self)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p37.md](Agent-SYMBOLS_p37)
 | `test_exception_is_replaced` | method | [`tests/test_security_sanitizers.py:254`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_security_sanitizers.py#L254) | `def test_exception_is_replaced(self, cfg)` |
 | `test_exception_nested_in_collection` | method | [`tests/test_security_sanitizers.py:261`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_security_sanitizers.py#L261) | `def test_exception_nested_in_collection(self, cfg)` |
 | `test_executable_renders_substitutions` | method | [`tests/test_security_sanitizers.py:230`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_security_sanitizers.py#L230) | `def test_executable_renders_substitutions(self, cfg)` |
-| `test_falls_back_to_loopback` | method | [`tests/test_security_sanitizers.py:172`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_security_sanitizers.py#L172) | `def test_falls_back_to_loopback(self, cfg)` |
-| `test_file_exists_false_on_invalid` | method | [`tests/test_security_sanitizers.py:155`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_security_sanitizers.py#L155) | `def test_file_exists_false_on_invalid(self, cfg, tmp_path)` |
 
 Next: [SYMBOLS_p39.md](Agent-SYMBOLS_p39)

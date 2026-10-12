@@ -32,7 +32,7 @@ This community groups 79 file(s) rooted at `tests` with dominant language py (co
 |------|----------|-------|---------|-----|
 | [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/ai.py) | py | utility | 8 | yes |
 | [`cli/commands/exploit_migrated.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/exploit_migrated.py) | py | utility | 52 | yes |
-| [`cli/commands/lazyloop.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/lazyloop.py) | py | utility | 13 | yes |
+| [`cli/commands/lazyloop.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/lazyloop.py) | py | utility | 12 | yes |
 
 ### `core` (5 files)
 
@@ -101,7 +101,7 @@ This community groups 79 file(s) rooted at `tests` with dominant language py (co
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 591
+- Internal resolved imports (EXTRACTED): 590
 - Cross-boundary resolved imports (EXTRACTED): 236
 
 ## Connections

@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p18.md](Agent-SYMBOLS_p18)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `_add` | function | [`modules/threat_model.py:448`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/threat_model.py#L448) | `def _add(ioc)` |
 | `_build_assets` | method | [`modules/threat_model.py:318`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/threat_model.py#L318) | `def _build_assets(self, rows)` |
 | `_build_detection_rules` | method | [`modules/threat_model.py:475`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/threat_model.py#L475) | `def _build_detection_rules(self, ttps)` |
 | `_build_iocs` | method | [`modules/threat_model.py:444`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/threat_model.py#L444) | `def _build_iocs(self, rows)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p18.md](Agent-SYMBOLS_p18)
 | `compose` | method | [`poc_tui/app.py:252`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/poc_tui/app.py#L252) | `def compose(self)` |
 | `compose` | method | [`poc_tui/app.py:405`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/poc_tui/app.py#L405) | `def compose(self)` |
 | `execute_command` | method | [`poc_tui/app.py:470`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/poc_tui/app.py#L470) | `def execute_command(self, cmd_str)` |
+| `get_aliases` | method | [`poc_tui/app.py:119`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/poc_tui/app.py#L119) | `def get_aliases(self)` |
 
 Next: [SYMBOLS_p20.md](Agent-SYMBOLS_p20)

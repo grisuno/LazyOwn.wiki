@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p22.md](Agent-SYMBOLS_p22)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `unknown` | method | [`skills/lazyown_policy.py:317`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_policy.py#L317) | `def unknown(cls, tier)` |
 | `SessionTranscript` | class | [`skills/lazyown_session.py:71`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_session.py#L71) | `class SessionTranscript` |
 | `__init__` | method | [`skills/lazyown_session.py:82`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_session.py#L82) | `def __init__(self, sessions_dir, session_id)` |
 | `_init_meta` | method | [`skills/lazyown_session.py:90`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_session.py#L90) | `def _init_meta(self)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p22.md](Agent-SYMBOLS_p22)
 | `_gen_regeorg` | function | [`skills/mcp_generated_tools.py:4498`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/mcp_generated_tools.py#L4498) | `def _gen_regeorg(arguments, tool_name, _cmd)` |
 | `_gen_rejetto_hfs_exec` | function | [`skills/mcp_generated_tools.py:4506`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/mcp_generated_tools.py#L4506) | `def _gen_rejetto_hfs_exec(arguments, tool_name, _cmd)` |
 | `_gen_reload_addons` | function | [`skills/mcp_generated_tools.py:4514`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/mcp_generated_tools.py#L4514) | `def _gen_reload_addons(arguments, tool_name, _cmd)` |
+| `_gen_report` | function | [`skills/mcp_generated_tools.py:4522`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/mcp_generated_tools.py#L4522) | `def _gen_report(arguments, tool_name, _cmd)` |
 
 Next: [SYMBOLS_p24.md](Agent-SYMBOLS_p24)

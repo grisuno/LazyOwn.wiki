@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p29.md](Agent-SYMBOLS_p29)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `test_beacon_execute_resets_before_pull` | method | [`tests/test_blacksandbeacon_addon.py:183`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_blacksandbeacon_addon.py#L183) | `def test_beacon_execute_resets_before_pull(self, beacon)` |
 | `test_beacon_execute_stages_to_sessions` | method | [`tests/test_blacksandbeacon_addon.py:176`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_blacksandbeacon_addon.py#L176) | `def test_beacon_execute_stages_to_sessions(self, beacon)` |
 | `test_beacon_has_c2_port_param` | method | [`tests/test_blacksandbeacon_addon.py:139`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_blacksandbeacon_addon.py#L139) | `def test_beacon_has_c2_port_param(self, beacon)` |
 | `test_beacon_has_field` | method | [`tests/test_blacksandbeacon_addon.py:59`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_blacksandbeacon_addon.py#L59) | `def test_beacon_has_field(self, beacon, field)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p29.md](Agent-SYMBOLS_p29)
 | `_make_app` | function | [`tests/test_collab_and_onboarding.py:33`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_collab_and_onboarding.py#L33) | `def _make_app()` |
 | `bus` | method | [`tests/test_collab_and_onboarding.py:222`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_collab_and_onboarding.py#L222) | `def bus(self)` |
 | `client` | method | [`tests/test_collab_and_onboarding.py:373`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_collab_and_onboarding.py#L373) | `def client(self)` |
+| `command_src` | method | [`tests/test_collab_and_onboarding.py:474`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_collab_and_onboarding.py#L474) | `def command_src(self)` |
 
 Next: [SYMBOLS_p31.md](Agent-SYMBOLS_p31)

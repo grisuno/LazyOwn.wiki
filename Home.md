@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-10-12 | 999 files | 24 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-12 | 1000 files | 24 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -17,14 +17,14 @@ Open work clusters around documentation (87% file coverage), 0 security findings
 
 | Metric | Value |
 |--------|-------|
-| Files | 999 |
-| Symbols | 19403 |
-| Resolved imports | 4074 |
+| Files | 1000 |
+| Symbols | 19405 |
+| Resolved imports | 4073 |
 | Languages | asm, c, cpp, cs, h, js, lua, php, py, sh |
 | Communities | 24 |
-| Doc coverage | 87% (872/999 files) |
+| Doc coverage | 87% (873/1000 files) |
 | Security findings | 0 |
-| Estimated read cost | ~752671 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~752838 tokens (chars/4, offline so $0) |
 | Large files (>256KB, maybe generated) | 9: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/lazyc2.py), `lazy_loop.py`, `lazyown_mcp.py`, `mcp_generated_tools.py`, `3d-force-graph-1.73.4.min.js` (+4 more) |
 
 ## Reading Order
@@ -63,7 +63,7 @@ readmenator query "<question>" --target LazyOwn
 - [scripts: migrate_lazyown (2 files, cohesion 1.00)](community_20_scripts_migrate_lazyown)
 - [test (2 files, cohesion 1.00)](community_21_test)
 - [tools (2 files, cohesion 1.00)](community_22_tools)
-- [orphans (215 files, cohesion 0.00)](community_23_orphans)
+- [orphans (216 files, cohesion 0.00)](community_23_orphans)
 
 ## God Nodes
 

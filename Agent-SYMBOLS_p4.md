@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `do_undo` | method | [`cli/commands/ux.py:85`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/ux.py#L85) | `def do_undo(self, line)` |
 | `ConfigHistory` | class | [`cli/config_history.py:23`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/config_history.py#L23) | `class ConfigHistory` |
 | `ConfigHistoryConfig` | class | [`cli/config_history.py:16`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/config_history.py#L16) | `class ConfigHistoryConfig` |
 | `capture_baseline` | method | [`cli/config_history.py:30`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/config_history.py#L30) | `def capture_baseline(self, state)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 | `_count_pivots` | function | [`cli/ops_commands.py:385`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/ops_commands.py#L385) | `def _count_pivots(sessions_dir)` |
 | `_cred_node` | function | [`cli/ops_commands.py:758`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/ops_commands.py#L758) | `def _cred_node(value)` |
 | `_cred_outcomes_for_host` | function | [`cli/ops_commands.py:731`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/ops_commands.py#L731) | `def _cred_outcomes_for_host(world, host)` |
+| `_engagement_phase_to_cli` | function | [`cli/ops_commands.py:292`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/ops_commands.py#L292) | `def _engagement_phase_to_cli(phase_value)` |
 
 Next: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)

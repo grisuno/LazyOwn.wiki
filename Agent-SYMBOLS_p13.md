@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p12.md](Agent-SYMBOLS_p12)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `verify_flag` | function | [`modules/exploitgym_gym.py:548`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/exploitgym_gym.py#L548) | `def verify_flag(task_id, params)` |
 | `chown_project_tree` | function | [`modules/fast_run_service.sh:310`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/fast_run_service.sh#L310) | `` |
 | `cmd_chown_now` | function | [`modules/fast_run_service.sh:521`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/fast_run_service.sh#L521) | `` |
 | `cmd_logs` | function | [`modules/fast_run_service.sh:505`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/fast_run_service.sh#L505) | `` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p12.md](Agent-SYMBOLS_p12)
 | `phase_colors` | method | [`modules/killchain.py:169`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/killchain.py#L169) | `def phase_colors()` |
 | `phase_index` | method | [`modules/killchain.py:120`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/killchain.py#L120) | `def phase_index(self, phase)` |
 | `phase_index` | method | [`modules/killchain.py:395`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/killchain.py#L395) | `def phase_index(phase)` |
+| `phase_labels` | method | [`modules/killchain.py:164`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/killchain.py#L164) | `def phase_labels()` |
 
 Next: [SYMBOLS_p14.md](Agent-SYMBOLS_p14)

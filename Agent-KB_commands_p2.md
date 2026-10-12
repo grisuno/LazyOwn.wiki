@@ -415,8 +415,7 @@ Previous: [KB_commands.md](Agent-KB_commands)
   - `do_lazy_fleet` (method, line 212) `def do_lazy_fleet(self, line)`
   - `do_lazy_orchestrator` (method, line 277) `def do_lazy_orchestrator(self, line)`
   - `do_lazy_view` (method, line 299) `def do_lazy_view(self, line)`
-  - `do_lazy_evidence` (method, line 322) `def do_lazy_evidence(self, line)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/_base.py), [`cli/lazy_monitor.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/lazy_monitor.py), [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/lazy_orchestrator.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/__init__.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_bridge.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_engine.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_mentions.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/utils.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/_base.py), [`cli/lazy_monitor.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/lazy_monitor.py), [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/lazy_orchestrator.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_bridge.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_engine.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_mentions.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/utils.py)
 - Imported by: [`tests/test_lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_orchestrator.py), [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py)
 
 ## cli/commands/lazyops.py
@@ -463,33 +462,33 @@ Previous: [KB_commands.md](Agent-KB_commands)
   - `do_lazy_fact` (method, line 1311) `def do_lazy_fact(self, line)`
   - `do_lazy_node` (method, line 1339) `def do_lazy_node(self, line)`
   - `do_lazy_evidence` (method, line 1359) `def do_lazy_evidence(self, line)`
-  - `do_lazy_ask` (method, line 1386) `def do_lazy_ask(self, line)`
-  - `_agent_main_tools` (method, line 1412) `def _agent_main_tools(self, task_id)`
-  - `_agent_main_prompt` (method, line 1529) `def _agent_main_prompt(self, task_id)`
-  - `do_lazy_agent` (method, line 1540) `def do_lazy_agent(self, line)`
-  - `do_lazy_company` (method, line 1641) `def do_lazy_company(self, line)`
-  - `do_lazy_tool` (method, line 1663) `def do_lazy_tool(self, line)`
-  - `do_lazy_addon` (method, line 1735) `def do_lazy_addon(self, line)`
-  - `do_lazy_notify` (method, line 1817) `def do_lazy_notify(self, line)`
-  - `do_lazy_trigger` (method, line 1865) `def do_lazy_trigger(self, line)`
-  - `do_lazy_llm` (method, line 1924) `def do_lazy_llm(self, line)`
-  - `do_lazy_compact` (method, line 2039) `def do_lazy_compact(self, line)`
-  - `do_lazy_status` (method, line 2111) `def do_lazy_status(self, line)`
-  - `do_lazy_overview` (method, line 2135) `def do_lazy_overview(self, line)`
-  - `do_lazy_archive` (method, line 2140) `def do_lazy_archive(self, line)`
-  - `do_lazy_template` (method, line 2171) `def do_lazy_template(self, line)`
-  - `do_lazy_category` (method, line 2202) `def do_lazy_category(self, line)`
-  - `do_lazy_chat` (method, line 2223) `def do_lazy_chat(self, line)`
-  - `do_lazy_scheduler` (method, line 2256) `def do_lazy_scheduler(self, line)`
-  - `do_lazy_gate` (method, line 2283) `def do_lazy_gate(self, line)`
-  - `do_lazy_loop` (method, line 2328) `def do_lazy_loop(self, line)`
-  - `run_command` (function, line 1417) `def run_command(command)`
-  - `list_tasks` (function, line 1439) `def list_tasks()`
-  - `task_graph` (function, line 1443) `def task_graph(task)`
-  - `task_findings` (function, line 1447) `def task_findings(task)`
-  - `campaign_sitrep` (function, line 1451) `def campaign_sitrep()`
-  - `add_hint` (function, line 1464) `def add_hint(text)`
-  - `steer_intent` (function, line 1471) `def steer_intent(intent, message)`
+  - `do_lazy_ask` (method, line 1426) `def do_lazy_ask(self, line)`
+  - `_agent_main_tools` (method, line 1452) `def _agent_main_tools(self, task_id)`
+  - `_agent_main_prompt` (method, line 1569) `def _agent_main_prompt(self, task_id)`
+  - `do_lazy_agent` (method, line 1580) `def do_lazy_agent(self, line)`
+  - `do_lazy_company` (method, line 1681) `def do_lazy_company(self, line)`
+  - `do_lazy_tool` (method, line 1703) `def do_lazy_tool(self, line)`
+  - `do_lazy_addon` (method, line 1775) `def do_lazy_addon(self, line)`
+  - `do_lazy_notify` (method, line 1857) `def do_lazy_notify(self, line)`
+  - `do_lazy_trigger` (method, line 1905) `def do_lazy_trigger(self, line)`
+  - `do_lazy_llm` (method, line 1964) `def do_lazy_llm(self, line)`
+  - `do_lazy_compact` (method, line 2079) `def do_lazy_compact(self, line)`
+  - `do_lazy_status` (method, line 2151) `def do_lazy_status(self, line)`
+  - `do_lazy_overview` (method, line 2175) `def do_lazy_overview(self, line)`
+  - `do_lazy_archive` (method, line 2180) `def do_lazy_archive(self, line)`
+  - `do_lazy_template` (method, line 2211) `def do_lazy_template(self, line)`
+  - `do_lazy_category` (method, line 2242) `def do_lazy_category(self, line)`
+  - `do_lazy_chat` (method, line 2263) `def do_lazy_chat(self, line)`
+  - `do_lazy_scheduler` (method, line 2296) `def do_lazy_scheduler(self, line)`
+  - `do_lazy_gate` (method, line 2323) `def do_lazy_gate(self, line)`
+  - `do_lazy_loop` (method, line 2368) `def do_lazy_loop(self, line)`
+  - `run_command` (function, line 1457) `def run_command(command)`
+  - `list_tasks` (function, line 1479) `def list_tasks()`
+  - `task_graph` (function, line 1483) `def task_graph(task)`
+  - `task_findings` (function, line 1487) `def task_findings(task)`
+  - `campaign_sitrep` (function, line 1491) `def campaign_sitrep()`
+  - `add_hint` (function, line 1504) `def add_hint(text)`
+  - `steer_intent` (function, line 1511) `def steer_intent(intent, message)`
 - Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/cli/commands/_base.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/core/process.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/__init__.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/auto_registry.py), [`modules/custom_tools.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/custom_tools.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_agent.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_engine.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_proxy.py), [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_runner.py), [`modules/lazy_skills.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/lazy_skills.py), [`modules/selfupdate.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/selfupdate.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/traffic_recorder.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/utils.py)
 - Imported by: [`tests/test_asset_gate.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_asset_gate.py), [`tests/test_lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_agent.py), [`tests/test_lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_engine.py), [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_lazy_runner.py)
 

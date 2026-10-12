@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p15.md](Agent-SYMBOLS_p15)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `classify` | function | [`modules/llm_client.py:263`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/llm_client.py#L263) | `def classify(output)` |
 | `get_client` | function | [`modules/llm_client.py:243`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/llm_client.py#L243) | `def get_client(api_key)` |
 | `summarize` | method | [`modules/llm_client.py:154`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/llm_client.py#L154) | `def summarize(self, text)` |
 | `summarize` | function | [`modules/llm_client.py:268`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/llm_client.py#L268) | `def summarize(text)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p15.md](Agent-SYMBOLS_p15)
 | `register` | method | [`modules/obs_parser.py:450`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/obs_parser.py#L450) | `def register(self, extractor)` |
 | `run_all` | method | [`modules/obs_parser.py:112`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/obs_parser.py#L112) | `def run_all(self, text, host)` |
 | `OpEvent` | class | [`modules/operation.py:52`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/operation.py#L52) | `class OpEvent` |
+| `Operation` | class | [`modules/operation.py:79`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/operation.py#L79) | `class Operation` |
 
 Next: [SYMBOLS_p17.md](Agent-SYMBOLS_p17)

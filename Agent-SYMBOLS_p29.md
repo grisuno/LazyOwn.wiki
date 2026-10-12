@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p28.md](Agent-SYMBOLS_p28)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `TestYamlRenderer` | class | [`tests/test_addon_creator.py:263`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_addon_creator.py#L263) | `class TestYamlRenderer` |
 | `_FakeOperator` | class | [`tests/test_addon_creator.py:570`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_addon_creator.py#L570) | `class _FakeOperator(UserMixin)` |
 | `_build_test_app` | function | [`tests/test_addon_creator.py:521`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_addon_creator.py#L521) | `def _build_test_app(tmp_path)` |
 | `_csrf_token` | method | [`tests/test_addon_creator.py:650`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_addon_creator.py#L650) | `def _csrf_token(self, client)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p28.md](Agent-SYMBOLS_p28)
 | `test_beacon_description_mentions_bof` | method | [`tests/test_blacksandbeacon_addon.py:195`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_blacksandbeacon_addon.py#L195) | `def test_beacon_description_mentions_bof(self, beacon)` |
 | `test_beacon_description_mentions_linux` | method | [`tests/test_blacksandbeacon_addon.py:199`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_blacksandbeacon_addon.py#L199) | `def test_beacon_description_mentions_linux(self, beacon)` |
 | `test_beacon_enabled` | method | [`tests/test_blacksandbeacon_addon.py:120`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_blacksandbeacon_addon.py#L120) | `def test_beacon_enabled(self, beacon)` |
+| `test_beacon_execute_resets_before_pull` | method | [`tests/test_blacksandbeacon_addon.py:183`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/tests/test_blacksandbeacon_addon.py#L183) | `def test_beacon_execute_resets_before_pull(self, beacon)` |
 
 Next: [SYMBOLS_p30.md](Agent-SYMBOLS_p30)

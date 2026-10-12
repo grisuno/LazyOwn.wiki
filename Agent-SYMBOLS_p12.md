@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p11.md](Agent-SYMBOLS_p11)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `find_rbcd_targets` | method | [`modules/delegation_attacks.py:197`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/delegation_attacks.py#L197) | `def find_rbcd_targets(self)` |
 | `find_unconstrained_targets` | method | [`modules/delegation_attacks.py:181`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/delegation_attacks.py#L181) | `def find_unconstrained_targets(self)` |
 | `parse_bloodhound_output` | method | [`modules/delegation_attacks.py:151`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/delegation_attacks.py#L151) | `def parse_bloodhound_output(self, bloodhound_json)` |
 | `summary` | method | [`modules/delegation_attacks.py:296`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/delegation_attacks.py#L296) | `def summary(self)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p11.md](Agent-SYMBOLS_p11)
 | `run_task` | function | [`modules/exploitgym_gym.py:423`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/exploitgym_gym.py#L423) | `def run_task(task_id, params, model, mitigations, timeout)` |
 | `score_task` | function | [`modules/exploitgym_gym.py:565`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/exploitgym_gym.py#L565) | `def score_task(task_id, success, techniques, params)` |
 | `setup_harness` | function | [`modules/exploitgym_gym.py:249`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/exploitgym_gym.py#L249) | `def setup_harness(params, steps)` |
+| `verify_flag` | function | [`modules/exploitgym_gym.py:548`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/modules/exploitgym_gym.py#L548) | `def verify_flag(task_id, params)` |
 
 Next: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)

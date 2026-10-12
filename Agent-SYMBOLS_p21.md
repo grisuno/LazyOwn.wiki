@@ -3,7 +3,6 @@ Previous: [SYMBOLS_p20.md](Agent-SYMBOLS_p20)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `from_dict` | method | [`skills/claude_md_orchestrator/models.py:450`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/claude_md_orchestrator/models.py#L450) | `def from_dict(cls, data)` |
 | `load` | method | [`skills/claude_md_orchestrator/models.py:467`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/claude_md_orchestrator/models.py#L467) | `def load(cls, path)` |
 | `save` | method | [`skills/claude_md_orchestrator/models.py:459`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/claude_md_orchestrator/models.py#L459) | `def save(self, path)` |
 | `to_dict` | method | [`skills/claude_md_orchestrator/models.py:91`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/claude_md_orchestrator/models.py#L91) | `def to_dict(self)` |
@@ -496,5 +495,6 @@ Previous: [SYMBOLS_p20.md](Agent-SYMBOLS_p20)
 | `ServiceFact` | class | [`skills/lazyown_facts.py:62`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_facts.py#L62) | `class ServiceFact` |
 | `ShareFact` | class | [`skills/lazyown_facts.py:87`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_facts.py#L87) | `class ShareFact` |
 | `SslscanParser` | class | [`skills/lazyown_facts.py:573`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_facts.py#L573) | `class SslscanParser(ITextOutputParser)` |
+| `ToolDefinition` | class | [`skills/lazyown_facts.py:1016`](https://github.com/grisuno/LazyOwn/blob/c3388686e509f0cae45c0d0ca61cc2cdb2eaf599/skills/lazyown_facts.py#L1016) | `class ToolDefinition` |
 
 Next: [SYMBOLS_p22.md](Agent-SYMBOLS_p22)
