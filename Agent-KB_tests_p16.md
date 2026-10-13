@@ -79,7 +79,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `_fail` (function, line 127) `def _fail()`
   - `fake_check` (function, line 160) `def fake_check()`
   - `fake_check` (function, line 179) `def fake_check()`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/cli/__init__.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/cli/__init__.py)
 
 ## tests/test_wizard_llm.py
 - Doc: Contract tests for the wizard LLM provider setup step.
@@ -117,7 +117,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_sensitive_values_masked` (method, line 150) `def test_sensitive_values_masked(self)`
   - `_fake` (function, line 92) `def _fake(message)`
   - `_fake` (function, line 109) `def _fake(message)`
-- Depends on: [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/cli/wizard.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/modules/llm_factory.py)
+- Depends on: [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/cli/wizard.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/llm_factory.py)
 
 ## tests/test_world_model_extended.py
 - Doc: Tests for extended WorldModel methods: set_os_hint, get_host, get_hosts_summary.
@@ -145,7 +145,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_phase_post_exploitation_on_owned` (method, line 95) `def test_phase_post_exploitation_on_owned(self, world_model)`
   - `test_phase_complete_when_all_owned` (method, line 100) `def test_phase_complete_when_all_owned(self, world_model)`
   - `test_phase_recon_when_no_hosts` (method, line 105) `def test_phase_recon_when_no_hosts(self, world_model)`
-- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/85c67d28f10d19b5b7b17ba47ad2ea6c44835507/modules/world_model.py)
+- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/world_model.py)
 
 ## tests/test_xss_sanitization.py
 - Doc: Untrusted data rendered into the DOM must be neutralized.
