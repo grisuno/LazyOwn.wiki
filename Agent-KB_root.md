@@ -22,7 +22,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `image_to_bash` (function, line 26) `def image_to_bash(image_path, image_res)`
   - `list_png_files` (function, line 50) `def list_png_files()`
   - `main` (function, line 60) `def main()`
-- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/utils.py)
+- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/utils.py)
 
 ## bootstrap.sh
 - Doc: LazyOwn bootstrap installer (one-liner entry point).
@@ -71,7 +71,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `validate_session` (method, line 70) `def validate_session(self, user_id)`
   - `__init__` (method, line 87) `def __init__(self, config_dict)`
   - `__getitem__` (method, line 92) `def __getitem__(self, key)`
-- Depends on: [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/parsers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyown.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/llm_adapter.py)
+- Depends on: [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/parsers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyown.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/llm_adapter.py)
 
 ## fast_run_as_r00t.sh
 - Doc: — LazyOwn full-stack orchestrator  Speed-run launcher: brings up every core service in a tmux...
@@ -123,7 +123,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
 - Language: py
 - Symbols:
   - `main` (function, line 10) `def main()`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/console.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/prompt.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/console.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/prompt.py)
 
 ## lazy_sentinel4.py
 - Doc: RAGManager: Manages RAG functionality with CAG caching for document processing and querying.
@@ -177,7 +177,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `do_rag_search` (method, line 678) `def do_rag_search(self, arg)`
   - `complete_rag_add` (method, line 699) `def complete_rag_add(self, text, line, begidx, endidx)`
   - `complete_rag_bulk_add` (method, line 706) `def complete_rag_bulk_add(self, text, line, begidx, endidx)`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/console.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/logging_config.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/console.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/logging_config.py)
 
 ## lazyc2.py
 - Doc: is_insecure_credential: Check for weak or default credentials
@@ -316,135 +316,135 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `webserver_report` (function, line 4558) `def webserver_report(filename)`
   - `download_files` (function, line 4578) `def download_files(filename)`
   - `view_yaml` (function, line 4630) `def view_yaml()`
-  - `run_command` (function, line 4672) `def run_command()`
-  - `get_output` (function, line 4741) `def get_output()`
-  - `run_shellcode` (function, line 4768) `def run_shellcode()`
-  - `get_results` (function, line 4777) `def get_results()`
-  - `_resolve_reverse_shell_password` (function, line 4784) `def _resolve_reverse_shell_password()`
-  - `send_lcommand` (function, line 4817) `def send_lcommand(ip, port)`
-  - `chatbot` (function, line 4850) `def chatbot()`
-  - `vuln` (function, line 4866) `def vuln()`
-  - `taskbot` (function, line 4905) `def taskbot()`
-  - `search` (function, line 4921) `def search()`
-  - `script` (function, line 4937) `def script()`
-  - `redop` (function, line 4953) `def redop()`
-  - `adversary` (function, line 4972) `def adversary()`
-  - `generalbot` (function, line 4988) `def generalbot()`
-  - `csv_to_html` (function, line 5004) `def csv_to_html()`
-  - `search_results` (function, line 5055) `def search_results()`
-  - `graph` (function, line 5103) `def graph()`
-  - `task` (function, line 5112) `def task(task_id)`
-  - `get_tasks` (function, line 5127) `def get_tasks()`
-  - `tasks` (function, line 5137) `def tasks()`
-  - `edit_task` (function, line 5147) `def edit_task(task_id)`
-  - `cves` (function, line 5181) `def cves()`
-  - `cve` (function, line 5207) `def cve(cve_id)`
-  - `edit_cve` (function, line 5222) `def edit_cve(cve_id)`
-  - `edit_notes` (function, line 5256) `def edit_notes()`
-  - `get_notes` (function, line 5274) `def get_notes()`
-  - `view_note` (function, line 5284) `def view_note()`
-  - `push_notification` (function, line 5294) `def push_notification()`
-  - `edit_event` (function, line 5321) `def edit_event(event_name)`
-  - `get_event_config` (function, line 5356) `def get_event_config()`
-  - `get_event_config_view` (function, line 5363) `def get_event_config_view()`
-  - `aicmd_view` (function, line 5398) `def aicmd_view()`
-  - `get_events` (function, line 5423) `def get_events()`
-  - `list_tools` (function, line 5455) `def list_tools()`
-  - `create_tool` (function, line 5465) `def create_tool()`
-  - `view_tool` (function, line 5492) `def view_tool(toolname)`
-  - `update_tool` (function, line 5523) `def update_tool(toolname)`
-  - `delete_tool` (function, line 5571) `def delete_tool(toolname)`
-  - `register` (function, line 5606) `def register()`
-  - `login` (function, line 5665) `def login()`
-  - `mfa_setup` (function, line 5712) `def mfa_setup()`
-  - `mfa_qr` (function, line 5786) `def mfa_qr(username)`
-  - `mfa_verify` (function, line 5808) `def mfa_verify()`
-  - `admin_users` (function, line 5856) `def admin_users()`
-  - `admin_set_role` (function, line 5871) `def admin_set_role(user_id)`
-  - `admin_reset_mfa` (function, line 5893) `def admin_reset_mfa(user_id)`
-  - `admin_delete_user` (function, line 5905) `def admin_delete_user(user_id)`
-  - `admin_tenants` (function, line 5923) `def admin_tenants()`
-  - `admin_create_tenant` (function, line 5944) `def admin_create_tenant()`
-  - `admin_switch_tenant` (function, line 5963) `def admin_switch_tenant(tenant_id)`
-  - `profile` (function, line 5977) `def profile()`
-  - `logout` (function, line 6001) `def logout()`
-  - `change_password` (function, line 6016) `def change_password()`
-  - `aumentar_elo_route` (function, line 6082) `def aumentar_elo_route(user_id)`
-  - `banners` (function, line 6098) `def banners()`
-  - `mitre` (function, line 6134) `def mitre()`
-  - `get_connected_clients` (function, line 6179) `def get_connected_clients()`
-  - `lazybot` (function, line 6190) `def lazybot()`
-  - `compliance_dashboard` (function, line 6207) `def compliance_dashboard()`
-  - `compliance_report` (function, line 6229) `def compliance_report()`
-  - `compliance_add_evidence` (function, line 6258) `def compliance_add_evidence()`
-  - `compliance_verify_evidence` (function, line 6294) `def compliance_verify_evidence()`
-  - `compliance_export` (function, line 6308) `def compliance_export(format)`
-  - `lazyreport` (function, line 6338) `def lazyreport()`
-  - `teamserver` (function, line 6357) `def teamserver()`
-  - `report` (function, line 6386) `def report()`
-  - `lazyreport_view` (function, line 6393) `def lazyreport_view()`
-  - `killchain_view` (function, line 6399) `def killchain_view()`
-  - `api_killchain` (function, line 6429) `def api_killchain()`
-  - `api_beacon_results` (function, line 6460) `def api_beacon_results(client_id)`
-  - `_render_enhanced_report` (function, line 6475) `def _render_enhanced_report()`
-  - `_render_legacy_report` (function, line 6495) `def _render_legacy_report()`
-  - `connect` (function, line 6560) `def connect()`
-  - `listener` (function, line 6569) `def listener()`
-  - `listener_connect` (function, line 6578) `def listener_connect()`
-  - `listener_disconnect` (function, line 6589) `def listener_disconnect()`
-  - `pty_input` (function, line 6599) `def pty_input(data)`
-  - `resize` (function, line 6613) `def resize(data)`
-  - `pty_connect` (function, line 6626) `def pty_connect()`
-  - `handle_input` (function, line 6657) `def handle_input(data)`
-  - `listener_command` (function, line 6681) `def listener_command(msg)`
-  - `terminal` (function, line 6695) `def terminal()`
-  - `terminal_connect` (function, line 6704) `def terminal_connect()`
-  - `terminal_disconnect` (function, line 6714) `def terminal_disconnect()`
-  - `terminal_input` (function, line 6724) `def terminal_input(data)`
-  - `terminal_command` (function, line 6737) `def terminal_command(data)`
-  - `terminal_resize` (function, line 6752) `def terminal_resize(data)`
-  - `start_reverse_shell` (function, line 6761) `def start_reverse_shell()`
-  - `start_bridge` (function, line 6808) `def start_bridge()`
-  - `page_not_found` (function, line 6825) `def page_not_found(e)`
-  - `internal_server_error` (function, line 6833) `def internal_server_error(e)`
-  - `get_config` (function, line 6842) `def get_config()`
-  - `capture_image` (function, line 6861) `def capture_image()`
-  - `capture_audio` (function, line 6887) `def capture_audio()`
-  - `surface` (function, line 6905) `def surface()`
-  - `surface_live` (function, line 6911) `def surface_live()`
-  - `api_surface_live` (function, line 6926) `def api_surface_live()`
-  - `intel_view` (function, line 6951) `def intel_view()`
-  - `intel_bundle_view` (function, line 6970) `def intel_bundle_view()`
-  - `attack3d_view` (function, line 6985) `def attack3d_view()`
-  - `attack_bundle_view` (function, line 7004) `def attack_bundle_view()`
-  - `api_intel_graph` (function, line 7019) `def api_intel_graph()`
-  - `broadcast_view` (function, line 7075) `def broadcast_view()`
-  - `api_loop_broadcast_stream` (function, line 7089) `def api_loop_broadcast_stream()`
-  - `api_loop_broadcast` (function, line 7146) `def api_loop_broadcast()`
-  - `api_guard_audit` (function, line 7188) `def api_guard_audit()`
-  - `api_loop_graph` (function, line 7233) `def api_loop_graph()`
-  - `api_lazy_mentions` (function, line 7263) `def api_lazy_mentions()`
-  - `api_intel_bundle` (function, line 7297) `def api_intel_bundle()`
-  - `api_attack_graph` (function, line 7330) `def api_attack_graph()`
-  - `api_attack_bundle` (function, line 7382) `def api_attack_bundle()`
-  - `get_data` (function, line 7412) `def get_data()`
-  - `upload_zip_file` (function, line 7421) `def upload_zip_file()`
-  - `list_campaigns` (function, line 7479) `def list_campaigns()`
-  - `create_campaign` (function, line 7492) `def create_campaign()`
-  - `lazyphishingai` (function, line 7570) `def lazyphishingai()`
-  - `track_pixel` (function, line 7586) `def track_pixel(campaign_id, email)`
-  - `campaign_report` (function, line 7608) `def campaign_report(campaign_id)`
-  - `orchestrate_campaign` (function, line 7690) `def orchestrate_campaign(campaign_id)`
-  - `create_multivector_campaign` (function, line 7737) `def create_multivector_campaign()`
-  - `serve_landing_page` (function, line 7889) `def serve_landing_page(campaign_id, short_url)`
-  - `health_check` (function, line 7914) `def health_check()`
-  - `metrics_exposition` (function, line 7953) `def metrics_exposition()`
-  - `api_dashboard` (function, line 7960) `def api_dashboard()`
-  - `api_listeners` (function, line 8030) `def api_listeners()`
-  - `api_listeners_create` (function, line 8037) `def api_listeners_create()`
-  - `api_listeners_start` (function, line 8053) `def api_listeners_start(listener_id)`
-  - `api_listeners_stop` (function, line 8061) `def api_listeners_stop(listener_id)`
-  - `api_listeners_delete` (function, line 8069) `def api_listeners_delete(listener_id)`
+  - `run_command` (function, line 4737) `def run_command()`
+  - `get_output` (function, line 4806) `def get_output()`
+  - `run_shellcode` (function, line 4833) `def run_shellcode()`
+  - `get_results` (function, line 4842) `def get_results()`
+  - `_resolve_reverse_shell_password` (function, line 4849) `def _resolve_reverse_shell_password()`
+  - `send_lcommand` (function, line 4905) `def send_lcommand(ip, port)`
+  - `chatbot` (function, line 4938) `def chatbot()`
+  - `vuln` (function, line 4954) `def vuln()`
+  - `taskbot` (function, line 4993) `def taskbot()`
+  - `search` (function, line 5009) `def search()`
+  - `script` (function, line 5025) `def script()`
+  - `redop` (function, line 5041) `def redop()`
+  - `adversary` (function, line 5060) `def adversary()`
+  - `generalbot` (function, line 5076) `def generalbot()`
+  - `csv_to_html` (function, line 5092) `def csv_to_html()`
+  - `search_results` (function, line 5143) `def search_results()`
+  - `graph` (function, line 5191) `def graph()`
+  - `task` (function, line 5200) `def task(task_id)`
+  - `get_tasks` (function, line 5215) `def get_tasks()`
+  - `tasks` (function, line 5225) `def tasks()`
+  - `edit_task` (function, line 5235) `def edit_task(task_id)`
+  - `cves` (function, line 5269) `def cves()`
+  - `cve` (function, line 5295) `def cve(cve_id)`
+  - `edit_cve` (function, line 5310) `def edit_cve(cve_id)`
+  - `edit_notes` (function, line 5344) `def edit_notes()`
+  - `get_notes` (function, line 5362) `def get_notes()`
+  - `view_note` (function, line 5372) `def view_note()`
+  - `push_notification` (function, line 5382) `def push_notification()`
+  - `edit_event` (function, line 5409) `def edit_event(event_name)`
+  - `get_event_config` (function, line 5444) `def get_event_config()`
+  - `get_event_config_view` (function, line 5451) `def get_event_config_view()`
+  - `aicmd_view` (function, line 5486) `def aicmd_view()`
+  - `get_events` (function, line 5511) `def get_events()`
+  - `list_tools` (function, line 5543) `def list_tools()`
+  - `create_tool` (function, line 5553) `def create_tool()`
+  - `view_tool` (function, line 5580) `def view_tool(toolname)`
+  - `update_tool` (function, line 5611) `def update_tool(toolname)`
+  - `delete_tool` (function, line 5659) `def delete_tool(toolname)`
+  - `register` (function, line 5694) `def register()`
+  - `login` (function, line 5753) `def login()`
+  - `mfa_setup` (function, line 5800) `def mfa_setup()`
+  - `mfa_qr` (function, line 5874) `def mfa_qr(username)`
+  - `mfa_verify` (function, line 5896) `def mfa_verify()`
+  - `admin_users` (function, line 5944) `def admin_users()`
+  - `admin_set_role` (function, line 5959) `def admin_set_role(user_id)`
+  - `admin_reset_mfa` (function, line 5981) `def admin_reset_mfa(user_id)`
+  - `admin_delete_user` (function, line 5993) `def admin_delete_user(user_id)`
+  - `admin_tenants` (function, line 6011) `def admin_tenants()`
+  - `admin_create_tenant` (function, line 6032) `def admin_create_tenant()`
+  - `admin_switch_tenant` (function, line 6051) `def admin_switch_tenant(tenant_id)`
+  - `profile` (function, line 6065) `def profile()`
+  - `logout` (function, line 6089) `def logout()`
+  - `change_password` (function, line 6104) `def change_password()`
+  - `aumentar_elo_route` (function, line 6170) `def aumentar_elo_route(user_id)`
+  - `banners` (function, line 6186) `def banners()`
+  - `mitre` (function, line 6222) `def mitre()`
+  - `get_connected_clients` (function, line 6267) `def get_connected_clients()`
+  - `lazybot` (function, line 6278) `def lazybot()`
+  - `compliance_dashboard` (function, line 6295) `def compliance_dashboard()`
+  - `compliance_report` (function, line 6317) `def compliance_report()`
+  - `compliance_add_evidence` (function, line 6346) `def compliance_add_evidence()`
+  - `compliance_verify_evidence` (function, line 6382) `def compliance_verify_evidence()`
+  - `compliance_export` (function, line 6396) `def compliance_export(format)`
+  - `lazyreport` (function, line 6426) `def lazyreport()`
+  - `teamserver` (function, line 6445) `def teamserver()`
+  - `report` (function, line 6474) `def report()`
+  - `lazyreport_view` (function, line 6481) `def lazyreport_view()`
+  - `killchain_view` (function, line 6487) `def killchain_view()`
+  - `api_killchain` (function, line 6517) `def api_killchain()`
+  - `api_beacon_results` (function, line 6548) `def api_beacon_results(client_id)`
+  - `_render_enhanced_report` (function, line 6563) `def _render_enhanced_report()`
+  - `_render_legacy_report` (function, line 6583) `def _render_legacy_report()`
+  - `connect` (function, line 6648) `def connect()`
+  - `listener` (function, line 6657) `def listener()`
+  - `listener_connect` (function, line 6666) `def listener_connect()`
+  - `listener_disconnect` (function, line 6677) `def listener_disconnect()`
+  - `pty_input` (function, line 6687) `def pty_input(data)`
+  - `resize` (function, line 6701) `def resize(data)`
+  - `pty_connect` (function, line 6714) `def pty_connect()`
+  - `handle_input` (function, line 6745) `def handle_input(data)`
+  - `listener_command` (function, line 6769) `def listener_command(msg)`
+  - `terminal` (function, line 6783) `def terminal()`
+  - `terminal_connect` (function, line 6792) `def terminal_connect()`
+  - `terminal_disconnect` (function, line 6802) `def terminal_disconnect()`
+  - `terminal_input` (function, line 6812) `def terminal_input(data)`
+  - `terminal_command` (function, line 6825) `def terminal_command(data)`
+  - `terminal_resize` (function, line 6840) `def terminal_resize(data)`
+  - `start_reverse_shell` (function, line 6849) `def start_reverse_shell()`
+  - `start_bridge` (function, line 6896) `def start_bridge()`
+  - `page_not_found` (function, line 6913) `def page_not_found(e)`
+  - `internal_server_error` (function, line 6921) `def internal_server_error(e)`
+  - `get_config` (function, line 6930) `def get_config()`
+  - `capture_image` (function, line 6949) `def capture_image()`
+  - `capture_audio` (function, line 6975) `def capture_audio()`
+  - `surface` (function, line 6993) `def surface()`
+  - `surface_live` (function, line 6999) `def surface_live()`
+  - `api_surface_live` (function, line 7014) `def api_surface_live()`
+  - `intel_view` (function, line 7039) `def intel_view()`
+  - `intel_bundle_view` (function, line 7058) `def intel_bundle_view()`
+  - `attack3d_view` (function, line 7073) `def attack3d_view()`
+  - `attack_bundle_view` (function, line 7092) `def attack_bundle_view()`
+  - `api_intel_graph` (function, line 7107) `def api_intel_graph()`
+  - `broadcast_view` (function, line 7163) `def broadcast_view()`
+  - `api_loop_broadcast_stream` (function, line 7177) `def api_loop_broadcast_stream()`
+  - `api_loop_broadcast` (function, line 7235) `def api_loop_broadcast()`
+  - `api_guard_audit` (function, line 7278) `def api_guard_audit()`
+  - `api_loop_graph` (function, line 7324) `def api_loop_graph()`
+  - `api_lazy_mentions` (function, line 7355) `def api_lazy_mentions()`
+  - `api_intel_bundle` (function, line 7391) `def api_intel_bundle()`
+  - `api_attack_graph` (function, line 7424) `def api_attack_graph()`
+  - `api_attack_bundle` (function, line 7476) `def api_attack_bundle()`
+  - `get_data` (function, line 7506) `def get_data()`
+  - `upload_zip_file` (function, line 7515) `def upload_zip_file()`
+  - `list_campaigns` (function, line 7573) `def list_campaigns()`
+  - `create_campaign` (function, line 7586) `def create_campaign()`
+  - `lazyphishingai` (function, line 7664) `def lazyphishingai()`
+  - `track_pixel` (function, line 7680) `def track_pixel(campaign_id, email)`
+  - `campaign_report` (function, line 7702) `def campaign_report(campaign_id)`
+  - `orchestrate_campaign` (function, line 7784) `def orchestrate_campaign(campaign_id)`
+  - `create_multivector_campaign` (function, line 7831) `def create_multivector_campaign()`
+  - `serve_landing_page` (function, line 7983) `def serve_landing_page(campaign_id, short_url)`
+  - `health_check` (function, line 8008) `def health_check()`
+  - `metrics_exposition` (function, line 8047) `def metrics_exposition()`
+  - `api_dashboard` (function, line 8054) `def api_dashboard()`
+  - `api_listeners` (function, line 8124) `def api_listeners()`
+  - `api_listeners_create` (function, line 8131) `def api_listeners_create()`
+  - `api_listeners_start` (function, line 8147) `def api_listeners_start(listener_id)`
+  - `api_listeners_stop` (function, line 8155) `def api_listeners_stop(listener_id)`
+  - `api_listeners_delete` (function, line 8163) `def api_listeners_delete(listener_id)`
   - `format` (method, line 426) `def format(self, record)`
   - `on_any_event` (method, line 712) `def on_any_event(event)`
   - `decorated` (function, line 1364) `def decorated()`
@@ -460,7 +460,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `is_valid_route_path` (function, line 4130) `def is_valid_route_path(route_path)`
   - `is_valid_data` (function, line 4137) `def is_valid_data(data)`
   - `is_valid_template_name` (function, line 4147) `def is_valid_template_name(template_name)`
-  - `_events` (function, line 7122) `def _events()`
+  - `_events` (function, line 7210) `def _events()`
   - `_engage_publish` (function, line 3479) `def _engage_publish(_cid, _ip, _host, _user, _platform)`
   - `_extract_first_ip` (function, line 3535) `def _extract_first_ip(raw)`
   - `_is_valid_credential` (function, line 3548) `def _is_valid_credential(value)`
@@ -468,7 +468,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `_ingest_beacon` (function, line 3728) `def _ingest_beacon(_ips, _host, _cmd, _out, _user)`
   - `_queue_beacon_cmd` (function, line 3588) `def _queue_beacon_cmd(action, ctx)`
   - `_bg_cred_reuse` (function, line 3695) `def _bg_cred_reuse(_ip)`
-- Depends on: [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/cli/auto_crypto.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/cli/palette_command.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/hardening.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/logging.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/parsers.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/__init__.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/extensions/users.py), [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/command_allowlist.py), [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/constants.py), [`lazyc2/security/cors.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/cors.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/csrf.py), [`lazyc2/security/html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/html_sanitizer.py), [`lazyc2/security/https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/https_redirect.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/services.py), [`lazyc2/security/trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/trusted_proxy.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/validators.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyown.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/attack_surface3d.py), [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/backdoor/server.c), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/beacon_history.py), [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/collab_bp.py), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/colors.py), [`modules/compliance.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/compliance.py), [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/conditional_hooks.py), [`modules/credential_reuse.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/credential_reuse.py), [`modules/dashboard_bp.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/dashboard_bp.py), [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/event_bus.py), [`modules/event_consumers.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/event_consumers.py), [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/event_engine.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/intel_fusion.py), [`modules/kill_chain_viz.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/kill_chain_viz.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/killchain.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/lazy_loop.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/lazy_mentions.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/lazy_rbac.py), [`modules/listener_manager.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/listener_manager.py), [`modules/live_surface.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/live_surface.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/llm_adapter.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/logging_config.py), [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/metrics.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/security_sanitizers.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/state_manager.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/world_model.py), [`skills/daemon_health.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/skills/daemon_health.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/skills/lazyown_facts.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/utils.py)
+- Depends on: [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/cli/auto_crypto.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/cli/palette_command.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/hardening.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/logging.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/parsers.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/__init__.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/extensions/users.py), [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/command_allowlist.py), [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/constants.py), [`lazyc2/security/cors.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/cors.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/csrf.py), [`lazyc2/security/html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/html_sanitizer.py), [`lazyc2/security/https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/https_redirect.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/services.py), [`lazyc2/security/trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/trusted_proxy.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/validators.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyown.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/attack_surface3d.py), [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/backdoor/server.c), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/beacon_history.py), [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/collab_bp.py), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/colors.py), [`modules/compliance.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/compliance.py), [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/conditional_hooks.py), [`modules/credential_reuse.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/credential_reuse.py), [`modules/dashboard_bp.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/dashboard_bp.py), [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/event_bus.py), [`modules/event_consumers.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/event_consumers.py), [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/event_engine.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/intel_fusion.py), [`modules/kill_chain_viz.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/kill_chain_viz.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/killchain.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/lazy_loop.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/lazy_mentions.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/lazy_rbac.py), [`modules/listener_manager.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/listener_manager.py), [`modules/live_surface.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/live_surface.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/llm_adapter.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/logging_config.py), [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/metrics.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/security_sanitizers.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/state_manager.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/world_model.py), [`skills/daemon_health.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/skills/daemon_health.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/skills/lazyown_facts.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/utils.py)
 
 
 Next: [KB_root_p2.md](Agent-KB_root_p2)

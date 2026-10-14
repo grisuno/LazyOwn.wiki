@@ -4,8 +4,8 @@
 - Doc: Flask Blueprints for lazydown C2.
 - Layer: utility
 - Language: py
-- Depends on: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/api.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/api_v1.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/auth.py), [`lazyc2/blueprints/beacon.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/beacon.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/operations.py), [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/phishing.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2.py), [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/app_factory.py)
+- Depends on: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/api.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/api_v1.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/auth.py), [`lazyc2/blueprints/beacon.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/beacon.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/operations.py), [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/phishing.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2.py), [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/app_factory.py), [`tests/test_security_codeql_batch.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tests/test_security_codeql_batch.py)
 
 ## lazyc2/blueprints/addons.py
 - Doc: LazyAddon creator blueprint for the C2 dashboard.
@@ -26,8 +26,8 @@
   - `view_addon` (function, line 317) `def view_addon(name)`
   - `delete_addon` (function, line 341) `def delete_addon(name)`
   - `wrapper` (function, line 107) `def wrapper()`
-- Depends on: [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/addon_creator.py), [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/session_auth.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/extensions/decoy.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/csrf.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/__init__.py), [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/tests/test_addon_creator.py), [`tests/test_security_hardening_v5.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/tests/test_security_hardening_v5.py)
+- Depends on: [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/addon_creator.py), [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/session_auth.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/extensions/decoy.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/csrf.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/__init__.py), [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tests/test_addon_creator.py), [`tests/test_security_hardening_v5.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tests/test_security_hardening_v5.py)
 
 ## lazyc2/blueprints/api.py
 - Doc: API blueprint for the LazyOwn C2 server.
@@ -42,10 +42,10 @@
   - `require_api_auth_with_store` (function, line 129) `def require_api_auth_with_store(view)`
   - `health_tenant` (function, line 157) `def health_tenant()`
   - `get_defaults` (function, line 182) `def get_defaults()`
-  - `set_default` (function, line 210) `def set_default()`
+  - `set_default` (function, line 211) `def set_default()`
   - `guarded` (function, line 146) `def guarded()`
-- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/api_authz.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/config.py), [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/defaults.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/logging.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/__init__.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/api_v1.py), [`tests/test_core_defaults.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/tests/test_core_defaults.py), [`tests/test_security_hardening_v5.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/tests/test_security_hardening_v5.py)
+- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/api_authz.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/config.py), [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/defaults.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/logging.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/__init__.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/api_v1.py), [`tests/test_core_defaults.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tests/test_core_defaults.py), [`tests/test_security_hardening_v5.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tests/test_security_hardening_v5.py)
 
 ## lazyc2/blueprints/api_v1.py
 - Doc: Versioned REST API (``/api/v1``) for the LazyOwn C2 server.
@@ -64,8 +64,8 @@
   - `webhooks_list` (function, line 180) `def webhooks_list()`
   - `webhooks_register` (function, line 191) `def webhooks_register()`
   - `webhooks_delete` (function, line 228) `def webhooks_delete(index)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/logging.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/safe_exec.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/api.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/beacon_history.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/db.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/__init__.py), [`tests/test_api_v1.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/tests/test_api_v1.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/logging.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/safe_exec.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/api.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/beacon_history.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/db.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/__init__.py), [`tests/test_api_v1.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tests/test_api_v1.py)
 
 ## lazyc2/blueprints/auth.py
 - Doc: Authentication and authorisation blueprint for the LazyOwn C2 server.
@@ -91,8 +91,8 @@
   - `admin_create_tenant` (function, line 468) `def admin_create_tenant()`
   - `admin_switch_tenant` (function, line 486) `def admin_switch_tenant(tenant_id)`
   - `require_role` (function, line 33) `def require_role(role)`
-- Depends on: [`lazyc2/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/__init__.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/extensions/decoy.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/extensions/users.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/lazy_rbac.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/__init__.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazygui/services/teamserver_backend.py), [`static/js/socket.io-4.0.0.min.js`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/static/js/socket.io-4.0.0.min.js), [`static/js/socket.io-4.3.2.min.js`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/static/js/socket.io-4.3.2.min.js)
+- Depends on: [`lazyc2/__init__.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/__init__.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/extensions/decoy.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/extensions/users.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/lazy_rbac.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/__init__.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazygui/services/teamserver_backend.py), [`static/js/socket.io-4.0.0.min.js`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/static/js/socket.io-4.0.0.min.js), [`static/js/socket.io-4.3.2.min.js`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/static/js/socket.io-4.3.2.min.js)
 
 ## lazyc2/blueprints/beacon.py
 - Doc: Beacon communication blueprint for the LazyOwn C2 server.
@@ -106,8 +106,8 @@
   - `receive_result` (function, line 131) `def receive_result(client_id)`
   - `issue_command` (function, line 245) `def issue_command()`
   - `_run` (function, line 97) `def _run()`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/logging.py), [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/conditional_hooks.py), [`modules/credential_reuse.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/credential_reuse.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/state_manager.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/__init__.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/logging.py), [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/conditional_hooks.py), [`modules/credential_reuse.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/credential_reuse.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/state_manager.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/__init__.py)
 
 ## lazyc2/blueprints/operations.py
 - Doc: Operations blueprint — tasks, CVEs, notes, and event management.
@@ -127,8 +127,8 @@
   - `event_config` (function, line 192) `def event_config()`
   - `event_config_view` (function, line 198) `def event_config_view()`
   - `events` (function, line 218) `def events()`
-- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/session_auth.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/extensions/decoy.py), [`lazyc2/extensions/storage.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/extensions/storage.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/__init__.py)
+- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/session_auth.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/extensions/decoy.py), [`lazyc2/extensions/storage.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/extensions/storage.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/__init__.py)
 
 ## lazyc2/blueprints/phishing.py
 - Doc: Phishing blueprint for the LazyOwn C2 server.
@@ -142,8 +142,8 @@
   - `redirect_to_file` (function, line 151) `def redirect_to_file(short_url)`
   - `webserver_report` (function, line 174) `def webserver_report(filename)`
   - `download_files` (function, line 192) `def download_files(filename)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/core/logging.py), [`lazyc2/extensions/short_urls.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/extensions/short_urls.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/security/validators.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/modules/security_sanitizers.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/utils.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/__init__.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/logging.py), [`lazyc2/extensions/short_urls.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/extensions/short_urls.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/security/validators.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/modules/security_sanitizers.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/utils.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/__init__.py)
 
 ## lazyc2/blueprints/session_auth.py
 - Doc: Session-based authentication gate for operator dashboard blueprints.
@@ -152,4 +152,4 @@
 - Symbols:
   - `require_operator_session` (function, line 20) `def require_operator_session(blueprint, login_endpoint)`
   - `_guard` (function, line 36) `def _guard()`
-- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/a7f47dc892e9f303efef93307052a4c8a5539f5f/lazyc2/blueprints/operations.py)
+- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/lazyc2/blueprints/operations.py)
