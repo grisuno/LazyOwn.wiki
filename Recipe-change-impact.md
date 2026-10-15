@@ -1,6 +1,6 @@
 # Recipe: Change a File Safely
 
-Riskiest file: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/core/logging.py) (124 dependents)
+Riskiest file: [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/modules/cli_auth.py) (127 dependents)
 
 1. Who depends on it: `grep -n -- '-> `<file>`' readmenator-agent/ARCHITECTURE*.md`
 2. Its public surface: `grep -n '`<file>:' readmenator-agent/API*.md`

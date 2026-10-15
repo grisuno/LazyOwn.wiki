@@ -4,21 +4,21 @@
 
 ## Definition
 
-This community groups 2 file(s) rooted at `tools` with dominant language py (cohesion 1.00). Central symbols: `font`, `main`, `render`. Core file: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tools/gen_demo_gifs.py) (3 symbols). Documented purpose: Generate LazyOwn demo GIFs without external services..
+This community groups 2 file(s) rooted at `tools` with dominant language py (cohesion 1.00). Central symbols: `font`, `main`, `render`. Core file: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tools/gen_demo_gifs.py) (3 symbols). Documented purpose: Generate LazyOwn demo GIFs without external services..
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tools/gen_demo_gifs.py) | py | utility | 3 | yes |
-| [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tools/gen_demo_gifs_extra.py) | py | utility | 1 | yes |
+| [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tools/gen_demo_gifs.py) | py | utility | 3 | yes |
+| [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tools/gen_demo_gifs_extra.py) | py | utility | 1 | yes |
 
 ## Key Symbols
 
-- `font` (function, [`tools/gen_demo_gifs.py:14`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tools/gen_demo_gifs.py#L14)) `def font(size)` - Resolve a monospace font with stdlib fallback.
-- `render` (function, [`tools/gen_demo_gifs.py:22`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tools/gen_demo_gifs.py#L22)) `def render(lines, path, hold)` - Render terminal line-by-line frames.
-- `main` (function, [`tools/gen_demo_gifs.py:70`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tools/gen_demo_gifs.py#L70)) `def main()` - Render the three core GIFs.
-- `main` (function, [`tools/gen_demo_gifs_extra.py:49`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tools/gen_demo_gifs_extra.py#L49)) `def main()` - Render the four extended GIFs.
+- `font` (function, [`tools/gen_demo_gifs.py:14`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tools/gen_demo_gifs.py#L14)) `def font(size)` - Resolve a monospace font with stdlib fallback.
+- `render` (function, [`tools/gen_demo_gifs.py:22`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tools/gen_demo_gifs.py#L22)) `def render(lines, path, hold)` - Render terminal line-by-line frames.
+- `main` (function, [`tools/gen_demo_gifs.py:70`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tools/gen_demo_gifs.py#L70)) `def main()` - Render the three core GIFs.
+- `main` (function, [`tools/gen_demo_gifs_extra.py:49`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tools/gen_demo_gifs_extra.py#L49)) `def main()` - Render the four extended GIFs.
 
 ## Internal vs External Edges
 
@@ -40,5 +40,5 @@ This community groups 2 file(s) rooted at `tools` with dominant language py (coh
 
 ## Sources
 
-- [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tools/gen_demo_gifs.py)
-- [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/43ddc4b8a289c0e7e2d2d7c4f473a9f16bd46a34/tools/gen_demo_gifs_extra.py)
+- [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tools/gen_demo_gifs.py)
+- [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tools/gen_demo_gifs_extra.py)
