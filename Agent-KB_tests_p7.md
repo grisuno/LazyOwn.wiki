@@ -25,7 +25,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_adjust_from_feedback` (method, line 102) `def test_adjust_from_feedback(self, tmp_path)`
   - `test_category_mappings` (method, line 120) `def test_category_mappings(self)`
   - `test_default_probability` (method, line 127) `def test_default_probability(self)`
-- Depends on: [`modules/detection_feed.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/detection_feed.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/detection_oracle.py)
+- Depends on: [`modules/detection_feed.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/detection_feed.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/detection_oracle.py)
 
 ## tests/test_docs_drift_contract.py
 - Doc: Docs drift workflow contract tests.
@@ -83,7 +83,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_gather_report_populates_all_sections` (method, line 185) `def test_gather_report_populates_all_sections(self, tmp_path)`
   - `test_run_returns_report_without_raising` (method, line 194) `def test_run_returns_report_without_raising(self, tmp_path)`
   - `boom` (function, line 90) `def boom(name)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/__init__.py), [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/wizard.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/__init__.py), [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/wizard.py)
 
 ## tests/test_encoding_command_set.py
 - Doc: Encoding command set extraction tests.
@@ -99,7 +99,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_source_no_longer_defines_cluster` (function, line 93) `def test_source_no_longer_defines_cluster()`
   - `test_registry_registers_target` (function, line 99) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (function, line 106) `def test_no_command_collisions_with_source()`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/_dormancy.py), [`cli/commands/encoding.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/encoding.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/misc_migrated.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/registry.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/_dormancy.py), [`cli/commands/encoding.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/encoding.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/misc_migrated.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/registry.py)
 
 ## tests/test_engage_gates.py
 - Doc: BDD tests for gates and transcripts in the live engage path.
@@ -134,7 +134,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `plan` (method, line 204) `def plan(self, target, max_candidates)`
   - `suggest` (method, line 210) `def suggest(self)`
   - `narrate` (method, line 249) `def narrate(self, kind, message)`
-- Depends on: [`cli/reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/reasoning_stream.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/intercept.py), [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/planner.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/traffic_recorder.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/skills/autonomous_daemon.py)
+- Depends on: [`cli/reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/reasoning_stream.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/intercept.py), [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/planner.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/traffic_recorder.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/skills/autonomous_daemon.py)
 
 ## tests/test_engage_orchestrator.py
 - Doc: tests/test_engage_orchestrator.py  Coverage for the engage feature added in...
@@ -218,7 +218,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `deliver` (method, line 170) `def deliver(self, event)`
   - `name` (method, line 175) `def name(self)`
   - `deliver` (method, line 178) `def deliver(self, event)`
-- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/skills/lazyown_policy.py)
+- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/skills/lazyown_policy.py)
 
 ## tests/test_engage_summary.py
 - Doc: Tests for modules/engage_summary.py.
@@ -235,7 +235,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_full_output_prefers_evidence` (function, line 104) `def test_full_output_prefers_evidence(tmp_path)`
   - `test_write_report_persists_markdown` (function, line 114) `def test_write_report_persists_markdown(tmp_path)`
   - `test_render_markdown_lists_evidence_and_next` (function, line 125) `def test_render_markdown_lists_evidence_and_next()`
-- Depends on: [`modules/engage_summary.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/engage_summary.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/evidence.py)
+- Depends on: [`modules/engage_summary.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/engage_summary.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/evidence.py)
 
 ## tests/test_engagement_and_ping.py
 - Doc: tests/test_engagement_and_ping.py
@@ -282,7 +282,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_no_advisor_reference_before_definition` (method, line 470) `def test_no_advisor_reference_before_definition(self)`
   - `test_rule_not_used_without_import` (method, line 509) `def test_rule_not_used_without_import(self)`
   - `test_fallback_message_present` (method, line 517) `def test_fallback_message_present(self)`
-- Depends on: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/engagement_hooks.py)
+- Depends on: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/engagement_hooks.py)
 
 ## tests/test_engagement_command_gate.py
 - Doc: Tests for the command-recording gate of cli/engagement_hooks.py.
@@ -307,7 +307,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_load_state_heals_polluted_file` (method, line 165) `def test_load_state_heals_polluted_file(self, tmp_path)`
   - `test_purges_and_persists` (method, line 190) `def test_purges_and_persists(self, tmp_path)`
   - `test_idempotent_on_clean_state` (method, line 207) `def test_idempotent_on_clean_state(self, tmp_path)`
-- Depends on: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/engagement_hooks.py)
+- Depends on: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/engagement_hooks.py)
 
 ## tests/test_engagement_elo_and_methodology.py
 - Doc: Tests for the ELO + karma + methodology extensions of cli/engagement_hooks.py.
@@ -357,7 +357,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_users_json_syncd_when_payload_present` (method, line 493) `def test_users_json_syncd_when_payload_present(self, tmp_path)`
   - `test_disabled_flag_is_noop` (method, line 508) `def test_disabled_flag_is_noop(self, tmp_path, capsys)`
   - `test_returns_required_keys` (method, line 525) `def test_returns_required_keys(self, tmp_path)`
-- Depends on: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/engagement_hooks.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/cli_auth.py)
+- Depends on: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/engagement_hooks.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/cli_auth.py)
 
 ## tests/test_estorides_fusion.py
 - Doc: Estorides OSINT fusion: load, merge, surface readers.
@@ -376,7 +376,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_discovery_targets_reads_all_files` (function, line 139) `def test_discovery_targets_reads_all_files(tmp_path)`
   - `test_write_world_model_hosts` (function, line 146) `def test_write_world_model_hosts(tmp_path)`
   - `test_surface_readers_cover_sessions_formats` (function, line 158) `def test_surface_readers_cover_sessions_formats(tmp_path)`
-- Depends on: [`modules/estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/estorides_fusion.py), [`modules/surface_ops.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/surface_ops.py)
+- Depends on: [`modules/estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/estorides_fusion.py), [`modules/surface_ops.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/surface_ops.py)
 
 ## tests/test_evidence_hints.py
 - Doc: Tests for evidence-backed inline hints.
@@ -418,7 +418,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_filters_already_run_commands` (method, line 196) `def test_filters_already_run_commands(self, tmp_sessions_with_csv)`
   - `test_render_prefers_evidence_over_bare_names` (method, line 208) `def test_render_prefers_evidence_over_bare_names(self, tmp_sessions_with_csv)`
   - `test_render_falls_back_to_bare_names` (method, line 214) `def test_render_falls_back_to_bare_names(self, tmp_sessions_with_csv)`
-- Depends on: [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/reactive_hints.py), [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/recommendation_signals.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/tips_engine.py)
+- Depends on: [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/reactive_hints.py), [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/recommendation_signals.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/tips_engine.py)
 
 ## tests/test_executor_kernel.py
 - Doc: Single execution kernel shared by every command runner.
@@ -440,7 +440,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_timeout_kills_and_raises` (method, line 106) `def test_timeout_kills_and_raises(self)`
   - `test_cmd_delegates_spawning_to_kernel` (method, line 114) `def test_cmd_delegates_spawning_to_kernel(self)`
   - `test_cmd_keeps_telemetry` (method, line 142) `def test_cmd_keeps_telemetry(self)`
-- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/core/safe_exec.py), [`modules/command_executor.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/command_executor.py)
+- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/core/safe_exec.py), [`modules/command_executor.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/command_executor.py)
 
 ## tests/test_exploitgym_gym.py
 - Doc: Tests for the ExploitGym integration module.
@@ -474,7 +474,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `fake_run` (function, line 182) `def fake_run(cmd, cwd, capture_output, text, timeout, env)`
   - `fake_record` (function, line 195) `def fake_record(challenge_id, success, elo_bonus, techniques)`
   - `fake_run_streaming` (function, line 226) `def fake_run_streaming(cmd, cwd, timeout)`
-- Depends on: [`cli/commands/exploitgym.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/exploitgym.py), [`modules/exploitgym_gym.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/exploitgym_gym.py), [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/lazyown_bridge.py)
+- Depends on: [`cli/commands/exploitgym.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/exploitgym.py), [`modules/exploitgym_gym.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/exploitgym_gym.py), [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/lazyown_bridge.py)
 
 
 Next: [KB_tests_p8.md](Agent-KB_tests_p8)

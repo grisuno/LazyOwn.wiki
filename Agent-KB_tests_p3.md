@@ -123,7 +123,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_bulk_install` (method, line 352) `def test_bulk_install(self, tmp_sessions)`
   - `test_platform_values` (method, line 360) `def test_platform_values(self)`
   - `test_category_values` (method, line 364) `def test_category_values(self)`
-- Depends on: [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/bof_registry.py)
+- Depends on: [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/bof_registry.py)
 
 ## tests/test_bootstrap_installer.py
 - Doc: Integration tests for the installer scripts (no network, no apt).
@@ -165,7 +165,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `__init__` (method, line 86) `def __init__(self)`
   - `list_tools` (method, line 89) `def list_tools(self)`
   - `call_tool` (method, line 93) `def call_tool(self)`
-- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/skills/lazyown_mcp.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/utils.py)
+- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/skills/lazyown_mcp.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/utils.py)
 
 ## tests/test_bridge_catalog_filtered.py
 - Doc: tests/test_bridge_catalog_filtered.py  Tests for ``BridgeDispatcher.catalog_summary_filtered``...
@@ -192,7 +192,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_os_hint_only_appears_in_header` (method, line 127) `def test_os_hint_only_appears_in_header(self)`
   - `test_unknown_phase_returns_friendly_no_match` (method, line 134) `def test_unknown_phase_returns_friendly_no_match(self)`
   - `test_registry_exposes_optional_phase_and_os` (method, line 140) `def test_registry_exposes_optional_phase_and_os(self)`
-- Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/lazyown_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/skills/lazyown_groq_agents.py)
+- Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/lazyown_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/skills/lazyown_groq_agents.py)
 
 ## tests/test_c2_agent.py
 - Doc: Malleable C2 agent: template safety, key ownership, record reading.
@@ -219,7 +219,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `_Stub` (class, line 179) `class _Stub`
   - `__init__` (method, line 160) `def __init__(self)`
   - `__init__` (method, line 183) `def __init__(self)`
-- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/lazyown.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/__init__.py)
+- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/lazyown.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/__init__.py)
 
 ## tests/test_c2_profile_engine.py
 - Doc: Tests for modules/c2_profile_engine.py — TlsProfile, DnsProfile, SmbProfile, WebSocketProfile...
@@ -289,7 +289,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_engine_from_dict` (method, line 442) `def test_engine_from_dict(self)`
   - `test_engine_from_payload` (method, line 455) `def test_engine_from_payload(self)`
   - `test_engine_empty_payload_falls_back_to_defaults` (method, line 465) `def test_engine_empty_payload_falls_back_to_defaults(self)`
-- Depends on: [`modules/c2_profile_engine.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/c2_profile_engine.py)
+- Depends on: [`modules/c2_profile_engine.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/c2_profile_engine.py)
 
 ## tests/test_c2_route_auth.py
 - Doc: Guard the C2 route-level auth boundaries.
@@ -339,7 +339,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `_refused` (function, line 132) `def _refused()`
   - `_slow` (function, line 141) `def _slow()`
   - `update_from_findings` (method, line 104) `def update_from_findings(self, findings)`
-- Depends on: [`contrib/legacy/lazydeepseekcli.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/contrib/legacy/lazydeepseekcli.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/atomic_exploit_bridge.py), [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/c2_surfaces.py)
+- Depends on: [`contrib/legacy/lazydeepseekcli.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/contrib/legacy/lazydeepseekcli.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/atomic_exploit_bridge.py), [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/c2_surfaces.py)
 
 ## tests/test_campaign_import_safety.py
 - Doc: Campaign import trust boundaries hold against hostile packages.
@@ -360,7 +360,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_symlinks_not_followed` (method, line 81) `def test_symlinks_not_followed(self, tmp_path)`
   - `test_no_raw_extractall_on_import` (method, line 97) `def test_no_raw_extractall_on_import(self)`
   - `test_uses_safe_helpers` (method, line 108) `def test_uses_safe_helpers(self)`
-- Depends on: [`core/safe_import.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/core/safe_import.py)
+- Depends on: [`core/safe_import.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/core/safe_import.py)
 
 ## tests/test_categories.py
 - Doc: Tests for modules/categories.py — category constants and look-up tables.
@@ -414,7 +414,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_no_duplicate_all_categories` (method, line 165) `def test_no_duplicate_all_categories(self)`
   - `test_all_categories_count` (method, line 168) `def test_all_categories_count(self)`
   - `test_forward_and_reverse_match` (method, line 173) `def test_forward_and_reverse_match(self)`
-- Depends on: [`modules/categories.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/categories.py)
+- Depends on: [`modules/categories.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/categories.py)
 
 ## tests/test_chain_mode.py
 - Doc: Tests for cli/chain_mode.py.
@@ -449,7 +449,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `fake_input` (function, line 63) `def fake_input(prompt)`
   - `raise_ki` (function, line 179) `def raise_ki(prompt)`
   - `broken` (function, line 212) `def broken(cmd, phase)`
-- Depends on: [`cli/chain_mode.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/chain_mode.py)
+- Depends on: [`cli/chain_mode.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/chain_mode.py)
 
 ## tests/test_chain_registry.py
 - Doc: Chain registry: orchestration from chains/*.yaml, never hardcoded steps.
@@ -465,7 +465,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_extends_cycle_and_unknown_parent_rejected` (function, line 110) `def test_extends_cycle_and_unknown_parent_rejected(tmp_path)`
   - `test_disabled_chains_skip_but_stay_visible` (function, line 124) `def test_disabled_chains_skip_but_stay_visible(tmp_path)`
   - `test_generate_for_playbook_roundtrip` (function, line 143) `def test_generate_for_playbook_roundtrip(tmp_path)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/chain_registry.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/chain_registry.py)
 
 ## tests/test_ci_strict.py
 - Doc: Contract tests for the strict CI workflow.

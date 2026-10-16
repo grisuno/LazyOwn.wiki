@@ -4,57 +4,57 @@
 
 ## Definition
 
-This community groups 12 file(s) rooted at `modules` with dominant language py (cohesion 0.50). Central symbols: `DatabaseCommandSet`, `FindingRecord`, `RetestRecord`, `SurfaceCommandSet`, `_active_workspace`, `_base_nodes`, `_boom`, `_cache_load`. Core file: [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/finding_lifecycle.py) (26 symbols). Documented purpose: Database commands — workspace isolation, host/service/vuln management, nmap import, export, and status reporting.  Mirrors the Metasploit ``db_*`` workflow. The.
+This community groups 12 file(s) rooted at `modules` with dominant language py (cohesion 0.50). Central symbols: `DatabaseCommandSet`, `FindingRecord`, `RetestRecord`, `SurfaceCommandSet`, `_active_workspace`, `_base_nodes`, `_boom`, `_cache_load`. Core file: [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/finding_lifecycle.py) (26 symbols). Documented purpose: Database commands — workspace isolation, host/service/vuln management, nmap import, export, and status reporting.  Mirrors the Metasploit ``db_*`` workflow. The.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py) | py | data_access | 16 | yes |
-| [`cli/commands/surface.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/surface.py) | py | utility | 3 | yes |
-| [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py) | py | utility | 11 | yes |
-| [`modules/estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/estorides_fusion.py) | py | utility | 11 | yes |
-| [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/finding_lifecycle.py) | py | utility | 26 | yes |
-| [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/intel_fusion.py) | py | utility | 23 | yes |
-| [`modules/osint_enrich.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/osint_enrich.py) | py | utility | 13 | yes |
-| [`modules/surface_ops.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/surface_ops.py) | py | utility | 4 | yes |
-| [`tests/test_attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_attack_surface3d.py) | py | testing | 8 | yes |
-| [`tests/test_estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_estorides_fusion.py) | py | testing | 12 | yes |
-| [`tests/test_finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_finding_lifecycle.py) | py | testing | 10 | yes |
-| [`tests/test_intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_intel_fusion.py) | py | testing | 7 | yes |
+| [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py) | py | data_access | 16 | yes |
+| [`cli/commands/surface.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/surface.py) | py | utility | 3 | yes |
+| [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py) | py | utility | 11 | yes |
+| [`modules/estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/estorides_fusion.py) | py | utility | 11 | yes |
+| [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/finding_lifecycle.py) | py | utility | 26 | yes |
+| [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/intel_fusion.py) | py | utility | 23 | yes |
+| [`modules/osint_enrich.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/osint_enrich.py) | py | utility | 13 | yes |
+| [`modules/surface_ops.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/surface_ops.py) | py | utility | 4 | yes |
+| [`tests/test_attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/tests/test_attack_surface3d.py) | py | testing | 8 | yes |
+| [`tests/test_estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/tests/test_estorides_fusion.py) | py | testing | 12 | yes |
+| [`tests/test_finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/tests/test_finding_lifecycle.py) | py | testing | 10 | yes |
+| [`tests/test_intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/tests/test_intel_fusion.py) | py | testing | 7 | yes |
 
 ## Key Symbols
 
-- `DatabaseCommandSet` (class, [`cli/commands/database.py:26`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L26)) `class DatabaseCommandSet(LazyOwnCommandSet)` - Database commands for campaign state management.
-- `_get_db` (method, [`cli/commands/database.py:32`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L32)) `def _get_db(self)`
-- `_active_workspace` (method, [`cli/commands/database.py:40`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L40)) `def _active_workspace(self)`
-- `do_db_init` (method, [`cli/commands/database.py:57`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L57)) `def do_db_init(self, line)` - Initialize the database (creates schema if not exists).
-- `do_db_workspace` (method, [`cli/commands/database.py:75`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L75)) `def do_db_workspace(self, line)` - Manage workspaces (list, create, switch, delete).
-- `do_db_hosts` (method, [`cli/commands/database.py:124`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L124)) `def do_db_hosts(self, line)` - List or add hosts in the active workspace.
-- `do_db_services` (method, [`cli/commands/database.py:185`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L185)) `def do_db_services(self, line)` - List all services in the active workspace.
-- `do_db_vulns` (method, [`cli/commands/database.py:213`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L213)) `def do_db_vulns(self, line)` - List or add vulnerabilities.
-- `do_retest` (method, [`cli/commands/database.py:267`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L267)) `def do_retest(self, line)` - Re-verify a finding in an isolated session (LAZY retester).
-- `do_db_creds` (method, [`cli/commands/database.py:349`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L349)) `def do_db_creds(self, line)` - List or add credentials.
-- `do_db_loot` (method, [`cli/commands/database.py:393`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L393)) `def do_db_loot(self, line)` - List or add loot items.
-- `do_db_notes` (method, [`cli/commands/database.py:433`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L433)) `def do_db_notes(self, line)` - List or add notes.
-- `do_db_import` (method, [`cli/commands/database.py:471`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L471)) `def do_db_import(self, line)` - Import scan results into the database.
-- `do_db_export` (method, [`cli/commands/database.py:509`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L509)) `def do_db_export(self, line)` - Export database table to CSV.
-- `do_db_status` (method, [`cli/commands/database.py:543`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L543)) `def do_db_status(self, line)` - Show entity counts for the active workspace.
-- `shlex_split` (function, [`cli/commands/database.py:560`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py#L560)) `def shlex_split(text)` - Split text like shlex.split but handle empty strings gracefully.
-- `SurfaceCommandSet` (class, [`cli/commands/surface.py:36`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/surface.py#L36)) `class SurfaceCommandSet(LazyOwnCommandSet)` - Discovery scans and OSINT fusion for the attack surface.
-- `do_scandiscovery` (method, [`cli/commands/surface.py:43`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/surface.py#L43)) `def do_scandiscovery(self, line)` - Scan every discovery IP with operator confirmation.
-- `do_estorides_intel` (method, [`cli/commands/surface.py:86`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/surface.py#L86)) `def do_estorides_intel(self, line)` - Fuse estorides OSINT entities into the campaign intel graphs.
-- `_family_color` (function, [`modules/attack_surface3d.py:100`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L100)) `def _family_color(name)` - Stable dusty HSL color from a community name (djb2, ReadMenator).
-- `_pagerank` (function, [`modules/attack_surface3d.py:111`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L111)) `def _pagerank(ids, pairs, alpha, max_iter, tol)` - PageRank over node ids (same contract as ReadMenator rank).
-- `_host_of` (function, [`modules/attack_surface3d.py:141`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L141)) `def _host_of(node)` - Return the dotted IP a surface node belongs to, or "".
-- `build_attack_graph` (function, [`modules/attack_surface3d.py:147`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L147)) `def build_attack_graph(sessions_dir, payload_path, est_cap)` - Fuse surface scans with campaign intel into one C2-centred graph.
-- `add_edge` (function, [`modules/attack_surface3d.py:155`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L155)) `def add_edge(src, dst, kind, evidence, weight)` - Append one provenance-tagged relation between known nodes.
-- `tag` (function, [`modules/attack_surface3d.py:166`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L166)) `def tag(nid, source)` - Record a corroborating artefact on a node, deduped.
-- `_intel_id_map` (function, [`modules/attack_surface3d.py:315`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L315)) `def _intel_id_map(intel, key_to_id)` - Map every intel node id to its merged attack-graph id.
-- `_doc` (function, [`modules/attack_surface3d.py:327`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L327)) `def _doc(node)` - Bounded purpose string for the inspector.
-- `_symbols` (function, [`modules/attack_surface3d.py:346`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L346)) `def _symbols(node)` - Compact symbol records for the inspector (max 40).
-- `_enrich` (function, [`modules/attack_surface3d.py:365`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L365)) `def _enrich(nodes, edges)` - Add ReadMenator explorer fields in place (type/layer/rank/doc).
-- `refresh_summary` (function, [`modules/attack_surface3d.py:460`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py#L460)) `def refresh_summary(graph, sessions_dir)` - Score exposure into intel_summary.json for the autonomous loop.
+- `DatabaseCommandSet` (class, [`cli/commands/database.py:26`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L26)) `class DatabaseCommandSet(LazyOwnCommandSet)` - Database commands for campaign state management.
+- `_get_db` (method, [`cli/commands/database.py:32`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L32)) `def _get_db(self)`
+- `_active_workspace` (method, [`cli/commands/database.py:40`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L40)) `def _active_workspace(self)`
+- `do_db_init` (method, [`cli/commands/database.py:57`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L57)) `def do_db_init(self, line)` - Initialize the database (creates schema if not exists).
+- `do_db_workspace` (method, [`cli/commands/database.py:75`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L75)) `def do_db_workspace(self, line)` - Manage workspaces (list, create, switch, delete).
+- `do_db_hosts` (method, [`cli/commands/database.py:124`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L124)) `def do_db_hosts(self, line)` - List or add hosts in the active workspace.
+- `do_db_services` (method, [`cli/commands/database.py:185`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L185)) `def do_db_services(self, line)` - List all services in the active workspace.
+- `do_db_vulns` (method, [`cli/commands/database.py:213`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L213)) `def do_db_vulns(self, line)` - List or add vulnerabilities.
+- `do_retest` (method, [`cli/commands/database.py:267`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L267)) `def do_retest(self, line)` - Re-verify a finding in an isolated session (LAZY retester).
+- `do_db_creds` (method, [`cli/commands/database.py:349`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L349)) `def do_db_creds(self, line)` - List or add credentials.
+- `do_db_loot` (method, [`cli/commands/database.py:393`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L393)) `def do_db_loot(self, line)` - List or add loot items.
+- `do_db_notes` (method, [`cli/commands/database.py:433`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L433)) `def do_db_notes(self, line)` - List or add notes.
+- `do_db_import` (method, [`cli/commands/database.py:471`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L471)) `def do_db_import(self, line)` - Import scan results into the database.
+- `do_db_export` (method, [`cli/commands/database.py:509`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L509)) `def do_db_export(self, line)` - Export database table to CSV.
+- `do_db_status` (method, [`cli/commands/database.py:543`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L543)) `def do_db_status(self, line)` - Show entity counts for the active workspace.
+- `shlex_split` (function, [`cli/commands/database.py:560`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py#L560)) `def shlex_split(text)` - Split text like shlex.split but handle empty strings gracefully.
+- `SurfaceCommandSet` (class, [`cli/commands/surface.py:36`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/surface.py#L36)) `class SurfaceCommandSet(LazyOwnCommandSet)` - Discovery scans and OSINT fusion for the attack surface.
+- `do_scandiscovery` (method, [`cli/commands/surface.py:43`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/surface.py#L43)) `def do_scandiscovery(self, line)` - Scan every discovery IP with operator confirmation.
+- `do_estorides_intel` (method, [`cli/commands/surface.py:86`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/surface.py#L86)) `def do_estorides_intel(self, line)` - Fuse estorides OSINT entities into the campaign intel graphs.
+- `_family_color` (function, [`modules/attack_surface3d.py:100`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L100)) `def _family_color(name)` - Stable dusty HSL color from a community name (djb2, ReadMenator).
+- `_pagerank` (function, [`modules/attack_surface3d.py:111`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L111)) `def _pagerank(ids, pairs, alpha, max_iter, tol)` - PageRank over node ids (same contract as ReadMenator rank).
+- `_host_of` (function, [`modules/attack_surface3d.py:141`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L141)) `def _host_of(node)` - Return the dotted IP a surface node belongs to, or "".
+- `build_attack_graph` (function, [`modules/attack_surface3d.py:147`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L147)) `def build_attack_graph(sessions_dir, payload_path, est_cap)` - Fuse surface scans with campaign intel into one C2-centred graph.
+- `add_edge` (function, [`modules/attack_surface3d.py:155`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L155)) `def add_edge(src, dst, kind, evidence, weight)` - Append one provenance-tagged relation between known nodes.
+- `tag` (function, [`modules/attack_surface3d.py:166`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L166)) `def tag(nid, source)` - Record a corroborating artefact on a node, deduped.
+- `_intel_id_map` (function, [`modules/attack_surface3d.py:315`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L315)) `def _intel_id_map(intel, key_to_id)` - Map every intel node id to its merged attack-graph id.
+- `_doc` (function, [`modules/attack_surface3d.py:327`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L327)) `def _doc(node)` - Bounded purpose string for the inspector.
+- `_symbols` (function, [`modules/attack_surface3d.py:346`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L346)) `def _symbols(node)` - Compact symbol records for the inspector (max 40).
+- `_enrich` (function, [`modules/attack_surface3d.py:365`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L365)) `def _enrich(nodes, edges)` - Add ReadMenator explorer fields in place (type/layer/rank/doc).
+- `refresh_summary` (function, [`modules/attack_surface3d.py:460`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py#L460)) `def refresh_summary(graph, sessions_dir)` - Score exposure into intel_summary.json for the autonomous loop.
 
 ## Internal vs External Edges
 
@@ -78,15 +78,15 @@ This community groups 12 file(s) rooted at `modules` with dominant language py (
 
 ## Sources
 
-- [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/database.py)
-- [`cli/commands/surface.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/cli/commands/surface.py)
-- [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/attack_surface3d.py)
-- [`modules/estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/estorides_fusion.py)
-- [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/finding_lifecycle.py)
-- [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/intel_fusion.py)
-- [`modules/osint_enrich.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/osint_enrich.py)
-- [`modules/surface_ops.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/modules/surface_ops.py)
-- [`tests/test_attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_attack_surface3d.py)
-- [`tests/test_estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_estorides_fusion.py)
-- [`tests/test_finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_finding_lifecycle.py)
-- [`tests/test_intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_intel_fusion.py)
+- [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/database.py)
+- [`cli/commands/surface.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/cli/commands/surface.py)
+- [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/attack_surface3d.py)
+- [`modules/estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/estorides_fusion.py)
+- [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/finding_lifecycle.py)
+- [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/intel_fusion.py)
+- [`modules/osint_enrich.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/osint_enrich.py)
+- [`modules/surface_ops.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/modules/surface_ops.py)
+- [`tests/test_attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/tests/test_attack_surface3d.py)
+- [`tests/test_estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/tests/test_estorides_fusion.py)
+- [`tests/test_finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/tests/test_finding_lifecycle.py)
+- [`tests/test_intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/tests/test_intel_fusion.py)
