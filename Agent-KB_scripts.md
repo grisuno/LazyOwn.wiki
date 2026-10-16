@@ -47,7 +47,7 @@
   - `main` (function, line 229) `def main(argv)`
   - `__post_init__` (method, line 53) `def __post_init__(self)`
   - `_resolve` (method, line 58) `def _resolve(self, path)`
-- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tests/test_contract_manifest.py)
+- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_contract_manifest.py)
 
 ## scripts/fix_migrated_classes.py
 - Layer: utility
@@ -83,7 +83,7 @@
   - `category_id` (method, line 192) `def category_id(self)`
   - `post` (method, line 206) `def post(self, title, body)`
   - `entries` (method, line 223) `def entries(self, limit)`
-- Imported by: [`scripts/read_journal.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/scripts/read_journal.py), [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tests/test_journal.py)
+- Imported by: [`scripts/read_journal.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/scripts/read_journal.py), [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_journal.py)
 
 ## scripts/lazy_hermes_ask.sh
 - Doc: — detached Hermes task runner for LazyOwn.
@@ -120,7 +120,7 @@
   - `patch_opencode` (function, line 46) `def patch_opencode(set_default, host)`
   - `patch_hermes` (function, line 93) `def patch_hermes(host)`
   - `main` (function, line 150) `def main(argv)`
-- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/skills/lazyown_mcp.py)
+- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/skills/lazyown_mcp.py)
 
 ## scripts/migrate_commandsets.py
 - Doc: Merge _migrated.py CommandSet methods into clean phase modules.
@@ -145,7 +145,7 @@
   - `rewrite_globals` (function, line 96) `def rewrite_globals(method_source)`
   - `build_migrated_module` (function, line 124) `def build_migrated_module(phase, category, methods)`
   - `main` (function, line 173) `def main()`
-- Imported by: [`tests/test_migrate_lazyown_generator.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/tests/test_migrate_lazyown_generator.py)
+- Imported by: [`tests/test_migrate_lazyown_generator.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/tests/test_migrate_lazyown_generator.py)
 
 ## scripts/mutate.sh
 - Doc: Mutation gate for LazyOwn.
@@ -155,6 +155,15 @@
   - `runners` (function, line 29)
   - `changed_sources` (function, line 33)
   - `usage` (function, line 40)
+
+## scripts/mutation_gate.py
+- Doc: Consolidated mutation gate for LazyOwn.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `discover_runners` (function, line 25) `def discover_runners()`
+  - `run_runner` (function, line 34) `def run_runner(path, timeout_s)`
+  - `main` (function, line 63) `def main(argv)`
 
 ## scripts/patch_playbook_atomic_ids.py
 - Doc: Patch APT playbooks: replace placeholder atomic_ids with real technique_ids.
@@ -187,7 +196,7 @@
 - Symbols:
   - `_build_parser` (function, line 19) `def _build_parser()`
   - `main` (function, line 29) `def main(argv)`
-- Depends on: [`scripts/journal.py`](https://github.com/grisuno/LazyOwn/blob/6d143fab3eb8a763762c3dd655d6458e652bcd67/scripts/journal.py)
+- Depends on: [`scripts/journal.py`](https://github.com/grisuno/LazyOwn/blob/146a52570ef792d1ec01ec4d3709b0c159990e47/scripts/journal.py)
 
 ## scripts/setup_hermes_mcp.sh
 - Doc: — register LazyOwn MCP server in Hermes Agent config Usage: bash scripts/setup_hermes_mcp.sh...
