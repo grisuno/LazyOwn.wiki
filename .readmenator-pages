@@ -70,6 +70,7 @@ Agent-KB_modules_p11.md
 Agent-KB_modules_p12.md
 Agent-KB_modules_p13.md
 Agent-KB_modules_p14.md
+Agent-KB_modules_p15.md
 Agent-KB_modules_p2.md
 Agent-KB_modules_p3.md
 Agent-KB_modules_p4.md
@@ -89,6 +90,7 @@ Agent-KB_rootkit.md
 Agent-KB_scripts.md
 Agent-KB_security.md
 Agent-KB_services.md
+Agent-KB_sinks.md
 Agent-KB_skills.md
 Agent-KB_skills_claude_md_orchestrator_tests.md
 Agent-KB_skills_p2.md
@@ -156,6 +158,7 @@ Agent-SYMBOLS_p39.md
 Agent-SYMBOLS_p4.md
 Agent-SYMBOLS_p40.md
 Agent-SYMBOLS_p41.md
+Agent-SYMBOLS_p42.md
 Agent-SYMBOLS_p5.md
 Agent-SYMBOLS_p6.md
 Agent-SYMBOLS_p7.md
@@ -172,8 +175,8 @@ Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
 community_0_cli_commands.md
-community_10_modules_opsec_scorer.md
-community_11_modules_finding_lifecycle.md
+community_10_modules_surface_graph.md
+community_11_modules_opsec_scorer.md
 community_12_modules_kerberos_core.md
 community_13_modules_saas_attacks.md
 community_14_modules_polymorphic_engine.md
@@ -186,13 +189,13 @@ community_1_modules_lazyc2.md
 community_20_scripts_migrate_lazyown.md
 community_21_tools.md
 community_22_orphans.md
-community_2_cli.md
-community_3_modules_autonomous_daemon.md
-community_4_modules_lazy_loop.md
+community_2_modules_lazy_loop.md
+community_3_cli.md
+community_4_modules_autonomous_daemon.md
 community_5_lazygui_panels.md
-community_6_skills_claude_md_orchestrator.md
+community_6_modules_llm_budget.md
 community_7_static_js.md
-community_8_modules_llm_budget.md
-community_9_modules_atomic_exploit_bridge.md
+community_8_skills_claude_md_orchestrator.md
+community_9_skills_hermes_lazyown.md
 concepts.md
 queries.md

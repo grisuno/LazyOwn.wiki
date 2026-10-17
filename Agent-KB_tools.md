@@ -26,7 +26,7 @@
   - `font` (function, line 14) `def font(size)`
   - `render` (function, line 22) `def render(lines, path, hold)`
   - `main` (function, line 70) `def main()`
-- Imported by: [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/tools/gen_demo_gifs_extra.py)
+- Imported by: [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/tools/gen_demo_gifs_extra.py)
 
 ## tools/gen_demo_gifs_extra.py
 - Doc: Additional LazyOwn demo GIFs.
@@ -34,4 +34,25 @@
 - Language: py
 - Symbols:
   - `main` (function, line 49) `def main()`
-- Depends on: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/bb49626e7e46fc85a736c1514cab43bd798f7b33/tools/gen_demo_gifs.py)
+- Depends on: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/tools/gen_demo_gifs.py)
+
+## tools/generate_metasploitable_gym.py
+- Doc: Generate the Metasploitable 2 gym catalogue.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `exploit_document` (function, line 919) `def exploit_document(item)`
+  - `chain_document` (function, line 942) `def chain_document(item)`
+  - `base_chain_document` (function, line 961) `def base_chain_document()`
+  - `index_document` (function, line 1034) `def index_document()`
+  - `_normalize_dvwa` (function, line 1061) `def _normalize_dvwa()`
+  - `write` (function, line 1074) `def write()`
+
+## tools/set_lazyaddon_updates.py
+- Doc: Set or check the ``update`` flag on every lazyaddon YAML.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `set_flag` (function, line 22) `def set_flag(path, value)`
+  - `read_flag` (function, line 45) `def read_flag(path)`
+  - `main` (function, line 55) `def main()`
