@@ -1,6 +1,55 @@
 # Subsystem: tests (page 16 of 17)
 Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
 
+## tests/test_security_hardening_v5.py
+- Doc: SDD+TDD+BDD tests for CodeQL security batch — weak crypto, clear-text secrets, TLS.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_read` (function, line 33) `def _read(rel)`
+  - `TestIcmpAuthenticatedCrypto` (class, line 43) `class TestIcmpAuthenticatedCrypto`
+  - `TestCredentialLogHashing` (class, line 93) `class TestCredentialLogHashing`
+  - `TestCalderaConfigNoHardcodedSecrets` (class, line 119) `class TestCalderaConfigNoHardcodedSecrets`
+  - `TestSprayNoClearTextPassword` (class, line 155) `class TestSprayNoClearTextPassword`
+  - `TestPhishingWizardEncryptsCredentials` (class, line 173) `class TestPhishingWizardEncryptsCredentials`
+  - `TestBootstrapPasswordNotPrinted` (class, line 196) `class TestBootstrapPasswordNotPrinted`
+  - `TestNetworkOpsecTlsVersion` (class, line 222) `class TestNetworkOpsecTlsVersion`
+  - `TestCsrfCookieInjection` (class, line 235) `class TestCsrfCookieInjection`
+  - `TestHealthEndpointNoExceptionLeak` (class, line 259) `class TestHealthEndpointNoExceptionLeak`
+  - `test_server_has_no_ecb` (method, line 47) `def test_server_has_no_ecb(self)`
+  - `test_client_has_no_ecb` (method, line 50) `def test_client_has_no_ecb(self)`
+  - `test_server_uses_gcm` (method, line 53) `def test_server_uses_gcm(self)`
+  - `test_client_uses_gcm` (method, line 56) `def test_client_uses_gcm(self)`
+  - `test_encrypt_decrypt_roundtrip` (method, line 59) `def test_encrypt_decrypt_roundtrip(self)`
+  - `test_tampered_payload_rejected` (method, line 67) `def test_tampered_payload_rejected(self)`
+  - `test_short_payload_rejected` (method, line 76) `def test_short_payload_rejected(self)`
+  - `test_client_sudo_is_guarded` (method, line 82) `def test_client_sudo_is_guarded(self)`
+  - `test_uses_hmac_not_plain_sha256` (method, line 97) `def test_uses_hmac_not_plain_sha256(self)`
+  - `test_no_salted_sha256_fingerprint` (method, line 101) `def test_no_salted_sha256_fingerprint(self)`
+  - `test_fingerprint_is_hmac_of_proper_key` (method, line 105) `def test_fingerprint_is_hmac_of_proper_key(self)`
+  - `test_no_hardcoded_user_passwords` (method, line 123) `def test_no_hardcoded_user_passwords(self)`
+  - `test_generated_user_passwords` (method, line 128) `def test_generated_user_passwords(self)`
+  - `test_writes_with_owner_permissions` (method, line 134) `def test_writes_with_owner_permissions(self)`
+  - `test_functional_generates_no_static_passwords` (method, line 138) `def test_functional_generates_no_static_passwords(self)`
+  - `test_does_not_log_password` (method, line 158) `def test_does_not_log_password(self)`
+  - `test_logs_success_without_secret` (method, line 163) `def test_logs_success_without_secret(self)`
+  - `test_encrypts_password_before_storage` (method, line 177) `def test_encrypts_password_before_storage(self)`
+  - `test_hashes_password_before_log` (method, line 181) `def test_hashes_password_before_log(self)`
+  - `test_imports_encryption_contract` (method, line 185) `def test_imports_encryption_contract(self)`
+  - `test_no_password_print` (method, line 200) `def test_no_password_print(self)`
+  - `test_persist_helper_exists` (method, line 204) `def test_persist_helper_exists(self)`
+  - `test_persist_uses_owner_only_permissions` (method, line 208) `def test_persist_uses_owner_only_permissions(self)`
+  - `test_persist_writes_to_file` (method, line 212) `def test_persist_writes_to_file(self)`
+  - `test_pins_minimum_version` (method, line 225) `def test_pins_minimum_version(self)`
+  - `test_validates_client_id` (method, line 239) `def test_validates_client_id(self)`
+  - `test_validator_accepts_only_urlsafe_token` (method, line 243) `def test_validator_accepts_only_urlsafe_token(self)`
+  - `test_no_exception_interpolation` (method, line 263) `def test_no_exception_interpolation(self)`
+  - `test_database_error_is_generic` (method, line 267) `def test_database_error_is_generic(self)`
+  - `test_listener_error_is_generic` (method, line 271) `def test_listener_error_is_generic(self)`
+  - `test_loads_only_generic_error` (method, line 275) `def test_loads_only_generic_error(self)`
+  - `BrokenDB` (class, line 280) `class BrokenDB`
+- Depends on: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/blueprints/api.py), [`modules/icmp_server.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/icmp_server.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/phishing_orchestrator.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py)
+
 ## tests/test_security_lazyc2.py
 - Doc: Security tests for the LazyOwn C2 web layer.
 - Layer: testing
@@ -64,7 +113,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_traversal_characters_are_stripped` (method, line 396) `def test_traversal_characters_are_stripped(self, tmp_path)`
   - `test_alphanumeric_plus_hyphen_underscore_accepted` (method, line 404) `def test_alphanumeric_plus_hyphen_underscore_accepted(self, tmp_path)`
   - `test_returns_valid_os_path` (method, line 410) `def test_returns_valid_os_path(self, tmp_path)`
-- Depends on: [`lazyc2/security/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/lazyc2/security/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/lazyc2/security/services.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/lazyc2/security/validators.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/beacon_history.py)
+- Depends on: [`lazyc2/security/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/services.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/validators.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/beacon_history.py)
 
 ## tests/test_security_sanitizers.py
 - Doc: Unit tests for :mod:`modules.security_sanitizers`.
@@ -116,7 +165,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_real_payload_file_builds_config` (method, line 314) `def test_real_payload_file_builds_config(self)`
   - `Custom` (class, line 303) `class Custom`
   - `__str__` (method, line 304) `def __str__(self)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/__init__.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/security_sanitizers.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/__init__.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/security_sanitizers.py)
 
 ## tests/test_session_ops_command_set.py
 - Doc: Session ops command set extraction tests.
@@ -132,7 +181,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_source_no_longer_defines_cluster` (function, line 116) `def test_source_no_longer_defines_cluster()`
   - `test_registry_registers_target` (function, line 122) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (function, line 129) `def test_no_command_collisions_with_source()`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/_dormancy.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/misc_migrated.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/session_ops.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/registry.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/_dormancy.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/misc_migrated.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/session_ops.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/registry.py)
 
 ## tests/test_sessions_browser.py
 - Doc: Tests for cli/sessions_browser.py.
@@ -147,7 +196,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_preview_rejects_path_traversal` (function, line 71) `def test_preview_rejects_path_traversal(tmp_path)`
   - `test_state_filter_keeps_matching_entries` (function, line 79) `def test_state_filter_keeps_matching_entries(tmp_path)`
   - `test_category_label_for_known_identifier` (function, line 89) `def test_category_label_for_known_identifier(tmp_path)`
-- Depends on: [`cli/sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/sessions_browser.py)
+- Depends on: [`cli/sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/sessions_browser.py)
 
 ## tests/test_shell_semantics.py
 - Doc: Contract tests for shell-semantics detection and colored child output.
@@ -164,7 +213,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_safe_runner_interprets_shell_syntax` (function, line 87) `def test_safe_runner_interprets_shell_syntax()`
   - `_FakePopen` (class, line 75) `class _FakePopen`
   - `__init__` (method, line 76) `def __init__(self, argv)`
-- Depends on: [`cli/commands/privilege_escalation.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/privilege_escalation.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/core/hardening.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/core/process.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/core/safe_exec.py), [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/core/safe_subprocess.py)
+- Depends on: [`cli/commands/privilege_escalation.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/privilege_escalation.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/hardening.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/safe_exec.py), [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/safe_subprocess.py)
 
 ## tests/test_shellsys_command_set.py
 - Doc: Shell/sys command set extraction tests.
@@ -180,7 +229,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_source_no_longer_defines_cluster` (function, line 95) `def test_source_no_longer_defines_cluster()`
   - `test_registry_registers_target` (function, line 101) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (function, line 108) `def test_no_command_collisions_with_source()`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/_dormancy.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/misc_migrated.py), [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/shellsys.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/registry.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/_dormancy.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/misc_migrated.py), [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/shellsys.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/registry.py)
 
 ## tests/test_short_url_file_containment.py
 - Doc: Containment contract for short-URL file serving.
@@ -203,7 +252,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_empty_rejected` (method, line 74) `def test_empty_rejected(self, sessions_dir)`
   - `test_abort_propagates` (method, line 86) `def test_abort_propagates(self)`
   - `test_blueprint_redirect_uses_contained_resolver` (method, line 112) `def test_blueprint_redirect_uses_contained_resolver(self)`
-- Depends on: [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/lazyc2/security/validators.py)
+- Depends on: [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/validators.py)
 
 ## tests/test_single_implementation.py
 - Doc: Single-implementation rule for extracted helpers.
@@ -215,7 +264,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_no_divergent_copies_in_core_namespace` (method, line 59) `def test_no_divergent_copies_in_core_namespace(self)`
   - `test_shared_kernel_still_available` (method, line 63) `def test_shared_kernel_still_available(self)`
   - `test_live_utils_implementations_intact` (method, line 68) `def test_live_utils_implementations_intact(self)`
-- Depends on: [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/core/__init__.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/core/parsers.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/utils.py)
+- Depends on: [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/__init__.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/parsers.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py)
 
 ## tests/test_sleep_obfuscation.py
 - Doc: Tests for modules/sleep_obfuscation.py — SleepTechnique, SleepObfuscationConfig...
@@ -263,7 +312,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_custom_catalog` (method, line 293) `def test_custom_catalog(self)`
   - `test_os_platform_values` (method, line 308) `def test_os_platform_values(self)`
   - `test_technique_risk_values` (method, line 312) `def test_technique_risk_values(self)`
-- Depends on: [`modules/sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/sleep_obfuscation.py)
+- Depends on: [`modules/sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/sleep_obfuscation.py)
 
 ## tests/test_socks_proxy.py
 - Doc: Tests for modules/socks_proxy.py — SocksProxyConfig, SocksSession, SocksValidator...
@@ -322,7 +371,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_auth_method_values` (method, line 374) `def test_auth_method_values(self)`
   - `test_command_values` (method, line 379) `def test_command_values(self)`
   - `test_address_type_values` (method, line 384) `def test_address_type_values(self)`
-- Depends on: [`modules/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/socks_proxy.py)
+- Depends on: [`modules/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/socks_proxy.py)
 
 ## tests/test_status_bar_operators.py
 - Doc: Tests for the operator-presence segment of cli/status_bar.py.
@@ -338,7 +387,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_build_default_manager_wires_operators_when_enabled` (function, line 92) `def test_build_default_manager_wires_operators_when_enabled(tmp_path)`
   - `test_render_prompt_uses_default_theme_when_unspecified` (function, line 99) `def test_render_prompt_uses_default_theme_when_unspecified(tmp_path)`
   - `test_render_prompt_switches_colour_with_tui_theme` (function, line 107) `def test_render_prompt_switches_colour_with_tui_theme(tmp_path)`
-- Depends on: [`cli/status_bar.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/status_bar.py)
+- Depends on: [`cli/status_bar.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py)
 
 ## tests/test_structured_logging.py
 - Doc: Tests for ``core.logging`` — structured JSON-lines logger.
@@ -364,7 +413,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_cold_logger_gets_console_and_file_wiring` (method, line 223) `def test_cold_logger_gets_console_and_file_wiring(self, tmp_path)`
   - `test_warm_logger_keeps_custom_handler_and_appends_json_file` (method, line 241) `def test_warm_logger_keeps_custom_handler_and_appends_json_file(self, tmp_path)`
   - `test_second_install_is_idempotent` (method, line 260) `def test_second_install_is_idempotent(self, tmp_path)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/core/logging.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/logging.py)
 
 ## tests/test_surface_graph.py
 - Doc: Tests for the network surface graph reader.
@@ -384,7 +433,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_iter_descendants_walks_only_outgoing_edges` (function, line 200) `def test_iter_descendants_walks_only_outgoing_edges(tmp_path, sessions_dir)`
   - `test_build_surface_graph_factory_works_without_payload_file` (function, line 210) `def test_build_surface_graph_factory_works_without_payload_file(tmp_path, sessions_dir)`
   - `test_invalid_portscan_blob_does_not_crash` (function, line 218) `def test_invalid_portscan_blob_does_not_crash(tmp_path, sessions_dir)`
-- Depends on: [`cli/surface_graph.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/surface_graph.py)
+- Depends on: [`cli/surface_graph.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/surface_graph.py)
 
 ## tests/test_sync_doc_stats.py
 - Doc: Tests for the documentation-stats single source of truth.
@@ -410,7 +459,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_theme_from_payload_none_yields_default` (function, line 40) `def test_theme_from_payload_none_yields_default()`
   - `test_theme_from_payload_picks_named_theme` (function, line 45) `def test_theme_from_payload_picks_named_theme()`
   - `test_theme_dataclass_is_immutable` (function, line 51) `def test_theme_dataclass_is_immutable()`
-- Depends on: [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/themes.py)
+- Depends on: [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/themes.py)
 
 ## tests/test_timeline_browser.py
 - Doc: Tests for cli/timeline_browser.py.
@@ -425,7 +474,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_column_value_falls_back_through_source_keys` (function, line 92) `def test_column_value_falls_back_through_source_keys(tmp_path)`
   - `test_state_reload_drops_cache` (function, line 102) `def test_state_reload_drops_cache(tmp_path)`
   - `test_reader_truncates_long_field_values` (function, line 113) `def test_reader_truncates_long_field_values(tmp_path)`
-- Depends on: [`cli/timeline_browser.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/timeline_browser.py)
+- Depends on: [`cli/timeline_browser.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/timeline_browser.py)
 
 
 Next: [KB_tests_p17.md](Agent-KB_tests_p17)

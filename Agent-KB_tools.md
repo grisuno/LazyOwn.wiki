@@ -26,7 +26,7 @@
   - `font` (function, line 14) `def font(size)`
   - `render` (function, line 22) `def render(lines, path, hold)`
   - `main` (function, line 70) `def main()`
-- Imported by: [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/tools/gen_demo_gifs_extra.py)
+- Imported by: [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tools/gen_demo_gifs_extra.py)
 
 ## tools/gen_demo_gifs_extra.py
 - Doc: Additional LazyOwn demo GIFs.
@@ -34,7 +34,7 @@
 - Language: py
 - Symbols:
   - `main` (function, line 49) `def main()`
-- Depends on: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/tools/gen_demo_gifs.py)
+- Depends on: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tools/gen_demo_gifs.py)
 
 ## tools/generate_metasploitable_gym.py
 - Doc: Generate the Metasploitable 2 gym catalogue.

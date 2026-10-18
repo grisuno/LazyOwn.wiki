@@ -189,13 +189,13 @@ community_1_modules_lazyc2.md
 community_20_scripts_migrate_lazyown.md
 community_21_tools.md
 community_22_orphans.md
-community_2_modules_lazy_loop.md
+community_2_modules_autonomous_daemon.md
 community_3_cli.md
-community_4_modules_autonomous_daemon.md
+community_4_modules_lazy_loop.md
 community_5_lazygui_panels.md
 community_6_modules_llm_budget.md
 community_7_static_js.md
 community_8_skills_claude_md_orchestrator.md
-community_9_skills_hermes_lazyown.md
+community_9_modules_lazyown_facts.md
 concepts.md
 queries.md

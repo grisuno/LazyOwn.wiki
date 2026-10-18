@@ -1,6 +1,66 @@
 # Subsystem: tests (page 3 of 17)
 Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
 
+## tests/test_autosuggest.py
+- Doc: Unit tests for cli.autosuggest.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_StaticProvider` (class, line 42) `class _StaticProvider`
+  - `_RaisingProvider` (class, line 52) `class _RaisingProvider`
+  - `test_engine_refresh_stores_suggestion` (function, line 59) `def test_engine_refresh_stores_suggestion()`
+  - `test_engine_accept_returns_command_and_clears` (function, line 69) `def test_engine_accept_returns_command_and_clears()`
+  - `test_engine_disabled_clears_state_and_returns_none` (function, line 81) `def test_engine_disabled_clears_state_and_returns_none()`
+  - `test_engine_skip_commands_do_not_refresh` (function, line 93) `def test_engine_skip_commands_do_not_refresh()`
+  - `test_engine_display_text_empty_without_suggestion` (function, line 102) `def test_engine_display_text_empty_without_suggestion()`
+  - `test_engine_display_text_renders_active_suggestion` (function, line 108) `def test_engine_display_text_renders_active_suggestion()`
+  - `test_engine_display_text_truncates_long_command` (function, line 119) `def test_engine_display_text_truncates_long_command()`
+  - `test_composite_picks_highest_score` (function, line 133) `def test_composite_picks_highest_score()`
+  - `test_composite_skips_raising_provider` (function, line 143) `def test_composite_skips_raising_provider()`
+  - `test_composite_returns_none_when_no_provider_responds` (function, line 152) `def test_composite_returns_none_when_no_provider_responds()`
+  - `test_killchain_provider_uses_adjacency` (function, line 158) `def test_killchain_provider_uses_adjacency()`
+  - `test_killchain_provider_skips_already_executed` (function, line 169) `def test_killchain_provider_skips_already_executed()`
+  - `test_killchain_provider_falls_back_to_phase_priority` (function, line 184) `def test_killchain_provider_falls_back_to_phase_priority()`
+  - `test_killchain_provider_returns_none_with_nothing_to_offer` (function, line 197) `def test_killchain_provider_returns_none_with_nothing_to_offer()`
+  - `_FakeAdvisor` (class, line 203) `class _FakeAdvisor`
+  - `test_graph_provider_returns_top_result` (function, line 215) `def test_graph_provider_returns_top_result()`
+  - `test_graph_provider_returns_none_when_advisor_empty` (function, line 232) `def test_graph_provider_returns_none_when_advisor_empty()`
+  - `test_graph_provider_skips_when_last_command_blank` (function, line 239) `def test_graph_provider_skips_when_last_command_blank()`
+  - `test_build_default_engine_includes_killchain_only_when_no_advisor` (function, line 246) `def test_build_default_engine_includes_killchain_only_when_no_advisor()`
+  - `test_format_hint_line_includes_accept_key_and_reason` (function, line 261) `def test_format_hint_line_includes_accept_key_and_reason()`
+  - `test_format_hint_line_truncates_long_command` (function, line 275) `def test_format_hint_line_truncates_long_command()`
+  - `test_format_hint_line_omits_reason_when_blank` (function, line 287) `def test_format_hint_line_omits_reason_when_blank()`
+  - `_CapturingConsole` (class, line 295) `class _CapturingConsole`
+  - `test_render_hint_line_emits_to_console` (function, line 303) `def test_render_hint_line_emits_to_console()`
+  - `test_render_hint_line_is_noop_without_suggestion` (function, line 315) `def test_render_hint_line_is_noop_without_suggestion()`
+  - `test_render_hint_line_is_noop_when_disabled` (function, line 325) `def test_render_hint_line_is_noop_when_disabled()`
+  - `_SequenceProvider` (class, line 339) `class _SequenceProvider`
+  - `test_engine_advances_suggestion_after_accept_refresh` (function, line 354) `def test_engine_advances_suggestion_after_accept_refresh()`
+  - `test_build_default_engine_with_unavailable_advisor` (function, line 372) `def test_build_default_engine_with_unavailable_advisor()`
+  - `__init__` (method, line 45) `def __init__(self, suggestion)`
+  - `suggest` (method, line 48) `def suggest(self, context)`
+  - `suggest` (method, line 55) `def suggest(self, context)`
+  - `__init__` (method, line 204) `def __init__(self, results, available)`
+  - `is_available` (method, line 208) `def is_available(self)`
+  - `suggest_next` (method, line 211) `def suggest_next(self, recent_commands, limit)`
+  - `__init__` (method, line 296) `def __init__(self)`
+  - `print` (method, line 299) `def print(self, value)`
+  - `__init__` (method, line 342) `def __init__(self, suggestions)`
+  - `suggest` (method, line 346) `def suggest(self, context)`
+- Depends on: [`cli/autosuggest.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/autosuggest.py)
+
+## tests/test_backdoor_random.py
+- Doc: Backdoor credentials: random like C2 operators, persisted via assign.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `test_username_shape_and_uniqueness` (function, line 17) `def test_username_shape_and_uniqueness()`
+  - `test_password_assign_and_shell_safe` (function, line 25) `def test_password_assign_and_shell_safe()`
+  - `test_resolve_keeps_configured` (function, line 33) `def test_resolve_keeps_configured()`
+  - `test_resolve_generates_on_placeholders` (function, line 39) `def test_resolve_generates_on_placeholders()`
+  - `test_ensure_persists_once_then_reuses` (function, line 50) `def test_ensure_persists_once_then_reuses(monkeypatch)`
+- Depends on: [`cli/commands/persist_migrated.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/persist_migrated.py)
+
 ## tests/test_banner_config.py
 - Doc: Tests for cli/banner_config.py — registry, settings, renderer, wizard.
 - Layer: testing
@@ -51,7 +111,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `__enter__` (method, line 282) `def __enter__(self)`
   - `__exit__` (method, line 285) `def __exit__(self)`
   - `read` (method, line 288) `def read(self)`
-- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/banner_config.py)
+- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/banner_config.py)
 
 ## tests/test_bdd_infra_range_report.py
 - Doc: BDD scenarios for disposable infra, range, and executive reporting.
@@ -63,7 +123,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_bdd_range_compose_topology` (function, line 65) `def test_bdd_range_compose_topology()`
   - `test_bdd_report_executive_summary_without_ai` (function, line 83) `def test_bdd_report_executive_summary_without_ai()`
   - `Completed` (class, line 28) `class Completed`
-- Depends on: [`cli/commands/infra.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/infra.py), [`cli/commands/lab.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/cli/commands/lab.py), [`modules/c2_builder.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/c2_builder.py), [`modules/professional_report.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/professional_report.py)
+- Depends on: [`cli/commands/infra.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/infra.py), [`cli/commands/lab.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/lab.py), [`modules/c2_builder.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/c2_builder.py), [`modules/professional_report.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/professional_report.py)
 
 ## tests/test_beacon_config_builder.py
 - Doc: Tests for modules/beacon_config_builder.py — BeaconConfig, BeaconConfigBuilder, and...
@@ -86,7 +146,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_basic_bof_command` (method, line 206) `def test_basic_bof_command(self)`
   - `test_bof_with_args` (method, line 214) `def test_bof_with_args(self)`
   - `test_custom_bofs_dir` (method, line 224) `def test_custom_bofs_dir(self)`
-- Depends on: [`modules/beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/beacon_config_builder.py)
+- Depends on: [`modules/beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/beacon_config_builder.py)
 
 ## tests/test_beacon_history.py
 - Doc: BDD-style tests for persistent beacon command/result history storage.
@@ -103,7 +163,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_skips_malformed_lines` (method, line 59) `def test_skips_malformed_lines(self, tmp_path)`
   - `test_missing_history_reads_empty` (method, line 72) `def test_missing_history_reads_empty(self, tmp_path)`
   - `test_record_without_client_id_is_rejected` (method, line 75) `def test_record_without_client_id_is_rejected(self, tmp_path)`
-- Depends on: [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/beacon_history.py)
+- Depends on: [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/beacon_history.py)
 
 ## tests/test_blacksandbeacon_addon.py
 - Doc: tests/test_blacksandbeacon_addon.py  Validation suite for the blacksandbeacon and...
@@ -227,7 +287,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_bulk_install` (method, line 352) `def test_bulk_install(self, tmp_sessions)`
   - `test_platform_values` (method, line 360) `def test_platform_values(self)`
   - `test_category_values` (method, line 364) `def test_category_values(self)`
-- Depends on: [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/bof_registry.py)
+- Depends on: [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/bof_registry.py)
 
 ## tests/test_bootstrap_installer.py
 - Doc: Integration tests for the installer scripts (no network, no apt).
@@ -269,7 +329,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `__init__` (method, line 86) `def __init__(self)`
   - `list_tools` (method, line 89) `def list_tools(self)`
   - `call_tool` (method, line 93) `def call_tool(self)`
-- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/skills/lazyown_mcp.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/utils.py)
+- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py)
 
 ## tests/test_bridge_catalog_filtered.py
 - Doc: tests/test_bridge_catalog_filtered.py  Tests for ``BridgeDispatcher.catalog_summary_filtered``...
@@ -296,7 +356,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_os_hint_only_appears_in_header` (method, line 127) `def test_os_hint_only_appears_in_header(self)`
   - `test_unknown_phase_returns_friendly_no_match` (method, line 134) `def test_unknown_phase_returns_friendly_no_match(self)`
   - `test_registry_exposes_optional_phase_and_os` (method, line 140) `def test_registry_exposes_optional_phase_and_os(self)`
-- Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/lazyown_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/skills/lazyown_groq_agents.py)
+- Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazyown_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_groq_agents.py)
 
 ## tests/test_c2_agent.py
 - Doc: Malleable C2 agent: template safety, key ownership, record reading.
@@ -323,7 +383,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `_Stub` (class, line 179) `class _Stub`
   - `__init__` (method, line 160) `def __init__(self)`
   - `__init__` (method, line 183) `def __init__(self)`
-- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/lazyown.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/__init__.py)
+- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyown.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/__init__.py)
 
 ## tests/test_c2_profile_engine.py
 - Doc: Tests for modules/c2_profile_engine.py — TlsProfile, DnsProfile, SmbProfile, WebSocketProfile...
@@ -393,7 +453,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_engine_from_dict` (method, line 442) `def test_engine_from_dict(self)`
   - `test_engine_from_payload` (method, line 455) `def test_engine_from_payload(self)`
   - `test_engine_empty_payload_falls_back_to_defaults` (method, line 465) `def test_engine_empty_payload_falls_back_to_defaults(self)`
-- Depends on: [`modules/c2_profile_engine.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/c2_profile_engine.py)
+- Depends on: [`modules/c2_profile_engine.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/c2_profile_engine.py)
 
 ## tests/test_c2_route_auth.py
 - Doc: Guard the C2 route-level auth boundaries.
@@ -425,46 +485,6 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_shell_output_attribute` (method, line 118) `def test_shell_output_attribute(self)`
   - `__init__` (method, line 41) `def __init__(self)`
   - `one_cmd` (method, line 45) `def one_cmd(self, command)`
-
-## tests/test_c2_surfaces.py
-- Doc: C2 dashboard surfaces fed by the autonomous loop and APT chains.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_sandbox` (function, line 23) `def _sandbox(tmp_path)`
-  - `test_publish_banner_dedupes` (function, line 30) `def test_publish_banner_dedupes(tmp_path)`
-  - `test_publish_cve_validates_and_dedupes` (function, line 42) `def test_publish_cve_validates_and_dedupes(tmp_path)`
-  - `test_append_note_never_clobbers` (function, line 56) `def test_append_note_never_clobbers(tmp_path)`
-  - `test_register_loot_event_dedupes_and_rejects_traversal` (function, line 66) `def test_register_loot_event_dedupes_and_rejects_traversal(tmp_path)`
-  - `test_group_tasks_unique_hits` (function, line 77) `def test_group_tasks_unique_hits(tmp_path)`
-  - `test_record_outcome_feeds_c2_surfaces` (function, line 95) `def test_record_outcome_feeds_c2_surfaces(tmp_path, monkeypatch)`
-  - `test_lazyreport_errors_are_actionable` (function, line 122) `def test_lazyreport_errors_are_actionable(monkeypatch)`
-  - `_StubWM` (class, line 103) `class _StubWM`
-  - `_refused` (function, line 132) `def _refused()`
-  - `_slow` (function, line 141) `def _slow()`
-  - `update_from_findings` (method, line 104) `def update_from_findings(self, findings)`
-- Depends on: [`contrib/legacy/lazydeepseekcli.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/contrib/legacy/lazydeepseekcli.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/atomic_exploit_bridge.py), [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/modules/c2_surfaces.py)
-
-## tests/test_campaign_import_safety.py
-- Doc: Campaign import trust boundaries hold against hostile packages.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_make_evil_zip` (function, line 27) `def _make_evil_zip(path)`
-  - `TestZipSlip` (class, line 35) `class TestZipSlip`
-  - `TestColumnFiltering` (class, line 55) `class TestColumnFiltering`
-  - `TestCopyTree` (class, line 80) `class TestCopyTree`
-  - `TestCampaignRoutesThroughHelpers` (class, line 96) `class TestCampaignRoutesThroughHelpers`
-  - `test_evil_members_skipped` (method, line 36) `def test_evil_members_skipped(self, tmp_path)`
-  - `test_legit_tree_extracted` (method, line 46) `def test_legit_tree_extracted(self, tmp_path)`
-  - `test_identifier_policy` (method, line 56) `def test_identifier_policy(self)`
-  - `test_unknown_and_hostile_dropped` (method, line 62) `def test_unknown_and_hostile_dropped(self)`
-  - `test_order_preserved` (method, line 67) `def test_order_preserved(self)`
-  - `test_filtered_insert_roundtrip` (method, line 70) `def test_filtered_insert_roundtrip(self, tmp_path)`
-  - `test_symlinks_not_followed` (method, line 81) `def test_symlinks_not_followed(self, tmp_path)`
-  - `test_no_raw_extractall_on_import` (method, line 97) `def test_no_raw_extractall_on_import(self)`
-  - `test_uses_safe_helpers` (method, line 108) `def test_uses_safe_helpers(self)`
-- Depends on: [`core/safe_import.py`](https://github.com/grisuno/LazyOwn/blob/2f44e17e04bdafed2bc1a36ee7fe88300d346017/core/safe_import.py)
 
 
 Next: [KB_tests_p4.md](Agent-KB_tests_p4)
