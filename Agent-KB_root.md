@@ -22,7 +22,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `image_to_bash` (function, line 26) `def image_to_bash(image_path, image_res)`
   - `list_png_files` (function, line 50) `def list_png_files()`
   - `main` (function, line 60) `def main()`
-- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py)
+- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/utils.py)
 
 ## bootstrap.sh
 - Doc: LazyOwn bootstrap installer (one-liner entry point).
@@ -71,7 +71,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `validate_session` (method, line 70) `def validate_session(self, user_id)`
   - `__init__` (method, line 87) `def __init__(self, config_dict)`
   - `__getitem__` (method, line 92) `def __getitem__(self, key)`
-- Depends on: [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/parsers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyown.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/llm_adapter.py)
+- Depends on: [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/parsers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyown.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/llm_adapter.py)
 
 ## fast_run_as_r00t.sh
 - Doc: — LazyOwn full-stack orchestrator  Speed-run launcher: brings up every core service in a tmux...
@@ -123,61 +123,61 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
 - Language: py
 - Symbols:
   - `main` (function, line 10) `def main()`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/console.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/prompt.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/console.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/prompt.py)
 
 ## lazy_sentinel4.py
 - Doc: RAGManager: Manages RAG functionality with CAG caching for document processing and querying.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `sanitize_content` (function, line 47) `def sanitize_content(text)`
-  - `RAGManager` (class, line 58) `class RAGManager`
-  - `Database` (class, line 214) `class Database`
-  - `Alert` (class, line 271) `class Alert`
-  - `LazySentinelHandler` (class, line 302) `class LazySentinelHandler(FileSystemEventHandler)`
-  - `LazySentinel` (class, line 340) `class LazySentinel`
-  - `App` (class, line 544) `class App(Cmd)`
-  - `__init__` (method, line 61) `def __init__(self, model_name, cache_size)`
-  - `initialize_cache_table` (method, line 73) `def initialize_cache_table(self)`
-  - `get_cache_key` (method, line 85) `def get_cache_key(self, content)`
-  - `load_existing_vectorstore` (method, line 88) `def load_existing_vectorstore(self)`
-  - `ollama_llm` (method, line 101) `def ollama_llm(self, question, context)`
-  - `process_file_to_rag` (method, line 115) `def process_file_to_rag(self, file_path)`
-  - `query_rag` (method, line 155) `def query_rag(self, question)`
-  - `invalidate_cache` (method, line 177) `def invalidate_cache(self, file_path)`
-  - `get_knowledge_base_stats` (method, line 191) `def get_knowledge_base_stats(self)`
-  - `__init__` (method, line 215) `def __init__(self, db_path)`
-  - `initialize` (method, line 219) `def initialize(self)`
-  - `execute` (method, line 243) `def execute(self, query, params)`
-  - `insert` (method, line 255) `def insert(self, query, params)`
-  - `__init__` (method, line 274) `def __init__(self, alert_type, details, severity)`
-  - `to_dict` (method, line 280) `def to_dict(self)`
-  - `save_to_db` (method, line 288) `def save_to_db(self, db)`
-  - `__init__` (method, line 303) `def __init__(self, lazysentinel)`
-  - `is_text_file` (method, line 306) `def is_text_file(self, file_path)`
-  - `on_created` (method, line 316) `def on_created(self, event)`
-  - `on_modified` (method, line 328) `def on_modified(self, event)`
-  - `__init__` (method, line 341) `def __init__(self, app, popup_queue, watch_dir, excluded_files, min_file_size)`
-  - `chunk_text` (method, line 361) `def chunk_text(self, text, chunk_size)`
-  - `select_relevant_chunk` (method, line 364) `def select_relevant_chunk(self, file_content, chunks)`
-  - `parse_deepseek_response` (method, line 378) `def parse_deepseek_response(self, response_text)`
-  - `show_popup` (method, line 404) `def show_popup(self, file_name, relevant_info, commands, details)`
-  - `process_file` (method, line 422) `def process_file(self, file_path)`
-  - `stop` (method, line 538) `def stop(self)`
-  - `__init__` (method, line 545) `def __init__(self)`
-  - `display_toastr` (method, line 559) `def display_toastr(self, file_name, relevant_info, commands, details, severity, duration)`
-  - `postcmd` (method, line 587) `def postcmd(self, stop, line)`
-  - `do_quit` (method, line 611) `def do_quit(self, arg)`
-  - `do_debug` (method, line 615) `def do_debug(self, arg)`
-  - `do_rag_query` (method, line 624) `def do_rag_query(self, arg)`
-  - `do_rag_add` (method, line 632) `def do_rag_add(self, arg)`
-  - `do_rag_status` (method, line 647) `def do_rag_status(self, arg)`
-  - `do_rag_toggle` (method, line 654) `def do_rag_toggle(self, arg)`
-  - `do_rag_bulk_add` (method, line 659) `def do_rag_bulk_add(self, arg)`
-  - `do_rag_search` (method, line 678) `def do_rag_search(self, arg)`
-  - `complete_rag_add` (method, line 699) `def complete_rag_add(self, text, line, begidx, endidx)`
-  - `complete_rag_bulk_add` (method, line 706) `def complete_rag_bulk_add(self, text, line, begidx, endidx)`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/console.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/logging_config.py)
+  - `sanitize_content` (function, line 45) `def sanitize_content(text)`
+  - `RAGManager` (class, line 56) `class RAGManager`
+  - `Database` (class, line 212) `class Database`
+  - `Alert` (class, line 269) `class Alert`
+  - `LazySentinelHandler` (class, line 300) `class LazySentinelHandler(FileSystemEventHandler)`
+  - `LazySentinel` (class, line 338) `class LazySentinel`
+  - `App` (class, line 542) `class App(Cmd)`
+  - `__init__` (method, line 59) `def __init__(self, model_name, cache_size)`
+  - `initialize_cache_table` (method, line 71) `def initialize_cache_table(self)`
+  - `get_cache_key` (method, line 83) `def get_cache_key(self, content)`
+  - `load_existing_vectorstore` (method, line 86) `def load_existing_vectorstore(self)`
+  - `ollama_llm` (method, line 99) `def ollama_llm(self, question, context)`
+  - `process_file_to_rag` (method, line 113) `def process_file_to_rag(self, file_path)`
+  - `query_rag` (method, line 153) `def query_rag(self, question)`
+  - `invalidate_cache` (method, line 175) `def invalidate_cache(self, file_path)`
+  - `get_knowledge_base_stats` (method, line 189) `def get_knowledge_base_stats(self)`
+  - `__init__` (method, line 213) `def __init__(self, db_path)`
+  - `initialize` (method, line 217) `def initialize(self)`
+  - `execute` (method, line 241) `def execute(self, query, params)`
+  - `insert` (method, line 253) `def insert(self, query, params)`
+  - `__init__` (method, line 272) `def __init__(self, alert_type, details, severity)`
+  - `to_dict` (method, line 278) `def to_dict(self)`
+  - `save_to_db` (method, line 286) `def save_to_db(self, db)`
+  - `__init__` (method, line 301) `def __init__(self, lazysentinel)`
+  - `is_text_file` (method, line 304) `def is_text_file(self, file_path)`
+  - `on_created` (method, line 314) `def on_created(self, event)`
+  - `on_modified` (method, line 326) `def on_modified(self, event)`
+  - `__init__` (method, line 339) `def __init__(self, app, popup_queue, watch_dir, excluded_files, min_file_size)`
+  - `chunk_text` (method, line 359) `def chunk_text(self, text, chunk_size)`
+  - `select_relevant_chunk` (method, line 362) `def select_relevant_chunk(self, file_content, chunks)`
+  - `parse_deepseek_response` (method, line 376) `def parse_deepseek_response(self, response_text)`
+  - `show_popup` (method, line 402) `def show_popup(self, file_name, relevant_info, commands, details)`
+  - `process_file` (method, line 420) `def process_file(self, file_path)`
+  - `stop` (method, line 536) `def stop(self)`
+  - `__init__` (method, line 543) `def __init__(self)`
+  - `display_toastr` (method, line 557) `def display_toastr(self, file_name, relevant_info, commands, details, severity, duration)`
+  - `postcmd` (method, line 567) `def postcmd(self, stop, line)`
+  - `do_quit` (method, line 591) `def do_quit(self, arg)`
+  - `do_debug` (method, line 595) `def do_debug(self, arg)`
+  - `do_rag_query` (method, line 604) `def do_rag_query(self, arg)`
+  - `do_rag_add` (method, line 612) `def do_rag_add(self, arg)`
+  - `do_rag_status` (method, line 627) `def do_rag_status(self, arg)`
+  - `do_rag_toggle` (method, line 634) `def do_rag_toggle(self, arg)`
+  - `do_rag_bulk_add` (method, line 639) `def do_rag_bulk_add(self, arg)`
+  - `do_rag_search` (method, line 658) `def do_rag_search(self, arg)`
+  - `complete_rag_add` (method, line 679) `def complete_rag_add(self, text, line, begidx, endidx)`
+  - `complete_rag_bulk_add` (method, line 686) `def complete_rag_bulk_add(self, text, line, begidx, endidx)`
+- Depends on: [`cli/toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/toast_bus.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/console.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/logging_config.py)
 
 ## lazyc2.py
 - Doc: is_insecure_credential: Check for weak or default credentials
@@ -472,7 +472,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `_ingest_beacon` (function, line 3757) `def _ingest_beacon(_ips, _host, _cmd, _out, _user)`
   - `_queue_beacon_cmd` (function, line 3617) `def _queue_beacon_cmd(action, ctx)`
   - `_bg_cred_reuse` (function, line 3724) `def _bg_cred_reuse(_ip)`
-- Depends on: [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/auto_crypto.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/palette_command.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/hardening.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/logging.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/parsers.py), [`core/reverse_shell_secret.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/reverse_shell_secret.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/blueprints/__init__.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/extensions/users.py), [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/command_allowlist.py), [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/constants.py), [`lazyc2/security/cors.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/cors.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/csrf.py), [`lazyc2/security/html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/html_sanitizer.py), [`lazyc2/security/https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/https_redirect.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/services.py), [`lazyc2/security/trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/trusted_proxy.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/security/validators.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyown.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/attack_surface3d.py), [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/backdoor/server.c), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/beacon_history.py), [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/c2_surfaces.py), [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/collab_bp.py), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/colors.py), [`modules/compliance.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/compliance.py), [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/conditional_hooks.py), [`modules/credential_reuse.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/credential_reuse.py), [`modules/dashboard_bp.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dashboard_bp.py), [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/event_bus.py), [`modules/event_consumers.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/event_consumers.py), [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/event_engine.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/intel_fusion.py), [`modules/kill_chain_viz.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/kill_chain_viz.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/killchain.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_mentions.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_rbac.py), [`modules/listener_manager.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/listener_manager.py), [`modules/live_surface.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/live_surface.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/llm_adapter.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/logging_config.py), [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metrics.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/security_sanitizers.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/state_manager.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py), [`skills/daemon_health.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_facts.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py)
+- Depends on: [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/auto_crypto.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/palette_command.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/hardening.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/logging.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/parsers.py), [`core/reverse_shell_secret.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/reverse_shell_secret.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/blueprints/__init__.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/extensions/users.py), [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/security/command_allowlist.py), [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/security/constants.py), [`lazyc2/security/cors.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/security/cors.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/security/csrf.py), [`lazyc2/security/html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/security/html_sanitizer.py), [`lazyc2/security/https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/security/https_redirect.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/security/services.py), [`lazyc2/security/trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/security/trusted_proxy.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyc2/security/validators.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyown.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/attack_surface3d.py), [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/backdoor/server.c), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/beacon_history.py), [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/c2_surfaces.py), [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/collab_bp.py), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/colors.py), [`modules/compliance.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/compliance.py), [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/conditional_hooks.py), [`modules/credential_reuse.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/credential_reuse.py), [`modules/dashboard_bp.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/dashboard_bp.py), [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/event_bus.py), [`modules/event_consumers.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/event_consumers.py), [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/event_engine.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/intel_fusion.py), [`modules/kill_chain_viz.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/kill_chain_viz.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/killchain.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/lazy_loop.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/lazy_mentions.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/lazy_rbac.py), [`modules/listener_manager.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/listener_manager.py), [`modules/live_surface.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/live_surface.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/llm_adapter.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/logging_config.py), [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/metrics.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/security_sanitizers.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/state_manager.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/world_model.py), [`skills/daemon_health.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/skills/daemon_health.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/skills/lazyown_facts.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/utils.py)
 
 
 Next: [KB_root_p2.md](Agent-KB_root_p2)
