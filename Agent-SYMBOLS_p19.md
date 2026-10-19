@@ -1,8 +1,18 @@
-# Symbols (page 19 of 42)
+# Symbols (page 19 of 43)
 Previous: [SYMBOLS_p18.md](Agent-SYMBOLS_p18)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_multi_xor_encrypt` | method | [`modules/polymorphic_engine.py:309`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L309) | `def _multi_xor_encrypt(self, data)` |
+| `_nop_insertion` | method | [`modules/polymorphic_engine.py:253`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L253) | `def _nop_insertion(self, data, arch)` |
+| `_nop_substitution` | method | [`modules/polymorphic_engine.py:231`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L231) | `def _nop_substitution(self, data, arch)` |
+| `_register_reassignment` | method | [`modules/polymorphic_engine.py:262`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L262) | `def _register_reassignment(self, data, arch)` |
+| `_single_pass` | method | [`modules/polymorphic_engine.py:184`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L184) | `def _single_pass(self, data, arch, pass_num, original_size)` |
+| `_xor_encrypt` | method | [`modules/polymorphic_engine.py:303`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L303) | `def _xor_encrypt(self, data, arch)` |
+| `decode_multi_xor` | method | [`modules/polymorphic_engine.py:377`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L377) | `def decode_multi_xor(data)` |
+| `decode_xor` | method | [`modules/polymorphic_engine.py:361`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L361) | `def decode_xor(data)` |
+| `generate_decoder_stub` | method | [`modules/polymorphic_engine.py:397`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L397) | `def generate_decoder_stub(self, arch)` |
+| `get_audit_summary` | method | [`modules/polymorphic_engine.py:422`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L422) | `def get_audit_summary(self)` |
 | `mutate` | method | [`modules/polymorphic_engine.py:163`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L163) | `def mutate(self, shellcode, arch)` |
 | `PrivescVector` | class | [`modules/privesc_predictor.py:97`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/privesc_predictor.py#L97) | `class PrivescVector` |
 | `SystemProfile` | class | [`modules/privesc_predictor.py:114`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/privesc_predictor.py#L114) | `class SystemProfile` |
@@ -486,15 +496,5 @@ Previous: [SYMBOLS_p18.md](Agent-SYMBOLS_p18)
 | `save` | method | [`modules/session_rag.py:181`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_rag.py#L181) | `def save(self)` |
 | `stats` | method | [`modules/session_rag.py:509`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_rag.py#L509) | `def stats(self)` |
 | `AbstractReader` | class | [`modules/session_reader.py:127`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L127) | `class AbstractReader(ABC)` |
-| `CampaignTask` | class | [`modules/session_reader.py:74`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L74) | `class CampaignTask` |
-| `CommandOutputReader` | class | [`modules/session_reader.py:193`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L193) | `class CommandOutputReader(AbstractReader)` |
-| `DiscoveredHostReader` | class | [`modules/session_reader.py:214`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L214) | `class DiscoveredHostReader(AbstractReader)` |
-| `ImplantCSVReader` | class | [`modules/session_reader.py:137`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L137) | `class ImplantCSVReader(AbstractReader)` |
-| `ImplantRecord` | class | [`modules/session_reader.py:39`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L39) | `class ImplantRecord` |
-| `SessionAggregator` | class | [`modules/session_reader.py:313`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L313) | `class SessionAggregator` |
-| `SessionSummary` | class | [`modules/session_reader.py:85`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L85) | `class SessionSummary` |
-| `TaskReader` | class | [`modules/session_reader.py:232`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L232) | `class TaskReader(AbstractReader)` |
-| `TaskWriter` | class | [`modules/session_reader.py:257`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L257) | `class TaskWriter` |
-| `__init__` | method | [`modules/session_reader.py:260`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L260) | `def __init__(self, sessions_dir)` |
 
 Next: [SYMBOLS_p20.md](Agent-SYMBOLS_p20)

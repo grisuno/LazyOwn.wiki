@@ -36,7 +36,7 @@ Previous: [ARCHITECTURE_p5.md](Agent-ARCHITECTURE_p5)
 - [`cli/commands/cloud_attacks.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/cloud_attacks.py) -> __future__
 - [`cli/commands/collaboration.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/collaboration.py) -> __future__, cmd2
 - [`cli/commands/command_and_control.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/command_and_control.py) -> __future__, cmd2, json, os, time
-- [`cli/commands/command_and_control_migrated.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/command_and_control_migrated.py) -> __future__, cmd2, fnmatch, glob, json, os, requests, shlex, subprocess, sys, time, yaml
+- [`cli/commands/command_and_control_migrated.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/command_and_control_migrated.py) -> __future__, cmd2, fnmatch, glob, json, os, pathlib, requests, shlex, subprocess, sys, time, yaml
 - [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/containers.py) -> __future__, cmd2, json, os
 - [`cli/commands/cred.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/cred.py) -> __future__, cmd2
 - [`cli/commands/cred_migrated.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/cred_migrated.py) -> __future__, cmd2, itertools, json, os, pykeepass, re, subprocess, time
@@ -323,7 +323,7 @@ Previous: [ARCHITECTURE_p5.md](Agent-ARCHITECTURE_p5)
 - [`modules/asset_graph.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/asset_graph.py) -> __future__, dataclasses, threading, time, uuid
 - [`modules/atomic_cli.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_cli.py) -> __future__, getpass, os, pathlib, re, shlex, sys, typing
 - [`modules/atomic_enricher.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_enricher.py) -> __future__, argparse, collections, numpy, pandas, pathlib, re, sys, typing
-- [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_exploit_bridge.py) -> __future__, argparse, dataclasses, datetime, json, pathlib, re, secrets, shutil, socket, sys, threading, time, typing, xml.etree.ElementTree, yaml
+- [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_exploit_bridge.py) -> __future__, argparse, dataclasses, datetime, json, pathlib, re, secrets, shutil, socket, subprocess, sys, threading, time, typing, xml.etree.ElementTree, yaml
 - [`modules/atomic_resolver.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_resolver.py) -> __future__, dataclasses, glob, os, pathlib, re, typing, uuid, yaml
 - [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/attack_surface3d.py) -> __future__, importlib.util, pathlib, sys, time
 - [`modules/auto_loop_memory.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/auto_loop_memory.py) -> __future__, dataclasses, json, os, pathlib, tempfile, time
@@ -476,6 +476,7 @@ Previous: [ARCHITECTURE_p5.md](Agent-ARCHITECTURE_p5)
 - [`modules/memory_embeddings.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/memory_embeddings.py) -> __future__, array, math, re, struct, typing
 - [`modules/memory_store.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/memory_store.py) -> __future__, abc, argparse, dataclasses, json, numpy, pathlib, sqlite3, threading, time
 - [`modules/metasploitable_gym.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_gym.py) -> __future__, argparse, json, pathlib, re, typing, yaml
+- [`modules/metasploitable_migrations.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_migrations.py) -> __future__, dataclasses, typing
 - [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metrics.py) -> __future__, collections, collections.abc, dataclasses, datetime, json, math, os, pathlib, threading
 - [`modules/mfa_bypass.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/mfa_bypass.py) -> __future__, dataclasses, json, os, requests, typing
 - [`modules/module_registry.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/module_registry.py) -> __future__, ast, collections, json, pathlib, re, typing, yaml
@@ -495,6 +496,5 @@ Previous: [ARCHITECTURE_p5.md](Agent-ARCHITECTURE_p5)
 - [`modules/osint_enrich.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/osint_enrich.py) -> __future__, json, pathlib, re, time, urllib.parse, urllib.request
 - [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/outcome_bus.py) -> __future__, collections, dataclasses, hashlib, importlib, json, pathlib, threading, time, typing
 - [`modules/payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/payload_factory.py) -> __future__, abc, base64, builtins, os, socket, struct, subprocess, typing
-- [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/phishing_orchestrator.py) -> __future__, base64, dataclasses, email.mime.multipart, email.mime.text, hashlib, hmac, json, pathlib, random, smtplib, ssl, subprocess, time, typing, uuid
 
 Next: [ARCHITECTURE_p7.md](Agent-ARCHITECTURE_p7)

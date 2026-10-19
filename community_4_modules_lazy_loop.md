@@ -22,7 +22,7 @@ This community groups 99 file(s) rooted at `tests` with dominant language py (co
 |------|----------|-------|---------|-----|
 | [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/__init__.py) | py | utility | 0 | no |
 | [`modules/adcs_attacks.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/adcs_attacks.py) | py | utility | 14 | yes |
-| [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_exploit_bridge.py) | py | utility | 34 | yes |
+| [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_exploit_bridge.py) | py | utility | 37 | yes |
 
 ### `modules/sinks` (7 files)
 
@@ -102,7 +102,7 @@ This community groups 99 file(s) rooted at `tests` with dominant language py (co
 ## Internal vs External Edges
 
 - Internal resolved imports (EXTRACTED): 682
-- Cross-boundary resolved imports (EXTRACTED): 359
+- Cross-boundary resolved imports (EXTRACTED): 360
 
 ## Connections
 

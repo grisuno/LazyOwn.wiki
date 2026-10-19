@@ -3,6 +3,8 @@ Previous: [INDEX_p2.md](Agent-INDEX_p2)
 
 | File | Purpose | Subsystem | Symbols | Used by |
 |------|---------|-----------|---------|---------|
+| [`tests/test_loop_progress.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_loop_progress.py) | Loop milestone panel: inferred stage states stay honest. | tests | 11 | 0 |
+| [`tests/test_loop_scope_traffic_evidence.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_loop_scope_traffic_evidence.py) | Scope ownership, port-aware traffic search, role-based evidences (lazy parity). | tests | 7 | 0 |
 | [`tests/test_loop_spawn_side.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_loop_spawn_side.py) | Multi-session chat, persistent side questions, spawn inheritance (lazy 0.3.9). | tests | 4 | 0 |
 | [`tests/test_loop_store_race.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_loop_store_race.py) | Store file writes stay atomic under parallel workers (race regression). | tests | 2 | 0 |
 | [`tests/test_loop_supervision.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_loop_supervision.py) | Supervision upgrades: repetition watchdog, stack priors, prompt masking. | tests | 9 | 0 |
@@ -14,6 +16,7 @@ Previous: [INDEX_p2.md](Agent-INDEX_p2)
 | [`tests/test_mcp_recommender_embed.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_mcp_recommender_embed.py) | Contract tests for the MCP sitrep recommender embedding. | tests | 8 | 0 |
 | [`tests/test_memory_semantics.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_memory_semantics.py) | BDD tests for hashing embeddings and hybrid episodic recall. | tests | 14 | 0 |
 | [`tests/test_metasploitable_gym.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_metasploitable_gym.py) | Metasploitable 2 gym BDD contract: one exploit, one chain, one index entry. | tests | 6 | 0 |
+| [`tests/test_metasploitable_migrations.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_metasploitable_migrations.py) | Unit tests for the Metasploitable 2 gym migrations module. | tests | 7 | 0 |
 | [`tests/test_metrics.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_metrics.py) | Tests for `[`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metrics.py)`. | tests | 14 | 0 |
 | [`tests/test_metrics_aware_selector.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_metrics_aware_selector.py) | Tests for ``MetricsAwareSelector`` in `[`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/autonomous_daemon.py)`. | tests | 24 | 0 |
 | [`tests/test_migrate_lazyown_generator.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_migrate_lazyown_generator.py) | Regression guard for the ``cli/commands`` migration generator. | tests | 6 | 0 |

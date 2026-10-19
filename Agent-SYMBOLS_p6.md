@@ -1,8 +1,10 @@
-# Symbols (page 6 of 42)
+# Symbols (page 6 of 43)
 Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `StatusBarRenderer` | class | [`cli/status_bar.py:656`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py#L656) | `class StatusBarRenderer` |
+| `StatusContext` | class | [`cli/status_bar.py:127`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py#L127) | `class StatusContext` |
 | `WorldModelPhaseSource` | class | [`cli/status_bar.py:292`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py#L292) | `class WorldModelPhaseSource` |
 | `__init__` | method | [`cli/status_bar.py:160`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py#L160) | `def __init__(self, config, root)` |
 | `__init__` | method | [`cli/status_bar.py:271`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py#L271) | `def __init__(self, config, payload)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 | `log_downloaded_file` | function | [`contrib/legacy/lazyhoneypot.py:132`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyhoneypot.py#L132) | `def log_downloaded_file(filename, url, downloads_log)` |
 | `main` | function | [`contrib/legacy/lazyhoneypot.py:165`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyhoneypot.py#L165) | `def main()` |
 | `parse_args` | function | [`contrib/legacy/lazyhoneypot.py:34`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyhoneypot.py#L34) | `def parse_args()` |
-| `process_packet` | function | [`contrib/legacy/lazyhoneypot.py:137`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyhoneypot.py#L137) | `def process_packet(packet)` |
-| `setup_logging` | function | [`contrib/legacy/lazyhoneypot.py:52`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyhoneypot.py#L52) | `def setup_logging(log_file)` |
 
 Next: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)

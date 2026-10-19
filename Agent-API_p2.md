@@ -279,9 +279,9 @@ Imported by: [`tests/test_bdd_infra_range_report.py`](https://github.com/grisuno
 - `InfraCommandSet.do_infra` (method) [`cli/commands/infra.py:136`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/infra.py#L136) `def do_infra(self, line)` -- Manage disposable C2 infrastructure.
 
 ## cli/commands/lab.py
-Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/_base.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py)
+Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/_base.py), [`modules/metasploitable_migrations.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_migrations.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py)
 Imported by: [`tests/test_bdd_infra_range_report.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_bdd_infra_range_report.py), [`tests/test_infra_disposable.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_infra_disposable.py), [`tests/test_lab_target_visibility.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_lab_target_visibility.py)
-- `LabCommandSet.do_lab` (method) [`cli/commands/lab.py:177`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/lab.py#L177) `def do_lab(self, line)` -- Manage local CTF practice labs.
+- `LabCommandSet.do_lab` (method) [`cli/commands/lab.py:196`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/lab.py#L196) `def do_lab(self, line)` -- Manage local CTF practice labs.
 
 ## cli/commands/lateral.py
 Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/_base.py), [`modules/categories.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/categories.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py)

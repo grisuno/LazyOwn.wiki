@@ -153,7 +153,7 @@ Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
 - Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/console.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/logging_config.py)
 
 ## modules/ia_logs_analysis.py
-- Doc: Author: Your Name Email: youremail@example.com Creation Date: 10/06/2024 License: GPL v3...
+- Doc: Author: Your Name Email: youremail@example.com Creation Date: 10/06/2024 License: AGPL v3...
 - Layer: utility
 - Language: py
 - Symbols:
@@ -167,7 +167,7 @@ Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
 - Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/console.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/logging_config.py)
 
 ## modules/ia_network_analysis.py
-- Doc: Autor: grisun0 Fecha de creación: 30/01/2025 Licencia: GPL v3  Descripción: Bot de monitoreo de...
+- Doc: Autor: grisun0 Fecha de creación: 30/01/2025 Licencia: AGPL v3  Descripción: Bot de monitoreo de...
 - Layer: utility
 - Language: py
 - Symbols:

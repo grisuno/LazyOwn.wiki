@@ -107,7 +107,7 @@ This community groups 112 file(s) rooted at `tests` with dominant language py (c
 ## Internal vs External Edges
 
 - Internal resolved imports (EXTRACTED): 470
-- Cross-boundary resolved imports (EXTRACTED): 302
+- Cross-boundary resolved imports (EXTRACTED): 303
 
 ## Connections
 
@@ -118,8 +118,8 @@ This community groups 112 file(s) rooted at `tests` with dominant language py (c
 
 ## Risks
 
-- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/banner_config.py) -> [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/engagement_hooks.py) via `subprocess` (1 hops)
 - [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/banner_config.py) -> [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/cli_auth.py) via `subprocess` (1 hops)
+- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/banner_config.py) -> [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/engagement_hooks.py) via `subprocess` (1 hops)
 - [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/banner_config.py) -> [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/palette.py) via `subprocess` (2 hops)
 - [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/banner_config.py) -> [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/console.py) via `subprocess` (5 hops)
 - [cycle] [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/engagement_hooks.py) -> [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/cli_auth.py) -> [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/engagement_hooks.py)

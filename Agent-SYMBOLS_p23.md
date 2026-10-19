@@ -1,8 +1,27 @@
-# Symbols (page 23 of 42)
+# Symbols (page 23 of 43)
 Previous: [SYMBOLS_p22.md](Agent-SYMBOLS_p22)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_auto_loop` | function | [`skills/hermes-lazyown/mcp_server.py:591`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L591) | `def _auto_loop(arguments)` |
+| `_c2_get_beacons` | function | [`skills/hermes-lazyown/mcp_server.py:727`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L727) | `def _c2_get_beacons()` |
+| `_c2_status` | function | [`skills/hermes-lazyown/mcp_server.py:706`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L706) | `def _c2_status()` |
+| `_compact` | function | [`skills/hermes-lazyown/mcp_server.py:92`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L92) | `def _compact(result, phase, tool_name)` |
+| `_core_command_help` | function | [`skills/hermes-lazyown/mcp_server.py:480`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L480) | `def _core_command_help(arguments)` |
+| `_core_run_command` | function | [`skills/hermes-lazyown/mcp_server.py:464`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L464) | `def _core_run_command(arguments)` |
+| `_core_session_init` | function | [`skills/hermes-lazyown/mcp_server.py:395`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L395) | `def _core_session_init(arguments)` |
+| `_core_set_config` | function | [`skills/hermes-lazyown/mcp_server.py:441`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L441) | `def _core_set_config(arguments)` |
+| `_desc` | function | [`skills/hermes-lazyown/mcp_server.py:120`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L120) | `def _desc(base)` |
+| `_get_checkpoint_serializer` | function | [`skills/hermes-lazyown/mcp_server.py:68`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L68) | `def _get_checkpoint_serializer()` |
+| `_get_compactor` | function | [`skills/hermes-lazyown/mcp_server.py:52`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L52) | `def _get_compactor()` |
+| `_get_config` | function | [`skills/hermes-lazyown/mcp_server.py:45`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L45) | `def _get_config()` |
+| `_get_delegation_planner` | function | [`skills/hermes-lazyown/mcp_server.py:82`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L82) | `def _get_delegation_planner()` |
+| `_get_executor` | function | [`skills/hermes-lazyown/mcp_server.py:60`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L60) | `def _get_executor()` |
+| `_get_objective_sync` | function | [`skills/hermes-lazyown/mcp_server.py:75`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L75) | `def _get_objective_sync()` |
+| `_handle_tool` | function | [`skills/hermes-lazyown/mcp_server.py:346`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L346) | `def _handle_tool(name, arguments)` |
+| `_hermes_checkpoint_read` | function | [`skills/hermes-lazyown/mcp_server.py:648`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L648) | `def _hermes_checkpoint_read()` |
+| `_hermes_checkpoint_write` | function | [`skills/hermes-lazyown/mcp_server.py:638`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L638) | `def _hermes_checkpoint_write(arguments)` |
+| `_hermes_delegate_plan` | function | [`skills/hermes-lazyown/mcp_server.py:677`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L677) | `def _hermes_delegate_plan(arguments)` |
 | `_hermes_rules_generate` | function | [`skills/hermes-lazyown/mcp_server.py:659`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L659) | `def _hermes_rules_generate(arguments)` |
 | `_intel_facts_show` | function | [`skills/hermes-lazyown/mcp_server.py:512`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L512) | `def _intel_facts_show(arguments)` |
 | `_intel_recommend_next` | function | [`skills/hermes-lazyown/mcp_server.py:546`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L546) | `def _intel_recommend_next()` |
@@ -477,24 +496,5 @@ Previous: [SYMBOLS_p22.md](Agent-SYMBOLS_p22)
 | `_is_lab_target` | function | [`skills/lazyown_mcp.py:582`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L582) | `def _is_lab_target(name)` |
 | `_is_placeholder` | function | [`skills/lazyown_mcp.py:9705`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L9705) | `def _is_placeholder(val)` |
 | `_is_placeholder` | function | [`skills/lazyown_mcp.py:10096`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L10096) | `def _is_placeholder(val)` |
-| `_isolated_runner` | function | [`skills/lazyown_mcp.py:13007`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L13007) | `def _isolated_runner(cmd)` |
-| `_launch` | function | [`skills/lazyown_mcp.py:12571`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L12571) | `def _launch()` |
-| `_load` | function | [`skills/lazyown_mcp.py:82`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L82) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:100`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L100) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:115`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L115) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:126`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L126) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:173`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L173) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:184`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L184) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:194`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L194) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:212`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L212) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:232`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L232) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:243`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L243) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:253`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L253) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:270`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L270) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:298`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L298) | `def _load(ns)` |
-| `_load` | function | [`skills/lazyown_mcp.py:318`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L318) | `def _load(ns)` |
-| `_load_category_command_map` | function | [`skills/lazyown_mcp.py:469`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L469) | `def _load_category_command_map()` |
-| `_load_crons` | function | [`skills/lazyown_mcp.py:12109`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L12109) | `def _load_crons()` |
-| `_load_payload` | function | [`skills/lazyown_mcp.py:516`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L516) | `def _load_payload()` |
 
 Next: [SYMBOLS_p24.md](Agent-SYMBOLS_p24)

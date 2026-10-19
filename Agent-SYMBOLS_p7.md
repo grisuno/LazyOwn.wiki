@@ -1,8 +1,10 @@
-# Symbols (page 7 of 42)
+# Symbols (page 7 of 43)
 Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `process_packet` | function | [`contrib/legacy/lazyhoneypot.py:137`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyhoneypot.py#L137) | `def process_packet(packet)` |
+| `setup_logging` | function | [`contrib/legacy/lazyhoneypot.py:52`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyhoneypot.py#L52) | `def setup_logging(log_file)` |
 | `RequestHandler` | class | [`contrib/legacy/lazyhttpreverseshell.py:51`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyhttpreverseshell.py#L51) | `class RequestHandler(BaseHTTPRequestHandler)` |
 | `compress` | function | [`contrib/legacy/lazyhttpreverseshell.py:20`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyhttpreverseshell.py#L20) | `def compress(data)` |
 | `decompress` | function | [`contrib/legacy/lazyhttpreverseshell.py:23`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyhttpreverseshell.py#L23) | `def decompress(data)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 | `_print_run_command_status` | function | [`core/process.py:159`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py#L159) | `def _print_run_command_status(command, elapsed, exit_code)` |
 | `activate_server` | function | [`core/process.py:271`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py#L271) | `def activate_server(httpd, url, lhost)` |
 | `check_go_tool_installed` | function | [`core/process.py:34`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py#L34) | `def check_go_tool_installed(tool_name)` |
-| `check_sudo` | function | [`core/process.py:97`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py#L97) | `def check_sudo()` |
-| `ensure_tmux_session` | function | [`core/process.py:253`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py#L253) | `def ensure_tmux_session(session_name)` |
 
 Next: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)

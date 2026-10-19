@@ -1,8 +1,18 @@
-# Symbols (page 18 of 42)
+# Symbols (page 18 of 43)
 Previous: [SYMBOLS_p17.md](Agent-SYMBOLS_p17)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `get_fqdn` | method | [`modules/nmap2csv.py:198`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L198) | `def get_fqdn(self)` |
+| `get_ip_dotted_format` | method | [`modules/nmap2csv.py:195`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L195) | `def get_ip_dotted_format(self)` |
+| `get_ip_num_format` | method | [`modules/nmap2csv.py:192`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L192) | `def get_ip_num_format(self)` |
+| `get_mac_address` | method | [`modules/nmap2csv.py:255`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L255) | `def get_mac_address(self)` |
+| `get_mac_address_vendor` | method | [`modules/nmap2csv.py:258`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L258) | `def get_mac_address_vendor(self)` |
+| `get_network_distance` | method | [`modules/nmap2csv.py:261`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L261) | `def get_network_distance(self)` |
+| `get_number` | method | [`modules/nmap2csv.py:290`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L290) | `def get_number(self)` |
+| `get_os` | method | [`modules/nmap2csv.py:252`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L252) | `def get_os(self)` |
+| `get_port_list` | method | [`modules/nmap2csv.py:204`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L204) | `def get_port_list(self)` |
+| `get_port_number_list` | method | [`modules/nmap2csv.py:207`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L207) | `def get_port_number_list(self)` |
 | `get_port_protocol_list` | method | [`modules/nmap2csv.py:216`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L216) | `def get_port_protocol_list(self)` |
 | `get_port_script_list` | method | [`modules/nmap2csv.py:243`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L243) | `def get_port_script_list(self)` |
 | `get_port_service_list` | method | [`modules/nmap2csv.py:225`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L225) | `def get_port_service_list(self)` |
@@ -486,15 +496,5 @@ Previous: [SYMBOLS_p17.md](Agent-SYMBOLS_p17)
 | `_compress_data` | method | [`modules/polymorphic_engine.py:324`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L324) | `def _compress_data(self, data)` |
 | `_estimate_entropy` | method | [`modules/polymorphic_engine.py:344`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L344) | `def _estimate_entropy(data)` |
 | `_junk_insertion` | method | [`modules/polymorphic_engine.py:282`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L282) | `def _junk_insertion(self, data, arch)` |
-| `_multi_xor_encrypt` | method | [`modules/polymorphic_engine.py:309`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L309) | `def _multi_xor_encrypt(self, data)` |
-| `_nop_insertion` | method | [`modules/polymorphic_engine.py:253`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L253) | `def _nop_insertion(self, data, arch)` |
-| `_nop_substitution` | method | [`modules/polymorphic_engine.py:231`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L231) | `def _nop_substitution(self, data, arch)` |
-| `_register_reassignment` | method | [`modules/polymorphic_engine.py:262`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L262) | `def _register_reassignment(self, data, arch)` |
-| `_single_pass` | method | [`modules/polymorphic_engine.py:184`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L184) | `def _single_pass(self, data, arch, pass_num, original_size)` |
-| `_xor_encrypt` | method | [`modules/polymorphic_engine.py:303`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L303) | `def _xor_encrypt(self, data, arch)` |
-| `decode_multi_xor` | method | [`modules/polymorphic_engine.py:377`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L377) | `def decode_multi_xor(data)` |
-| `decode_xor` | method | [`modules/polymorphic_engine.py:361`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L361) | `def decode_xor(data)` |
-| `generate_decoder_stub` | method | [`modules/polymorphic_engine.py:397`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L397) | `def generate_decoder_stub(self, arch)` |
-| `get_audit_summary` | method | [`modules/polymorphic_engine.py:422`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/polymorphic_engine.py#L422) | `def get_audit_summary(self)` |
 
 Next: [SYMBOLS_p19.md](Agent-SYMBOLS_p19)

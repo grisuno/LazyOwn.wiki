@@ -1,8 +1,13 @@
-# Symbols (page 17 of 42)
+# Symbols (page 17 of 43)
 Previous: [SYMBOLS_p16.md](Agent-SYMBOLS_p16)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `on_created` | method | [`modules/lilsplunky.py:336`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L336) | `def on_created(self, event)` |
+| `on_modified` | method | [`modules/lilsplunky.py:331`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L331) | `def on_modified(self, event)` |
+| `parse_args` | function | [`modules/lilsplunky.py:446`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L446) | `def parse_args()` |
+| `process_file` | method | [`modules/lilsplunky.py:257`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L257) | `def process_file(self, file_path)` |
+| `search_logs` | function | [`modules/lilsplunky.py:382`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L382) | `def search_logs(query, file_path)` |
 | `simple_parse_log_line` | function | [`modules/lilsplunky.py:69`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L69) | `def simple_parse_log_line(line, file_path)` |
 | `start_monitoring` | function | [`modules/lilsplunky.py:413`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L413) | `def start_monitoring(log_dir, mode)` |
 | `store_event` | function | [`modules/lilsplunky.py:108`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L108) | `def store_event(event_data)` |
@@ -350,6 +355,11 @@ Previous: [SYMBOLS_p16.md](Agent-SYMBOLS_p16)
 | `summary` | function | [`modules/metasploitable_gym.py:138`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_gym.py#L138) | `def summary(path)` |
 | `validate_matrix` | function | [`modules/metasploitable_gym.py:82`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_gym.py#L82) | `def validate_matrix(path)` |
 | `vulnerabilities` | function | [`modules/metasploitable_gym.py:47`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_gym.py#L47) | `def vulnerabilities(path)` |
+| `Migration` | class | [`modules/metasploitable_migrations.py:65`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_migrations.py#L65) | `class Migration` |
+| `_core_services_apply` | function | [`modules/metasploitable_migrations.py:116`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_migrations.py#L116) | `def _core_services_apply()` |
+| `_docker_exec` | function | [`modules/metasploitable_migrations.py:86`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_migrations.py#L86) | `def _docker_exec(container, script, payload, timeout)` |
+| `apply_migrations` | function | [`modules/metasploitable_migrations.py:236`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_migrations.py#L236) | `def apply_migrations(container, subnet)` |
+| `build_migrations` | function | [`modules/metasploitable_migrations.py:131`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_migrations.py#L131) | `def build_migrations(subnet)` |
 | `MetricRecord` | class | [`modules/metrics.py:146`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metrics.py#L146) | `class MetricRecord` |
 | `MetricsAggregator` | class | [`modules/metrics.py:226`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metrics.py#L226) | `class MetricsAggregator` |
 | `MetricsRecorder` | class | [`modules/metrics.py:332`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metrics.py#L332) | `class MetricsRecorder` |
@@ -486,15 +496,5 @@ Previous: [SYMBOLS_p16.md](Agent-SYMBOLS_p16)
 | `extract_matching_pattern` | function | [`modules/nmap2csv.py:156`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L156) | `def extract_matching_pattern(regex, group_name, unfiltered_list)` |
 | `formatted_item` | function | [`modules/nmap2csv.py:606`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L606) | `def formatted_item(host, format_item)` |
 | `generate_csv` | function | [`modules/nmap2csv.py:653`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L653) | `def generate_csv(fd, results, options)` |
-| `get_fqdn` | method | [`modules/nmap2csv.py:198`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L198) | `def get_fqdn(self)` |
-| `get_ip_dotted_format` | method | [`modules/nmap2csv.py:195`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L195) | `def get_ip_dotted_format(self)` |
-| `get_ip_num_format` | method | [`modules/nmap2csv.py:192`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L192) | `def get_ip_num_format(self)` |
-| `get_mac_address` | method | [`modules/nmap2csv.py:255`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L255) | `def get_mac_address(self)` |
-| `get_mac_address_vendor` | method | [`modules/nmap2csv.py:258`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L258) | `def get_mac_address_vendor(self)` |
-| `get_network_distance` | method | [`modules/nmap2csv.py:261`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L261) | `def get_network_distance(self)` |
-| `get_number` | method | [`modules/nmap2csv.py:290`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L290) | `def get_number(self)` |
-| `get_os` | method | [`modules/nmap2csv.py:252`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L252) | `def get_os(self)` |
-| `get_port_list` | method | [`modules/nmap2csv.py:204`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L204) | `def get_port_list(self)` |
-| `get_port_number_list` | method | [`modules/nmap2csv.py:207`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/nmap2csv.py#L207) | `def get_port_number_list(self)` |
 
 Next: [SYMBOLS_p18.md](Agent-SYMBOLS_p18)

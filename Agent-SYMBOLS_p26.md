@@ -1,8 +1,27 @@
-# Symbols (page 26 of 42)
+# Symbols (page 26 of 43)
 Previous: [SYMBOLS_p25.md](Agent-SYMBOLS_p25)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_import_policy` | function | [`skills/swan_agent.py:127`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L127) | `def _import_policy()` |
+| `_import_router` | function | [`skills/swan_agent.py:106`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L106) | `def _import_router()` |
+| `_import_trainer` | function | [`skills/swan_agent.py:112`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L112) | `def _import_trainer()` |
+| `_invoke` | method | [`skills/swan_agent.py:394`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L394) | `def _invoke(self, backend, model, goal, task_type, api_key, timeout)` |
+| `_load_key` | method | [`skills/swan_agent.py:930`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L930) | `def _load_key()` |
+| `_load_payload_key` | method | [`skills/swan_agent.py:452`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L452) | `def _load_payload_key()` |
+| `_next_task_type` | method | [`skills/swan_agent.py:893`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L893) | `def _next_task_type(task_type)` |
+| `_parallel_execute` | method | [`skills/swan_agent.py:778`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L778) | `def _parallel_execute(self, experts, goal, task_type, timeout)` |
+| `_post_execution_update` | method | [`skills/swan_agent.py:827`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L827) | `def _post_execution_update(self, expert_id, task_type, reward, detection_prob, state_key, next_state, candidate_ids...` |
+| `_store_to_hive` | method | [`skills/swan_agent.py:860`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L860) | `def _store_to_hive(self, result, reward, detection_prob)` |
+| `_tools_for_task` | method | [`skills/swan_agent.py:417`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L417) | `def _tools_for_task(task_type)` |
+| `aggregate` | method | [`skills/swan_agent.py:209`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L209) | `def aggregate(self, task_type, goal, votes)` |
+| `aggregate` | method | [`skills/swan_agent.py:264`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L264) | `def aggregate(self, task_type, goal, votes)` |
+| `ensemble_run` | method | [`skills/swan_agent.py:236`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L236) | `def ensemble_run(self, task_type, goal, n_experts, engagement_phase, timeout)` |
+| `ensemble_run` | method | [`skills/swan_agent.py:680`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L680) | `def ensemble_run(self, task_type, goal, n_experts, engagement_phase, timeout)` |
+| `evaluate` | method | [`skills/swan_agent.py:479`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L479) | `def evaluate(self, result, task_type)` |
+| `execute` | method | [`skills/swan_agent.py:351`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L351) | `def execute(self, expert_id, backend, model, goal, task_type, timeout, api_key)` |
+| `get_swan` | function | [`skills/swan_agent.py:1039`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L1039) | `def get_swan(api_key)` |
+| `is_success` | method | [`skills/swan_agent.py:167`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L167) | `def is_success(self)` |
 | `mcp_swan_ensemble` | function | [`skills/swan_agent.py:968`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L968) | `def mcp_swan_ensemble(task_type, goal, n_experts, phase)` |
 | `mcp_swan_route` | function | [`skills/swan_agent.py:1003`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L1003) | `def mcp_swan_route(task_type, goal)` |
 | `mcp_swan_run` | function | [`skills/swan_agent.py:945`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L945) | `def mcp_swan_run(task_type, goal, phase)` |
@@ -477,24 +496,5 @@ Previous: [SYMBOLS_p25.md](Agent-SYMBOLS_p25)
 | `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
 | `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
 | `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
-| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
-| `er` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
-| `es` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
-| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
-| `fn` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
 
 Next: [SYMBOLS_p27.md](Agent-SYMBOLS_p27)

@@ -1,8 +1,27 @@
-# Symbols (page 29 of 42)
+# Symbols (page 29 of 43)
 Previous: [SYMBOLS_p28.md](Agent-SYMBOLS_p28)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `xhrImage` | function | [`static/js/html2pdf.bundle.min.js:5969`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L5969) | `` |
+| `y` | function | [`static/js/html2pdf.bundle.min.js:217`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L217) | `` |
+| `X` | function | [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/jquery-3.5.1.slim.min.js#L2) | `` |
+| `ae` | function | [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/jquery-3.5.1.slim.min.js#L2) | `` |
+| `e` | function | [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/jquery-3.5.1.slim.min.js#L2) | `` |
+| `h` | function | [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/jquery-3.5.1.slim.min.js#L2) | `` |
+| `i` | function | [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/jquery-3.5.1.slim.min.js#L2) | `` |
+| `p` | function | [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/jquery-3.5.1.slim.min.js#L2) | `` |
+| `clamp` | function | [`static/js/particles.js:1464`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L1464) | `` |
+| `d` | function | [`static/js/particles.js:513`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L513) | `` |
+| `draw` | function | [`static/js/particles.js:463`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L463) | `` |
+| `hexToRgb` | function | [`static/js/particles.js:1449`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L1449) | `` |
+| `init` | function | [`static/js/particles.js:799`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L799) | `` |
+| `interiorAngleDegrees` | function | [`static/js/particles.js:1248`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L1248) | `` |
+| `isInArray` | function | [`static/js/particles.js:1468`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L1468) | `` |
+| `pJS` | function | [`static/js/particles.js:10`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L10) | `` |
+| `process` | function | [`static/js/particles.js:881`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L881) | `` |
+| `process` | function | [`static/js/particles.js:972`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L972) | `` |
+| `setTimeout` | method | [`static/js/particles.js:1148`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/particles.js#L1148) | `` |
 | `r` | function | [`static/js/popper-2.5.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/popper-2.5.4.min.js#L5) | `` |
 | `V` | function | [`static/js/purify-3.0.9.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/purify-3.0.9.min.js#L2) | `` |
 | `Z` | function | [`static/js/purify-3.0.9.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/purify-3.0.9.min.js#L2) | `` |
@@ -477,24 +496,5 @@ Previous: [SYMBOLS_p28.md](Agent-SYMBOLS_p28)
 | `e` | function | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
 | `e` | function | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
 | `e` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `h` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `i` | function | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `i` | function | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
-| `i` | function | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
 
 Next: [SYMBOLS_p30.md](Agent-SYMBOLS_p30)

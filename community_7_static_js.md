@@ -116,7 +116,6 @@ This community groups 31 file(s) rooted at `static/js` with dominant language js
 
 ## Risks
 
-- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/banner_config.py) -> [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py) via `subprocess` (5 hops)
 - [dataflow UNCHECKED_ALLOC] [`contrib/legacy/lazyproxy.py:153`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyproxy.py#L153) `handle_request` `server_socket`: Result of allocator stored in `server_socket` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] [`contrib/legacy/lazyproxy.py:184`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyproxy.py#L184) `start_proxy` `proxy_socket`: Result of allocator stored in `proxy_socket` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] [`contrib/legacy/lazyseo.py:50`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/contrib/legacy/lazyseo.py#L50) `results` `content`: Result of allocator stored in `content` is never checked against NULL.

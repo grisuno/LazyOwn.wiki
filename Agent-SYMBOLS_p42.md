@@ -1,8 +1,34 @@
-# Symbols (page 42 of 42)
+# Symbols (page 42 of 43)
 Previous: [SYMBOLS_p41.md](Agent-SYMBOLS_p41)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_collab_presence_zero_when_file_missing` | function | [`tests/test_status_bar_operators.py:33`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_status_bar_operators.py#L33) | `def test_collab_presence_zero_when_file_missing(tmp_path)` |
+| `test_render_prompt_switches_colour_with_tui_theme` | function | [`tests/test_status_bar_operators.py:107`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_status_bar_operators.py#L107) | `def test_render_prompt_switches_colour_with_tui_theme(tmp_path)` |
+| `test_render_prompt_uses_default_theme_when_unspecified` | function | [`tests/test_status_bar_operators.py:99`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_status_bar_operators.py#L99) | `def test_render_prompt_uses_default_theme_when_unspecified(tmp_path)` |
+| `test_renderer_switches_to_ops_format_when_present` | function | [`tests/test_status_bar_operators.py:70`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_status_bar_operators.py#L70) | `def test_renderer_switches_to_ops_format_when_present()` |
+| `test_renderer_uses_default_format_when_operators_empty` | function | [`tests/test_status_bar_operators.py:59`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_status_bar_operators.py#L59) | `def test_renderer_uses_default_format_when_operators_empty()` |
+| `TestGetLogger` | class | [`tests/test_structured_logging.py:144`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L144) | `class TestGetLogger` |
+| `TestInstallJsonHandler` | class | [`tests/test_structured_logging.py:220`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L220) | `class TestInstallJsonHandler` |
+| `TestJsonLineFormatter` | class | [`tests/test_structured_logging.py:47`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L47) | `class TestJsonLineFormatter` |
+| `TestReconfigure` | class | [`tests/test_structured_logging.py:193`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L193) | `class TestReconfigure` |
+| `TestStructuredLogConfig` | class | [`tests/test_structured_logging.py:13`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L13) | `class TestStructuredLogConfig` |
+| `TestStructuredLogger` | class | [`tests/test_structured_logging.py:122`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L122) | `class TestStructuredLogger` |
+| `test_cold_logger_gets_console_and_file_wiring` | method | [`tests/test_structured_logging.py:223`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L223) | `def test_cold_logger_gets_console_and_file_wiring(self, tmp_path)` |
+| `test_custom_override_preserves_other_defaults` | method | [`tests/test_structured_logging.py:29`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L29) | `def test_custom_override_preserves_other_defaults(self)` |
+| `test_defaults_are_production_ready` | method | [`tests/test_structured_logging.py:16`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L16) | `def test_defaults_are_production_ready(self)` |
+| `test_first_call_creates_and_configures_logger` | method | [`tests/test_structured_logging.py:147`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L147) | `def test_first_call_creates_and_configures_logger(self)` |
+| `test_formats_record_as_valid_json_line` | method | [`tests/test_structured_logging.py:50`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L50) | `def test_formats_record_as_valid_json_line(self)` |
+| `test_includes_exception_traceback_when_present` | method | [`tests/test_structured_logging.py:98`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L98) | `def test_includes_exception_traceback_when_present(self)` |
+| `test_make_records_promote_extra_fields_onto_record` | method | [`tests/test_structured_logging.py:125`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L125) | `def test_make_records_promote_extra_fields_onto_record(self)` |
+| `test_reconfigure_resets_cache_and_applies_new_config` | method | [`tests/test_structured_logging.py:196`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L196) | `def test_reconfigure_resets_cache_and_applies_new_config(self, tmp_path)` |
+| `test_redacts_sensitive_extra_fields` | method | [`tests/test_structured_logging.py:74`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L74) | `def test_redacts_sensitive_extra_fields(self)` |
+| `test_same_name_returns_cached_instance` | method | [`tests/test_structured_logging.py:156`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L156) | `def test_same_name_returns_cached_instance(self)` |
+| `test_second_install_is_idempotent` | method | [`tests/test_structured_logging.py:260`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L260) | `def test_second_install_is_idempotent(self, tmp_path)` |
+| `test_warm_logger_keeps_custom_handler_and_appends_json_file` | method | [`tests/test_structured_logging.py:241`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L241) | `def test_warm_logger_keeps_custom_handler_and_appends_json_file(self, tmp_path)` |
+| `test_writes_json_lines_to_file` | method | [`tests/test_structured_logging.py:166`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_structured_logging.py#L166) | `def test_writes_json_lines_to_file(self, tmp_path)` |
+| `_build` | function | [`tests/test_surface_graph.py:74`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_surface_graph.py#L74) | `def _build(tmp_path, sessions)` |
+| `_write_implant_log` | function | [`tests/test_surface_graph.py:53`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_surface_graph.py#L53) | `def _write_implant_log(path)` |
 | `_write_payload` | function | [`tests/test_surface_graph.py:62`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_surface_graph.py#L62) | `def _write_payload(tmp_path)` |
 | `sessions_dir` | function | [`tests/test_surface_graph.py:80`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_surface_graph.py#L80) | `def sessions_dir(tmp_path)` |
 | `test_build_surface_graph_factory_works_without_payload_file` | function | [`tests/test_surface_graph.py:210`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_surface_graph.py#L210) | `def test_build_surface_graph_factory_works_without_payload_file(tmp_path, sessions_dir)` |
@@ -470,27 +496,5 @@ Previous: [SYMBOLS_p41.md](Agent-SYMBOLS_p41)
 | `prompt` | function | [`utils.py:1740`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L1740) | `def prompt(label, default)` |
 | `query_arin_ip` | function | [`utils.py:2643`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2643) | `def query_arin_ip(ip)` |
 | `query_ollama` | function | [`utils.py:2743`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2743) | `def query_ollama(prompt, model)` |
-| `random_string` | function | [`utils.py:1382`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L1382) | `def random_string(length)` |
-| `read_payloads` | function | [`utils.py:1618`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L1618) | `def read_payloads(file_path)` |
-| `redact_secrets` | function | [`utils.py:376`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L376) | `def redact_secrets(text)` |
-| `replace_command_placeholders` | function | [`utils.py:2703`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2703) | `def replace_command_placeholders(command, params)` |
-| `replace_match` | function | [`utils.py:2721`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2721) | `def replace_match(match)` |
-| `replace_placeholders` | function | [`utils.py:2685`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2685) | `def replace_placeholders(template, replacements)` |
-| `replace_variables` | function | [`utils.py:2382`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2382) | `def replace_variables(command, variables)` |
-| `return_creds` | function | [`utils.py:2629`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2629) | `def return_creds()` |
-| `rotate_char` | function | [`utils.py:628`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L628) | `def rotate_char(c, shift)` |
-| `run` | function | [`utils.py:1115`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L1115) | `def run(command)` |
-| `salida_strace` | function | [`utils.py:812`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L812) | `def salida_strace(filename)` |
-| `save_playbook` | function | [`utils.py:3038`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L3038) | `def save_playbook(playbook_data, playbook_name)` |
-| `scrape_news` | function | [`utils.py:2548`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2548) | `def scrape_news()` |
-| `search_cves` | method | [`utils.py:3270`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L3270) | `def search_cves(self, service)` |
-| `select_binary` | function | [`utils.py:2177`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2177) | `def select_binary(binaries)` |
-| `send_command` | function | [`utils.py:2231`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2231) | `def send_command(cmd, url, lhost)` |
-| `send_packet` | function | [`utils.py:453`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L453) | `def send_packet(packet, iface)` |
-| `send_request` | function | [`utils.py:1665`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L1665) | `def send_request(raw_url)` |
-| `shellcode_to_sylk` | function | [`utils.py:2115`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L2115) | `def shellcode_to_sylk(shellcode_path)` |
-| `signal_handler` | function | [`utils.py:515`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L515) | `def signal_handler(sig, frame)` |
-| `sudo_available` | function | [`utils.py:347`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L347) | `def sudo_available()` |
-| `teclado_usuario` | function | [`utils.py:776`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L776) | `def teclado_usuario(filename)` |
-| `transform` | function | [`utils.py:1784`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py#L1784) | `def transform(parts, delimiter, casing)` |
 
+Next: [SYMBOLS_p43.md](Agent-SYMBOLS_p43)

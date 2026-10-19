@@ -355,23 +355,24 @@ Pages: [KB_commands.md](Agent-KB_commands), [KB_commands_p2.md](Agent-KB_command
   - `do_emp3r0r` (method, line 1158) `def do_emp3r0r(self, line)`
   - `do_atomic_tests` (method, line 1222) `def do_atomic_tests(self, line)`
   - `do_atomic_gen` (method, line 1243) `def do_atomic_gen(self, line)`
-  - `do_atomic_shell` (method, line 1259) `def do_atomic_shell(self, line)`
-  - `do_atomic_clean` (method, line 1291) `def do_atomic_clean(self, line)`
-  - `do_atomic_emulate` (method, line 1328) `def do_atomic_emulate(self, line)`
-  - `do_atomic_agent` (method, line 1385) `def do_atomic_agent(self, line)`
-  - `do_attack_plan` (method, line 1488) `def do_attack_plan(self, line)`
-  - `do_apt_chain` (method, line 1647) `def do_apt_chain(self, line)`
-  - `do_apt_playbook` (method, line 1911) `def do_apt_playbook(self, line)`
-  - `do_mitre_test` (method, line 2031) `def do_mitre_test(self, line)`
-  - `do_generate_playbook` (method, line 2134) `def do_generate_playbook(self, line)`
-  - `do_my_playbook` (method, line 2313) `def do_my_playbook(self, line)`
-  - `do_caldera` (method, line 2370) `def do_caldera(self, line)`
-  - `do_caldera_import` (method, line 2419) `def do_caldera_import(self, line)`
-  - `do_caldera_export` (method, line 2511) `def do_caldera_export(self, line)`
+  - `_latest_sweep_evidence` (method, line 1258) `def _latest_sweep_evidence(self, target)`
+  - `do_atomic_shell` (method, line 1287) `def do_atomic_shell(self, line)`
+  - `do_atomic_clean` (method, line 1326) `def do_atomic_clean(self, line)`
+  - `do_atomic_emulate` (method, line 1363) `def do_atomic_emulate(self, line)`
+  - `do_atomic_agent` (method, line 1420) `def do_atomic_agent(self, line)`
+  - `do_attack_plan` (method, line 1523) `def do_attack_plan(self, line)`
+  - `do_apt_chain` (method, line 1682) `def do_apt_chain(self, line)`
+  - `do_apt_playbook` (method, line 1946) `def do_apt_playbook(self, line)`
+  - `do_mitre_test` (method, line 2066) `def do_mitre_test(self, line)`
+  - `do_generate_playbook` (method, line 2169) `def do_generate_playbook(self, line)`
+  - `do_my_playbook` (method, line 2348) `def do_my_playbook(self, line)`
+  - `do_caldera` (method, line 2405) `def do_caldera(self, line)`
+  - `do_caldera_import` (method, line 2454) `def do_caldera_import(self, line)`
+  - `do_caldera_export` (method, line 2546) `def do_caldera_export(self, line)`
   - `_api` (function, line 543) `def _api(method, endpoint, payload)`
-  - `chain_file_exists` (function, line 1685) `def chain_file_exists(name)`
-  - `_load_ability` (function, line 2443) `def _load_ability(ability_file)`
-  - `_ability_to_step` (function, line 2450) `def _ability_to_step(ability)`
+  - `chain_file_exists` (function, line 1720) `def chain_file_exists(name)`
+  - `_load_ability` (function, line 2478) `def _load_ability(ability_file)`
+  - `_ability_to_step` (function, line 2485) `def _ability_to_step(ability)`
 - Depends on: [`cli/aliases.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/aliases.py), [`cli/apt_chain_support.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/apt_chain_support.py), [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/assign.py), [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/_base.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/config.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/hardening.py), [`modules/apt_playbooks.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/apt_playbooks.py), [`modules/atomic_cli.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_cli.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_exploit_bridge.py), [`modules/atomic_resolver.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_resolver.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/auto_registry.py), [`modules/c2_builder.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/c2_builder.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/chain_state.py), [`modules/chain_tokens.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/chain_tokens.py), [`modules/listener_manager.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/listener_manager.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/outcome_bus.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/utils.py)
 - Imported by: [`tests/test_apt_chain_admin.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py), [`tests/test_apt_chain_integration.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_integration.py), [`tests/test_gym_cli.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_gym_cli.py)
 

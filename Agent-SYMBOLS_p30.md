@@ -1,8 +1,27 @@
-# Symbols (page 30 of 42)
+# Symbols (page 30 of 43)
 Previous: [SYMBOLS_p29.md](Agent-SYMBOLS_p29)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `extends` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `h` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `i` | function | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `i` | function | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
+| `i` | function | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
 | `i` | function | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
 | `i` | function | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
 | `i` | class | [`static/js/xterm.js:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/xterm.js#L1) | `` |
@@ -477,24 +496,5 @@ Previous: [SYMBOLS_p29.md](Agent-SYMBOLS_p29)
 | `test_webhook_rejects_bad_url` | function | [`tests/test_api_v1.py:126`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_api_v1.py#L126) | `def test_webhook_rejects_bad_url(api_client)` |
 | `FakeStore` | class | [`tests/test_apt_chain_admin.py:253`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L253) | `class FakeStore` |
 | `_Set` | class | [`tests/test_apt_chain_admin.py:27`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L27) | `class _Set(CommandAndControlMigratedCommandSet)` |
-| `_Shell` | class | [`tests/test_apt_chain_admin.py:30`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L30) | `class _Shell(Cmd)` |
-| `__init__` | method | [`tests/test_apt_chain_admin.py:33`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L33) | `def __init__(self)` |
-| `__init__` | method | [`tests/test_apt_chain_admin.py:256`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L256) | `def __init__(self)` |
-| `_make_shell` | function | [`tests/test_apt_chain_admin.py:23`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L23) | `def _make_shell()` |
-| `_patch_chain_loading` | function | [`tests/test_apt_chain_admin.py:49`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L49) | `def _patch_chain_loading(monkeypatch, tmp_path, enabled_name, chain)` |
-| `_write_chain` | function | [`tests/test_apt_chain_admin.py:41`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L41) | `def _write_chain(tmp_path, name, steps, enabled)` |
-| `get_host` | method | [`tests/test_apt_chain_admin.py:265`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L265) | `def get_host(host)` |
-| `parse_all` | method | [`tests/test_apt_chain_admin.py:260`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L260) | `def parse_all()` |
-| `test_admin_list_validate_and_enable_disable` | function | [`tests/test_apt_chain_admin.py:101`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L101) | `def test_admin_list_validate_and_enable_disable(tmp_path, monkeypatch, capsys)` |
-| `test_admin_missing_chain_and_bad_input_fail` | function | [`tests/test_apt_chain_admin.py:127`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L127) | `def test_admin_missing_chain_and_bad_input_fail(tmp_path, monkeypatch, capsys)` |
-| `test_confirm_gate_auto_approves_in_autonomous_mode` | function | [`tests/test_apt_chain_admin.py:200`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L200) | `def test_confirm_gate_auto_approves_in_autonomous_mode(tmp_path, monkeypatch, capsys)` |
-| `test_confirm_gate_denies_when_operator_refuses` | function | [`tests/test_apt_chain_admin.py:217`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L217) | `def test_confirm_gate_denies_when_operator_refuses(tmp_path, monkeypatch, capsys)` |
-| `test_engagement_tokens_resolved_from_fact_store` | function | [`tests/test_apt_chain_admin.py:233`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L233) | `def test_engagement_tokens_resolved_from_fact_store(monkeypatch, tmp_path)` |
-| `test_parse_flags_and_unknown_flag_fails_loudly` | function | [`tests/test_apt_chain_admin.py:59`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L59) | `def test_parse_flags_and_unknown_flag_fails_loudly()` |
-| `test_playbook_overrides_base_chain` | function | [`tests/test_apt_chain_admin.py:282`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L282) | `def test_playbook_overrides_base_chain(tmp_path, monkeypatch, capsys)` |
-| `test_run_checkpoints_and_resume` | function | [`tests/test_apt_chain_admin.py:157`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L157) | `def test_run_checkpoints_and_resume(tmp_path, monkeypatch, capsys)` |
-| `test_run_dry_run_json_output` | function | [`tests/test_apt_chain_admin.py:138`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L138) | `def test_run_dry_run_json_output(tmp_path, monkeypatch, capsys)` |
-| `test_select_step_ids_supports_step_from_and_to` | function | [`tests/test_apt_chain_admin.py:74`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L74) | `def test_select_step_ids_supports_step_from_and_to()` |
-| `test_step_filtering_drops_out_of_scope_steps` | function | [`tests/test_apt_chain_admin.py:295`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_apt_chain_admin.py#L295) | `def test_step_filtering_drops_out_of_scope_steps(tmp_path, monkeypatch, capsys)` |
 
 Next: [SYMBOLS_p31.md](Agent-SYMBOLS_p31)

@@ -1,8 +1,18 @@
-# Symbols (page 21 of 42)
+# Symbols (page 21 of 43)
 Previous: [SYMBOLS_p20.md](Agent-SYMBOLS_p20)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `main` | function | [`modules/win_rootkit/backup.c:540`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/backup.c#L540) | `int main()` |
+| `monitor_shell` | function | [`modules/win_rootkit/backup.c:430`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/backup.c#L430) | `DWORD WINAPI monitor_shell(LPVOID data)` |
+| `DllMain` | function | [`modules/win_rootkit/mrhyde.c:272`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L272) | `BOOL APIENTRY DllMain(HMODULE hModule, DWORD ul_reason_for_call, LPVOID lpReserved)` |
+| `FILE_HIDE_PATH` | macro | [`modules/win_rootkit/mrhyde.c:9`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L9) | `#define FILE_HIDE_PATH` |
+| `FindProcessId` | function | [`modules/win_rootkit/mrhyde.c:89`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L89) | `DWORD FindProcessId(const char* processName)` |
+| `HideProcessByPID` | function | [`modules/win_rootkit/mrhyde.c:115`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L115) | `void HideProcessByPID(DWORD pid)` |
+| `HookFunctions` | function | [`modules/win_rootkit/mrhyde.c:222`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L222) | `void HookFunctions()` |
+| `HookedCreateToolhelp32Snapshot` | function | [`modules/win_rootkit/mrhyde.c:189`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L189) | `HANDLE WINAPI HookedCreateToolhelp32Snapshot(DWORD dwFlags, DWORD th32ProcessID)` |
+| `HookedFindFirstFile` | function | [`modules/win_rootkit/mrhyde.c:171`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L171) | `HANDLE WINAPI HookedFindFirstFile(LPCSTR lpFileName, LPWIN32_FIND_DATA lpFindFileData)` |
+| `HookedFindNextFile` | function | [`modules/win_rootkit/mrhyde.c:180`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L180) | `BOOL WINAPI HookedFindNextFile(HANDLE hFindFile, LPWIN32_FIND_DATA lpFindFileData)` |
 | `HookedProcess32First` | function | [`modules/win_rootkit/mrhyde.c:198`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L198) | `BOOL WINAPI HookedProcess32First(HANDLE hSnapshot, LPPROCESSENTRY32 lppe)` |
 | `HookedProcess32Next` | function | [`modules/win_rootkit/mrhyde.c:210`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L210) | `BOOL WINAPI HookedProcess32Next(HANDLE hSnapshot, LPPROCESSENTRY32 lppe)` |
 | `MAX_HIDE_PIDS` | macro | [`modules/win_rootkit/mrhyde.c:7`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L7) | `#define MAX_HIDE_PIDS` |
@@ -66,70 +76,70 @@ Previous: [SYMBOLS_p20.md](Agent-SYMBOLS_p20)
 | `resolve` | function | [`modules/workspace.py:27`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/workspace.py#L27) | `def resolve(rel)` |
 | `root` | function | [`modules/workspace.py:21`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/workspace.py#L21) | `def root()` |
 | `write_text` | function | [`modules/workspace.py:72`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/workspace.py#L72) | `def write_text(rel, content)` |
-| `CredentialEntry` | class | [`modules/world_model.py:197`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L197) | `class CredentialEntry` |
-| `DomainEntry` | class | [`modules/world_model.py:223`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L223) | `class DomainEntry` |
-| `EmailEntry` | class | [`modules/world_model.py:215`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L215) | `class EmailEntry` |
-| `EngagementPhase` | class | [`modules/world_model.py:176`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L176) | `class EngagementPhase(StrEnum)` |
-| `HostEntry` | class | [`modules/world_model.py:373`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L373) | `class HostEntry` |
-| `HostState` | class | [`modules/world_model.py:160`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L160) | `class HostState(StrEnum)` |
-| `NetworkGraph` | class | [`modules/world_model.py:253`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L253) | `class NetworkGraph` |
-| `NetworkRelation` | class | [`modules/world_model.py:231`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L231) | `class NetworkRelation` |
-| `ServiceInfo` | class | [`modules/world_model.py:188`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L188) | `class ServiceInfo` |
-| `VulnerabilityEntry` | class | [`modules/world_model.py:206`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L206) | `class VulnerabilityEntry` |
-| `WorldModel` | class | [`modules/world_model.py:550`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L550) | `class WorldModel` |
-| `_PhaseDeriver` | class | [`modules/world_model.py:425`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L425) | `class _PhaseDeriver` |
-| `__init__` | method | [`modules/world_model.py:276`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L276) | `def __init__(self)` |
-| `__init__` | method | [`modules/world_model.py:558`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L558) | `def __init__(self, path)` |
+| `CredentialEntry` | class | [`modules/world_model.py:217`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L217) | `class CredentialEntry` |
+| `DomainEntry` | class | [`modules/world_model.py:243`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L243) | `class DomainEntry` |
+| `EmailEntry` | class | [`modules/world_model.py:235`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L235) | `class EmailEntry` |
+| `EngagementPhase` | class | [`modules/world_model.py:196`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L196) | `class EngagementPhase(StrEnum)` |
+| `HostEntry` | class | [`modules/world_model.py:393`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L393) | `class HostEntry` |
+| `HostState` | class | [`modules/world_model.py:180`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L180) | `class HostState(StrEnum)` |
+| `NetworkGraph` | class | [`modules/world_model.py:273`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L273) | `class NetworkGraph` |
+| `NetworkRelation` | class | [`modules/world_model.py:251`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L251) | `class NetworkRelation` |
+| `ServiceInfo` | class | [`modules/world_model.py:208`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L208) | `class ServiceInfo` |
+| `VulnerabilityEntry` | class | [`modules/world_model.py:226`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L226) | `class VulnerabilityEntry` |
+| `WorldModel` | class | [`modules/world_model.py:570`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L570) | `class WorldModel` |
+| `_PhaseDeriver` | class | [`modules/world_model.py:445`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L445) | `class _PhaseDeriver` |
+| `__init__` | method | [`modules/world_model.py:296`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L296) | `def __init__(self)` |
+| `__init__` | method | [`modules/world_model.py:578`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L578) | `def __init__(self, path)` |
 | `_derive_crypto_key` | function | [`modules/world_model.py:67`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L67) | `def _derive_crypto_key(password, salt)` |
-| `_load` | method | [`modules/world_model.py:1073`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1073) | `def _load(self)` |
+| `_load` | method | [`modules/world_model.py:1093`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1093) | `def _load(self)` |
 | `_master_password` | function | [`modules/world_model.py:76`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L76) | `def _master_password()` |
-| `_save` | method | [`modules/world_model.py:1054`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1054) | `def _save(self)` |
-| `add_credential` | method | [`modules/world_model.py:678`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L678) | `def add_credential(self, value, host, service)` |
-| `add_domain` | method | [`modules/world_model.py:773`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L773) | `def add_domain(self, domain, host, context)` |
-| `add_email` | method | [`modules/world_model.py:767`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L767) | `def add_email(self, address, host, context)` |
-| `add_host` | method | [`modules/world_model.py:574`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L574) | `def add_host(self, ip)` |
-| `add_note` | method | [`modules/world_model.py:634`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L634) | `def add_note(self, ip, note)` |
-| `add_relation` | method | [`modules/world_model.py:283`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L283) | `def add_relation(self, relation)` |
-| `add_relation` | method | [`modules/world_model.py:952`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L952) | `def add_relation(self, source, target, relation, weight)` |
-| `add_service` | method | [`modules/world_model.py:382`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L382) | `def add_service(self, svc)` |
-| `add_service` | method | [`modules/world_model.py:617`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L617) | `def add_service(self, ip, port, name, version, protocol)` |
-| `add_vulnerability` | method | [`modules/world_model.py:761`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L761) | `def add_vulnerability(self, description, host, cve, severity)` |
-| `advance` | method | [`modules/world_model.py:386`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L386) | `def advance(self, new_state)` |
-| `advance_host` | method | [`modules/world_model.py:608`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L608) | `def advance_host(self, ip, new_state)` |
-| `can_advance_to` | method | [`modules/world_model.py:172`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L172) | `def can_advance_to(self, next_state)` |
-| `consume_policy_facts` | method | [`modules/world_model.py:860`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L860) | `def consume_policy_facts(self, facts_path)` |
-| `degree_centrality` | method | [`modules/world_model.py:303`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L303) | `def degree_centrality(self)` |
-| `derive` | method | [`modules/world_model.py:439`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L439) | `def derive(self, hosts)` |
-| `from_dict` | method | [`modules/world_model.py:357`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L357) | `def from_dict(cls, data)` |
-| `from_dict` | method | [`modules/world_model.py:406`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L406) | `def from_dict(cls, d)` |
-| `get_host` | method | [`modules/world_model.py:655`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L655) | `def get_host(self, ip)` |
-| `get_hosts_summary` | method | [`modules/world_model.py:667`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L667) | `def get_hosts_summary(self)` |
-| `get_phase` | method | [`modules/world_model.py:988`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L988) | `def get_phase(self)` |
-| `get_suggested_tools` | method | [`modules/world_model.py:992`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L992) | `def get_suggested_tools(self)` |
-| `get_world_model` | function | [`modules/world_model.py:1191`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1191) | `def get_world_model(path)` |
-| `graph_snapshot` | method | [`modules/world_model.py:981`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L981) | `def graph_snapshot(self)` |
-| `in_degree` | method | [`modules/world_model.py:295`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L295) | `def in_degree(self, node)` |
-| `link_credential_to_failure` | method | [`modules/world_model.py:731`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L731) | `def link_credential_to_failure(self, value, host)` |
-| `link_credential_to_success` | method | [`modules/world_model.py:710`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L710) | `def link_credential_to_success(self, value, host)` |
-| `neighbors` | method | [`modules/world_model.py:291`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L291) | `def neighbors(self, node)` |
-| `out_degree` | method | [`modules/world_model.py:299`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L299) | `def out_degree(self, node)` |
-| `pivot_candidates` | method | [`modules/world_model.py:318`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L318) | `def pivot_candidates(self, top_k)` |
-| `pivot_candidates` | method | [`modules/world_model.py:973`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L973) | `def pivot_candidates(self, top_k)` |
-| `rank` | method | [`modules/world_model.py:169`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L169) | `def rank(self)` |
-| `read_section` | method | [`modules/world_model.py:1146`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1146) | `def read_section(self, key)` |
-| `read_state_dict` | function | [`modules/world_model.py:81`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L81) | `def read_state_dict(path)` |
-| `reload` | method | [`modules/world_model.py:1103`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1103) | `def reload(self)` |
-| `remove_host` | method | [`modules/world_model.py:592`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L592) | `def remove_host(self, ip)` |
-| `reset` | method | [`modules/world_model.py:1119`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1119) | `def reset(self)` |
-| `reset_host` | method | [`modules/world_model.py:582`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L582) | `def reset_host(self, ip)` |
-| `set_os_hint` | method | [`modules/world_model.py:641`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L641) | `def set_os_hint(self, ip, os_hint)` |
-| `snapshot` | method | [`modules/world_model.py:1130`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1130) | `def snapshot(self)` |
-| `to_context_string` | method | [`modules/world_model.py:995`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L995) | `def to_context_string(self)` |
-| `to_dict` | method | [`modules/world_model.py:340`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L340) | `def to_dict(self)` |
-| `to_dict` | method | [`modules/world_model.py:394`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L394) | `def to_dict(self)` |
-| `update_from_findings` | method | [`modules/world_model.py:787`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L787) | `def update_from_findings(self, findings)` |
-| `write_section` | method | [`modules/world_model.py:1163`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1163) | `def write_section(self, key, value)` |
-| `write_state_dict` | function | [`modules/world_model.py:127`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L127) | `def write_state_dict(path, data)` |
+| `_save` | method | [`modules/world_model.py:1074`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1074) | `def _save(self)` |
+| `add_credential` | method | [`modules/world_model.py:698`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L698) | `def add_credential(self, value, host, service)` |
+| `add_domain` | method | [`modules/world_model.py:793`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L793) | `def add_domain(self, domain, host, context)` |
+| `add_email` | method | [`modules/world_model.py:787`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L787) | `def add_email(self, address, host, context)` |
+| `add_host` | method | [`modules/world_model.py:594`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L594) | `def add_host(self, ip)` |
+| `add_note` | method | [`modules/world_model.py:654`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L654) | `def add_note(self, ip, note)` |
+| `add_relation` | method | [`modules/world_model.py:303`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L303) | `def add_relation(self, relation)` |
+| `add_relation` | method | [`modules/world_model.py:972`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L972) | `def add_relation(self, source, target, relation, weight)` |
+| `add_service` | method | [`modules/world_model.py:402`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L402) | `def add_service(self, svc)` |
+| `add_service` | method | [`modules/world_model.py:637`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L637) | `def add_service(self, ip, port, name, version, protocol)` |
+| `add_vulnerability` | method | [`modules/world_model.py:781`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L781) | `def add_vulnerability(self, description, host, cve, severity)` |
+| `advance` | method | [`modules/world_model.py:406`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L406) | `def advance(self, new_state)` |
+| `advance_host` | method | [`modules/world_model.py:628`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L628) | `def advance_host(self, ip, new_state)` |
+| `can_advance_to` | method | [`modules/world_model.py:192`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L192) | `def can_advance_to(self, next_state)` |
+| `consume_policy_facts` | method | [`modules/world_model.py:880`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L880) | `def consume_policy_facts(self, facts_path)` |
+| `degree_centrality` | method | [`modules/world_model.py:323`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L323) | `def degree_centrality(self)` |
+| `derive` | method | [`modules/world_model.py:459`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L459) | `def derive(self, hosts)` |
+| `from_dict` | method | [`modules/world_model.py:377`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L377) | `def from_dict(cls, data)` |
+| `from_dict` | method | [`modules/world_model.py:426`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L426) | `def from_dict(cls, d)` |
+| `get_host` | method | [`modules/world_model.py:675`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L675) | `def get_host(self, ip)` |
+| `get_hosts_summary` | method | [`modules/world_model.py:687`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L687) | `def get_hosts_summary(self)` |
+| `get_phase` | method | [`modules/world_model.py:1008`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1008) | `def get_phase(self)` |
+| `get_suggested_tools` | method | [`modules/world_model.py:1012`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1012) | `def get_suggested_tools(self)` |
+| `get_world_model` | function | [`modules/world_model.py:1211`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1211) | `def get_world_model(path)` |
+| `graph_snapshot` | method | [`modules/world_model.py:1001`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1001) | `def graph_snapshot(self)` |
+| `in_degree` | method | [`modules/world_model.py:315`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L315) | `def in_degree(self, node)` |
+| `link_credential_to_failure` | method | [`modules/world_model.py:751`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L751) | `def link_credential_to_failure(self, value, host)` |
+| `link_credential_to_success` | method | [`modules/world_model.py:730`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L730) | `def link_credential_to_success(self, value, host)` |
+| `neighbors` | method | [`modules/world_model.py:311`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L311) | `def neighbors(self, node)` |
+| `out_degree` | method | [`modules/world_model.py:319`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L319) | `def out_degree(self, node)` |
+| `pivot_candidates` | method | [`modules/world_model.py:338`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L338) | `def pivot_candidates(self, top_k)` |
+| `pivot_candidates` | method | [`modules/world_model.py:993`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L993) | `def pivot_candidates(self, top_k)` |
+| `rank` | method | [`modules/world_model.py:189`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L189) | `def rank(self)` |
+| `read_section` | method | [`modules/world_model.py:1166`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1166) | `def read_section(self, key)` |
+| `read_state_dict` | function | [`modules/world_model.py:101`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L101) | `def read_state_dict(path)` |
+| `reload` | method | [`modules/world_model.py:1123`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1123) | `def reload(self)` |
+| `remove_host` | method | [`modules/world_model.py:612`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L612) | `def remove_host(self, ip)` |
+| `reset` | method | [`modules/world_model.py:1139`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1139) | `def reset(self)` |
+| `reset_host` | method | [`modules/world_model.py:602`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L602) | `def reset_host(self, ip)` |
+| `set_os_hint` | method | [`modules/world_model.py:661`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L661) | `def set_os_hint(self, ip, os_hint)` |
+| `snapshot` | method | [`modules/world_model.py:1150`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1150) | `def snapshot(self)` |
+| `to_context_string` | method | [`modules/world_model.py:1015`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1015) | `def to_context_string(self)` |
+| `to_dict` | method | [`modules/world_model.py:360`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L360) | `def to_dict(self)` |
+| `to_dict` | method | [`modules/world_model.py:414`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L414) | `def to_dict(self)` |
+| `update_from_findings` | method | [`modules/world_model.py:807`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L807) | `def update_from_findings(self, findings)` |
+| `write_section` | method | [`modules/world_model.py:1183`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L1183) | `def write_section(self, key, value)` |
+| `write_state_dict` | function | [`modules/world_model.py:147`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/world_model.py#L147) | `def write_state_dict(path, data)` |
 | `YAMLPromptGenerator` | class | [`modules/yaml_generator.py:17`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/yaml_generator.py#L17) | `class YAMLPromptGenerator` |
 | `__init__` | method | [`modules/yaml_generator.py:18`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/yaml_generator.py#L18) | `def __init__(self, provider, api_key)` |
 | `_load_model` | method | [`modules/yaml_generator.py:32`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/yaml_generator.py#L32) | `def _load_model(self)` |
@@ -412,6 +422,15 @@ Previous: [SYMBOLS_p20.md](Agent-SYMBOLS_p20)
 | `main` | function | [`scripts/lazy_opencode_config.py:150`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/lazy_opencode_config.py#L150) | `def main(argv)` |
 | `patch_hermes` | function | [`scripts/lazy_opencode_config.py:93`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/lazy_opencode_config.py#L93) | `def patch_hermes(host)` |
 | `patch_opencode` | function | [`scripts/lazy_opencode_config.py:46`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/lazy_opencode_config.py#L46) | `def patch_opencode(set_default, host)` |
+| `_LoopSettings` | class | [`scripts/mcp_call.py:52`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L52) | `class _LoopSettings` |
+| `_ToolAnswer` | class | [`scripts/mcp_call.py:43`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L43) | `class _ToolAnswer` |
+| `__init__` | method | [`scripts/mcp_call.py:46`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L46) | `def __init__(self, text, is_error)` |
+| `_build_parser` | function | [`scripts/mcp_call.py:152`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L152) | `def _build_parser()` |
+| `_call_once` | function | [`scripts/mcp_call.py:116`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L116) | `def _call_once(settings, command)` |
+| `_extract_answer` | function | [`scripts/mcp_call.py:100`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L100) | `def _extract_answer(result)` |
+| `_parse_arguments` | function | [`scripts/mcp_call.py:80`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L80) | `def _parse_arguments(raw)` |
+| `_server_command` | function | [`scripts/mcp_call.py:61`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L61) | `def _server_command()` |
+| `main` | function | [`scripts/mcp_call.py:173`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L173) | `def main(argv)` |
 | `_append_methods` | function | [`scripts/migrate_commandsets.py:83`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/migrate_commandsets.py#L83) | `def _append_methods(clean_path, methods)` |
 | `_extract_method_source` | function | [`scripts/migrate_commandsets.py:38`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/migrate_commandsets.py#L38) | `def _extract_method_source(source, method_name)` |
 | `_find_class_end` | function | [`scripts/migrate_commandsets.py:69`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/migrate_commandsets.py#L69) | `def _find_class_end(source_lines)` |
@@ -477,24 +496,5 @@ Previous: [SYMBOLS_p20.md](Agent-SYMBOLS_p20)
 | `__init__` | method | [`skills/aci_planner.py:797`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L797) | `def __init__(self, lessons_file)` |
 | `_archive_plan` | function | [`skills/aci_planner.py:258`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L258) | `def _archive_plan(plan, history_file)` |
 | `_build_parser` | function | [`skills/aci_planner.py:978`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L978) | `def _build_parser()` |
-| `_build_phases_from_llm` | method | [`skills/aci_planner.py:509`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L509) | `def _build_phases_from_llm(self, raw, goal, phase_filter)` |
-| `_build_phases_static` | method | [`skills/aci_planner.py:534`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L534) | `def _build_phases_static(self, goal, phase_filter)` |
-| `_count_blocked` | method | [`skills/aci_planner.py:773`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L773) | `def _count_blocked(self, plan)` |
-| `_count_objectives_by_status` | function | [`skills/aci_planner.py:285`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L285) | `def _count_objectives_by_status(obj_ids, objectives_file)` |
-| `_inject_all_objectives` | method | [`skills/aci_planner.py:562`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L562) | `def _inject_all_objectives(self, plan)` |
-| `_llm_decompose` | function | [`skills/aci_planner.py:335`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L335) | `def _llm_decompose(goal, api_key)` |
-| `_llm_replan` | function | [`skills/aci_planner.py:400`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L400) | `def _llm_replan(plan, reason, api_key)` |
-| `_load_payload` | function | [`skills/aci_planner.py:267`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L267) | `def _load_payload()` |
-| `_load_plan` | function | [`skills/aci_planner.py:245`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L245) | `def _load_plan(plan_file)` |
-| `_load_world_model` | function | [`skills/aci_planner.py:276`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L276) | `def _load_world_model()` |
-| `_now_iso` | function | [`skills/aci_planner.py:231`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L231) | `def _now_iso()` |
-| `_persist_lessons` | method | [`skills/aci_planner.py:852`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L852) | `def _persist_lessons(self, lessons)` |
-| `_save_plan` | function | [`skills/aci_planner.py:235`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L235) | `def _save_plan(plan, plan_file)` |
-| `_sync_phase_statuses` | method | [`skills/aci_planner.py:754`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L754) | `def _sync_phase_statuses(self, plan)` |
-| `_write_objective` | method | [`skills/aci_planner.py:571`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L571) | `def _write_objective(self, text, phase, target)` |
-| `active_phase` | method | [`skills/aci_planner.py:199`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L199) | `def active_phase(self)` |
-| `complete` | method | [`skills/aci_planner.py:741`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L741) | `def complete(self)` |
-| `completion_pct` | method | [`skills/aci_planner.py:207`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L207) | `def completion_pct(self)` |
-| `from_dict` | method | [`skills/aci_planner.py:176`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L176) | `def from_dict(cls, d)` |
 
 Next: [SYMBOLS_p22.md](Agent-SYMBOLS_p22)

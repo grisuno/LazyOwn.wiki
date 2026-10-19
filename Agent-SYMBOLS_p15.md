@@ -1,8 +1,13 @@
-# Symbols (page 15 of 42)
+# Symbols (page 15 of 43)
 Previous: [SYMBOLS_p14.md](Agent-SYMBOLS_p14)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `lazy_activity` | function | [`modules/lazy_bridge.py:123`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L123) | `def lazy_activity(task_id)` |
+| `lazy_assets` | function | [`modules/lazy_bridge.py:99`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L99) | `def lazy_assets()` |
+| `lazy_graph` | function | [`modules/lazy_bridge.py:110`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L110) | `def lazy_graph(task_id)` |
+| `lazy_guard_audit` | function | [`modules/lazy_bridge.py:147`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L147) | `def lazy_guard_audit(task_id)` |
+| `lazy_tasks` | function | [`modules/lazy_bridge.py:88`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L88) | `def lazy_tasks()` |
 | `lazy_traffic` | function | [`modules/lazy_bridge.py:135`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L135) | `def lazy_traffic(task_id)` |
 | `pull_findings_to_lifecycle` | function | [`modules/lazy_bridge.py:286`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L286) | `def pull_findings_to_lifecycle()` |
 | `pull_to_objectives` | function | [`modules/lazy_bridge.py:251`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L251) | `def pull_to_objectives()` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p14.md](Agent-SYMBOLS_p14)
 | `task_llm_chain` | function | [`modules/lazy_loop.py:825`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L825) | `def task_llm_chain(store, task_id)` |
 | `task_node_detail` | method | [`modules/lazy_loop.py:7917`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L7917) | `def task_node_detail(self, task_id, node_id)` |
 | `task_traces` | method | [`modules/lazy_loop.py:7908`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L7908) | `def task_traces(self, task_id, query, limit)` |
-| `templates` | method | [`modules/lazy_loop.py:1707`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L1707) | `def templates(self, limit)` |
-| `trace` | method | [`modules/lazy_loop.py:1475`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L1475) | `def trace(self, intent_id, query, step_id, limit)` |
-| `traffic_search` | function | [`modules/lazy_loop.py:4373`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L4373) | `def traffic_search(query)` |
-| `unbind` | method | [`modules/lazy_loop.py:7195`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L7195) | `def unbind(self, agent, tool)` |
-| `unfolded` | method | [`modules/lazy_loop.py:5830`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L5830) | `def unfolded(self, limit)` |
 
 Next: [SYMBOLS_p16.md](Agent-SYMBOLS_p16)

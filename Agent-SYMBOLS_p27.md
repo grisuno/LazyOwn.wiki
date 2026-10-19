@@ -1,8 +1,27 @@
-# Symbols (page 27 of 42)
+# Symbols (page 27 of 43)
 Previous: [SYMBOLS_p26.md](Agent-SYMBOLS_p26)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `e` | function | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `er` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `es` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `extends` | class | [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L5) | `` |
+| `fn` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
 | `fr` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
 | `g` | function | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
 | `gi` | class | [`static/js/3d-force-graph-1.73.4.min.js:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/3d-force-graph-1.73.4.min.js#L2) | `` |
@@ -477,24 +496,5 @@ Previous: [SYMBOLS_p26.md](Agent-SYMBOLS_p26)
 | `calculatePaddingBoxPath` | function | [`static/js/html2pdf.bundle.min.js:1234`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L1234) | `` |
 | `calculateRadius` | function | [`static/js/html2pdf.bundle.min.js:5323`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L5323) | `` |
 | `calculateRadius` | function | [`static/js/html2pdf.bundle.min.js:5323`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L5323) | `` |
-| `callback` | function | [`static/js/html2pdf.bundle.min.js:5547`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L5547) | `` |
-| `callback` | function | [`static/js/html2pdf.bundle.min.js:5547`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L5547) | `` |
-| `callback` | function | [`static/js/html2pdf.bundle.min.js:5591`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L5591) | `` |
-| `callback` | function | [`static/js/html2pdf.bundle.min.js:5591`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L5591) | `` |
-| `cannotReturnOwn` | function | [`static/js/html2pdf.bundle.min.js:7619`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L7619) | `` |
-| `capitalize` | function | [`static/js/html2pdf.bundle.min.js:4028`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L4028) | `` |
-| `catchExternal` | function | [`static/js/html2pdf.bundle.min.js:9024`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L9024) | `` |
-| `checkPageSize` | function | [`static/js/html2pdf.bundle.min.js:8665`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L8665) | `` |
-| `child` | function | [`static/js/html2pdf.bundle.min.js:854`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L854) | `` |
-| `clip` | function | [`static/js/html2pdf.bundle.min.js:623`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L623) | `` |
-| `cloneCanvasContents` | function | [`static/js/html2pdf.bundle.min.js:6837`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L6837) | `` |
-| `cloneCanvasContents` | function | [`static/js/html2pdf.bundle.min.js:6837`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L6837) | `` |
-| `cloneNode` | function | [`static/js/html2pdf.bundle.min.js:6709`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L6709) | `` |
-| `cloneNode` | function | [`static/js/html2pdf.bundle.min.js:7332`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L7332) | `` |
-| `cloneNode` | function | [`static/js/html2pdf.bundle.min.js:7332`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L7332) | `` |
-| `cloneWindow` | function | [`static/js/html2pdf.bundle.min.js:6990`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L6990) | `` |
-| `clonedChild` | function | [`static/js/html2pdf.bundle.min.js:6570`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L6570) | `` |
-| `codePoints` | function | [`static/js/html2pdf.bundle.min.js:3730`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L3730) | `` |
-| `codePoints` | function | [`static/js/html2pdf.bundle.min.js:3767`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/html2pdf.bundle.min.js#L3767) | `` |
 
 Next: [SYMBOLS_p28.md](Agent-SYMBOLS_p28)

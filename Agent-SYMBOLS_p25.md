@@ -1,8 +1,27 @@
-# Symbols (page 25 of 42)
+# Symbols (page 25 of 43)
 Previous: [SYMBOLS_p24.md](Agent-SYMBOLS_p24)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_gen_evasive_payload` | function | [`skills/mcp_generated_tools.py:2322`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2322) | `def _gen_evasive_payload(arguments, tool_name, _cmd)` |
+| `_gen_event_log` | function | [`skills/mcp_generated_tools.py:2330`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2330) | `def _gen_event_log(arguments, tool_name, _cmd)` |
+| `_gen_evidence` | function | [`skills/mcp_generated_tools.py:2338`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2338) | `def _gen_evidence(arguments, tool_name, _cmd)` |
+| `_gen_evil_ssdp` | function | [`skills/mcp_generated_tools.py:2346`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2346) | `def _gen_evil_ssdp(arguments, tool_name, _cmd)` |
+| `_gen_evilwinrm` | function | [`skills/mcp_generated_tools.py:2354`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2354) | `def _gen_evilwinrm(arguments, tool_name, _cmd)` |
+| `_gen_excelntdonut` | function | [`skills/mcp_generated_tools.py:2362`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2362) | `def _gen_excelntdonut(arguments, tool_name, _cmd)` |
+| `_gen_exe2bin` | function | [`skills/mcp_generated_tools.py:2370`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2370) | `def _gen_exe2bin(arguments, tool_name, _cmd)` |
+| `_gen_exe2donutbin` | function | [`skills/mcp_generated_tools.py:2378`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2378) | `def _gen_exe2donutbin(arguments, tool_name, _cmd)` |
+| `_gen_exfil_auto` | function | [`skills/mcp_generated_tools.py:2386`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2386) | `def _gen_exfil_auto(arguments, tool_name, _cmd)` |
+| `_gen_exfil_discord` | function | [`skills/mcp_generated_tools.py:2394`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2394) | `def _gen_exfil_discord(arguments, tool_name, _cmd)` |
+| `_gen_exfil_dns` | function | [`skills/mcp_generated_tools.py:2402`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2402) | `def _gen_exfil_dns(arguments, tool_name, _cmd)` |
+| `_gen_exfil_gcs` | function | [`skills/mcp_generated_tools.py:2410`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2410) | `def _gen_exfil_gcs(arguments, tool_name, _cmd)` |
+| `_gen_exfil_http` | function | [`skills/mcp_generated_tools.py:2418`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2418) | `def _gen_exfil_http(arguments, tool_name, _cmd)` |
+| `_gen_exfil_s3` | function | [`skills/mcp_generated_tools.py:2426`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2426) | `def _gen_exfil_s3(arguments, tool_name, _cmd)` |
+| `_gen_exfil_start_server` | function | [`skills/mcp_generated_tools.py:2434`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2434) | `def _gen_exfil_start_server(arguments, tool_name, _cmd)` |
+| `_gen_exfil_telegram` | function | [`skills/mcp_generated_tools.py:2442`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2442) | `def _gen_exfil_telegram(arguments, tool_name, _cmd)` |
+| `_gen_exit` | function | [`skills/mcp_generated_tools.py:2450`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2450) | `def _gen_exit(arguments, tool_name, _cmd)` |
+| `_gen_explore` | function | [`skills/mcp_generated_tools.py:2458`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2458) | `def _gen_explore(arguments, tool_name, _cmd)` |
+| `_gen_extract_ports` | function | [`skills/mcp_generated_tools.py:2466`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2466) | `def _gen_extract_ports(arguments, tool_name, _cmd)` |
 | `_gen_extract_yaml` | function | [`skills/mcp_generated_tools.py:2474`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2474) | `def _gen_extract_yaml(arguments, tool_name, _cmd)` |
 | `_gen_eyewitness` | function | [`skills/mcp_generated_tools.py:2482`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2482) | `def _gen_eyewitness(arguments, tool_name, _cmd)` |
 | `_gen_eyewitness_py` | function | [`skills/mcp_generated_tools.py:2490`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2490) | `def _gen_eyewitness_py(arguments, tool_name, _cmd)` |
@@ -477,24 +496,5 @@ Previous: [SYMBOLS_p24.md](Agent-SYMBOLS_p24)
 | `_get_router` | method | [`skills/swan_agent.py:908`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L908) | `def _get_router(self)` |
 | `_get_trainer` | method | [`skills/swan_agent.py:914`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L914) | `def _get_trainer(self)` |
 | `_import_detection_oracle` | function | [`skills/swan_agent.py:118`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L118) | `def _import_detection_oracle()` |
-| `_import_policy` | function | [`skills/swan_agent.py:127`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L127) | `def _import_policy()` |
-| `_import_router` | function | [`skills/swan_agent.py:106`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L106) | `def _import_router()` |
-| `_import_trainer` | function | [`skills/swan_agent.py:112`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L112) | `def _import_trainer()` |
-| `_invoke` | method | [`skills/swan_agent.py:394`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L394) | `def _invoke(self, backend, model, goal, task_type, api_key, timeout)` |
-| `_load_key` | method | [`skills/swan_agent.py:930`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L930) | `def _load_key()` |
-| `_load_payload_key` | method | [`skills/swan_agent.py:452`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L452) | `def _load_payload_key()` |
-| `_next_task_type` | method | [`skills/swan_agent.py:893`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L893) | `def _next_task_type(task_type)` |
-| `_parallel_execute` | method | [`skills/swan_agent.py:778`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L778) | `def _parallel_execute(self, experts, goal, task_type, timeout)` |
-| `_post_execution_update` | method | [`skills/swan_agent.py:827`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L827) | `def _post_execution_update(self, expert_id, task_type, reward, detection_prob, state_key, next_state, candidate_ids...` |
-| `_store_to_hive` | method | [`skills/swan_agent.py:860`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L860) | `def _store_to_hive(self, result, reward, detection_prob)` |
-| `_tools_for_task` | method | [`skills/swan_agent.py:417`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L417) | `def _tools_for_task(task_type)` |
-| `aggregate` | method | [`skills/swan_agent.py:209`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L209) | `def aggregate(self, task_type, goal, votes)` |
-| `aggregate` | method | [`skills/swan_agent.py:264`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L264) | `def aggregate(self, task_type, goal, votes)` |
-| `ensemble_run` | method | [`skills/swan_agent.py:236`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L236) | `def ensemble_run(self, task_type, goal, n_experts, engagement_phase, timeout)` |
-| `ensemble_run` | method | [`skills/swan_agent.py:680`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L680) | `def ensemble_run(self, task_type, goal, n_experts, engagement_phase, timeout)` |
-| `evaluate` | method | [`skills/swan_agent.py:479`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L479) | `def evaluate(self, result, task_type)` |
-| `execute` | method | [`skills/swan_agent.py:351`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L351) | `def execute(self, expert_id, backend, model, goal, task_type, timeout, api_key)` |
-| `get_swan` | function | [`skills/swan_agent.py:1039`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L1039) | `def get_swan(api_key)` |
-| `is_success` | method | [`skills/swan_agent.py:167`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/swan_agent.py#L167) | `def is_success(self)` |
 
 Next: [SYMBOLS_p26.md](Agent-SYMBOLS_p26)

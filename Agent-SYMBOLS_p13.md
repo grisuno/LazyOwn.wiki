@@ -1,8 +1,13 @@
-# Symbols (page 13 of 42)
+# Symbols (page 13 of 43)
 Previous: [SYMBOLS_p12.md](Agent-SYMBOLS_p12)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `DPAPIHarvester` | class | [`modules/dpapi_harvester.py:63`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L63) | `class DPAPIHarvester` |
+| `DPAPIMasterKey` | class | [`modules/dpapi_harvester.py:54`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L54) | `class DPAPIMasterKey` |
+| `__init__` | method | [`modules/dpapi_harvester.py:79`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L79) | `def __init__(self, sessions_dir, masterkey_path)` |
+| `_crack_cookies` | method | [`modules/dpapi_harvester.py:320`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L320) | `def _crack_cookies(self, cookies_path, key, source)` |
+| `_crack_login_data` | method | [`modules/dpapi_harvester.py:286`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L286) | `def _crack_login_data(self, login_db_path, key, source)` |
 | `_extract_sid_from_file` | method | [`modules/dpapi_harvester.py:355`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L355) | `def _extract_sid_from_file(filepath)` |
 | `_harvest_chrome` | method | [`modules/dpapi_harvester.py:143`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L143) | `def _harvest_chrome(self)` |
 | `_harvest_chrome_offline` | method | [`modules/dpapi_harvester.py:188`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L188) | `def _harvest_chrome_offline(self)` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p12.md](Agent-SYMBOLS_p12)
 | `GCPAttackEngine` | class | [`modules/gcp_attacks.py:77`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L77) | `class GCPAttackEngine` |
 | `GCPConfig` | class | [`modules/gcp_attacks.py:57`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L57) | `class GCPConfig` |
 | `__init__` | method | [`modules/gcp_attacks.py:90`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L90) | `def __init__(self, config)` |
-| `cloud_functions_backdoor` | method | [`modules/gcp_attacks.py:144`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L144) | `def cloud_functions_backdoor(self)` |
-| `cloudbuild_abuse` | method | [`modules/gcp_attacks.py:230`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L230) | `def cloudbuild_abuse(self)` |
-| `compute_engine_metadata_exfil` | method | [`modules/gcp_attacks.py:173`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L173) | `def compute_engine_metadata_exfil(self)` |
-| `enumerate_iam_policy` | method | [`modules/gcp_attacks.py:93`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L93) | `def enumerate_iam_policy(self, resource)` |
-| `gcs_enumeration` | method | [`modules/gcp_attacks.py:194`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L194) | `def gcs_enumeration(self)` |
 
 Next: [SYMBOLS_p14.md](Agent-SYMBOLS_p14)

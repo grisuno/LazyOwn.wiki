@@ -1,8 +1,27 @@
-# Symbols (page 33 of 42)
+# Symbols (page 33 of 43)
 Previous: [SYMBOLS_p32.md](Agent-SYMBOLS_p32)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `__init__` | method | [`tests/test_cli_enhancements.py:298`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L298) | `def __init__(self, replies)` |
+| `__init__` | method | [`tests/test_cli_enhancements.py:374`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L374) | `def __init__(self, tmp)` |
+| `do_gobuster` | method | [`tests/test_cli_enhancements.py:355`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L355) | `def do_gobuster(self, _)` |
+| `do_gobuster` | method | [`tests/test_cli_enhancements.py:395`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L395) | `def do_gobuster(self, _)` |
+| `do_lazynmap` | method | [`tests/test_cli_enhancements.py:352`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L352) | `def do_lazynmap(self, _)` |
+| `do_lazynmap` | method | [`tests/test_cli_enhancements.py:392`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L392) | `def do_lazynmap(self, _)` |
+| `emit` | method | [`tests/test_cli_enhancements.py:307`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L307) | `def emit(self, line)` |
+| `fixture_index` | function | [`tests/test_cli_enhancements.py:39`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L39) | `def fixture_index()` |
+| `get_all_commands` | method | [`tests/test_cli_enhancements.py:389`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L389) | `def get_all_commands(self)` |
+| `poutput` | method | [`tests/test_cli_enhancements.py:386`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L386) | `def poutput(self, msg)` |
+| `prompt` | method | [`tests/test_cli_enhancements.py:302`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L302) | `def prompt(self, message, default)` |
+| `test_audit_form_unknown_lists_known` | function | [`tests/test_cli_enhancements.py:429`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L429) | `def test_audit_form_unknown_lists_known(tmp_path)` |
+| `test_audit_fz_command_emits_results` | function | [`tests/test_cli_enhancements.py:399`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L399) | `def test_audit_fz_command_emits_results(tmp_path)` |
+| `test_audit_grep_log_handles_empty_store` | function | [`tests/test_cli_enhancements.py:419`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L419) | `def test_audit_grep_log_handles_empty_store(tmp_path)` |
+| `test_audit_status_tail_reports_no_evidence` | function | [`tests/test_cli_enhancements.py:409`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L409) | `def test_audit_status_tail_reports_no_evidence(tmp_path)` |
+| `test_commands_from_cmd2_shell_extracts_doc_and_aliases` | function | [`tests/test_cli_enhancements.py:359`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L359) | `def test_commands_from_cmd2_shell_extracts_doc_and_aliases()` |
+| `test_completer_addon_lister_used_for_run` | function | [`tests/test_cli_enhancements.py:108`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L108) | `def test_completer_addon_lister_used_for_run()` |
+| `test_completer_filters_by_partial` | function | [`tests/test_cli_enhancements.py:116`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L116) | `def test_completer_filters_by_partial()` |
+| `test_completer_ignores_unknown_command` | function | [`tests/test_cli_enhancements.py:123`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L123) | `def test_completer_ignores_unknown_command()` |
 | `test_completer_set_lists_payload_keys` | function | [`tests/test_cli_enhancements.py:80`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L80) | `def test_completer_set_lists_payload_keys()` |
 | `test_completer_target_lists_targets_and_rhost` | function | [`tests/test_cli_enhancements.py:89`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L89) | `def test_completer_target_lists_targets_and_rhost()` |
 | `test_completer_wordlist_keys_only_when_set` | function | [`tests/test_cli_enhancements.py:101`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_cli_enhancements.py#L101) | `def test_completer_wordlist_keys_only_when_set()` |
@@ -477,24 +496,5 @@ Previous: [SYMBOLS_p32.md](Agent-SYMBOLS_p32)
 | `test_exact_match_different_event` | method | [`tests/test_conditional_hooks_extended.py:81`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_conditional_hooks_extended.py#L81) | `def test_exact_match_different_event(self)` |
 | `test_list_match_case_insensitive` | method | [`tests/test_conditional_hooks_extended.py:73`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_conditional_hooks_extended.py#L73) | `def test_list_match_case_insensitive(self)` |
 | `_AlwaysFail` | class | [`tests/test_console_stdio.py:42`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L42) | `class _AlwaysFail` |
-| `_FailOnce` | class | [`tests/test_console_stdio.py:19`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L19) | `class _FailOnce` |
-| `__init__` | method | [`tests/test_console_stdio.py:22`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L22) | `def __init__(self)` |
-| `fileno` | method | [`tests/test_console_stdio.py:37`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L37) | `def fileno(self)` |
-| `fileno` | method | [`tests/test_console_stdio.py:52`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L52) | `def fileno(self)` |
-| `flush` | method | [`tests/test_console_stdio.py:34`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L34) | `def flush(self)` |
-| `flush` | method | [`tests/test_console_stdio.py:49`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L49) | `def flush(self)` |
-| `test_ensure_blocking_stdio_never_raises` | function | [`tests/test_console_stdio.py:86`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L86) | `def test_ensure_blocking_stdio_never_raises()` |
-| `test_print_error_survives_broken_stdout` | function | [`tests/test_console_stdio.py:78`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L78) | `def test_print_error_survives_broken_stdout(monkeypatch, capsys)` |
-| `test_write_stdout_never_raises` | function | [`tests/test_console_stdio.py:71`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L71) | `def test_write_stdout_never_raises(monkeypatch)` |
-| `test_write_stdout_normal_path` | function | [`tests/test_console_stdio.py:57`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L57) | `def test_write_stdout_normal_path(capsys)` |
-| `test_write_stdout_recovers_after_blocking_error` | function | [`tests/test_console_stdio.py:63`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L63) | `def test_write_stdout_recovers_after_blocking_error(monkeypatch)` |
-| `write` | method | [`tests/test_console_stdio.py:26`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L26) | `def write(self, data)` |
-| `write` | method | [`tests/test_console_stdio.py:45`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_console_stdio.py#L45) | `def write(self, data)` |
-| `test_default_manifest_is_consistent` | function | [`tests/test_contract_manifest.py:19`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_contract_manifest.py#L19) | `def test_default_manifest_is_consistent()` |
-| `test_dotted_symbol_exists_uses_ast_not_import` | function | [`tests/test_contract_manifest.py:47`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_contract_manifest.py#L47) | `def test_dotted_symbol_exists_uses_ast_not_import(tmp_path)` |
-| `test_missing_module_reference_is_reported` | function | [`tests/test_contract_manifest.py:24`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_contract_manifest.py#L24) | `def test_missing_module_reference_is_reported(tmp_path)` |
-| `test_missing_public_import_is_reported` | function | [`tests/test_contract_manifest.py:38`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_contract_manifest.py#L38) | `def test_missing_public_import_is_reported(tmp_path)` |
-| `Bogus` | class | [`tests/test_core.py:262`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_core.py#L262) | `class Bogus` |
-| `Dummy` | class | [`tests/test_core.py:250`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_core.py#L250) | `class Dummy` |
 
 Next: [SYMBOLS_p34.md](Agent-SYMBOLS_p34)

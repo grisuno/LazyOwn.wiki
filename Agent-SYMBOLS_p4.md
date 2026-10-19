@@ -1,8 +1,10 @@
-# Symbols (page 4 of 42)
+# Symbols (page 4 of 43)
 Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `do_sitrep` | method | [`cli/commands/session_ops.py:236`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/session_ops.py#L236) | `def do_sitrep(self, line)` |
+| `do_tasks` | method | [`cli/commands/session_ops.py:186`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/session_ops.py#L186) | `def do_tasks(self, line)` |
 | `do_tenant` | method | [`cli/commands/session_ops.py:317`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/session_ops.py#L317) | `def do_tenant(self, line)` |
 | `do_traces` | method | [`cli/commands/session_ops.py:739`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/session_ops.py#L739) | `def do_traces(self, line)` |
 | `ShellSysCommandSet` | class | [`cli/commands/shellsys.py:23`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/shellsys.py#L23) | `class ShellSysCommandSet(LazyOwnCommandSet)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 | `chain_steps_preview` | method | [`cli/lazy_orchestrator.py:738`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/lazy_orchestrator.py#L738) | `def chain_steps_preview(self, name, limit)` |
 | `command_descriptions` | function | [`cli/lazy_orchestrator.py:125`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/lazy_orchestrator.py#L125) | `def command_descriptions()` |
 | `compose` | method | [`cli/lazy_orchestrator.py:212`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/lazy_orchestrator.py#L212) | `def compose(self)` |
-| `create_playbook_file` | method | [`cli/lazy_orchestrator.py:357`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/lazy_orchestrator.py#L357) | `def create_playbook_file(self, filename, name, description, platforms)` |
-| `delete_playbook_file` | method | [`cli/lazy_orchestrator.py:390`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/lazy_orchestrator.py#L390) | `def delete_playbook_file(self, filename)` |
 
 Next: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)

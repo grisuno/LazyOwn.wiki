@@ -233,6 +233,19 @@ Previous: [KB_modules_p10.md](Agent-KB_modules_p10)
 - Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/logging.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_exploit_bridge.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/chain_registry.py)
 - Imported by: [`cli/commands/redteam_gym.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/redteam_gym.py), [`tests/test_metasploitable_gym.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_metasploitable_gym.py)
 
+## modules/metasploitable_migrations.py
+- Doc: Idempotent migrations for the Metasploitable 2 gym container.
+- Layer: data_access
+- Language: py
+- Symbols:
+  - `Migration` (class, line 65) `class Migration`
+  - `_docker_exec` (function, line 86) `def _docker_exec(container, script, payload, timeout)`
+  - `_core_services_apply` (function, line 116) `def _core_services_apply()`
+  - `build_migrations` (function, line 131) `def build_migrations(subnet)`
+  - `apply_migrations` (function, line 236) `def apply_migrations(container, subnet)`
+- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/safe_exec.py)
+- Imported by: [`cli/commands/lab.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/lab.py), [`tests/test_metasploitable_migrations.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_metasploitable_migrations.py)
+
 ## modules/metrics.py
 - Doc: LazyOwn metrics surface.
 - Layer: utility
@@ -464,30 +477,6 @@ Previous: [KB_modules_p10.md](Agent-KB_modules_p10)
   - `set_service` (method, line 305) `def set_service(self, service)`
   - `set_version` (method, line 308) `def set_version(self, version)`
   - `set_script` (method, line 311) `def set_script(self, script)`
-
-## modules/notify.py
-- Doc: Stateless multi-channel notifier for finding events.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `NotifyConfig` (class, line 15) `class NotifyConfig`
-  - `severity_rank` (function, line 31) `def severity_rank(severity, config)`
-  - `mask_secrets` (function, line 39) `def mask_secrets(text, config)`
-  - `url_allowed` (function, line 57) `def url_allowed(url)`
-  - `post_url_validated` (function, line 145) `def post_url_validated(url, data, timeout)`
-  - `NotifyMessage` (class, line 173) `class NotifyMessage`
-  - `Channel` (class, line 186) `class Channel`
-  - `Notifier` (class, line 204) `class Notifier`
-  - `_addr_denied` (function, line 105) `def _addr_denied(addr)`
-  - `_GuardRedirect` (class, line 158) `class _GuardRedirect(HTTPRedirectHandler)`
-  - `__post_init__` (method, line 198) `def __post_init__(self)`
-  - `__init__` (method, line 207) `def __init__(self, config)`
-  - `should_send` (method, line 215) `def should_send(self, message, channel)`
-  - `render` (method, line 238) `def render(self, message)`
-  - `dispatch` (method, line 244) `def dispatch(self, message, channels)`
-  - `flush_digest` (method, line 260) `def flush_digest(self, max_age_sec)`
-  - `redirect_request` (method, line 159) `def redirect_request(self, req, fp, code, msg, headers, newurl)`
-- Imported by: [`modules/custom_tools.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/custom_tools.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/autonomous_daemon.py), [`static/js/chart.min.js`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/static/js/chart.min.js), [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_autonomous_ops.py), [`tests/test_lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_lazy_loop.py), [`tests/test_security_codeql_batch.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_security_codeql_batch.py)
 
 
 Next: [KB_modules_p12.md](Agent-KB_modules_p12)

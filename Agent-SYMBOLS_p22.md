@@ -1,8 +1,27 @@
-# Symbols (page 22 of 42)
+# Symbols (page 22 of 43)
 Previous: [SYMBOLS_p21.md](Agent-SYMBOLS_p21)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_build_phases_from_llm` | method | [`skills/aci_planner.py:509`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L509) | `def _build_phases_from_llm(self, raw, goal, phase_filter)` |
+| `_build_phases_static` | method | [`skills/aci_planner.py:534`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L534) | `def _build_phases_static(self, goal, phase_filter)` |
+| `_count_blocked` | method | [`skills/aci_planner.py:773`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L773) | `def _count_blocked(self, plan)` |
+| `_count_objectives_by_status` | function | [`skills/aci_planner.py:285`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L285) | `def _count_objectives_by_status(obj_ids, objectives_file)` |
+| `_inject_all_objectives` | method | [`skills/aci_planner.py:562`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L562) | `def _inject_all_objectives(self, plan)` |
+| `_llm_decompose` | function | [`skills/aci_planner.py:335`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L335) | `def _llm_decompose(goal, api_key)` |
+| `_llm_replan` | function | [`skills/aci_planner.py:400`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L400) | `def _llm_replan(plan, reason, api_key)` |
+| `_load_payload` | function | [`skills/aci_planner.py:267`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L267) | `def _load_payload()` |
+| `_load_plan` | function | [`skills/aci_planner.py:245`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L245) | `def _load_plan(plan_file)` |
+| `_load_world_model` | function | [`skills/aci_planner.py:276`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L276) | `def _load_world_model()` |
+| `_now_iso` | function | [`skills/aci_planner.py:231`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L231) | `def _now_iso()` |
+| `_persist_lessons` | method | [`skills/aci_planner.py:852`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L852) | `def _persist_lessons(self, lessons)` |
+| `_save_plan` | function | [`skills/aci_planner.py:235`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L235) | `def _save_plan(plan, plan_file)` |
+| `_sync_phase_statuses` | method | [`skills/aci_planner.py:754`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L754) | `def _sync_phase_statuses(self, plan)` |
+| `_write_objective` | method | [`skills/aci_planner.py:571`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L571) | `def _write_objective(self, text, phase, target)` |
+| `active_phase` | method | [`skills/aci_planner.py:199`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L199) | `def active_phase(self)` |
+| `complete` | method | [`skills/aci_planner.py:741`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L741) | `def complete(self)` |
+| `completion_pct` | method | [`skills/aci_planner.py:207`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L207) | `def completion_pct(self)` |
+| `from_dict` | method | [`skills/aci_planner.py:176`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L176) | `def from_dict(cls, d)` |
 | `from_dict` | method | [`skills/aci_planner.py:221`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L221) | `def from_dict(cls, d)` |
 | `main` | function | [`skills/aci_planner.py:1003`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L1003) | `def main(argv)` |
 | `mcp_aci_plan` | function | [`skills/aci_planner.py:865`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/aci_planner.py#L865) | `def mcp_aci_plan(goal, target, scope, domain, os_hint, phase_filter)` |
@@ -477,24 +496,5 @@ Previous: [SYMBOLS_p21.md](Agent-SYMBOLS_p21)
 | `read` | method | [`skills/hermes-lazyown/hermes_sync.py:49`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/hermes_sync.py#L49) | `def read(self)` |
 | `write` | method | [`skills/hermes-lazyown/hermes_sync.py:37`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/hermes_sync.py#L37) | `def write(self, state)` |
 | `_auto_inject_objective` | function | [`skills/hermes-lazyown/mcp_server.py:611`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L611) | `def _auto_inject_objective(arguments)` |
-| `_auto_loop` | function | [`skills/hermes-lazyown/mcp_server.py:591`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L591) | `def _auto_loop(arguments)` |
-| `_c2_get_beacons` | function | [`skills/hermes-lazyown/mcp_server.py:727`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L727) | `def _c2_get_beacons()` |
-| `_c2_status` | function | [`skills/hermes-lazyown/mcp_server.py:706`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L706) | `def _c2_status()` |
-| `_compact` | function | [`skills/hermes-lazyown/mcp_server.py:92`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L92) | `def _compact(result, phase, tool_name)` |
-| `_core_command_help` | function | [`skills/hermes-lazyown/mcp_server.py:480`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L480) | `def _core_command_help(arguments)` |
-| `_core_run_command` | function | [`skills/hermes-lazyown/mcp_server.py:464`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L464) | `def _core_run_command(arguments)` |
-| `_core_session_init` | function | [`skills/hermes-lazyown/mcp_server.py:395`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L395) | `def _core_session_init(arguments)` |
-| `_core_set_config` | function | [`skills/hermes-lazyown/mcp_server.py:441`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L441) | `def _core_set_config(arguments)` |
-| `_desc` | function | [`skills/hermes-lazyown/mcp_server.py:120`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L120) | `def _desc(base)` |
-| `_get_checkpoint_serializer` | function | [`skills/hermes-lazyown/mcp_server.py:68`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L68) | `def _get_checkpoint_serializer()` |
-| `_get_compactor` | function | [`skills/hermes-lazyown/mcp_server.py:52`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L52) | `def _get_compactor()` |
-| `_get_config` | function | [`skills/hermes-lazyown/mcp_server.py:45`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L45) | `def _get_config()` |
-| `_get_delegation_planner` | function | [`skills/hermes-lazyown/mcp_server.py:82`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L82) | `def _get_delegation_planner()` |
-| `_get_executor` | function | [`skills/hermes-lazyown/mcp_server.py:60`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L60) | `def _get_executor()` |
-| `_get_objective_sync` | function | [`skills/hermes-lazyown/mcp_server.py:75`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L75) | `def _get_objective_sync()` |
-| `_handle_tool` | function | [`skills/hermes-lazyown/mcp_server.py:346`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L346) | `def _handle_tool(name, arguments)` |
-| `_hermes_checkpoint_read` | function | [`skills/hermes-lazyown/mcp_server.py:648`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L648) | `def _hermes_checkpoint_read()` |
-| `_hermes_checkpoint_write` | function | [`skills/hermes-lazyown/mcp_server.py:638`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L638) | `def _hermes_checkpoint_write(arguments)` |
-| `_hermes_delegate_plan` | function | [`skills/hermes-lazyown/mcp_server.py:677`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py#L677) | `def _hermes_delegate_plan(arguments)` |
 
 Next: [SYMBOLS_p23.md](Agent-SYMBOLS_p23)

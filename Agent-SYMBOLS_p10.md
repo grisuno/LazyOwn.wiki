@@ -1,8 +1,10 @@
-# Symbols (page 10 of 42)
+# Symbols (page 10 of 43)
 Previous: [SYMBOLS_p9.md](Agent-SYMBOLS_p9)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `available` | method | [`lazygui/theme/manager.py:68`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazygui/theme/manager.py#L68) | `def available(self)` |
+| `cycle` | method | [`lazygui/theme/manager.py:93`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazygui/theme/manager.py#L93) | `def cycle(self)` |
 | `builtin_palettes` | function | [`lazygui/theme/palettes/__init__.py:23`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazygui/theme/palettes/__init__.py#L23) | `def builtin_palettes()` |
 | `QssBuilder` | class | [`lazygui/theme/qss_builder.py:16`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazygui/theme/qss_builder.py#L16) | `class QssBuilder` |
 | `_font_stack` | method | [`lazygui/theme/qss_builder.py:39`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazygui/theme/qss_builder.py#L39) | `def _font_stack(stack)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p9.md](Agent-SYMBOLS_p9)
 | `query_atomic` | function | [`modules/atomic_enricher.py:232`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_enricher.py#L232) | `def query_atomic(keyword, mitre_id, platform, scope, has_prereqs, complexity, limit, include_command)` |
 | `ExploitCommand` | class | [`modules/atomic_exploit_bridge.py:70`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_exploit_bridge.py#L70) | `class ExploitCommand` |
 | `ExploitSpec` | class | [`modules/atomic_exploit_bridge.py:78`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_exploit_bridge.py#L78) | `class ExploitSpec` |
-| `_ShellSession` | class | [`modules/atomic_exploit_bridge.py:585`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_exploit_bridge.py#L585) | `class _ShellSession` |
-| `__init__` | method | [`modules/atomic_exploit_bridge.py:593`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/atomic_exploit_bridge.py#L593) | `def __init__(self, target, port, sock)` |
 
 Next: [SYMBOLS_p11.md](Agent-SYMBOLS_p11)

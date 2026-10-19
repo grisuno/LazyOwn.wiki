@@ -1,6 +1,38 @@
 # API (page 18 of 23)
 Previous: [API_p17.md](Agent-API_p17)
 
+## plugins/init_plugins.lua
+- `load_plugin` (function) [`plugins/init_plugins.lua:6`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/init_plugins.lua#L6)
+
+## plugins/kerberos_harvest.lua
+- `kerberos_harvest` (function) [`plugins/kerberos_harvest.lua:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/kerberos_harvest.lua#L1)
+
+## plugins/lolbas_certutil_download_exec.lua
+- `write_file` (function) [`plugins/lolbas_certutil_download_exec.lua:5`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/lolbas_certutil_download_exec.lua#L5)
+- `read_file` (function) [`plugins/lolbas_certutil_download_exec.lua:13`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/lolbas_certutil_download_exec.lua#L13)
+- `xor_data` (function) [`plugins/lolbas_certutil_download_exec.lua:21`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/lolbas_certutil_download_exec.lua#L21)
+
+## plugins/lolbas_certutil_exe.lua
+- `run_msfvenom` (function) [`plugins/lolbas_certutil_exe.lua:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/lolbas_certutil_exe.lua#L2)
+
+## plugins/lolbas_wmic_xsl_execution.lua
+- `write_file` (function) [`plugins/lolbas_wmic_xsl_execution.lua:4`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/lolbas_wmic_xsl_execution.lua#L4)
+
+## plugins/parse_nmap_with_xmlstarlet.lua
+- `parse_nmap_with_xmlstarlet` (function) [`plugins/parse_nmap_with_xmlstarlet.lua:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/parse_nmap_with_xmlstarlet.lua#L1)
+
+## plugins/run_nuclei_on_nmap_files.lua
+- `run_nuclei_on_nmap_files` (function) [`plugins/run_nuclei_on_nmap_files.lua:1`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/run_nuclei_on_nmap_files.lua#L1)
+
+## plugins/run_python_rev_c2.lua
+- `run_python_rev_c2` (function) [`plugins/run_python_rev_c2.lua:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/run_python_rev_c2.lua#L2)
+
+## plugins/rundll32_sct_from_url.lua
+- `write_file` (function) [`plugins/rundll32_sct_from_url.lua:4`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/rundll32_sct_from_url.lua#L4)
+- `read_file` (function) [`plugins/rundll32_sct_from_url.lua:12`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/rundll32_sct_from_url.lua#L12)
+- `base64_encode` (function) [`plugins/rundll32_sct_from_url.lua:22`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/rundll32_sct_from_url.lua#L22)
+- `generate_sct` (function) [`plugins/rundll32_sct_from_url.lua:58`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/rundll32_sct_from_url.lua#L58)
+
 ## plugins/validate_shellcode.lua
 - `hex_to_bytes` (function) [`plugins/validate_shellcode.lua:2`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/validate_shellcode.lua#L2)
 - `esc_hex_to_bytes` (function) [`plugins/validate_shellcode.lua:21`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/plugins/validate_shellcode.lua#L21)
@@ -147,6 +179,10 @@ Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/a
 - `patch_opencode` (function) [`scripts/lazy_opencode_config.py:46`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/lazy_opencode_config.py#L46) `def patch_opencode(set_default, host)` -- Merge the llamacpp provider into the opencode config.
 - `patch_hermes` (function) [`scripts/lazy_opencode_config.py:93`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/lazy_opencode_config.py#L93) `def patch_hermes(host)` -- Point the hermes config at the local llama.cpp server.
 - `main` (function) [`scripts/lazy_opencode_config.py:150`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/lazy_opencode_config.py#L150) `def main(argv)` -- CLI entry: ``--target opencode|hermes|both [--set-default]``.
+
+## scripts/mcp_call.py
+- `_ToolAnswer.__init__` (method) [`scripts/mcp_call.py:46`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L46) `def __init__(self, text, is_error)`
+- `main` (function) [`scripts/mcp_call.py:173`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py#L173) `def main(argv)` -- Parse the CLI, execute one MCP tool and print its answer.
 
 ## scripts/migrate_commandsets.py
 - `merge_phase` (function) [`scripts/migrate_commandsets.py:117`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/migrate_commandsets.py#L117) `def merge_phase(phase, dry_run)` -- Merge one phase's migrated methods into its clean file.
@@ -455,41 +491,6 @@ Imported by: [`cli/commands/daemon_ctl.py`](https://github.com/grisuno/LazyOwn/b
 - `DaemonControl.target_in_focus` (method) [`skills/daemon_control.py:386`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_control.py#L386) `def target_in_focus(self, target)` -- Return ``True`` when no focus is configured or ``target`` is in focus.
 - `wait_for_decision` (function) [`skills/daemon_control.py:394`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_control.py#L394) `def wait_for_decision(control, action)` -- Block until the operator decides or the TTL expires.
 - `wait_until_unpaused` (function) [`skills/daemon_control.py:445`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_control.py#L445) `def wait_until_unpaused(control)` -- Block while the daemon is paused, returning when it resumes.
-
-## skills/daemon_health.py
-Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2.py)
-- `is_daemon_alive` (function) [`skills/daemon_health.py:36`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L36) `def is_daemon_alive(timeout)` -- Check whether the autonomous daemon wrote a heartbeat recently.
-- `daemon_status` (function) [`skills/daemon_health.py:58`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L58) `def daemon_status(timeout)` -- Return the full daemon health snapshot.
-- `DaemonHealth.__init__` (method) [`skills/daemon_health.py:102`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L102) `def __init__(self, interval, health_file)`
-- `DaemonHealth.error_count` (method) [`skills/daemon_health.py:114`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L114) `def error_count(self)`
-- `DaemonHealth.error_count` (method) [`skills/daemon_health.py:119`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L119) `def error_count(self, value)`
-- `DaemonHealth.phase` (method) [`skills/daemon_health.py:124`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L124) `def phase(self)`
-- `DaemonHealth.phase` (method) [`skills/daemon_health.py:129`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L129) `def phase(self, value)`
-- `DaemonHealth.start` (method) [`skills/daemon_health.py:155`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L155) `def start(self)` -- Launch the heartbeat thread.
-- `DaemonHealth.stop` (method) [`skills/daemon_health.py:164`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L164) `def stop(self)` -- Stop the heartbeat thread.
-- `DaemonHealth.record_error` (method) [`skills/daemon_health.py:175`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L175) `def record_error(self)` -- Increment the error counter.
-- `DaemonHealth.set_phase` (method) [`skills/daemon_health.py:180`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L180) `def set_phase(self, phase)` -- Update the current daemon phase.
-- `DaemonHealth.increment_cycles` (method) [`skills/daemon_health.py:185`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/daemon_health.py#L185) `def increment_cycles(self)` -- Increment the completed cycles counter.
-
-## skills/heartbeat.py
-Depends on: [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/event_engine.py), [`modules/session_state.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_state.py), [`modules/timeline_narrator.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/timeline_narrator.py)
-- `write_pid` (function) [`skills/heartbeat.py:53`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/heartbeat.py#L53) `def write_pid()`
-- `clear_pid` (function) [`skills/heartbeat.py:57`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/heartbeat.py#L57) `def clear_pid()`
-- `is_running` (function) [`skills/heartbeat.py:62`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/heartbeat.py#L62) `def is_running()` -- Return (is_running, pid).
-- `run_loop` (function) [`skills/heartbeat.py:74`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/heartbeat.py#L74) `def run_loop(interval, once)`
-- `main` (function) [`skills/heartbeat.py:127`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/heartbeat.py#L127) `def main()`
-
-## skills/hermes-lazyown/claudemd_rules.py
-Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/constants.py)
-Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/mcp_server.py)
-- `RuleSetBuilder.__init__` (method) [`skills/hermes-lazyown/claudemd_rules.py:24`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/claudemd_rules.py#L24) `def __init__(self)`
-- `RuleSetBuilder.with_phase` (method) [`skills/hermes-lazyown/claudemd_rules.py:31`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/claudemd_rules.py#L31) `def with_phase(self, phase)` -- Set the current engagement phase.
-- `RuleSetBuilder.with_target` (method) [`skills/hermes-lazyown/claudemd_rules.py:36`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/claudemd_rules.py#L36) `def with_target(self, rhost)` -- Set the active target IP.
-- `RuleSetBuilder.with_services` (method) [`skills/hermes-lazyown/claudemd_rules.py:41`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/claudemd_rules.py#L41) `def with_services(self, services)` -- Set discovered services (e.g., ['http:80', 'smb:445']).
-- `RuleSetBuilder.with_creds` (method) [`skills/hermes-lazyown/claudemd_rules.py:46`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/claudemd_rules.py#L46) `def with_creds(self, found)` -- Set whether credentials have been discovered.
-- `RuleSetBuilder.with_hermes` (method) [`skills/hermes-lazyown/claudemd_rules.py:51`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/claudemd_rules.py#L51) `def with_hermes(self, is_hermes)` -- Set whether running inside a Hermes session.
-- `RuleSetBuilder.build` (method) [`skills/hermes-lazyown/claudemd_rules.py:56`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/claudemd_rules.py#L56) `def build(self)` -- Build and return the complete rule set markdown.
-- `generate_rules` (function) [`skills/hermes-lazyown/claudemd_rules.py:185`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/hermes-lazyown/claudemd_rules.py#L185) `def generate_rules(phase, rhost, services, creds_found, is_hermes)` -- Convenience function: build a rule set from parameters.
 
 
 Next: [API_p19.md](Agent-API_p19)

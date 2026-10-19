@@ -20,7 +20,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`modules/lazywps.sh`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazywps.sh) | - | modules | 1 | 0 |
 | [`modules/legacy/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/legacy/__init__.py) | Backward-compatibility shims for deprecated scripts. | misc | 0 | 0 |
 | [`modules/lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lesson_ingestor.py) | Lesson ingestion bridge between EpisodeReflectionEngine and MoERouter. | modules | 11 | 2 |
-| [`modules/lilsplunky.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py) | Author: Your Name Email: youremail@example.com Creation Date: 14/04/2025 License: GPL v3... | modules | 14 | 0 |
+| [`modules/lilsplunky.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py) | Author: Your Name Email: youremail@example.com Creation Date: 14/04/2025 License: AGPL v3... | modules | 14 | 0 |
 | [`modules/linux_advanced_payloads.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/linux_advanced_payloads.py) | Advanced Linux payloads — LD_PRELOAD rootkits, eBPF, PAM backdoors, kernel implants. | modules | 17 | 1 |
 | [`modules/listener_manager.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/listener_manager.py) | Multi-listener manager for LazyOwn C2. | modules | 22 | 2 |
 | [`modules/live_surface.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/live_surface.py) | Live attack-surface graph derived from the world model. | modules | 7 | 3 |
@@ -41,6 +41,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`modules/memory_embeddings.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/memory_embeddings.py) | Hashing-trick text embeddings for episodic memory recall. | modules | 7 | 2 |
 | [`modules/memory_store.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/memory_store.py) | — Episodic memory for the LazyOwn auto_loop. | modules | 38 | 3 |
 | [`modules/metasploitable_gym.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_gym.py) | Metasploitable 2 gym catalogue loader and matrix validator. | modules | 9 | 2 |
+| [`modules/metasploitable_migrations.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metasploitable_migrations.py) | Idempotent migrations for the Metasploitable 2 gym container. | modules | 5 | 2 |
 | [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/metrics.py) | LazyOwn metrics surface. | modules | 24 | 6 |
 | [`modules/mfa_bypass.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/mfa_bypass.py) | MFA Bypass Toolkit — techniques for circumventing multi-factor authentication. | modules | 10 | 1 |
 | [`modules/mkcloudflaretunnel.sh`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/mkcloudflaretunnel.sh) | Download cloudflared and create a tunnel to localhost on a specified port. | modules | 0 | 0 |
@@ -200,6 +201,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`scripts/lazy_llamacpp_setup.sh`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/lazy_llamacpp_setup.sh) | — one-time local LLM setup for LazyOwn users. | scripts | 1 | 0 |
 | [`scripts/lazy_msf_lab.sh`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/lazy_msf_lab.sh) | — Metasploitable2 smoke lab manager for LazyOwn. | scripts | 0 | 0 |
 | [`scripts/lazy_opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/lazy_opencode_config.py) | Patch operator agent configs to use the Lazy llama.cpp server. | scripts | 6 | 1 |
+| [`scripts/mcp_call.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py) | Call one LazyOwn MCP tool over stdio and print its text content. | scripts | 9 | 0 |
 | [`scripts/migrate_commandsets.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/migrate_commandsets.py) | Merge _migrated.py CommandSet methods into clean phase modules. | scripts | 6 | 0 |
 | [`scripts/migrate_lazyown.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/migrate_lazyown.py) | Staged migration script: extract do_* methods from lazyown.py into cli/commands/. | scripts | 6 | 1 |
 | [`scripts/mutate.sh`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mutate.sh) | Mutation gate for LazyOwn. | scripts | 3 | 0 |
@@ -494,7 +496,5 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tests/test_loop_llm_resilience.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_loop_llm_resilience.py) | LLM retry layers, wall-clock settle, stall-guard (lazy 0.3.8/0.3.9 parity). | tests | 18 | 0 |
 | [`tests/test_loop_mentions.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_loop_mentions.py) | Lazy mentions multi-type search and scroll pagination. | tests | 2 | 0 |
 | [`tests/test_loop_nmap_guard.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_loop_nmap_guard.py) | Loop guardrails: command repair and bounded scanning retests. | tests | 8 | 0 |
-| [`tests/test_loop_progress.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_loop_progress.py) | Loop milestone panel: inferred stage states stay honest. | tests | 11 | 0 |
-| [`tests/test_loop_scope_traffic_evidence.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_loop_scope_traffic_evidence.py) | Scope ownership, port-aware traffic search, role-based evidences (lazy parity). | tests | 7 | 0 |
 
 Next: [INDEX_p3.md](Agent-INDEX_p3)

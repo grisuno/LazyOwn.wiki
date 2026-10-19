@@ -1,8 +1,10 @@
-# Symbols (page 5 of 42)
+# Symbols (page 5 of 43)
 Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `create_playbook_file` | method | [`cli/lazy_orchestrator.py:357`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/lazy_orchestrator.py#L357) | `def create_playbook_file(self, filename, name, description, platforms)` |
+| `delete_playbook_file` | method | [`cli/lazy_orchestrator.py:390`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/lazy_orchestrator.py#L390) | `def delete_playbook_file(self, filename)` |
 | `discover_shell_commands` | function | [`cli/lazy_orchestrator.py:92`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/lazy_orchestrator.py#L92) | `def discover_shell_commands()` |
 | `generate_chain` | method | [`cli/lazy_orchestrator.py:766`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/lazy_orchestrator.py#L766) | `def generate_chain(self, playbook_key)` |
 | `gym_preview` | method | [`cli/lazy_orchestrator.py:518`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/lazy_orchestrator.py#L518) | `def gym_preview(self, gym_id, limit)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `SessionFindingSource` | class | [`cli/status_bar.py:319`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py#L319) | `class SessionFindingSource` |
 | `StatusBarConfig` | class | [`cli/status_bar.py:41`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py#L41) | `class StatusBarConfig` |
 | `StatusBarManager` | class | [`cli/status_bar.py:744`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py#L744) | `class StatusBarManager` |
-| `StatusBarRenderer` | class | [`cli/status_bar.py:656`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py#L656) | `class StatusBarRenderer` |
-| `StatusContext` | class | [`cli/status_bar.py:127`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/status_bar.py#L127) | `class StatusContext` |
 
 Next: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)

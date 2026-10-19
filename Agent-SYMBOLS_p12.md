@@ -1,8 +1,13 @@
-# Symbols (page 12 of 42)
+# Symbols (page 12 of 43)
 Previous: [SYMBOLS_p11.md](Agent-SYMBOLS_p11)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `register_loot_event` | function | [`modules/c2_surfaces.py:184`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/c2_surfaces.py#L184) | `def register_loot_event(name, path_glob, description, event_config)` |
+| `severity_to_risk` | function | [`modules/c2_surfaces.py:251`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/c2_surfaces.py#L251) | `def severity_to_risk(severity)` |
+| `days_in_month` | function | [`modules/cal.sh:14`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/cal.sh#L14) | `` |
+| `first_day_of_month` | function | [`modules/cal.sh:31`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/cal.sh#L31) | `` |
+| `is_leap_year` | function | [`modules/cal.sh:4`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/cal.sh#L4) | `` |
 | `Chain` | class | [`modules/chain_registry.py:88`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/chain_registry.py#L88) | `class Chain` |
 | `ChainStep` | class | [`modules/chain_registry.py:55`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/chain_registry.py#L55) | `class ChainStep` |
 | `_eval` | function | [`modules/chain_registry.py:237`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/chain_registry.py#L237) | `def _eval(node)` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p11.md](Agent-SYMBOLS_p11)
 | `to_format` | method | [`modules/dotnet_payload.py:520`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dotnet_payload.py#L520) | `def to_format(self, data, fmt)` |
 | `DATA_BLOB` | class | [`modules/dpapi_harvester.py:160`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L160) | `class DATA_BLOB(Structure)` |
 | `DPAPICredential` | class | [`modules/dpapi_harvester.py:44`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L44) | `class DPAPICredential` |
-| `DPAPIHarvester` | class | [`modules/dpapi_harvester.py:63`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L63) | `class DPAPIHarvester` |
-| `DPAPIMasterKey` | class | [`modules/dpapi_harvester.py:54`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L54) | `class DPAPIMasterKey` |
-| `__init__` | method | [`modules/dpapi_harvester.py:79`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L79) | `def __init__(self, sessions_dir, masterkey_path)` |
-| `_crack_cookies` | method | [`modules/dpapi_harvester.py:320`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L320) | `def _crack_cookies(self, cookies_path, key, source)` |
-| `_crack_login_data` | method | [`modules/dpapi_harvester.py:286`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/dpapi_harvester.py#L286) | `def _crack_login_data(self, login_db_path, key, source)` |
 
 Next: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)

@@ -1,8 +1,13 @@
-# Symbols (page 14 of 42)
+# Symbols (page 14 of 43)
 Previous: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `cloud_functions_backdoor` | method | [`modules/gcp_attacks.py:144`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L144) | `def cloud_functions_backdoor(self)` |
+| `cloudbuild_abuse` | method | [`modules/gcp_attacks.py:230`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L230) | `def cloudbuild_abuse(self)` |
+| `compute_engine_metadata_exfil` | method | [`modules/gcp_attacks.py:173`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L173) | `def compute_engine_metadata_exfil(self)` |
+| `enumerate_iam_policy` | method | [`modules/gcp_attacks.py:93`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L93) | `def enumerate_iam_policy(self, resource)` |
+| `gcs_enumeration` | method | [`modules/gcp_attacks.py:194`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L194) | `def gcs_enumeration(self)` |
 | `organization_escalation` | method | [`modules/gcp_attacks.py:261`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L261) | `def organization_escalation(self)` |
 | `service_account_impersonation` | method | [`modules/gcp_attacks.py:119`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L119) | `def service_account_impersonation(self)` |
 | `summary` | method | [`modules/gcp_attacks.py:297`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/gcp_attacks.py#L297) | `def summary(self)` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)
 | `_read_new_traffic` | function | [`modules/lazy_bridge.py:314`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L314) | `def _read_new_traffic(path, offset)` |
 | `_record_sync` | function | [`modules/lazy_bridge.py:545`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L545) | `def _record_sync(action, summary)` |
 | `bridge_status` | function | [`modules/lazy_bridge.py:159`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L159) | `def bridge_status()` |
-| `lazy_activity` | function | [`modules/lazy_bridge.py:123`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L123) | `def lazy_activity(task_id)` |
-| `lazy_assets` | function | [`modules/lazy_bridge.py:99`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L99) | `def lazy_assets()` |
-| `lazy_graph` | function | [`modules/lazy_bridge.py:110`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L110) | `def lazy_graph(task_id)` |
-| `lazy_guard_audit` | function | [`modules/lazy_bridge.py:147`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L147) | `def lazy_guard_audit(task_id)` |
-| `lazy_tasks` | function | [`modules/lazy_bridge.py:88`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_bridge.py#L88) | `def lazy_tasks()` |
 
 Next: [SYMBOLS_p15.md](Agent-SYMBOLS_p15)

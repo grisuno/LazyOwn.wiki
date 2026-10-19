@@ -2,6 +2,7 @@
 Previous: [ARCHITECTURE_p6.md](Agent-ARCHITECTURE_p6)
 
 ## External Imports (continued)
+- [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/phishing_orchestrator.py) -> __future__, base64, dataclasses, email.mime.multipart, email.mime.text, hashlib, hmac, json, pathlib, random, smtplib, ssl, subprocess, time, typing, uuid
 - [`modules/pipeline_engine.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/pipeline_engine.py) -> __future__, abc, builtins, collections.abc, contextlib, dataclasses, datetime, io, json, os, pathlib, re, shutil, threading, typing, uuid, yaml
 - [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/planner.py) -> __future__, dataclasses, pathlib, re
 - [`modules/playbook_admin.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/playbook_admin.py) -> __future__, dataclasses, os, pathlib, re, typing, yaml
@@ -94,6 +95,7 @@ Previous: [ARCHITECTURE_p6.md](Agent-ARCHITECTURE_p6)
 - [`scripts/generate_sbom.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/generate_sbom.py) -> __future__, argparse, datetime, hashlib, json, pathlib, re
 - [`scripts/journal.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/journal.py) -> __future__, argparse, collections.abc, dataclasses, json, pathlib, subprocess, sys
 - [`scripts/lazy_opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/lazy_opencode_config.py) -> __future__, argparse, json, pathlib, shutil, time, yaml
+- [`scripts/mcp_call.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mcp_call.py) -> __future__, argparse, asyncio, dataclasses, json, mcp, mcp.client.stdio, pathlib, sys
 - [`scripts/migrate_commandsets.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/migrate_commandsets.py) -> __future__, argparse, ast, os, sys
 - [`scripts/migrate_lazyown.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/migrate_lazyown.py) -> __future__, ast, pathlib, re, sys
 - [`scripts/mutation_gate.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/scripts/mutation_gate.py) -> __future__, argparse, pathlib, subprocess, sys
@@ -368,6 +370,7 @@ Previous: [ARCHITECTURE_p6.md](Agent-ARCHITECTURE_p6)
 - [`tests/test_mcp_recommender_embed.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_mcp_recommender_embed.py) -> __future__, importlib.util, pathlib
 - [`tests/test_memory_semantics.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_memory_semantics.py) -> __future__, pathlib, pytest, time
 - [`tests/test_metasploitable_gym.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_metasploitable_gym.py) -> __future__, yaml
+- [`tests/test_metasploitable_migrations.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_metasploitable_migrations.py) -> __future__, pytest
 - [`tests/test_metrics.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_metrics.py) -> __future__, datetime, json, pathlib, pytest, sys, threading
 - [`tests/test_metrics_aware_selector.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_metrics_aware_selector.py) -> __future__, json, pathlib, skills, sys, typing
 - [`tests/test_migrate_lazyown_generator.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_migrate_lazyown_generator.py) -> __future__, ast

@@ -1,8 +1,18 @@
-# Symbols (page 20 of 42)
+# Symbols (page 20 of 43)
 Previous: [SYMBOLS_p19.md](Agent-SYMBOLS_p19)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `CampaignTask` | class | [`modules/session_reader.py:74`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L74) | `class CampaignTask` |
+| `CommandOutputReader` | class | [`modules/session_reader.py:193`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L193) | `class CommandOutputReader(AbstractReader)` |
+| `DiscoveredHostReader` | class | [`modules/session_reader.py:214`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L214) | `class DiscoveredHostReader(AbstractReader)` |
+| `ImplantCSVReader` | class | [`modules/session_reader.py:137`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L137) | `class ImplantCSVReader(AbstractReader)` |
+| `ImplantRecord` | class | [`modules/session_reader.py:39`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L39) | `class ImplantRecord` |
+| `SessionAggregator` | class | [`modules/session_reader.py:313`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L313) | `class SessionAggregator` |
+| `SessionSummary` | class | [`modules/session_reader.py:85`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L85) | `class SessionSummary` |
+| `TaskReader` | class | [`modules/session_reader.py:232`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L232) | `class TaskReader(AbstractReader)` |
+| `TaskWriter` | class | [`modules/session_reader.py:257`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L257) | `class TaskWriter` |
+| `__init__` | method | [`modules/session_reader.py:260`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L260) | `def __init__(self, sessions_dir)` |
 | `__init__` | method | [`modules/session_reader.py:319`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L319) | `def __init__(self, implant_reader, output_reader, host_reader, task_reader)` |
 | `active_client_ids` | method | [`modules/session_reader.py:94`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L94) | `def active_client_ids(self)` |
 | `aggregate` | method | [`modules/session_reader.py:331`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/session_reader.py#L331) | `def aggregate(self, sessions_dir)` |
@@ -486,15 +496,5 @@ Previous: [SYMBOLS_p19.md](Agent-SYMBOLS_p19)
 | `ensure_pid_file_exists` | function | [`modules/win_rootkit/backup.c:86`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/backup.c#L86) | `void ensure_pid_file_exists()` |
 | `handle_client` | function | [`modules/win_rootkit/backup.c:204`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/backup.c#L204) | `DWORD WINAPI handle_client(LPVOID client_socket)` |
 | `infect_command` | function | [`modules/win_rootkit/backup.c:179`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/backup.c#L179) | `void infect_command()` |
-| `main` | function | [`modules/win_rootkit/backup.c:540`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/backup.c#L540) | `int main()` |
-| `monitor_shell` | function | [`modules/win_rootkit/backup.c:430`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/backup.c#L430) | `DWORD WINAPI monitor_shell(LPVOID data)` |
-| `DllMain` | function | [`modules/win_rootkit/mrhyde.c:272`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L272) | `BOOL APIENTRY DllMain(HMODULE hModule, DWORD ul_reason_for_call, LPVOID lpReserved)` |
-| `FILE_HIDE_PATH` | macro | [`modules/win_rootkit/mrhyde.c:9`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L9) | `#define FILE_HIDE_PATH` |
-| `FindProcessId` | function | [`modules/win_rootkit/mrhyde.c:89`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L89) | `DWORD FindProcessId(const char* processName)` |
-| `HideProcessByPID` | function | [`modules/win_rootkit/mrhyde.c:115`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L115) | `void HideProcessByPID(DWORD pid)` |
-| `HookFunctions` | function | [`modules/win_rootkit/mrhyde.c:222`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L222) | `void HookFunctions()` |
-| `HookedCreateToolhelp32Snapshot` | function | [`modules/win_rootkit/mrhyde.c:189`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L189) | `HANDLE WINAPI HookedCreateToolhelp32Snapshot(DWORD dwFlags, DWORD th32ProcessID)` |
-| `HookedFindFirstFile` | function | [`modules/win_rootkit/mrhyde.c:171`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L171) | `HANDLE WINAPI HookedFindFirstFile(LPCSTR lpFileName, LPWIN32_FIND_DATA lpFindFileData)` |
-| `HookedFindNextFile` | function | [`modules/win_rootkit/mrhyde.c:180`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/win_rootkit/mrhyde.c#L180) | `BOOL WINAPI HookedFindNextFile(HANDLE hFindFile, LPWIN32_FIND_DATA lpFindFileData)` |
 
 Next: [SYMBOLS_p21.md](Agent-SYMBOLS_p21)

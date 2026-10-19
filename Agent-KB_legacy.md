@@ -145,7 +145,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
 - Imported by: [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/llm_adapter.py), [`tests/test_c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/tests/test_c2_surfaces.py)
 
 ## contrib/legacy/lazydisassebler.py
-- Doc: Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Date: 14/04/2025 Licencia: GPL v3...
+- Doc: Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Date: 14/04/2025 Licencia: AGPL...
 - Layer: utility
 - Language: py
 - Symbols:

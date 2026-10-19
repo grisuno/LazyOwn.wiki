@@ -1,8 +1,27 @@
-# Symbols (page 24 of 42)
+# Symbols (page 24 of 43)
 Previous: [SYMBOLS_p23.md](Agent-SYMBOLS_p23)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_isolated_runner` | function | [`skills/lazyown_mcp.py:13007`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L13007) | `def _isolated_runner(cmd)` |
+| `_launch` | function | [`skills/lazyown_mcp.py:12571`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L12571) | `def _launch()` |
+| `_load` | function | [`skills/lazyown_mcp.py:82`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L82) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:100`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L100) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:115`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L115) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:126`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L126) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:173`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L173) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:184`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L184) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:194`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L194) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:212`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L212) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:232`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L232) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:243`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L243) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:253`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L253) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:270`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L270) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:298`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L298) | `def _load(ns)` |
+| `_load` | function | [`skills/lazyown_mcp.py:318`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L318) | `def _load(ns)` |
+| `_load_category_command_map` | function | [`skills/lazyown_mcp.py:469`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L469) | `def _load_category_command_map()` |
+| `_load_crons` | function | [`skills/lazyown_mcp.py:12109`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L12109) | `def _load_crons()` |
+| `_load_payload` | function | [`skills/lazyown_mcp.py:516`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L516) | `def _load_payload()` |
 | `_make_text` | function | [`skills/lazyown_mcp.py:648`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L648) | `def _make_text(tool_name, content)` |
 | `_mark_task_done` | function | [`skills/lazyown_mcp.py:9402`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L9402) | `def _mark_task_done(task_id, outcome)` |
 | `_mcp_executor` | function | [`skills/lazyown_mcp.py:10646`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/lazyown_mcp.py#L10646) | `def _mcp_executor(command, target)` |
@@ -477,24 +496,5 @@ Previous: [SYMBOLS_p23.md](Agent-SYMBOLS_p23)
 | `_gen_eternal` | function | [`skills/mcp_generated_tools.py:2298`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2298) | `def _gen_eternal(arguments, tool_name, _cmd)` |
 | `_gen_evasion` | function | [`skills/mcp_generated_tools.py:2306`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2306) | `def _gen_evasion(arguments, tool_name, _cmd)` |
 | `_gen_evasive` | function | [`skills/mcp_generated_tools.py:2314`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2314) | `def _gen_evasive(arguments, tool_name, _cmd)` |
-| `_gen_evasive_payload` | function | [`skills/mcp_generated_tools.py:2322`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2322) | `def _gen_evasive_payload(arguments, tool_name, _cmd)` |
-| `_gen_event_log` | function | [`skills/mcp_generated_tools.py:2330`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2330) | `def _gen_event_log(arguments, tool_name, _cmd)` |
-| `_gen_evidence` | function | [`skills/mcp_generated_tools.py:2338`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2338) | `def _gen_evidence(arguments, tool_name, _cmd)` |
-| `_gen_evil_ssdp` | function | [`skills/mcp_generated_tools.py:2346`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2346) | `def _gen_evil_ssdp(arguments, tool_name, _cmd)` |
-| `_gen_evilwinrm` | function | [`skills/mcp_generated_tools.py:2354`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2354) | `def _gen_evilwinrm(arguments, tool_name, _cmd)` |
-| `_gen_excelntdonut` | function | [`skills/mcp_generated_tools.py:2362`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2362) | `def _gen_excelntdonut(arguments, tool_name, _cmd)` |
-| `_gen_exe2bin` | function | [`skills/mcp_generated_tools.py:2370`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2370) | `def _gen_exe2bin(arguments, tool_name, _cmd)` |
-| `_gen_exe2donutbin` | function | [`skills/mcp_generated_tools.py:2378`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2378) | `def _gen_exe2donutbin(arguments, tool_name, _cmd)` |
-| `_gen_exfil_auto` | function | [`skills/mcp_generated_tools.py:2386`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2386) | `def _gen_exfil_auto(arguments, tool_name, _cmd)` |
-| `_gen_exfil_discord` | function | [`skills/mcp_generated_tools.py:2394`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2394) | `def _gen_exfil_discord(arguments, tool_name, _cmd)` |
-| `_gen_exfil_dns` | function | [`skills/mcp_generated_tools.py:2402`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2402) | `def _gen_exfil_dns(arguments, tool_name, _cmd)` |
-| `_gen_exfil_gcs` | function | [`skills/mcp_generated_tools.py:2410`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2410) | `def _gen_exfil_gcs(arguments, tool_name, _cmd)` |
-| `_gen_exfil_http` | function | [`skills/mcp_generated_tools.py:2418`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2418) | `def _gen_exfil_http(arguments, tool_name, _cmd)` |
-| `_gen_exfil_s3` | function | [`skills/mcp_generated_tools.py:2426`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2426) | `def _gen_exfil_s3(arguments, tool_name, _cmd)` |
-| `_gen_exfil_start_server` | function | [`skills/mcp_generated_tools.py:2434`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2434) | `def _gen_exfil_start_server(arguments, tool_name, _cmd)` |
-| `_gen_exfil_telegram` | function | [`skills/mcp_generated_tools.py:2442`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2442) | `def _gen_exfil_telegram(arguments, tool_name, _cmd)` |
-| `_gen_exit` | function | [`skills/mcp_generated_tools.py:2450`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2450) | `def _gen_exit(arguments, tool_name, _cmd)` |
-| `_gen_explore` | function | [`skills/mcp_generated_tools.py:2458`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2458) | `def _gen_explore(arguments, tool_name, _cmd)` |
-| `_gen_extract_ports` | function | [`skills/mcp_generated_tools.py:2466`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/skills/mcp_generated_tools.py#L2466) | `def _gen_extract_ports(arguments, tool_name, _cmd)` |
 
 Next: [SYMBOLS_p25.md](Agent-SYMBOLS_p25)

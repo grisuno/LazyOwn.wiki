@@ -1,8 +1,13 @@
-# Symbols (page 16 of 42)
+# Symbols (page 16 of 43)
 Previous: [SYMBOLS_p15.md](Agent-SYMBOLS_p15)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `templates` | method | [`modules/lazy_loop.py:1707`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L1707) | `def templates(self, limit)` |
+| `trace` | method | [`modules/lazy_loop.py:1475`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L1475) | `def trace(self, intent_id, query, step_id, limit)` |
+| `traffic_search` | function | [`modules/lazy_loop.py:4373`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L4373) | `def traffic_search(query)` |
+| `unbind` | method | [`modules/lazy_loop.py:7195`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L7195) | `def unbind(self, agent, tool)` |
+| `unfolded` | method | [`modules/lazy_loop.py:5830`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L5830) | `def unfolded(self, limit)` |
 | `unregister_worker` | function | [`modules/lazy_loop.py:604`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L604) | `def unregister_worker(worker)` |
 | `untested` | method | [`modules/lazy_loop.py:1058`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L1058) | `def untested(self, limit)` |
 | `untested_for` | method | [`modules/lazy_loop.py:1091`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lazy_loop.py#L1091) | `def untested_for(self, graph, scope, limit)` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p15.md](Agent-SYMBOLS_p15)
 | `display_record` | function | [`modules/lilsplunky.py:346`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L346) | `def display_record(record)` |
 | `initialize_file_positions` | method | [`modules/lilsplunky.py:229`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L229) | `def initialize_file_positions(self)` |
 | `is_monitored` | method | [`modules/lilsplunky.py:245`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L245) | `def is_monitored(self, file_path)` |
-| `on_created` | method | [`modules/lilsplunky.py:336`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L336) | `def on_created(self, event)` |
-| `on_modified` | method | [`modules/lilsplunky.py:331`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L331) | `def on_modified(self, event)` |
-| `parse_args` | function | [`modules/lilsplunky.py:446`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L446) | `def parse_args()` |
-| `process_file` | method | [`modules/lilsplunky.py:257`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L257) | `def process_file(self, file_path)` |
-| `search_logs` | function | [`modules/lilsplunky.py:382`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/modules/lilsplunky.py#L382) | `def search_logs(query, file_path)` |
 
 Next: [SYMBOLS_p17.md](Agent-SYMBOLS_p17)

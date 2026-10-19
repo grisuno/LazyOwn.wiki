@@ -1,8 +1,10 @@
-# Symbols (page 9 of 42)
+# Symbols (page 9 of 43)
 Previous: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `AddonYamlRenderer` | class | [`lazyc2/addon_creator.py:728`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/addon_creator.py#L728) | `class AddonYamlRenderer` |
+| `ParamSpec` | class | [`lazyc2/addon_creator.py:345`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/addon_creator.py#L345) | `class ParamSpec` |
 | `ValidationIssue` | class | [`lazyc2/addon_creator.py:405`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/addon_creator.py#L405) | `class ValidationIssue` |
 | `__init__` | method | [`lazyc2/addon_creator.py:419`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/addon_creator.py#L419) | `def __init__(self, issues)` |
 | `__init__` | method | [`lazyc2/addon_creator.py:432`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/addon_creator.py#L432) | `def __init__(self, draft, config)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)
 | `active_tokens` | method | [`lazygui/theme/manager.py:57`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazygui/theme/manager.py#L57) | `def active_tokens(self)` |
 | `apply` | method | [`lazygui/theme/manager.py:80`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazygui/theme/manager.py#L80) | `def apply(self, identifier)` |
 | `apply_initial` | method | [`lazygui/theme/manager.py:72`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazygui/theme/manager.py#L72) | `def apply_initial(self)` |
-| `available` | method | [`lazygui/theme/manager.py:68`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazygui/theme/manager.py#L68) | `def available(self)` |
-| `cycle` | method | [`lazygui/theme/manager.py:93`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazygui/theme/manager.py#L93) | `def cycle(self)` |
 
 Next: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)

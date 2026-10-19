@@ -1,8 +1,10 @@
-# Symbols (page 8 of 42)
+# Symbols (page 8 of 43)
 Previous: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `check_sudo` | function | [`core/process.py:97`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py#L97) | `def check_sudo()` |
+| `ensure_tmux_session` | function | [`core/process.py:253`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py#L253) | `def ensure_tmux_session(session_name)` |
 | `handle_multiple_rhosts` | function | [`core/process.py:68`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py#L68) | `def handle_multiple_rhosts(func)` |
 | `is_binary_present` | function | [`core/process.py:54`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py#L54) | `def is_binary_present(binary_name)` |
 | `is_package_installed` | function | [`core/process.py:143`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/core/process.py#L143) | `def is_package_installed(package_name)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)
 | `AddonStore` | class | [`lazyc2/addon_creator.py:813`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/addon_creator.py#L813) | `class AddonStore` |
 | `AddonValidationError` | class | [`lazyc2/addon_creator.py:412`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/addon_creator.py#L412) | `class AddonValidationError(ValueError)` |
 | `AddonValidator` | class | [`lazyc2/addon_creator.py:425`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/addon_creator.py#L425) | `class AddonValidator` |
-| `AddonYamlRenderer` | class | [`lazyc2/addon_creator.py:728`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/addon_creator.py#L728) | `class AddonYamlRenderer` |
-| `ParamSpec` | class | [`lazyc2/addon_creator.py:345`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/lazyc2/addon_creator.py#L345) | `class ParamSpec` |
 
 Next: [SYMBOLS_p9.md](Agent-SYMBOLS_p9)

@@ -1,8 +1,10 @@
-# Symbols (page 3 of 42)
+# Symbols (page 3 of 43)
 Previous: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `do_lazy_resume` | method | [`cli/commands/lazyops.py:1313`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/lazyops.py#L1313) | `def do_lazy_resume(self, line)` |
+| `do_lazy_retest` | method | [`cli/commands/lazyops.py:1260`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/lazyops.py#L1260) | `def do_lazy_retest(self, line)` |
 | `do_lazy_runtime` | method | [`cli/commands/lazyops.py:1340`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/lazyops.py#L1340) | `def do_lazy_runtime(self, line)` |
 | `do_lazy_sandbox` | method | [`cli/commands/lazyops.py:2652`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/lazyops.py#L2652) | `def do_lazy_sandbox(self, line)` |
 | `do_lazy_scheduler` | method | [`cli/commands/lazyops.py:2556`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/lazyops.py#L2556) | `def do_lazy_scheduler(self, line)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)
 | `do_scans` | method | [`cli/commands/session_ops.py:219`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/session_ops.py#L219) | `def do_scans(self, line)` |
 | `do_scope` | method | [`cli/commands/session_ops.py:390`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/session_ops.py#L390) | `def do_scope(self, line)` |
 | `do_show` | method | [`cli/commands/session_ops.py:456`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/session_ops.py#L456) | `def do_show(self, line)` |
-| `do_sitrep` | method | [`cli/commands/session_ops.py:236`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/session_ops.py#L236) | `def do_sitrep(self, line)` |
-| `do_tasks` | method | [`cli/commands/session_ops.py:186`](https://github.com/grisuno/LazyOwn/blob/aeecdf2da35a3f742578aca7cc3e1b9ca345e98e/cli/commands/session_ops.py#L186) | `def do_tasks(self, line)` |
 
 Next: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
