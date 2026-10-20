@@ -445,16 +445,16 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `from_value` | method | [`cli/scope_guard.py:105`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/scope_guard.py#L105) | `def from_value(cls, value)` |
 | `normalize_scope` | function | [`cli/scope_guard.py:163`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/scope_guard.py#L163) | `def normalize_scope(entries)` |
 | `target_in_scope` | function | [`cli/scope_guard.py:218`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/scope_guard.py#L218) | `def target_in_scope(target, entries)` |
-| `SessionBriefConfig` | class | [`cli/session_brief.py:34`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L34) | `class SessionBriefConfig` |
-| `_redirect_world_model_env` | function | [`cli/session_brief.py:54`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L54) | `def _redirect_world_model_env(payload)` |
-| `_task_line` | function | [`cli/session_brief.py:93`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L93) | `def _task_line(rows)` |
-| `_trigger_line` | function | [`cli/session_brief.py:122`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L122) | `def _trigger_line()` |
-| `_verb_line` | function | [`cli/session_brief.py:109`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L109) | `def _verb_line()` |
-| `_world_line` | function | [`cli/session_brief.py:67`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L67) | `def _world_line(payload)` |
-| `brief_enabled` | function | [`cli/session_brief.py:46`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L46) | `def brief_enabled(payload)` |
-| `build_session_brief` | function | [`cli/session_brief.py:134`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L134) | `def build_session_brief(payload, tasks)` |
-| `fetch_task_rows` | function | [`cli/session_brief.py:83`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L83) | `def fetch_task_rows()` |
-| `print_session_brief` | function | [`cli/session_brief.py:170`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L170) | `def print_session_brief(console, payload)` |
+| `SessionBriefConfig` | class | [`cli/session_brief.py:35`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L35) | `class SessionBriefConfig` |
+| `_redirect_world_model_env` | function | [`cli/session_brief.py:55`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L55) | `def _redirect_world_model_env(payload)` |
+| `_task_line` | function | [`cli/session_brief.py:94`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L94) | `def _task_line(rows)` |
+| `_trigger_line` | function | [`cli/session_brief.py:123`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L123) | `def _trigger_line()` |
+| `_verb_line` | function | [`cli/session_brief.py:110`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L110) | `def _verb_line()` |
+| `_world_line` | function | [`cli/session_brief.py:68`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L68) | `def _world_line(payload)` |
+| `brief_enabled` | function | [`cli/session_brief.py:47`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L47) | `def brief_enabled(payload)` |
+| `build_session_brief` | function | [`cli/session_brief.py:135`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L135) | `def build_session_brief(payload, tasks)` |
+| `fetch_task_rows` | function | [`cli/session_brief.py:84`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L84) | `def fetch_task_rows()` |
+| `print_session_brief` | function | [`cli/session_brief.py:171`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py#L171) | `def print_session_brief(console, payload)` |
 | `HudConfig` | class | [`cli/session_hud.py:25`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_hud.py#L25) | `class HudConfig` |
 | `HudSnapshot` | class | [`cli/session_hud.py:50`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_hud.py#L50) | `class HudSnapshot` |
 | `_engagement_facts` | function | [`cli/session_hud.py:135`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_hud.py#L135) | `def _engagement_facts()` |

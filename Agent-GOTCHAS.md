@@ -20,15 +20,15 @@ These files have the most connections. Changes here have high blast radius.
 Editing these files can break the listed number of dependents. Run their tests after any change.
 
 - [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/logging.py) -- 50 direct, 142 total dependents
-- [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/validators.py) -- 12 direct, 130 total dependents
+- [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/backdoor/server.c) -- 12 direct, 109 total dependents
 - [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/skills/claude_md_orchestrator/models.py) -- 11 direct, 107 total dependents
-- [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/backdoor/server.c) -- 12 direct, 106 total dependents
 - [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/skills/claude_md_orchestrator/config.py) -- 10 direct, 105 total dependents
-- [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/crypto.py) -- 10 direct, 104 total dependents
+- [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/safe_subprocess.py) -- 6 direct, 103 total dependents
 - [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/banner_config.py) -- 6 direct, 102 total dependents
-- [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/parsers.py) -- 9 direct, 100 total dependents
-- [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/safe_subprocess.py) -- 6 direct, 97 total dependents
+- [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/parsers.py) -- 9 direct, 102 total dependents
 - [`modules/lazyencoder_decoder.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/lazyencoder_decoder.py) -- 5 direct, 96 total dependents
+- [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/skills/claude_md_orchestrator/parser.py) -- 4 direct, 95 total dependents
+- [`core/dependencies.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/core/dependencies.py) -- 3 direct, 94 total dependents
 
 ## Hotspots (complexity + centrality)
 

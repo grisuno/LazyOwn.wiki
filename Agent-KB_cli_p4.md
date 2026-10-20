@@ -200,16 +200,16 @@ Previous: [KB_cli_p3.md](Agent-KB_cli_p3)
 - Layer: utility
 - Language: py
 - Symbols:
-  - `SessionBriefConfig` (class, line 34) `class SessionBriefConfig`
-  - `brief_enabled` (function, line 46) `def brief_enabled(payload)`
-  - `_redirect_world_model_env` (function, line 54) `def _redirect_world_model_env(payload)`
-  - `_world_line` (function, line 67) `def _world_line(payload)`
-  - `fetch_task_rows` (function, line 83) `def fetch_task_rows()`
-  - `_task_line` (function, line 93) `def _task_line(rows)`
-  - `_verb_line` (function, line 109) `def _verb_line()`
-  - `_trigger_line` (function, line 122) `def _trigger_line()`
-  - `build_session_brief` (function, line 134) `def build_session_brief(payload, tasks)`
-  - `print_session_brief` (function, line 170) `def print_session_brief(console, payload)`
+  - `SessionBriefConfig` (class, line 35) `class SessionBriefConfig`
+  - `brief_enabled` (function, line 47) `def brief_enabled(payload)`
+  - `_redirect_world_model_env` (function, line 55) `def _redirect_world_model_env(payload)`
+  - `_world_line` (function, line 68) `def _world_line(payload)`
+  - `fetch_task_rows` (function, line 84) `def fetch_task_rows()`
+  - `_task_line` (function, line 94) `def _task_line(rows)`
+  - `_verb_line` (function, line 110) `def _verb_line()`
+  - `_trigger_line` (function, line 123) `def _trigger_line()`
+  - `build_session_brief` (function, line 135) `def build_session_brief(payload, tasks)`
+  - `print_session_brief` (function, line 171) `def print_session_brief(console, payload)`
 - Depends on: [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/themes.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/__init__.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/lazy_engine.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/trigger_policy.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/verb_catalog.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/modules/world_model.py)
 - Imported by: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/lazyown.py), [`tests/test_session_brief.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/tests/test_session_brief.py)
 

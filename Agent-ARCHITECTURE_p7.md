@@ -361,7 +361,7 @@ Previous: [ARCHITECTURE_p6.md](Agent-ARCHITECTURE_p6)
 - [`tests/test_loop_auto_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/tests/test_loop_auto_orchestrator.py) -> __future__, ast, builtins, pathlib
 - [`tests/test_loop_broadcast.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/tests/test_loop_broadcast.py) -> __future__
 - [`tests/test_loop_budget.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/tests/test_loop_budget.py) -> __future__, pytest
-- [`tests/test_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/tests/test_loop_cli_catalog.py) -> __future__, pathlib, pytest
+- [`tests/test_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/tests/test_loop_cli_catalog.py) -> __future__, pytest
 - [`tests/test_loop_cold_overview.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/tests/test_loop_cold_overview.py) -> __future__
 - [`tests/test_loop_force_graph.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/tests/test_loop_force_graph.py) -> __future__
 - [`tests/test_loop_guard_audit.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/tests/test_loop_guard_audit.py) -> __future__

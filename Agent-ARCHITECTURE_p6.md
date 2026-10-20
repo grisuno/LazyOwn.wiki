@@ -139,7 +139,7 @@ Previous: [ARCHITECTURE_p5.md](Agent-ARCHITECTURE_p5)
 - [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/recon_plan.py) -> __future__, collections.abc, dataclasses, json, os, pathlib, tempfile, time, typing
 - [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/registry.py) -> __future__, cmd2, collections.abc, importlib, inspect, pkgutil
 - [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/scope_guard.py) -> __future__, collections.abc, dataclasses, ipaddress, json
-- [`cli/session_brief.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py) -> __future__, dataclasses, os, pathlib, rich.panel, rich.text, typing
+- [`cli/session_brief.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_brief.py) -> __future__, collections.abc, dataclasses, os, pathlib, rich.panel, rich.text, typing
 - [`cli/session_hud.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_hud.py) -> __future__, dataclasses, glob, pathlib, time, typing
 - [`cli/session_resumer.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/session_resumer.py) -> __future__, dataclasses, json, pathlib, rich.panel, rich.table, sys, time
 - [`cli/sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/215eaf417d4692050512f90dd0b30b8d09a24c96/cli/sessions_browser.py) -> __future__, collections.abc, dataclasses, pathlib, textual.app, textual.binding, textual.widgets, typing
