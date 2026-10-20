@@ -22,5 +22,5 @@ Previous: [KB_modules_p15.md](Agent-KB_modules_p15)
   - `download_community_rules` (method, line 300) `def download_community_rules(self)`
   - `ioc_scan` (method, line 328) `def ioc_scan(self, target_path, iocs)`
   - `target` (function, line 137) `def target()`
-- Imported by: [`cli/commands/postexp_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f63de0ac035206419548c09b8863ba5e4dae599c/cli/commands/postexp_migrated.py), [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/f63de0ac035206419548c09b8863ba5e4dae599c/modules/intelligence_engine.py)
+- Imported by: [`cli/commands/postexp_migrated.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/commands/postexp_migrated.py), [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/intelligence_engine.py)
 
