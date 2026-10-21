@@ -19,7 +19,7 @@ Previous: [KB_tests_p18.md](Agent-KB_tests_p18)
   - `test_fallback_when_store_empty` (method, line 112) `def test_fallback_when_store_empty(self, tmp_path)`
   - `test_noise_clamped` (method, line 121) `def test_noise_clamped(self)`
   - `test_cost_tolerates_junk` (method, line 129) `def test_cost_tolerates_junk(self)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/chain_registry.py), [`modules/verb_manifest.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/verb_manifest.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/chain_registry.py), [`modules/verb_manifest.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/verb_manifest.py)
 
 ## tests/test_viral_adoption.py
 - Doc: Viral adoption assets: GIFs, smoke script, drift CI, launch kit.
@@ -99,7 +99,7 @@ Previous: [KB_tests_p18.md](Agent-KB_tests_p18)
   - `_fail` (function, line 127) `def _fail()`
   - `fake_check` (function, line 160) `def fake_check()`
   - `fake_check` (function, line 179) `def fake_check()`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/__init__.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/__init__.py)
 
 ## tests/test_wizard_llm.py
 - Doc: Contract tests for the wizard LLM provider setup step.
@@ -137,7 +137,7 @@ Previous: [KB_tests_p18.md](Agent-KB_tests_p18)
   - `test_sensitive_values_masked` (method, line 150) `def test_sensitive_values_masked(self)`
   - `_fake` (function, line 92) `def _fake(message)`
   - `_fake` (function, line 109) `def _fake(message)`
-- Depends on: [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/wizard.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/llm_factory.py)
+- Depends on: [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/wizard.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/llm_factory.py)
 
 ## tests/test_world_model_extended.py
 - Doc: Tests for extended WorldModel methods: set_os_hint, get_host, get_hosts_summary.
@@ -166,7 +166,7 @@ Previous: [KB_tests_p18.md](Agent-KB_tests_p18)
   - `test_phase_post_exploitation_on_owned` (method, line 95) `def test_phase_post_exploitation_on_owned(self, world_model)`
   - `test_phase_complete_when_all_owned` (method, line 100) `def test_phase_complete_when_all_owned(self, world_model)`
   - `test_phase_recon_when_no_hosts` (method, line 105) `def test_phase_recon_when_no_hosts(self, world_model)`
-- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/world_model.py)
+- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/world_model.py)
 
 ## tests/test_xss_sanitization.py
 - Doc: Untrusted data rendered into the DOM must be neutralized.

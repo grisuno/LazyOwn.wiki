@@ -1,6 +1,34 @@
 # Subsystem: tests (page 14 of 19)
 Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
 
+## tests/test_nuclei_parser.py
+- Doc: Tests for modules/integrations/nuclei_parser.py
+- Layer: testing
+- Language: py
+- Symbols:
+  - `TestNucleiFinding` (class, line 13) `class TestNucleiFinding`
+  - `TestNucleiParserText` (class, line 58) `class TestNucleiParserText`
+  - `TestNucleiParserJson` (class, line 73) `class TestNucleiParserJson`
+  - `TestSeverityMap` (class, line 120) `class TestSeverityMap`
+  - `TestMitreTactics` (class, line 128) `class TestMitreTactics`
+  - `TestRecommendations` (class, line 134) `class TestRecommendations`
+  - `test_fields` (method, line 14) `def test_fields(self)`
+  - `test_exploit_probability_map` (method, line 28) `def test_exploit_probability_map(self)`
+  - `test_mitre_tactic` (method, line 46) `def test_mitre_tactic(self)`
+  - `test_parse_empty` (method, line 59) `def test_parse_empty(self)`
+  - `test_parse_nuclei_line` (method, line 64) `def test_parse_nuclei_line(self)`
+  - `test_parse_empty` (method, line 74) `def test_parse_empty(self)`
+  - `test_parse_json_single_finding` (method, line 78) `def test_parse_json_single_finding(self)`
+  - `test_parse_json_multiple_findings` (method, line 90) `def test_parse_json_multiple_findings(self)`
+  - `test_parse_json_array` (method, line 99) `def test_parse_json_array(self)`
+  - `test_parse_with_cve_classification` (method, line 108) `def test_parse_with_cve_classification(self)`
+  - `test_critical_is_10` (method, line 121) `def test_critical_is_10(self)`
+  - `test_info_is_1` (method, line 124) `def test_info_is_1(self)`
+  - `test_all_tactics_have_ta_prefix` (method, line 129) `def test_all_tactics_have_ta_prefix(self)`
+  - `test_generate_for_critical` (method, line 135) `def test_generate_for_critical(self)`
+  - `test_skip_low_severity` (method, line 151) `def test_skip_low_severity(self)`
+- Depends on: [`modules/integrations/nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/integrations/nuclei_parser.py)
+
 ## tests/test_ops_loot_phase.py
 - Doc: Tests for unified loot, cred-graph view, and quantitative phase progress.
 - Layer: testing
@@ -28,7 +56,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_phase_progress_completed_override` (function, line 262) `def test_phase_progress_completed_override(tmp_path)`
   - `test_phase_progress_os_owned_report_and_loot` (function, line 283) `def test_phase_progress_os_owned_report_and_loot(tmp_path)`
   - `test_link_credential_to_failure_edge_and_roundtrip` (function, line 310) `def test_link_credential_to_failure_edge_and_roundtrip(tmp_path)`
-- Depends on: [`cli/ops_commands.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/ops_commands.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/world_model.py)
+- Depends on: [`cli/ops_commands.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/ops_commands.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/world_model.py)
 
 ## tests/test_opsec_scorer.py
 - Doc: Tests for modules/opsec_scorer.py
@@ -48,7 +76,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_all_known_commands_have_mitigations` (method, line 77) `def test_all_known_commands_have_mitigations(self)`
   - `test_suggest_mitigations` (method, line 85) `def test_suggest_mitigations(self)`
   - `test_target_sensitivity_dc` (method, line 90) `def test_target_sensitivity_dc(self)`
-- Depends on: [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/opsec_scorer.py)
+- Depends on: [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/opsec_scorer.py)
 
 ## tests/test_opsec_scorer_consolidated.py
 - Doc: Consolidated OPSEC scorer contract tests (SDD/TDD/BDD).
@@ -77,7 +105,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_v1_score_returns_string_risk` (method, line 141) `def test_v1_score_returns_string_risk(self)`
   - `test_opsec_context_defaults` (method, line 147) `def test_opsec_context_defaults(self)`
   - `test_risk_profiles_shared_table_intact` (method, line 154) `def test_risk_profiles_shared_table_intact(self)`
-- Depends on: [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/opsec_scorer.py)
+- Depends on: [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/opsec_scorer.py)
 
 ## tests/test_orchestrator_api.py
 - Doc: Integration tests for the orchestrator REST API (``/api/v1/orchestrator``).
@@ -96,7 +124,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_trigger_unknown_kind_rejected` (function, line 179) `def test_trigger_unknown_kind_rejected(orchestrator_client)`
   - `_load` (function, line 126) `def _load()`
   - `_write` (function, line 131) `def _write(payload)`
-- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/core/api_authz.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/lazyc2/blueprints/orchestrator.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/lazy_loop.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/orchestrator_config.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/trigger_policy.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/verb_catalog.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/world_model.py)
+- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/core/api_authz.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/lazyc2/blueprints/orchestrator.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/lazy_loop.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/orchestrator_config.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/trigger_policy.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/verb_catalog.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/world_model.py)
 
 ## tests/test_orchestrator_triggers.py
 - Doc: BDD tests for the orchestrator Triggers tab.
@@ -109,7 +137,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_triggers_add_and_remove_via_app` (function, line 59) `def test_triggers_add_and_remove_via_app(sandbox)`
   - `test_trigger_kind_options_cover_registry` (function, line 72) `def test_trigger_kind_options_cover_registry(sandbox)`
   - `_drive` (function, line 34) `def _drive()`
-- Depends on: [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/lazy_orchestrator.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/lazy_loop.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/loop_triggers.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/trigger_policy.py)
+- Depends on: [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/lazy_orchestrator.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/lazy_loop.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/loop_triggers.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/trigger_policy.py)
 
 ## tests/test_orchestrator_yaml.py
 - Doc: Orchestrator YAML BDD contract: profiles, stages, limits and CLI wiring.
@@ -129,7 +157,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_payload_sink_toggles_override_profile` (function, line 188) `def test_payload_sink_toggles_override_profile(payload_store)`
   - `_load` (function, line 22) `def _load(target)`
   - `_save` (function, line 25) `def _save(data, target)`
-- Depends on: [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/lazy_orchestrator.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/core/config.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/lazy_loop.py), [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/lazy_runner.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/orchestrator_config.py)
+- Depends on: [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/lazy_orchestrator.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/core/config.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/lazy_loop.py), [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/lazy_runner.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/orchestrator_config.py)
 
 ## tests/test_outcome_bus.py
 - Doc: Outcome bus BDD contract: one event, every surface, failure isolation.
@@ -154,7 +182,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `boom` (function, line 34) `def boom(event)`
   - `fake_record` (function, line 159) `def fake_record(event, sinks)`
   - `flaky` (function, line 257) `def flaky(_event)`
-- Depends on: [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/atomic_exploit_bridge.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/orchestrator_config.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/outcome_bus.py), [`modules/sinks/attack_graph.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/sinks/attack_graph.py), [`modules/sinks/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/sinks/c2_surfaces.py), [`modules/sinks/intel_graph.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/sinks/intel_graph.py), [`modules/sinks/killchain.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/sinks/killchain.py), [`modules/sinks/objectives.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/sinks/objectives.py)
+- Depends on: [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/atomic_exploit_bridge.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/orchestrator_config.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/outcome_bus.py), [`modules/sinks/attack_graph.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/sinks/attack_graph.py), [`modules/sinks/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/sinks/c2_surfaces.py), [`modules/sinks/intel_graph.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/sinks/intel_graph.py), [`modules/sinks/killchain.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/sinks/killchain.py), [`modules/sinks/objectives.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/sinks/objectives.py)
 
 ## tests/test_packaging.py
 - Doc: Packaging and project-foundation tests.
@@ -244,7 +272,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_truncate_summary_uses_truncation_suffix` (function, line 90) `def test_truncate_summary_uses_truncation_suffix()`
   - `test_set_query_strips_whitespace` (function, line 106) `def test_set_query_strips_whitespace()`
   - `runner` (function, line 83) `def runner(context)`
-- Depends on: [`cli/palette_overlay.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/palette_overlay.py)
+- Depends on: [`cli/palette_overlay.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/palette_overlay.py)
 
 ## tests/test_payload_factory.py
 - Doc: Tests for modules.payload_factory — PayloadFactory, PayloadTemplate, format conversion.
@@ -283,7 +311,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `CustomPayload` (class, line 109) `class CustomPayload(PayloadTemplate)`
   - `generate` (method, line 31) `def generate(self)`
   - `generate` (method, line 110) `def generate(self)`
-- Depends on: [`modules/payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/payload_factory.py)
+- Depends on: [`modules/payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/payload_factory.py)
 
 ## tests/test_payload_schema.py
 - Doc: Tests for the ``core.payload_schema`` validation layer.
@@ -343,7 +371,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_model_slots_registered_with_factory_defaults` (method, line 300) `def test_model_slots_registered_with_factory_defaults(self)`
   - `test_provider_key_slots_sensitive` (method, line 314) `def test_provider_key_slots_sensitive(self)`
   - `test_ollama_host_registered` (method, line 320) `def test_ollama_host_registered(self)`
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/assign.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/core/payload_schema.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/llm_factory.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/assign.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/core/payload_schema.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/llm_factory.py)
 
 ## tests/test_phase1_data_gaps.py
 - Doc: Phase 1 data-gap closure: SDD + TDD + BDD tests.
@@ -405,7 +433,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_credential_aware_rank_boosts_credential_reuse` (method, line 526) `def test_credential_aware_rank_boosts_credential_reuse(self)`
   - `test_credential_aware_rank_handles_empty_creds` (method, line 543) `def test_credential_aware_rank_handles_empty_creds(self)`
   - `test_recon_to_world_model_to_recommendation` (method, line 563) `def test_recon_to_world_model_to_recommendation(self, world_model, parser)`
-- Depends on: [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/recommendation_signals.py), [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/autonomous_exploit_engine.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/obs_parser.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/world_model.py)
+- Depends on: [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/recommendation_signals.py), [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/autonomous_exploit_engine.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/obs_parser.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/world_model.py)
 
 ## tests/test_phase_labels.py
 - Doc: Tests for cli.phase_labels — canonical phase display labels contract.
@@ -417,7 +445,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_phase_label_keys_cover_command_index_phases` (function, line 26) `def test_phase_label_keys_cover_command_index_phases()`
   - `test_contextual_help_reuses_canonical_labels` (function, line 32) `def test_contextual_help_reuses_canonical_labels()`
   - `test_tips_engine_reuses_canonical_labels` (function, line 38) `def test_tips_engine_reuses_canonical_labels()`
-- Depends on: [`cli/contextual_help.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/contextual_help.py), [`cli/phase_labels.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/phase_labels.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/cli/tips_engine.py)
+- Depends on: [`cli/contextual_help.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/contextual_help.py), [`cli/phase_labels.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/phase_labels.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/cli/tips_engine.py)
 
 ## tests/test_pi_leg.py
 - Doc: pi loop-leg contract tests.
@@ -439,7 +467,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_pi_pool_member_resolves` (function, line 121) `def test_pi_pool_member_resolves(monkeypatch, tmp_path)`
   - `__init__` (method, line 21) `def __init__(self, returncode, stdout, stderr)`
   - `_fake_run` (function, line 32) `def _fake_run(cmd)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/modules/lazy_loop.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/modules/lazy_loop.py)
 
 
 Next: [KB_tests_p15.md](Agent-KB_tests_p15)
