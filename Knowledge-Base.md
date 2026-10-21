@@ -548,12 +548,12 @@ Files ranked by composite score for the current query context. The ranking combi
 | 9 | `phase_labels.py` | 0.2002 | 0.0000 | 0.0008 | 0.00 | 2.00 |
 | 10 | `objectives.py` | 0.2001 | 0.0000 | 0.0005 | 0.00 | 2.00 |
 
-**Query anchors:** tests/test_addon_creator.py, tests/test_hash_cracker.py, modules/reflective_dll.py, skills/claude_md_orchestrator/orchestrator.py, skills/claude_md_orchestrator/bdd_agent.py, tests/test_single_implementation.py, modules/macos_payloads.py, tests/test_packaging.py
+**Query anchors:** skills/claude_md_orchestrator/bdd_agent.py, tests/test_addon_creator.py, tests/test_packaging.py, modules/reflective_dll.py, skills/claude_md_orchestrator/orchestrator.py, tests/test_single_implementation.py, modules/macos_payloads.py, tests/test_hash_cracker.py
 
 **Top result justification paths:**
 
-  `test_hash_cracker.py -> hash_cracker.py -> db.py -> config.py -> payload_schema.py -> enum.py -> _base.py -> utils.py -> parsers.py`
-  `test_hash_cracker.py -> hash_cracker.py -> db.py -> config.py -> payload_schema.py -> enum.py -> utils.py -> parsers.py`
+  `bdd_agent.py -> models.py -> enum.py -> _base.py -> utils.py -> parsers.py`
+  `bdd_agent.py -> models.py -> enum.py -> _base.py -> utils.py -> banner_config.py -> parsers.py`
 
 ---
 
@@ -1065,16 +1065,16 @@ Attribution funnel and distributions for the explorer dashboard.
 
 Taint analysis traces how dangerous imports propagate through the codebase via transitive dependencies. Source files import dangerous modules directly; sink files receive the danger indirectly.
 
-**Taint Sources:** 1 | **Taint Sinks:** 27 | **Propagation Paths:** 20
+**Taint Sources:** 1 | **Taint Sinks:** 21 | **Propagation Paths:** 20
 
 - `banner_config.py` imports `subprocess` (0 hop to `banner_config.py`) [high]
   Path: banner_config.py
 - `banner_config.py` imports `subprocess` (1 hop to `cli_auth.py`) [high]
   Path: banner_config.py -> cli_auth.py
-- `banner_config.py` imports `subprocess` (1 hop to `engagement_hooks.py`) [high]
-  Path: banner_config.py -> engagement_hooks.py
 - `banner_config.py` imports `subprocess` (1 hop to `parsers.py`) [high]
   Path: banner_config.py -> parsers.py
+- `banner_config.py` imports `subprocess` (1 hop to `engagement_hooks.py`) [high]
+  Path: banner_config.py -> engagement_hooks.py
 - `banner_config.py` imports `subprocess` (1 hop to `safe_exec.py`) [high]
   Path: banner_config.py -> safe_exec.py
 - `banner_config.py` imports `subprocess` (2 hops to `config.py`) [high]
@@ -1091,22 +1091,22 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
   Path: banner_config.py -> cli_auth.py -> lazy_rbac.py -> enum.py
 - `banner_config.py` imports `subprocess` (4 hops to `llm_factory.py`) [high]
   Path: banner_config.py -> cli_auth.py -> config.py -> payload_schema.py -> llm_factory.py
-- `banner_config.py` imports `subprocess` (4 hops to `_base.py`) [high]
-  Path: banner_config.py -> cli_auth.py -> lazy_rbac.py -> enum.py -> _base.py
-- `banner_config.py` imports `subprocess` (4 hops to [`utils.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/utils.py)) [high]
-  Path: banner_config.py -> cli_auth.py -> lazy_rbac.py -> enum.py -> utils.py
 - `banner_config.py` imports `subprocess` (4 hops to `validators.py`) [high]
   Path: banner_config.py -> cli_auth.py -> lazy_rbac.py -> enum.py -> validators.py
-- `banner_config.py` imports `subprocess` (5 hops to `llm_client.py`) [high]
-  Path: banner_config.py -> cli_auth.py -> config.py -> payload_schema.py -> llm_factory.py -> ...
-- `banner_config.py` imports `subprocess` (5 hops to `llm_budget.py`) [high]
+- `banner_config.py` imports `subprocess` (4 hops to [`utils.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/utils.py)) [high]
+  Path: banner_config.py -> cli_auth.py -> lazy_rbac.py -> enum.py -> utils.py
+- `banner_config.py` imports `subprocess` (4 hops to `_base.py`) [high]
+  Path: banner_config.py -> cli_auth.py -> lazy_rbac.py -> enum.py -> _base.py
+- `banner_config.py` imports `subprocess` (5 hops to `toposwarm_bridge.py`) [high]
   Path: banner_config.py -> cli_auth.py -> config.py -> payload_schema.py -> llm_factory.py -> ...
 - `banner_config.py` imports `subprocess` (5 hops to `ai_model.py`) [high]
   Path: banner_config.py -> cli_auth.py -> config.py -> payload_schema.py -> llm_factory.py -> ...
-- `banner_config.py` imports `subprocess` (5 hops to `toposwarm_bridge.py`) [high]
+- `banner_config.py` imports `subprocess` (5 hops to `llm_budget.py`) [high]
   Path: banner_config.py -> cli_auth.py -> config.py -> payload_schema.py -> llm_factory.py -> ...
-- `banner_config.py` imports `subprocess` (5 hops to `dependencies.py`) [high]
-  Path: banner_config.py -> cli_auth.py -> lazy_rbac.py -> enum.py -> utils.py -> ...
+- `banner_config.py` imports `subprocess` (5 hops to `llm_client.py`) [high]
+  Path: banner_config.py -> cli_auth.py -> config.py -> payload_schema.py -> llm_factory.py -> ...
+- `banner_config.py` imports `subprocess` (5 hops to `console.py`) [high]
+  Path: banner_config.py -> cli_auth.py -> lazy_rbac.py -> enum.py -> validators.py -> ...
 
 ---
 
@@ -1310,10 +1310,13 @@ Files sorted by how many other files would be affected if they changed. High-imp
 | File | Direct Dependents | Transitive Dependents | Total Impact |
 |------|------------------|----------------------|--------------|
 | `logging.py` | 50 | 0 | 144 |
+| `crypto.py` | 10 | 50 | 121 |
+| `host_policy.py` | 3 | 50 | 119 |
+| `process.py` | 12 | 50 | 110 |
 | `models.py` | 11 | 50 | 110 |
-| `server.c` | 12 | 50 | 109 |
 | `config.py` | 10 | 50 | 108 |
 | `safe_subprocess.py` | 6 | 50 | 106 |
+| `server.c` | 12 | 50 | 106 |
 | `banner_config.py` | 6 | 50 | 105 |
 | `parsers.py` | 9 | 50 | 103 |
 | `validators.py` | 12 | 50 | 101 |
@@ -1321,9 +1324,6 @@ Files sorted by how many other files would be affected if they changed. High-imp
 | `parser.py` | 4 | 50 | 98 |
 | `dependencies.py` | 3 | 50 | 97 |
 | [`utils.py`](https://github.com/grisuno/LazyOwn/blob/991299a4aff06184af42450308896d347c93fc70/utils.py) | 50 | 0 | 94 |
-| `atomic_enricher.py` | 4 | 50 | 93 |
-| `llm_client.py` | 5 | 50 | 93 |
-| `_base.py` | 50 | 0 | 92 |
 
 ---
 
