@@ -4,27 +4,27 @@
 
 ## Definition
 
-This community groups 4 file(s) rooted at `tests` with dominant language py (cohesion 1.00). Central symbols: `backup_files`, `main`, `restore_files`, `run_all`, `run_tests`, `title`. Core file: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/mutation_common.py) (5 symbols). Documented purpose: Shared driver for curated mutation runners.  Provides backup/restore, the scoped pytest invocation and the standard report so each runner file only declares its.
+This community groups 4 file(s) rooted at `tests` with dominant language py (cohesion 1.00). Central symbols: `backup_files`, `main`, `restore_files`, `run_all`, `run_tests`, `title`. Core file: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/mutation_common.py) (5 symbols). Documented purpose: Shared driver for curated mutation runners.  Provides backup/restore, the scoped pytest invocation and the standard report so each runner file only declares its.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/mutation_common.py) | py | testing | 5 | yes |
-| [`tests/run_mutation_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/run_mutation_loop_cli_catalog.py) | py | testing | 1 | yes |
-| [`tests/run_mutation_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/run_mutation_trigger_policy.py) | py | business_logic | 1 | yes |
-| [`tests/run_mutation_verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/run_mutation_verb_catalog.py) | py | testing | 1 | yes |
+| [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/mutation_common.py) | py | testing | 5 | yes |
+| [`tests/run_mutation_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/run_mutation_loop_cli_catalog.py) | py | testing | 1 | yes |
+| [`tests/run_mutation_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/run_mutation_trigger_policy.py) | py | business_logic | 1 | yes |
+| [`tests/run_mutation_verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/run_mutation_verb_catalog.py) | py | testing | 1 | yes |
 
 ## Key Symbols
 
-- `backup_files` (function, [`tests/mutation_common.py:20`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/mutation_common.py#L20)) `def backup_files(mutations, base_dir)` - Snapshot original file contents.
-- `restore_files` (function, [`tests/mutation_common.py:30`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/mutation_common.py#L30)) `def restore_files(backups, base_dir, mutations)` - Restore original file contents.
-- `run_tests` (function, [`tests/mutation_common.py:37`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/mutation_common.py#L37)) `def run_tests(test_targets)` - Run the scoped suite and return True on success.
-- `title` (function, [`tests/mutation_common.py:49`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/mutation_common.py#L49)) `def title(name)` - Print the runner banner.
-- `run_all` (function, [`tests/mutation_common.py:56`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/mutation_common.py#L56)) `def run_all(mutations, test_targets)` - Execute baseline, every mutant and restore the source.
-- `main` (function, [`tests/run_mutation_loop_cli_catalog.py:50`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/run_mutation_loop_cli_catalog.py#L50)) `def main()` - Execute baseline, every mutant and restore the source.
-- `main` (function, [`tests/run_mutation_trigger_policy.py:52`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/run_mutation_trigger_policy.py#L52)) `def main()` - Execute baseline, every mutant and restore the source.
-- `main` (function, [`tests/run_mutation_verb_catalog.py:52`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/run_mutation_verb_catalog.py#L52)) `def main()` - Execute baseline, every mutant and restore the source.
+- `backup_files` (function, [`tests/mutation_common.py:20`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/mutation_common.py#L20)) `def backup_files(mutations, base_dir)` - Snapshot original file contents.
+- `restore_files` (function, [`tests/mutation_common.py:30`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/mutation_common.py#L30)) `def restore_files(backups, base_dir, mutations)` - Restore original file contents.
+- `run_tests` (function, [`tests/mutation_common.py:37`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/mutation_common.py#L37)) `def run_tests(test_targets)` - Run the scoped suite and return True on success.
+- `title` (function, [`tests/mutation_common.py:49`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/mutation_common.py#L49)) `def title(name)` - Print the runner banner.
+- `run_all` (function, [`tests/mutation_common.py:56`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/mutation_common.py#L56)) `def run_all(mutations, test_targets)` - Execute baseline, every mutant and restore the source.
+- `main` (function, [`tests/run_mutation_loop_cli_catalog.py:50`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/run_mutation_loop_cli_catalog.py#L50)) `def main()` - Execute baseline, every mutant and restore the source.
+- `main` (function, [`tests/run_mutation_trigger_policy.py:52`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/run_mutation_trigger_policy.py#L52)) `def main()` - Execute baseline, every mutant and restore the source.
+- `main` (function, [`tests/run_mutation_verb_catalog.py:52`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/run_mutation_verb_catalog.py#L52)) `def main()` - Execute baseline, every mutant and restore the source.
 
 ## Internal vs External Edges
 
@@ -46,7 +46,7 @@ This community groups 4 file(s) rooted at `tests` with dominant language py (coh
 
 ## Sources
 
-- [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/mutation_common.py)
-- [`tests/run_mutation_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/run_mutation_loop_cli_catalog.py)
-- [`tests/run_mutation_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/run_mutation_trigger_policy.py)
-- [`tests/run_mutation_verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/tests/run_mutation_verb_catalog.py)
+- [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/mutation_common.py)
+- [`tests/run_mutation_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/run_mutation_loop_cli_catalog.py)
+- [`tests/run_mutation_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/run_mutation_trigger_policy.py)
+- [`tests/run_mutation_verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/run_mutation_verb_catalog.py)

@@ -1,6 +1,6 @@
 # Recipe: Reduce File Complexity
 
-Target hotspot: [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/9f1ab88375b88a69b61b26d720f8374b3e1e0ac0/static/js/html2pdf.bundle.min.js)
+Target hotspot: [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/static/js/html2pdf.bundle.min.js)
 (complexity 1.0, centrality 0.6)
 
 1. Read dependents: `grep -n 'static/js/html2pdf.bundle.min.js' readmenator-agent/ARCHITECTURE*.md`

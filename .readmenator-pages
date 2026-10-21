@@ -30,6 +30,7 @@ Agent-ARCHITECTURE_p5.md
 Agent-ARCHITECTURE_p6.md
 Agent-ARCHITECTURE_p7.md
 Agent-ARCHITECTURE_p8.md
+Agent-ARCHITECTURE_p9.md
 Agent-CONCEPTS.md
 Agent-GOTCHAS.md
 Agent-INDEX.md
@@ -183,8 +184,8 @@ _Footer.md
 _Sidebar.md
 community_0_modules_autonomous_daemon.md
 community_10_skills_claude_md_orchestrator.md
-community_11_modules_surface_graph.md
-community_12_skills_hermes_lazyown.md
+community_11_core.md
+community_12_modules_finding_lifecycle.md
 community_13_modules_kerberos_core.md
 community_14_modules_saas_attacks.md
 community_15_modules_polymorphic_engine.md
@@ -198,13 +199,13 @@ community_21_scripts_check_contract_manifest.md
 community_22_scripts_migrate_lazyown.md
 community_23_tools.md
 community_24_orphans.md
-community_2_modules_lazy_loop.md
-community_3_cli.md
+community_2_cli.md
+community_3_modules_lazy_loop.md
 community_4_modules_lazyc2.md
 community_5_lazygui_panels.md
 community_6_static_js.md
 community_7_modules_lazyown_facts.md
-community_8_cli_commands_c2_profile_engine.md
-community_9_core.md
+community_8_modules_opsec_scorer.md
+community_9_cli_commands_c2_profile_engine.md
 concepts.md
 queries.md
