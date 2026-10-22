@@ -3,6 +3,11 @@ Previous: [SYMBOLS_p40.md](Agent-SYMBOLS_p40)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_pi_default_model` | function | [`tests/test_pi_leg.py:67`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_pi_leg.py#L67) | `def test_pi_default_model(monkeypatch)` |
+| `test_pi_empty_prompt_short_circuits` | function | [`tests/test_pi_leg.py:106`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_pi_leg.py#L106) | `def test_pi_empty_prompt_short_circuits(monkeypatch)` |
+| `test_pi_empty_reply_raises` | function | [`tests/test_pi_leg.py:88`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_pi_leg.py#L88) | `def test_pi_empty_reply_raises(monkeypatch)` |
+| `test_pi_missing_binary_raises` | function | [`tests/test_pi_leg.py:44`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_pi_leg.py#L44) | `def test_pi_missing_binary_raises(monkeypatch)` |
+| `test_pi_model_passthrough` | function | [`tests/test_pi_leg.py:60`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_pi_leg.py#L60) | `def test_pi_model_passthrough(monkeypatch)` |
 | `test_pi_nonzero_exit_raises` | function | [`tests/test_pi_leg.py:81`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_pi_leg.py#L81) | `def test_pi_nonzero_exit_raises(monkeypatch)` |
 | `test_pi_pool_member_resolves` | function | [`tests/test_pi_leg.py:121`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_pi_leg.py#L121) | `def test_pi_pool_member_resolves(monkeypatch, tmp_path)` |
 | `test_pi_prefix_case_insensitive` | function | [`tests/test_pi_leg.py:74`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_pi_leg.py#L74) | `def test_pi_prefix_case_insensitive(monkeypatch)` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p40.md](Agent-SYMBOLS_p40)
 | `_write_payload` | function | [`tests/test_scope_bound_auto_gate.py:32`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L32) | `def _write_payload(tmp_path, data)` |
 | `name` | method | [`tests/test_scope_bound_auto_gate.py:248`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L248) | `def name(self)` |
 | `run` | method | [`tests/test_scope_bound_auto_gate.py:197`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L197) | `def run(self)` |
-| `run` | method | [`tests/test_scope_bound_auto_gate.py:216`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L216) | `def run(self)` |
-| `run` | method | [`tests/test_scope_bound_auto_gate.py:243`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L243) | `def run(self, command, timeout)` |
-| `temp_engagement` | method | [`tests/test_scope_bound_auto_gate.py:256`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L256) | `def temp_engagement(self, tmp_path)` |
-| `test_approves_in_scope_under_enforce` | method | [`tests/test_scope_bound_auto_gate.py:69`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L69) | `def test_approves_in_scope_under_enforce(self, tmp_path)` |
-| `test_auto_wires_scope_bound_gate_and_chains_report` | method | [`tests/test_scope_bound_auto_gate.py:186`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L186) | `def test_auto_wires_scope_bound_gate_and_chains_report(self, monkeypatch)` |
 
 Next: [SYMBOLS_p42.md](Agent-SYMBOLS_p42)

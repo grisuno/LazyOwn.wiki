@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-10-21 | 1138 files | 25 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-22 | 1138 files | 25 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -18,13 +18,13 @@ Open work clusters around documentation (89% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 1138 |
-| Symbols | 21438 |
-| Resolved imports | 4811 |
+| Symbols | 21443 |
+| Resolved imports | 4816 |
 | Languages | asm, c, cpp, cs, h, js, lua, php, py, sh |
 | Communities | 25 |
 | Doc coverage | 89% (1009/1138 files) |
 | Security findings | 0 |
-| Estimated read cost | ~824448 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~824514 tokens (chars/4, offline so $0) |
 | Large files (>256KB, maybe generated) | 9: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/lazyc2.py), `lazy_loop.py`, `lazyown_mcp.py`, `mcp_generated_tools.py`, `3d-force-graph-1.73.4.min.js` (+4 more) |
 
 ## Reading Order

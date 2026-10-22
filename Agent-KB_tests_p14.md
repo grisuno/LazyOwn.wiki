@@ -289,6 +289,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `TestParamCommand` (class, line 247) `class TestParamCommand`
   - `TestOrchestratorParamsTab` (class, line 267) `class TestOrchestratorParamsTab`
   - `TestSkillPolicy` (class, line 303) `class TestSkillPolicy`
+  - `TestSharedCatalogMigration` (class, line 313) `class TestSharedCatalogMigration`
   - `__init__` (method, line 51) `def __init__(self)`
   - `test_registry_path_is_under_params` (method, line 57) `def test_registry_path_is_under_params(self, root)`
   - `test_create_writes_the_declared_entry` (method, line 60) `def test_create_writes_the_declared_entry(self, root)`
@@ -328,6 +329,10 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_app_refuses_to_delete_a_builtin` (method, line 296) `def test_app_refuses_to_delete_a_builtin(self, root)`
   - `test_skill_documents_the_registry` (method, line 304) `def test_skill_documents_the_registry(self)`
   - `test_skill_forbids_branded_placeholders` (method, line 308) `def test_skill_forbids_branded_placeholders(self)`
+  - `test_exploit_profile_is_an_operator_parameter` (method, line 316) `def test_exploit_profile_is_an_operator_parameter(self)`
+  - `test_exploit_profile_is_not_a_hardcoded_builtin` (method, line 323) `def test_exploit_profile_is_not_a_hardcoded_builtin(self)`
+  - `test_exploit_profile_is_declared_once` (method, line 331) `def test_exploit_profile_is_declared_once(self)`
+  - `test_skill_key_list_drops_the_migrated_parameter` (method, line 339) `def test_skill_key_list_drops_the_migrated_parameter(self)`
 - Depends on: [`cli/commands/params_ops.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/commands/params_ops.py), [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/lazy_orchestrator.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/registry.py), [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/param_registry.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py), [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/lazyc2/addon_creator.py)
 
 ## tests/test_payload_factory.py

@@ -429,7 +429,7 @@ Pages: [KB_core.md](Agent-KB_core), [KB_core_p2.md](Agent-KB_core_p2)
   - `as_entry` (method, line 133) `def as_entry(self)`
   - `to_spec` (method, line 142) `def to_spec(self)`
 - Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/logging.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py)
-- Imported by: [`cli/commands/params_ops.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/commands/params_ops.py), [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/lazy_orchestrator.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py), [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/lazyc2/addon_creator.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/lazyown.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/skills/lazyown_mcp.py), [`tests/test_lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_lazy_orchestrator.py), [`tests/test_param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_param_registry.py)
+- Imported by: [`cli/commands/params_ops.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/commands/params_ops.py), [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/lazy_orchestrator.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py), [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/lazyc2/addon_creator.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/lazyown.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/skills/lazyown_mcp.py), [`tests/test_lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_lazy_orchestrator.py), [`tests/test_param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_param_registry.py), [`tests/test_php2shell_addon.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_php2shell_addon.py)
 
 ## core/parsers.py
 - Doc: Shared text kernel for the LazyOwn framework.
@@ -444,36 +444,36 @@ Pages: [KB_core.md](Agent-KB_core), [KB_core_p2.md](Agent-KB_core_p2)
 - Layer: utility
 - Language: py
 - Symbols:
-  - `FieldKind` (class, line 73) `class FieldKind(StrEnum)`
-  - `Severity` (class, line 91) `class Severity(StrEnum)`
-  - `FieldSpec` (class, line 100) `class FieldSpec`
-  - `ValidationIssue` (class, line 142) `class ValidationIssue`
-  - `_validate_string` (function, line 165) `def _validate_string(value)`
-  - `_validate_int` (function, line 171) `def _validate_int(value)`
-  - `_validate_port` (function, line 185) `def _validate_port(value)`
-  - `_validate_bool` (function, line 195) `def _validate_bool(value)`
-  - `_validate_ip` (function, line 212) `def _validate_ip(value)`
-  - `_validate_hostname` (function, line 220) `def _validate_hostname(value)`
-  - `_validate_url` (function, line 232) `def _validate_url(value)`
-  - `_validate_path` (function, line 240) `def _validate_path(value)`
-  - `_validate_interface` (function, line 246) `def _validate_interface(value)`
-  - `_validate_hex` (function, line 254) `def _validate_hex(value)`
-  - `_validate_os_id` (function, line 262) `def _validate_os_id(value)`
-  - `_validate_json_blob` (function, line 268) `def _validate_json_blob(value)`
-  - `_validate_opaque` (function, line 280) `def _validate_opaque(_value)`
-  - `_coerce_int` (function, line 301) `def _coerce_int(raw)`
-  - `_coerce_bool` (function, line 316) `def _coerce_bool(raw)`
-  - `_spec` (function, line 335) `def _spec(name, kind, default, description)`
-  - `register_specs` (function, line 1636) `def register_specs(specs)`
-  - `unregister_specs` (function, line 1659) `def unregister_specs(keys)`
-  - `field_for` (function, line 1677) `def field_for(key)`
-  - `coerce_value` (function, line 1682) `def coerce_value(key, raw)`
-  - `validate_value` (function, line 1705) `def validate_value(key, value)`
-  - `validate_payload` (function, line 1779) `def validate_payload(payload)`
-  - `format_issue` (function, line 1814) `def format_issue(issue)`
-  - `default_payload` (function, line 1832) `def default_payload()`
-  - `categories` (function, line 1840) `def categories()`
-  - `_load_operator_specs` (function, line 1852) `def _load_operator_specs()`
+  - `FieldKind` (class, line 77) `class FieldKind(StrEnum)`
+  - `Severity` (class, line 95) `class Severity(StrEnum)`
+  - `FieldSpec` (class, line 104) `class FieldSpec`
+  - `ValidationIssue` (class, line 146) `class ValidationIssue`
+  - `_validate_string` (function, line 169) `def _validate_string(value)`
+  - `_validate_int` (function, line 175) `def _validate_int(value)`
+  - `_validate_port` (function, line 189) `def _validate_port(value)`
+  - `_validate_bool` (function, line 199) `def _validate_bool(value)`
+  - `_validate_ip` (function, line 216) `def _validate_ip(value)`
+  - `_validate_hostname` (function, line 224) `def _validate_hostname(value)`
+  - `_validate_url` (function, line 236) `def _validate_url(value)`
+  - `_validate_path` (function, line 244) `def _validate_path(value)`
+  - `_validate_interface` (function, line 250) `def _validate_interface(value)`
+  - `_validate_hex` (function, line 258) `def _validate_hex(value)`
+  - `_validate_os_id` (function, line 266) `def _validate_os_id(value)`
+  - `_validate_json_blob` (function, line 272) `def _validate_json_blob(value)`
+  - `_validate_opaque` (function, line 284) `def _validate_opaque(_value)`
+  - `_coerce_int` (function, line 305) `def _coerce_int(raw)`
+  - `_coerce_bool` (function, line 320) `def _coerce_bool(raw)`
+  - `_spec` (function, line 339) `def _spec(name, kind, default, description)`
+  - `register_specs` (function, line 1624) `def register_specs(specs)`
+  - `unregister_specs` (function, line 1647) `def unregister_specs(keys)`
+  - `field_for` (function, line 1665) `def field_for(key)`
+  - `coerce_value` (function, line 1670) `def coerce_value(key, raw)`
+  - `validate_value` (function, line 1693) `def validate_value(key, value)`
+  - `validate_payload` (function, line 1767) `def validate_payload(payload)`
+  - `format_issue` (function, line 1802) `def format_issue(issue)`
+  - `default_payload` (function, line 1820) `def default_payload()`
+  - `categories` (function, line 1828) `def categories()`
+  - `_load_operator_specs` (function, line 1840) `def _load_operator_specs()`
 - Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/commands/enum.py), [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/param_registry.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/modules/llm_factory.py)
 - Imported by: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/assign.py), [`cli/commands/params_ops.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/commands/params_ops.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/commands/session_ops.py), [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/wizard.py), [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/__init__.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/config.py), [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/param_registry.py), [`scripts/devtools/core_smoke.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/scripts/devtools/core_smoke.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/skills/lazyown_mcp.py), [`tests/test_core_config.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_core_config.py), [`tests/test_core_defaults.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_core_defaults.py), [`tests/test_infra_disposable.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_infra_disposable.py), [`tests/test_param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_param_registry.py), [`tests/test_payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_payload_schema.py), [`tests/test_php2shell_addon.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_php2shell_addon.py), [`tests/test_placeholder_coverage.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_placeholder_coverage.py)
 

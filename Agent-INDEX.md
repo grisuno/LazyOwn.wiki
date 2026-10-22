@@ -230,7 +230,7 @@ Pages: [INDEX.md](Agent-INDEX), [INDEX_p2.md](Agent-INDEX_p2), [INDEX_p3.md](Age
 | [`core/llm_budget.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/llm_budget.py) | LLM budget cap and per call token counter. | core | 45 | 4 |
 | [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/logging.py) | Structured JSON-lines logging for the LazyOwn framework. | core | 12 | 145 |
 | [`core/network.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/network.py) | Network primitives for the LazyOwn framework. | core | 8 | 1 |
-| [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/param_registry.py) | Operator-managed parameter registry. | core | 17 | 8 |
+| [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/param_registry.py) | Operator-managed parameter registry. | core | 17 | 9 |
 | [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/parsers.py) | Shared text kernel for the LazyOwn framework. | core | 1 | 9 |
 | [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py) | Declarative schema and validation for `[`payload.json`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/payload.json)`. | core | 30 | 16 |
 | [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/process.py) | Process and subprocess utilities for the LazyOwn framework. | core | 12 | 12 |

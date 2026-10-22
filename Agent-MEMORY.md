@@ -75,7 +75,7 @@ Declared:
 - [About repository security advisories](https://docs.github.com/en/code-security/security-advisories/about-repository-security-advisories) ([`SECURITY.md:41`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/SECURITY.md#L41))
 
 Measured baseline:
-- py: 1007 files, 19187 symbols; docstrings on 55% of symbols; functions snake_case (99%); types PascalCase (100%); median file 221 lines, max 13286.
+- py: 1007 files, 19192 symbols; docstrings on 55% of symbols; functions snake_case (99%); types PascalCase (100%); median file 221 lines, max 13286.
 - sh: 64 files, 257 symbols; docstrings on 32% of symbols; functions snake_case (100%); median file 79 lines, max 1539.
 - lua: 26 files, 45 symbols; docstrings on 0% of symbols; functions snake_case (98%); median file 72 lines, max 261.
 - js: 21 files, 1606 symbols; docstrings on 49% of symbols; functions snake_case (46%); types PascalCase (26%); median file 6 lines, max 9358.

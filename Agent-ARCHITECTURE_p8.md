@@ -418,7 +418,7 @@ Previous: [ARCHITECTURE_p7.md](Agent-ARCHITECTURE_p7)
 - [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_outcome_bus.py) -> __future__, concurrent.futures, json, modules.sinks.report, pathlib
 - [`tests/test_packaging.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_packaging.py) -> ast, pathlib, pytest, re, subprocess, sys, tomllib, yaml
 - [`tests/test_palette_overlay.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_palette_overlay.py) -> __future__, pathlib, sys
-- [`tests/test_param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_param_registry.py) -> __future__, json, pathlib, pytest, yaml
+- [`tests/test_param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_param_registry.py) -> __future__, json, pathlib, pytest, re, yaml
 - [`tests/test_payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_payload_factory.py) -> __future__, base64, pytest
 - [`tests/test_payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_payload_schema.py) -> __future__, json, pathlib, sys
 - [`tests/test_phase1_data_gaps.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_phase1_data_gaps.py) -> __future__, json, pathlib, pytest, tempfile

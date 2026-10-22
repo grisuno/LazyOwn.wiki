@@ -121,7 +121,7 @@ This community groups 43 file(s) rooted at `static/js` with dominant language py
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 295
+- Internal resolved imports (EXTRACTED): 300
 - Cross-boundary resolved imports (EXTRACTED): 174
 
 ## Connections
@@ -134,6 +134,7 @@ This community groups 43 file(s) rooted at `static/js` with dominant language py
 
 - [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/banner_config.py) -> [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py) via `subprocess` (3 hops)
 - [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/banner_config.py) -> [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/param_registry.py) via `subprocess` (4 hops)
+- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/banner_config.py) -> [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/crypto.py) via `subprocess` (5 hops)
 - [cycle] [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py) -> [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/param_registry.py) -> [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py)
 - [cycle] [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py) -> [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/param_registry.py) -> [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py)
 - [dataflow UNCHECKED_ALLOC] [`cli/auto_crypto.py:272`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/cli/auto_crypto.py#L272) `_load_or_create_salt` `fd`: Result of allocator stored in `fd` is never checked against NULL.

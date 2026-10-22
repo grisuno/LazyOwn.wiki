@@ -18,49 +18,49 @@ Previous: [KB_tests_p14.md](Agent-KB_tests_p14)
 - Layer: testing
 - Language: py
 - Symbols:
-  - `addon` (function, line 56) `def addon()`
-  - `live_params` (function, line 62) `def live_params()`
-  - `TestPhp2ShellAddonExists` (class, line 70) `class TestPhp2ShellAddonExists`
-  - `TestPhp2ShellToolSection` (class, line 114) `class TestPhp2ShellToolSection`
-  - `TestPhp2ShellPlaceholders` (class, line 146) `class TestPhp2ShellPlaceholders`
-  - `TestPhp2ShellSchema` (class, line 199) `class TestPhp2ShellSchema`
-  - `test_addon_present` (method, line 71) `def test_addon_present(self)`
-  - `test_addon_parses` (method, line 74) `def test_addon_parses(self, addon)`
-  - `test_name_matches_file` (method, line 77) `def test_name_matches_file(self, addon)`
-  - `test_name_pattern` (method, line 80) `def test_name_pattern(self, addon)`
-  - `test_version_pattern` (method, line 83) `def test_version_pattern(self, addon)`
-  - `test_description_length` (method, line 86) `def test_description_length(self, addon)`
-  - `test_enabled` (method, line 89) `def test_enabled(self, addon)`
-  - `test_category` (method, line 92) `def test_category(self, addon)`
-  - `test_category_pattern` (method, line 95) `def test_category_pattern(self, addon)`
-  - `test_os_is_known` (method, line 98) `def test_os_is_known(self, addon)`
-  - `test_module_type_is_known` (method, line 101) `def test_module_type_is_known(self, addon)`
-  - `test_triggers_are_service_names` (method, line 104) `def test_triggers_are_service_names(self, addon)`
-  - `test_description_documents_setup_and_assign` (method, line 108) `def test_description_documents_setup_and_assign(self, addon)`
-  - `test_repo_url` (method, line 115) `def test_repo_url(self, addon)`
-  - `test_repo_url_ends_with_git` (method, line 118) `def test_repo_url_ends_with_git(self, addon)`
-  - `test_install_path` (method, line 121) `def test_install_path(self, addon)`
-  - `test_install_path_no_traversal` (method, line 124) `def test_install_path_no_traversal(self, addon)`
-  - `test_install_command_creates_out_dir` (method, line 128) `def test_install_command_creates_out_dir(self, addon)`
-  - `test_execute_command_runs_exploit` (method, line 131) `def test_execute_command_runs_exploit(self, addon)`
-  - `test_execute_command_is_complete_without_free_args` (method, line 136) `def test_execute_command_is_complete_without_free_args(self, addon)`
-  - `test_execute_command_uses_shared_profile` (method, line 141) `def test_execute_command_uses_shared_profile(self, addon)`
-  - `test_no_double_braces` (method, line 147) `def test_no_double_braces(self)`
-  - `test_declared_params` (method, line 151) `def test_declared_params(self, addon)`
-  - `test_param_names_are_valid` (method, line 154) `def test_param_names_are_valid(self, addon)`
-  - `test_tokens_are_declared` (method, line 161) `def test_tokens_are_declared(self, addon)`
-  - `test_no_secret_placeholders` (method, line 166) `def test_no_secret_placeholders(self, addon)`
-  - `test_no_addon_specific_payload_keys` (method, line 170) `def test_no_addon_specific_payload_keys(self, addon)`
-  - `test_profile_key_is_addon_agnostic` (method, line 175) `def test_profile_key_is_addon_agnostic(self, addon)`
-  - `test_params_are_live` (method, line 180) `def test_params_are_live(self, live_params)`
-  - `test_live_params_resolve_every_token` (method, line 184) `def test_live_params_resolve_every_token(self, addon, live_params)`
-  - `test_resolved_command_shape` (method, line 188) `def test_resolved_command_shape(self, addon, live_params)`
-  - `test_resolved_command_with_assigned_url` (method, line 193) `def test_resolved_command_with_assigned_url(self, addon, live_params)`
-  - `test_schema_has_url` (method, line 200) `def test_schema_has_url(self)`
-  - `test_schema_has_shared_profile` (method, line 204) `def test_schema_has_shared_profile(self)`
-  - `test_validator_accepts_the_manifest` (method, line 210) `def test_validator_accepts_the_manifest(self, addon)`
-  - `test_placeholder_allowlist_knows_the_params` (method, line 240) `def test_placeholder_allowlist_knows_the_params(self)`
-- Depends on: [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py), [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/lazyc2/addon_creator.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/utils.py)
+  - `addon` (function, line 57) `def addon()`
+  - `live_params` (function, line 63) `def live_params()`
+  - `TestPhp2ShellAddonExists` (class, line 73) `class TestPhp2ShellAddonExists`
+  - `TestPhp2ShellToolSection` (class, line 117) `class TestPhp2ShellToolSection`
+  - `TestPhp2ShellPlaceholders` (class, line 149) `class TestPhp2ShellPlaceholders`
+  - `TestPhp2ShellSchema` (class, line 202) `class TestPhp2ShellSchema`
+  - `test_addon_present` (method, line 74) `def test_addon_present(self)`
+  - `test_addon_parses` (method, line 77) `def test_addon_parses(self, addon)`
+  - `test_name_matches_file` (method, line 80) `def test_name_matches_file(self, addon)`
+  - `test_name_pattern` (method, line 83) `def test_name_pattern(self, addon)`
+  - `test_version_pattern` (method, line 86) `def test_version_pattern(self, addon)`
+  - `test_description_length` (method, line 89) `def test_description_length(self, addon)`
+  - `test_enabled` (method, line 92) `def test_enabled(self, addon)`
+  - `test_category` (method, line 95) `def test_category(self, addon)`
+  - `test_category_pattern` (method, line 98) `def test_category_pattern(self, addon)`
+  - `test_os_is_known` (method, line 101) `def test_os_is_known(self, addon)`
+  - `test_module_type_is_known` (method, line 104) `def test_module_type_is_known(self, addon)`
+  - `test_triggers_are_service_names` (method, line 107) `def test_triggers_are_service_names(self, addon)`
+  - `test_description_documents_setup_and_assign` (method, line 111) `def test_description_documents_setup_and_assign(self, addon)`
+  - `test_repo_url` (method, line 118) `def test_repo_url(self, addon)`
+  - `test_repo_url_ends_with_git` (method, line 121) `def test_repo_url_ends_with_git(self, addon)`
+  - `test_install_path` (method, line 124) `def test_install_path(self, addon)`
+  - `test_install_path_no_traversal` (method, line 127) `def test_install_path_no_traversal(self, addon)`
+  - `test_install_command_creates_out_dir` (method, line 131) `def test_install_command_creates_out_dir(self, addon)`
+  - `test_execute_command_runs_exploit` (method, line 134) `def test_execute_command_runs_exploit(self, addon)`
+  - `test_execute_command_is_complete_without_free_args` (method, line 139) `def test_execute_command_is_complete_without_free_args(self, addon)`
+  - `test_execute_command_uses_shared_profile` (method, line 144) `def test_execute_command_uses_shared_profile(self, addon)`
+  - `test_no_double_braces` (method, line 150) `def test_no_double_braces(self)`
+  - `test_declared_params` (method, line 154) `def test_declared_params(self, addon)`
+  - `test_param_names_are_valid` (method, line 157) `def test_param_names_are_valid(self, addon)`
+  - `test_tokens_are_declared` (method, line 164) `def test_tokens_are_declared(self, addon)`
+  - `test_no_secret_placeholders` (method, line 169) `def test_no_secret_placeholders(self, addon)`
+  - `test_no_addon_specific_payload_keys` (method, line 173) `def test_no_addon_specific_payload_keys(self, addon)`
+  - `test_profile_key_is_addon_agnostic` (method, line 178) `def test_profile_key_is_addon_agnostic(self, addon)`
+  - `test_params_are_live` (method, line 183) `def test_params_are_live(self, live_params)`
+  - `test_live_params_resolve_every_token` (method, line 187) `def test_live_params_resolve_every_token(self, addon, live_params)`
+  - `test_resolved_command_shape` (method, line 191) `def test_resolved_command_shape(self, addon, live_params)`
+  - `test_resolved_command_with_assigned_url` (method, line 196) `def test_resolved_command_with_assigned_url(self, addon, live_params)`
+  - `test_schema_has_url` (method, line 203) `def test_schema_has_url(self)`
+  - `test_schema_has_shared_profile` (method, line 207) `def test_schema_has_shared_profile(self)`
+  - `test_validator_accepts_the_manifest` (method, line 213) `def test_validator_accepts_the_manifest(self, addon)`
+  - `test_placeholder_allowlist_knows_the_params` (method, line 243) `def test_placeholder_allowlist_knows_the_params(self)`
+- Depends on: [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/param_registry.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/core/payload_schema.py), [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/lazyc2/addon_creator.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/utils.py)
 
 ## tests/test_pi_leg.py
 - Doc: pi loop-leg contract tests.

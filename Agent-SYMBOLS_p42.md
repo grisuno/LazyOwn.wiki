@@ -3,6 +3,11 @@ Previous: [SYMBOLS_p41.md](Agent-SYMBOLS_p41)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `run` | method | [`tests/test_scope_bound_auto_gate.py:216`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L216) | `def run(self)` |
+| `run` | method | [`tests/test_scope_bound_auto_gate.py:243`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L243) | `def run(self, command, timeout)` |
+| `temp_engagement` | method | [`tests/test_scope_bound_auto_gate.py:256`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L256) | `def temp_engagement(self, tmp_path)` |
+| `test_approves_in_scope_under_enforce` | method | [`tests/test_scope_bound_auto_gate.py:69`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L69) | `def test_approves_in_scope_under_enforce(self, tmp_path)` |
+| `test_auto_wires_scope_bound_gate_and_chains_report` | method | [`tests/test_scope_bound_auto_gate.py:186`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L186) | `def test_auto_wires_scope_bound_gate_and_chains_report(self, monkeypatch)` |
 | `test_default_enforcement_is_warn` | method | [`tests/test_scope_bound_auto_gate.py:103`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L103) | `def test_default_enforcement_is_warn(self, tmp_path)` |
 | `test_default_predicate_matches_cidr` | method | [`tests/test_scope_bound_auto_gate.py:151`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L151) | `def test_default_predicate_matches_cidr(self, tmp_path)` |
 | `test_denies_out_of_scope_under_enforce` | method | [`tests/test_scope_bound_auto_gate.py:79`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_scope_bound_auto_gate.py#L79) | `def test_denies_out_of_scope_under_enforce(self, tmp_path)` |
@@ -491,10 +496,5 @@ Previous: [SYMBOLS_p41.md](Agent-SYMBOLS_p41)
 | `test_placeholder_username_is_visible` | method | [`tests/test_security_sanitizers.py:218`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_security_sanitizers.py#L218) | `def test_placeholder_username_is_visible(self, cfg)` |
 | `test_real_payload_file_builds_config` | method | [`tests/test_security_sanitizers.py:314`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_security_sanitizers.py#L314) | `def test_real_payload_file_builds_config(self)` |
 | `test_recursion_is_bounded` | method | [`tests/test_security_sanitizers.py:267`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_security_sanitizers.py#L267) | `def test_recursion_is_bounded(self, cfg)` |
-| `test_rejects_absolute` | method | [`tests/test_security_sanitizers.py:125`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_security_sanitizers.py#L125) | `def test_rejects_absolute(self, cfg, tmp_path)` |
-| `test_rejects_control_characters` | method | [`tests/test_security_sanitizers.py:85`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_security_sanitizers.py#L85) | `def test_rejects_control_characters(self, cfg)` |
-| `test_rejects_non_string_template` | method | [`tests/test_security_sanitizers.py:242`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_security_sanitizers.py#L242) | `def test_rejects_non_string_template(self, cfg)` |
-| `test_rejects_null_byte` | method | [`tests/test_security_sanitizers.py:131`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_security_sanitizers.py#L131) | `def test_rejects_null_byte(self, cfg, tmp_path)` |
-| `test_rejects_parent_traversal` | method | [`tests/test_security_sanitizers.py:119`](https://github.com/grisuno/LazyOwn/blob/3572cf8f9c41f64419cf34700facd78f3cd42542/tests/test_security_sanitizers.py#L119) | `def test_rejects_parent_traversal(self, cfg, tmp_path)` |
 
 Next: [SYMBOLS_p43.md](Agent-SYMBOLS_p43)
