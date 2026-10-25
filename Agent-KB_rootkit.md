@@ -211,4 +211,4 @@
   - `LISTENER_PORT` (macro, line 29) `#define LISTENER_PORT`
   - `SPECIAL_STRING` (macro, line 31) `#define SPECIAL_STRING`
   - `SPECIAL_STRING_PORT` (macro, line 34) `#define SPECIAL_STRING_PORT`
-- Depends on: [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/crypto.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/lazyown-docker/init.sh)
+- Depends on: [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/crypto.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/lazyown-docker/init.sh)

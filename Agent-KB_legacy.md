@@ -46,7 +46,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `build_yaml` (function, line 300) `def build_yaml(data, repo_url)`
   - `save_yaml` (function, line 336) `def save_yaml(addon, output_dir)`
   - `main` (function, line 357) `def main()`
-- Depends on: [`modules/llm_client.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/llm_client.py)
+- Depends on: [`modules/llm_client.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/llm_client.py)
 
 ## contrib/legacy/lazyarpspoofing.py
 - Layer: utility
@@ -59,45 +59,6 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `get_mac` (function, line 49) `def get_mac(ip, device, retries, timeout)`
   - `spoofer` (function, line 69) `def spoofer(target, spoofed, device)`
   - `main` (function, line 80) `def main()`
-
-## contrib/legacy/lazybinenc.py
-- Layer: utility
-- Language: py
-- Symbols:
-  - `generate_key_iv` (function, line 12) `def generate_key_iv(sessions_path)`
-  - `main` (function, line 54) `def main()`
-- Depends on: [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/commands/pwn.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/console.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/prompt.py)
-
-## contrib/legacy/lazybotcli.py
-- Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
-- Layer: utility
-- Language: py
-- Symbols:
-  - `encrypt` (function, line 30) `def encrypt(plaintext, key)`
-  - `decrypt` (function, line 36) `def decrypt(ciphertext, key)`
-  - `main` (function, line 42) `def main()`
-
-## contrib/legacy/lazybotnet.py
-- Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
-- Layer: utility
-- Language: py
-- Symbols:
-  - `encrypt` (function, line 46) `def encrypt(plaintext, key)`
-  - `decrypt` (function, line 52) `def decrypt(ciphertext, key)`
-  - `add_to_botnet` (function, line 58) `def add_to_botnet(ip, port, botnet_file)`
-  - `clean_botnet` (function, line 62) `def clean_botnet(ip, port, botnet_file)`
-  - `send_to_botnet` (function, line 71) `def send_to_botnet(cmd, key, botnet_file)`
-  - `Keylogger` (class, line 89) `class Keylogger`
-  - `handle_client` (function, line 144) `def handle_client(conn, key, botnet_file, log_file)`
-  - `start_server` (function, line 182) `def start_server(host, port, key, botnet_file, log_file)`
-  - `__init__` (method, line 90) `def __init__(self, key, log_file)`
-  - `on_press` (method, line 95) `def on_press(self, key)`
-  - `start` (method, line 106) `def start(self)`
-  - `get_log` (method, line 110) `def get_log(self)`
-  - `save_log` (method, line 113) `def save_log(self)`
-  - `run` (method, line 120) `def run(self)`
-  - `setup_persistence` (method, line 125) `def setup_persistence(self)`
-  - `create_shortcut` (method, line 136) `def create_shortcut(self, script_path, shortcut_path)`
 
 ## contrib/legacy/lazycam.py
 - Doc: This code is a portion of frigate Event Video Recorder (fEVR)  Copyright (C) 2021-2022  The...
@@ -118,7 +79,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
 ## contrib/legacy/lazycreate_webshell.py
 - Layer: utility
 - Language: py
-- Depends on: [`modules/lazyencoder_decoder.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazyencoder_decoder.py)
+- Depends on: [`modules/lazyencoder_decoder.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/lazyencoder_decoder.py)
 
 ## contrib/legacy/lazydeepseekcli.py
 - Doc: Unified Ollama/DeepSeek client for LazyOwn — merges lazydeepseekcli_local +...
@@ -141,8 +102,8 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `process_prompt_localreport` (function, line 269) `def process_prompt_localreport(prompt, debug, mode)`
   - `parse_args` (function, line 277) `def parse_args()`
   - `generate` (function, line 232) `def generate()`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/logging.py)
-- Imported by: [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/llm_adapter.py), [`tests/test_c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/tests/test_c2_surfaces.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/logging.py)
+- Imported by: [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/llm_adapter.py), [`tests/test_c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/tests/test_c2_surfaces.py)
 
 ## contrib/legacy/lazydisassebler.py
 - Doc: Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Date: 14/04/2025 Licencia: AGPL...
@@ -179,7 +140,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `launch_html` (method, line 36) `def launch_html(self)`
   - `exploit_js` (method, line 49) `def exploit_js(self)`
   - `rand_word` (method, line 93) `def rand_word(self)`
-- Depends on: [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/backdoor/server.c)
+- Depends on: [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/backdoor/server.c)
 
 ## contrib/legacy/lazygptcli.py
 - Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
@@ -200,7 +161,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `transform_knowledge_base` (function, line 141) `def transform_knowledge_base(client)`
   - `cleanup_temp_files` (function, line 164) `def cleanup_temp_files()`
   - `main` (function, line 177) `def main()`
-- Depends on: [`contrib/legacy/lazygptcli_unified.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/contrib/legacy/lazygptcli_unified.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/logging.py), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/colors.py)
+- Depends on: [`contrib/legacy/lazygptcli_unified.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/contrib/legacy/lazygptcli_unified.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/logging.py), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/colors.py)
 
 ## contrib/legacy/lazygptcli_unified.py
 - Doc: Unified Groq LLM client for LazyOwn — merges lazygptcli2/3/4/5 + lazyagentAi + lazygpttask +...
@@ -236,8 +197,8 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `process_prompt_vuln` (function, line 356) `def process_prompt_vuln(client, prompt, debug, event)`
   - `process_prompt_redop` (function, line 382) `def process_prompt_redop(client, prompt, debug)`
   - `_deepseek_fallback` (function, line 392) `def _deepseek_fallback(prompt)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/logging.py), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/colors.py)
-- Imported by: [`contrib/legacy/lazygptcli.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/contrib/legacy/lazygptcli.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/logging.py), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/colors.py)
+- Imported by: [`contrib/legacy/lazygptcli.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/contrib/legacy/lazygptcli.py)
 
 ## contrib/legacy/lazyhoneypot.py
 - Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
@@ -259,7 +220,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `check_channel_request` (method, line 64) `def check_channel_request(self, kind, chanid)`
   - `check_auth_password` (method, line 69) `def check_auth_password(self, username, password)`
   - `process_packet` (function, line 137) `def process_packet(packet)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/logging.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/logging.py)
 
 ## contrib/legacy/lazyhttpreverseshell.py
 - Layer: utility
@@ -275,17 +236,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `RequestHandler` (class, line 51) `class RequestHandler(BaseHTTPRequestHandler)`
   - `do_GET` (method, line 52) `def do_GET(self)`
   - `do_POST` (method, line 65) `def do_POST(self)`
-- Depends on: [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/backdoor/server.c)
-
-## contrib/legacy/lazykeygen.py
-- Layer: utility
-- Language: py
-- Symbols:
-  - `pad` (function, line 8) `def pad(s)`
-  - `encrypt` (function, line 11) `def encrypt(plaintext, key)`
-  - `decrypt` (function, line 17) `def decrypt(ciphertext, key)`
-  - `generate_key` (function, line 23) `def generate_key(length)`
-  - `main` (function, line 26) `def main()`
+- Depends on: [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/backdoor/server.c)
 
 ## contrib/legacy/lazylfi2rce.py
 - Layer: utility
@@ -331,7 +282,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `run` (method, line 280) `def run(self, initial_query)`
   - `target` (function, line 70) `def target()`
   - `no_history_init` (function, line 38) `def no_history_init(self_)`
-- Depends on: [`modules/ai_model.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/ai_model.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/llm_factory.py)
+- Depends on: [`modules/ai_model.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/ai_model.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/llm_factory.py)
 
 ## contrib/legacy/lazylogpoisoning.py
 - Layer: utility
@@ -340,7 +291,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `ensure_http_prefix` (function, line 39) `def ensure_http_prefix(url)`
   - `signal_handler` (function, line 45) `def signal_handler(sig, frame)`
   - `main` (function, line 53) `def main()`
-- Depends on: [`modules/lazyencoder_decoder.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazyencoder_decoder.py)
+- Depends on: [`modules/lazyencoder_decoder.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/lazyencoder_decoder.py)
 
 ## contrib/legacy/lazymariadb_rce_cve_2016-662.py
 - Doc: MySQL / MariaDB / Percona -  Remote Root Code Execution / PrivEsc PoC Exploit (CVE-2016-6662)...
@@ -421,7 +372,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `service_accept` (function, line 30) `def service_accept()`
   - `invalid_username` (function, line 36) `def invalid_username()`
   - `check_user` (function, line 50) `def check_user(username)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/logging.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/logging.py)
 
 ## contrib/legacy/lazyphishingai.py
 - Doc: Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Creation Date: 09/06/2024...
@@ -440,8 +391,8 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `process_prompt_local_yaml` (function, line 132) `def process_prompt_local_yaml(prompt, debug, mode, output_file)`
   - `parse_args` (function, line 192) `def parse_args()`
   - `generate` (function, line 155) `def generate()`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/logging.py)
-- Imported by: [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/llm_adapter.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/logging.py)
+- Imported by: [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/llm_adapter.py)
 
 ## contrib/legacy/lazyproxy.py
 - Layer: utility
@@ -456,7 +407,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `get_ip_from_url` (function, line 87) `def get_ip_from_url(url)`
   - `handle_request` (function, line 104) `def handle_request(client_socket, address)`
   - `start_proxy` (function, line 183) `def start_proxy()`
-- Depends on: [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/colors.py)
+- Depends on: [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/colors.py)
 
 ## contrib/legacy/lazypwn.py
 - Layer: utility
@@ -477,7 +428,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `extract_strings` (method, line 83) `def extract_strings(self)`
   - `prepare_attack` (method, line 90) `def prepare_attack(self)`
   - `exploit_with_pwntools` (method, line 170) `def exploit_with_pwntools(self)`
-- Depends on: [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/commands/pwn.py)
+- Depends on: [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/commands/pwn.py)
 
 ## contrib/legacy/lazypwnkit.py
 - Doc: rmrf: Elimina recursivamente un directorio y su contenido.
@@ -493,6 +444,43 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
 ## contrib/legacy/lazypyautogui.py
 - Layer: utility
 - Language: py
+
+## contrib/legacy/lazyreversentlmv2.py
+- Layer: utility
+- Language: py
+- Symbols:
+  - `parse_hash_file` (function, line 11) `def parse_hash_file(file_path)`
+  - `reverse_shell` (function, line 58) `def reverse_shell(target_ip, username, domain, lmhash, nthash, callback_ip, callback_port)`
+- Depends on: [`modules/lazyencoder_decoder.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/lazyencoder_decoder.py)
+
+## contrib/legacy/lazysearch.py
+- Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
+- Layer: utility
+- Language: py
+- Symbols:
+  - `highlight_term` (function, line 29) `def highlight_term(text, term)`
+  - `search_in_parquet` (function, line 32) `def search_in_parquet(term, parquet_files)`
+  - `main` (function, line 44) `def main()`
+
+## contrib/legacy/lazysearch_bot.py
+- Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
+- Layer: utility
+- Language: py
+- Symbols:
+  - `signal_handler` (function, line 59) `def signal_handler(sig, frame)`
+  - `show_help` (function, line 65) `def show_help(message)`
+  - `check_api_key` (function, line 69) `def check_api_key()`
+  - `configure_logging` (function, line 75) `def configure_logging(debug)`
+  - `parse_args` (function, line 79) `def parse_args()`
+  - `create_complex_prompt` (function, line 86) `def create_complex_prompt(base_prompt, history, knowledge_base, error_message)`
+  - `execute_command` (function, line 109) `def execute_command(command)`
+  - `load_knowledge_base` (function, line 112) `def load_knowledge_base(file_path)`
+  - `save_knowledge_base` (function, line 118) `def save_knowledge_base(knowledge_base, file_path)`
+  - `add_to_knowledge_base` (function, line 122) `def add_to_knowledge_base(prompt, command, file_path)`
+  - `get_relevant_knowledge` (function, line 127) `def get_relevant_knowledge(prompt)`
+  - `transform_knowledge_base` (function, line 135) `def transform_knowledge_base(client)`
+  - `main` (function, line 158) `def main()`
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/logging.py)
 
 
 Next: [KB_legacy_p2.md](Agent-KB_legacy_p2)

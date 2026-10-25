@@ -2,7 +2,7 @@
 Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
 
 ## tests/test_metrics.py
-- Doc: Tests for `[`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/metrics.py)`.
+- Doc: Tests for `[`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/metrics.py)`.
 - Layer: testing
 - Language: py
 - Symbols:
@@ -20,10 +20,10 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_p95_uses_nearest_rank` (function, line 227) `def test_p95_uses_nearest_rank()`
   - `test_metric_record_to_dict_roundtrip` (function, line 234) `def test_metric_record_to_dict_roundtrip()`
   - `worker` (function, line 180) `def worker(tag)`
-- Depends on: [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/metrics.py)
+- Depends on: [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/metrics.py)
 
 ## tests/test_metrics_aware_selector.py
-- Doc: Tests for ``MetricsAwareSelector`` in `[`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/autonomous_daemon.py)`.
+- Doc: Tests for ``MetricsAwareSelector`` in `[`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/skills/autonomous_daemon.py)`.
 - Layer: testing
 - Language: py
 - Symbols:
@@ -51,7 +51,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `fake_clock` (function, line 169) `def fake_clock()`
   - `_BrokenSource` (class, line 217) `class _BrokenSource`
   - `summarize` (method, line 218) `def summarize(self, window_seconds)`
-- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/autonomous_daemon.py)
+- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/skills/autonomous_daemon.py)
 
 ## tests/test_migrate_lazyown_generator.py
 - Doc: Regression guard for the ``cli/commands`` migration generator.
@@ -64,7 +64,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_compound_phase_title_casing` (function, line 68) `def test_compound_phase_title_casing()`
   - `test_no_unevaluated_fstring_all_literal` (function, line 74) `def test_no_unevaluated_fstring_all_literal()`
   - `test_method_bodies_are_embedded_in_order` (function, line 81) `def test_method_bodies_are_embedded_in_order()`
-- Depends on: [`scripts/migrate_lazyown.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/scripts/migrate_lazyown.py)
+- Depends on: [`scripts/migrate_lazyown.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/scripts/migrate_lazyown.py)
 
 ## tests/test_module_registry.py
 - Doc: Tests for modules.module_registry — ModuleInfo, ModuleRegistry, search, summary.
@@ -100,7 +100,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_format_module_table_with_data` (method, line 190) `def test_format_module_table_with_data(self)`
   - `test_format_module_detail` (method, line 201) `def test_format_module_detail(self)`
   - `test_format_module_detail_minimal` (method, line 217) `def test_format_module_detail_minimal(self)`
-- Depends on: [`modules/module_registry.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/module_registry.py)
+- Depends on: [`modules/module_registry.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/module_registry.py)
 
 ## tests/test_moe_rl_swan.py
 - Doc: tests/test_moe_rl_swan.py
@@ -166,7 +166,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `_ep` (function, line 199) `def _ep(eid, w)`
   - `_make_trainer` (function, line 285) `def _make_trainer(suffix)`
   - `_result` (function, line 421) `def _result(task_type)`
-- Depends on: [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/detection_oracle.py), [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/moe_router.py), [`modules/rl_trainer.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/rl_trainer.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/lazyown_policy.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/swan_agent.py)
+- Depends on: [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/detection_oracle.py), [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/moe_router.py), [`modules/rl_trainer.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/rl_trainer.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/skills/lazyown_policy.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/skills/swan_agent.py)
 
 ## tests/test_moe_router_check_regression.py
 - Doc: Regression coverage for ``modules.moe_router.ExpertAvailabilityChecker._check``.
@@ -179,7 +179,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_check_toposwarm_uses_module_level_os_and_path` (function, line 85) `def test_check_toposwarm_uses_module_level_os_and_path(tmp_path, monkeypatch)`
   - `test_check_toposwarm_returns_false_when_dir_absent` (function, line 110) `def test_check_toposwarm_returns_false_when_dir_absent(tmp_path, monkeypatch)`
   - `test_check_unknown_backend_is_unavailable` (function, line 131) `def test_check_unknown_backend_is_unavailable()`
-- Depends on: [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/moe_router.py)
+- Depends on: [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/moe_router.py)
 
 ## tests/test_mutation_verification.py
 - Doc: Mutation verification contracts.
@@ -191,7 +191,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_shell_false_in_safe_runner` (function, line 41) `def test_shell_false_in_safe_runner()`
   - `test_pickle_removed` (function, line 56) `def test_pickle_removed()`
   - `test_no_hardcoded_secrets` (function, line 63) `def test_no_hardcoded_secrets()`
-- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/db.py)
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/db.py)
 
 ## tests/test_nethelpers_command_set.py
 - Doc: Network helpers command set extraction tests.
@@ -207,7 +207,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_source_no_longer_defines_cluster` (function, line 95) `def test_source_no_longer_defines_cluster()`
   - `test_registry_registers_target` (function, line 101) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (function, line 108) `def test_no_command_collisions_with_source()`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/commands/_dormancy.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/commands/misc_migrated.py), [`cli/commands/nethelpers.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/commands/nethelpers.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/registry.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/commands/_dormancy.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/commands/misc_migrated.py), [`cli/commands/nethelpers.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/commands/nethelpers.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/registry.py)
 
 ## tests/test_no_shell_execution.py
 - Doc: Contract tests: no os.system and no manual sys.stdout reassignment.
@@ -249,7 +249,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_all_tactics_have_ta_prefix` (method, line 129) `def test_all_tactics_have_ta_prefix(self)`
   - `test_generate_for_critical` (method, line 135) `def test_generate_for_critical(self)`
   - `test_skip_low_severity` (method, line 151) `def test_skip_low_severity(self)`
-- Depends on: [`modules/integrations/nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/integrations/nuclei_parser.py)
+- Depends on: [`modules/integrations/nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/integrations/nuclei_parser.py)
 
 ## tests/test_opencode_mcp_harness.py
 - Doc: Opencode shim harness tool tests.
@@ -261,7 +261,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_harness_status_shape` (method, line 25) `def test_harness_status_shape(self)`
   - `test_golden_paths_and_ctf` (method, line 32) `def test_golden_paths_and_ctf(self)`
   - `test_unknown_tool_rejected` (method, line 47) `def test_unknown_tool_rejected(self)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/__init__.py), [`skills/lazyown_mcp_opencode.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/lazyown_mcp_opencode.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/__init__.py), [`skills/lazyown_mcp_opencode.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/skills/lazyown_mcp_opencode.py)
 
 ## tests/test_ops_loot_phase.py
 - Doc: Tests for unified loot, cred-graph view, and quantitative phase progress.
@@ -290,7 +290,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_phase_progress_completed_override` (function, line 262) `def test_phase_progress_completed_override(tmp_path)`
   - `test_phase_progress_os_owned_report_and_loot` (function, line 283) `def test_phase_progress_os_owned_report_and_loot(tmp_path)`
   - `test_link_credential_to_failure_edge_and_roundtrip` (function, line 310) `def test_link_credential_to_failure_edge_and_roundtrip(tmp_path)`
-- Depends on: [`cli/ops_commands.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/ops_commands.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/world_model.py)
+- Depends on: [`cli/ops_commands.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/ops_commands.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/world_model.py)
 
 ## tests/test_opsec_scorer.py
 - Doc: Tests for modules/opsec_scorer.py
@@ -310,7 +310,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_all_known_commands_have_mitigations` (method, line 77) `def test_all_known_commands_have_mitigations(self)`
   - `test_suggest_mitigations` (method, line 85) `def test_suggest_mitigations(self)`
   - `test_target_sensitivity_dc` (method, line 90) `def test_target_sensitivity_dc(self)`
-- Depends on: [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/opsec_scorer.py)
+- Depends on: [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/opsec_scorer.py)
 
 ## tests/test_opsec_scorer_consolidated.py
 - Doc: Consolidated OPSEC scorer contract tests (SDD/TDD/BDD).
@@ -339,7 +339,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_v1_score_returns_string_risk` (method, line 141) `def test_v1_score_returns_string_risk(self)`
   - `test_opsec_context_defaults` (method, line 147) `def test_opsec_context_defaults(self)`
   - `test_risk_profiles_shared_table_intact` (method, line 154) `def test_risk_profiles_shared_table_intact(self)`
-- Depends on: [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/opsec_scorer.py)
+- Depends on: [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/opsec_scorer.py)
 
 ## tests/test_orchestrator_api.py
 - Doc: Integration tests for the orchestrator REST API (``/api/v1/orchestrator``).
@@ -358,7 +358,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_trigger_unknown_kind_rejected` (function, line 179) `def test_trigger_unknown_kind_rejected(orchestrator_client)`
   - `_load` (function, line 126) `def _load()`
   - `_write` (function, line 131) `def _write(payload)`
-- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/api_authz.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/lazyc2/blueprints/orchestrator.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazy_loop.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/orchestrator_config.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/trigger_policy.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/verb_catalog.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/world_model.py)
+- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/api_authz.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/lazyc2/blueprints/orchestrator.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/lazy_loop.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/orchestrator_config.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/trigger_policy.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/verb_catalog.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/world_model.py)
 
 ## tests/test_orchestrator_triggers.py
 - Doc: BDD tests for the orchestrator Triggers tab.
@@ -371,7 +371,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_triggers_add_and_remove_via_app` (function, line 59) `def test_triggers_add_and_remove_via_app(sandbox)`
   - `test_trigger_kind_options_cover_registry` (function, line 72) `def test_trigger_kind_options_cover_registry(sandbox)`
   - `_drive` (function, line 34) `def _drive()`
-- Depends on: [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/lazy_orchestrator.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazy_loop.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/loop_triggers.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/trigger_policy.py)
+- Depends on: [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/lazy_orchestrator.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/lazy_loop.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/loop_triggers.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/trigger_policy.py)
 
 ## tests/test_orchestrator_yaml.py
 - Doc: Orchestrator YAML BDD contract: profiles, stages, limits and CLI wiring.
@@ -391,7 +391,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `test_payload_sink_toggles_override_profile` (function, line 188) `def test_payload_sink_toggles_override_profile(payload_store)`
   - `_load` (function, line 22) `def _load(target)`
   - `_save` (function, line 25) `def _save(data, target)`
-- Depends on: [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/lazy_orchestrator.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/config.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazy_loop.py), [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazy_runner.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/orchestrator_config.py)
+- Depends on: [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/lazy_orchestrator.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/config.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/lazy_loop.py), [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/lazy_runner.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/orchestrator_config.py)
 
 ## tests/test_outcome_bus.py
 - Doc: Outcome bus BDD contract: one event, every surface, failure isolation.
@@ -416,7 +416,7 @@ Previous: [KB_tests_p13.md](Agent-KB_tests_p13)
   - `boom` (function, line 34) `def boom(event)`
   - `fake_record` (function, line 159) `def fake_record(event, sinks)`
   - `flaky` (function, line 257) `def flaky(_event)`
-- Depends on: [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/atomic_exploit_bridge.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/orchestrator_config.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/outcome_bus.py), [`modules/sinks/attack_graph.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/sinks/attack_graph.py), [`modules/sinks/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/sinks/c2_surfaces.py), [`modules/sinks/intel_graph.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/sinks/intel_graph.py), [`modules/sinks/killchain.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/sinks/killchain.py), [`modules/sinks/objectives.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/sinks/objectives.py)
+- Depends on: [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/atomic_exploit_bridge.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/orchestrator_config.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/outcome_bus.py), [`modules/sinks/attack_graph.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/sinks/attack_graph.py), [`modules/sinks/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/sinks/c2_surfaces.py), [`modules/sinks/intel_graph.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/sinks/intel_graph.py), [`modules/sinks/killchain.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/sinks/killchain.py), [`modules/sinks/objectives.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/sinks/objectives.py)
 
 ## tests/test_packaging.py
 - Doc: Packaging and project-foundation tests.

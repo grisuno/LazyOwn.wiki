@@ -15,7 +15,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_render_prompt_includes_rhost` (function, line 65) `def test_render_prompt_includes_rhost()`
   - `test_no_bracket_replace_hack` (function, line 71) `def test_no_bracket_replace_hack()`
   - `test_rhost_commands_use_refresh_prompt` (function, line 78) `def test_rhost_commands_use_refresh_prompt()`
-- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/banner_config.py), [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/commands/_base.py)
+- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/banner_config.py), [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/commands/_base.py)
 
 ## tests/test_pwntomate_tools.py
 - Doc: Regression guard for pwntomate tool templates (tools/*.tool).
@@ -60,7 +60,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `__init__` (method, line 47) `def __init__(self)`
   - `list_tools` (method, line 50) `def list_tools(self)`
   - `call_tool` (method, line 53) `def call_tool(self)`
-- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/lazyown_mcp.py)
+- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/skills/lazyown_mcp.py)
 
 ## tests/test_reaction_bridge.py
 - Doc: BDD tests for the reaction bridge (planner injections + cred reuse).
@@ -75,10 +75,10 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_pair_lines_extracted` (method, line 47) `def test_pair_lines_extracted(self)`
   - `test_placeholders_dropped` (method, line 53) `def test_placeholders_dropped(self)`
   - `test_hash_detected` (method, line 59) `def test_hash_detected(self)`
-- Depends on: [`modules/reaction_bridge.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/reaction_bridge.py)
+- Depends on: [`modules/reaction_bridge.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/reaction_bridge.py)
 
 ## tests/test_reactive_engine_semantic.py
-- Doc: Tests for the semantic context advisor in `[`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/reactive_engine.py)`.
+- Doc: Tests for the semantic context advisor in `[`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/reactive_engine.py)`.
 - Layer: testing
 - Language: py
 - Symbols:
@@ -95,7 +95,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `query` (method, line 41) `def query(self, text, n)`
   - `_ExplodingRAG` (class, line 189) `class _ExplodingRAG`
   - `query` (method, line 192) `def query(self, text, n)`
-- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/reactive_engine.py)
+- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/reactive_engine.py)
 
 ## tests/test_reactive_hints.py
 - Doc: Tests for cli/reactive_hints.py.
@@ -133,7 +133,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_exception_in_advisor_does_not_propagate` (method, line 142) `def test_exception_in_advisor_does_not_propagate(self)`
   - `test_all_skip_commands_are_skipped` (method, line 149) `def test_all_skip_commands_are_skipped(self, advisor_with_three_hints)`
   - `test_limit_is_passed_to_advisor` (method, line 155) `def test_limit_is_passed_to_advisor(self, advisor_with_three_hints)`
-- Depends on: [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/reactive_hints.py)
+- Depends on: [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/reactive_hints.py)
 
 ## tests/test_reactive_hints_expanded.py
 - Doc: Tests for cli.reactive_hints — expanded kill-chain tables.
@@ -167,7 +167,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_os_windows_detection` (method, line 169) `def test_os_windows_detection(self)`
   - `test_after_trigger` (method, line 175) `def test_after_trigger(self)`
   - `test_phase_in_trigger` (method, line 181) `def test_phase_in_trigger(self)`
-- Depends on: [`cli/protips.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/protips.py), [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/reactive_hints.py)
+- Depends on: [`cli/protips.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/protips.py), [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/reactive_hints.py)
 
 ## tests/test_reactive_lateral_data.py
 - Doc: Tests for new reactive engine matchers.
@@ -200,7 +200,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_lateral_signals_produce_decisions` (method, line 132) `def test_lateral_signals_produce_decisions(self)`
   - `test_data_signals_produce_decisions` (method, line 146) `def test_data_signals_produce_decisions(self)`
   - `test_decisions_sorted_by_priority` (method, line 161) `def test_decisions_sorted_by_priority(self)`
-- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/reactive_engine.py)
+- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/reactive_engine.py)
 
 ## tests/test_reasoning_stream.py
 - Doc: Tests for cli/reasoning_stream.py.
@@ -220,7 +220,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_format_size_threshold` (function, line 117) `def test_format_size_threshold()`
   - `test_truncate_adds_ellipsis` (function, line 122) `def test_truncate_adds_ellipsis()`
   - `test_latest_reasoning_end_to_end` (function, line 127) `def test_latest_reasoning_end_to_end(tmp_path)`
-- Depends on: [`cli/reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/reasoning_stream.py)
+- Depends on: [`cli/reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/reasoning_stream.py)
 
 ## tests/test_recommendation.py
 - Doc: Behaviour tests for the unified recommendation engine and its signals.
@@ -263,7 +263,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `suggest_next` (method, line 161) `def suggest_next(self, recent_commands, limit)`
   - `get_recommendations` (method, line 169) `def get_recommendations(self, target)`
   - `__init__` (method, line 179) `def __init__(self, kind, name, reason)`
-- Depends on: [`cli/recommendation.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/recommendation.py), [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/recommendation_signals.py)
+- Depends on: [`cli/recommendation.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/recommendation.py), [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/recommendation_signals.py)
 
 ## tests/test_recon_plan.py
 - Doc: Spec coverage for :mod:`cli.recon_plan`.
@@ -304,7 +304,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_renders_one_line_per_item` (method, line 389) `def test_renders_one_line_per_item(self)`
   - `test_renders_friendly_message_when_empty` (method, line 406) `def test_renders_friendly_message_when_empty(self)`
   - `print` (method, line 386) `def print(self, line)`
-- Depends on: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/exploration.py), [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/recon_plan.py)
+- Depends on: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/exploration.py), [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/recon_plan.py)
 
 ## tests/test_report_banners_endpoints.py
 - Doc: Tests for /report and /banners endpoints error handling.
@@ -354,7 +354,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_missing_keys_fail_closed_without_keyerror` (method, line 29) `def test_missing_keys_fail_closed_without_keyerror(self, capsys)`
   - `test_invalid_values_rejected` (method, line 35) `def test_invalid_values_rejected(self, capsys)`
   - `test_equivalent_to_checkers_on_present_values` (method, line 41) `def test_equivalent_to_checkers_on_present_values(self, capsys)`
-- Depends on: [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/validators.py)
+- Depends on: [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/validators.py)
 
 ## tests/test_resource_script.py
 - Doc: Tests for modules/resource_script.py — ScriptContext and ResourceScriptEngine.
@@ -393,7 +393,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_undefined_macro_raises` (method, line 253) `def test_undefined_macro_raises(self)`
   - `test_unset_variable` (method, line 258) `def test_unset_variable(self)`
   - `test_nested_if` (method, line 267) `def test_nested_if(self)`
-- Depends on: [`modules/resource_script.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/resource_script.py)
+- Depends on: [`modules/resource_script.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/resource_script.py)
 
 ## tests/test_retry_session.py
 - Doc: BDD tests for retry sessions, support relaunch and the retry command set.
@@ -425,7 +425,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_snapshot_shape` (method, line 260) `def test_snapshot_shape(self, checkpoint)`
   - `fake_scan` (function, line 193) `def fake_scan(chains_dir)`
   - `capture` (function, line 208) `def capture(command)`
-- Depends on: [`cli/retry_support.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/retry_support.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/chain_state.py), [`modules/retry_session.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/retry_session.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/utils.py)
+- Depends on: [`cli/retry_support.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/cli/retry_support.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/chain_state.py), [`modules/retry_session.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/retry_session.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/utils.py)
 
 ## tests/test_safe_console.py
 - Doc: Terminal-safe console: colors and glyphs degrade, never leak.
@@ -436,7 +436,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_glyphs_unicode_on_utf8` (function, line 32) `def test_glyphs_unicode_on_utf8(monkeypatch, capsys)`
   - `test_console_never_forces_color` (function, line 41) `def test_console_never_forces_color()`
   - `test_panel_box_ascii_fallback` (function, line 52) `def test_panel_box_ascii_fallback(monkeypatch)`
-- Depends on: [`core/safe_console.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/safe_console.py)
+- Depends on: [`core/safe_console.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/safe_console.py)
 
 ## tests/test_safe_subprocess.py
 - Doc: TDD tests for the safe subprocess runner contract.
@@ -454,7 +454,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_allowed_is_audited` (method, line 84) `def test_allowed_is_audited(self, tmp_path)`
   - `test_empty_reason_rejected` (method, line 94) `def test_empty_reason_rejected(self)`
   - `test_failed_command_returns_nonzero` (method, line 99) `def test_failed_command_returns_nonzero(self)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/safe_subprocess.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/safe_subprocess.py)
 
 ## tests/test_safe_subprocess_behavior.py
 - Doc: BDD behavior scenarios for the safe subprocess contract.
@@ -464,7 +464,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_given_argv_when_run_then_executes_without_audit` (function, line 12) `def test_given_argv_when_run_then_executes_without_audit(tmp_path)`
   - `test_given_shell_without_allow_when_called_then_denied` (function, line 22) `def test_given_shell_without_allow_when_called_then_denied(tmp_path)`
   - `test_given_shell_with_allow_and_reason_when_called_then_executes` (function, line 36) `def test_given_shell_with_allow_and_reason_when_called_then_executes(tmp_path)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/safe_subprocess.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/core/safe_subprocess.py)
 
 ## tests/test_safety_gates.py
 - Doc: BDD scoped tests for safety gates C01-C03.
@@ -479,7 +479,7 @@ Previous: [KB_tests_p15.md](Agent-KB_tests_p15)
   - `test_c02_path_traversal_blocked` (function, line 67) `def test_c02_path_traversal_blocked(tmp_path)`
   - `test_c03_put_get_and_gc` (function, line 78) `def test_c03_put_get_and_gc(tmp_path)`
   - `test_c03_tamper_detected` (function, line 100) `def test_c03_tamper_detected(tmp_path)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/__init__.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/evidence.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/intercept.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/traffic_recorder.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/__init__.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/evidence.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/intercept.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/d752caa6305d78ef9bc45c3359e0706b20053430/modules/traffic_recorder.py)
 
 
 Next: [KB_tests_p17.md](Agent-KB_tests_p17)
