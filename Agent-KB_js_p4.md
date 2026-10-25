@@ -21,7 +21,7 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `Et` (function, line 6)
   - `Nt` (function, line 6)
   - `as` (class, line 6)
-- Depends on: [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/lazyc2/blueprints/auth.py)
+- Depends on: [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/lazyc2/blueprints/auth.py)
 
 ## static/js/tippy-6.js
 - Layer: utility
@@ -30,7 +30,7 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `e` (function, line 1)
   - `r` (function, line 1)
   - `u` (function, line 1)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/cli/show.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/show.py)
 
 ## static/js/vis-network-9.1.2.min.js
 - Doc: as: @license vis.js is dual licensed under both  1.
@@ -172,7 +172,7 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `did` (class, line 48)
   - `did` (class, line 48)
   - `as` (class, line 48)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/lazyown-docker/init.sh)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/lazyown-docker/init.sh)
 
 ## static/js/vis-network.min.js
 - Doc: as: @license vis.js is dual licensed under both  1.
@@ -314,7 +314,7 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `did` (class, line 48)
   - `did` (class, line 48)
   - `as` (class, line 48)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/lazyown-docker/init.sh)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/lazyown-docker/init.sh)
 
 ## static/js/xterm-addon-fit-0.7.0.js
 - Layer: utility
@@ -395,5 +395,5 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `a` (class, line 1)
   - `n` (class, line 1)
   - `d` (class, line 1)
-- Depends on: [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/lazyown-docker/init.sh), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/colors.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/skills/claude_md_orchestrator/parser.py)
+- Depends on: [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/lazyown-docker/init.sh), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/colors.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/claude_md_orchestrator/parser.py)
 

@@ -43,7 +43,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `run` (method, line 197) `def run(self)`
   - `__init__` (method, line 212) `def __init__(self, target, max_switches_per_step, approval_gate)`
   - `run` (method, line 216) `def run(self)`
-- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/skills/lazyown_policy.py)
+- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/lazyown_policy.py)
 
 ## tests/test_scope_guard.py
 - Doc: Test suite for cli/scope_guard.py.
@@ -96,7 +96,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_exempt_set_covers_offensive_operational_surfaces` (method, line 203) `def test_exempt_set_covers_offensive_operational_surfaces(self)`
   - `test_categories_exist_in_utils` (method, line 213) `def test_categories_exist_in_utils(self)`
   - `boom` (function, line 180) `def boom(_name)`
-- Depends on: [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/cli/scope_guard.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/utils.py)
+- Depends on: [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/cli/scope_guard.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/utils.py)
 
 ## tests/test_scope_guard_integration.py
 - Doc: Integration tests for the scope guard wired into LazyOwnShell.
@@ -128,7 +128,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_build_offensive_from_categories` (method, line 139) `def test_build_offensive_from_categories(self)`
   - `_do_offensive` (function, line 144) `def _do_offensive()`
   - `_do_benign` (function, line 147) `def _do_benign()`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/core/console.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/lazyown.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/console.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/lazyown.py)
 
 ## tests/test_security_alerts_fix.py
 - Doc: Regression tests for CodeQL alerts #941-#972 (SSRF, TLS, clear-text, ReDoS, paths).
@@ -159,7 +159,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `FakeSock` (class, line 82) `class FakeSock`
   - `fake_create_connection` (function, line 86) `def fake_create_connection(address, timeout)`
   - `close` (method, line 83) `def close(self)`
-- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/core/hardening.py), [`core/reverse_shell_secret.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/core/reverse_shell_secret.py), [`modules/domain_dominance.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/domain_dominance.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/lazy_loop.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/lazy_proxy.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/skills/claude_md_orchestrator/validators.py)
+- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/hardening.py), [`core/reverse_shell_secret.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/reverse_shell_secret.py), [`modules/domain_dominance.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/domain_dominance.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazy_loop.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazy_proxy.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/claude_md_orchestrator/validators.py)
 
 ## tests/test_security_codeql_batch.py
 - Doc: SDD regression tests for the CodeQL security batch.
@@ -203,7 +203,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_no_mega_range_in_source` (method, line 368) `def test_no_mega_range_in_source(self)`
   - `_boom` (function, line 317) `def _boom()`
   - `_boom` (function, line 347) `def _boom()`
-- Depends on: [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/core/defaults.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/core/logging.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/lazyc2/blueprints/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/lazy_loop.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/lazy_mentions.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/lazy_proxy.py), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/notify.py), [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/skills/claude_md_orchestrator/__init__.py)
+- Depends on: [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/defaults.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/logging.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/lazyc2/blueprints/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazy_loop.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazy_mentions.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/lazy_proxy.py), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/notify.py), [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/skills/claude_md_orchestrator/__init__.py)
 
 ## tests/test_security_hardening.py
 - Doc: SDD+TDD+BDD tests for security hardening contracts.
@@ -246,7 +246,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_openssl_conf_uses_setdefault` (method, line 361) `def test_openssl_conf_uses_setdefault(self)`
   - `test_check_auth_returns_false_for_wrong_credentials` (method, line 380) `def test_check_auth_returns_false_for_wrong_credentials(self)`
   - `test_hmac_module_imported_in_lazyc2` (method, line 390) `def test_hmac_module_imported_in_lazyc2(self)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/core/safe_subprocess.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/db.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/safe_subprocess.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/db.py)
 
 ## tests/test_security_hardening_v2.py
 - Doc: SDD+TDD+BDD tests for security hardening batch v2.
@@ -362,7 +362,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_run_command_uses_list_form` (method, line 409) `def test_run_command_uses_list_form(self)`
   - `test_pivoting_module_has_no_shell_true` (method, line 424) `def test_pivoting_module_has_no_shell_true(self)`
   - `test_anti_forensics_has_no_shell_true` (method, line 443) `def test_anti_forensics_has_no_shell_true(self)`
-- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/core/hardening.py), [`modules/icmp_server.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/icmp_server.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/phishing_orchestrator.py), [`modules/resource_script.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/resource_script.py)
+- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/hardening.py), [`modules/icmp_server.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/icmp_server.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/phishing_orchestrator.py), [`modules/resource_script.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/resource_script.py)
 
 ## tests/test_security_hardening_v4.py
 - Doc: SDD+TDD+BDD tests for security hardening v4 — command execution, URL injection, and path traversal.
@@ -436,7 +436,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_rejects_missing_file` (method, line 610) `def test_rejects_missing_file(self)`
   - `test_finds_existing_tool` (method, line 628) `def test_finds_existing_tool(self)`
   - `test_returns_none_for_missing_tool` (method, line 637) `def test_returns_none_for_missing_tool(self)`
-- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/core/safe_exec.py)
+- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/core/safe_exec.py)
 
 ## tests/test_security_hardening_v5.py
 - Doc: SDD+TDD+BDD tests for CodeQL security batch — weak crypto, clear-text secrets, TLS.
@@ -485,7 +485,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_listener_error_is_generic` (method, line 271) `def test_listener_error_is_generic(self)`
   - `test_loads_only_generic_error` (method, line 275) `def test_loads_only_generic_error(self)`
   - `BrokenDB` (class, line 280) `class BrokenDB`
-- Depends on: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/lazyc2/blueprints/api.py), [`modules/icmp_server.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/icmp_server.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/modules/phishing_orchestrator.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/49386884ba278e36965599d161a994fb99fd52dc/utils.py)
+- Depends on: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/lazyc2/blueprints/api.py), [`modules/icmp_server.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/icmp_server.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/modules/phishing_orchestrator.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/804ebc910c1c369adc997b60c0341b6b92863380/utils.py)
 
 
 Next: [KB_tests_p18.md](Agent-KB_tests_p18)
