@@ -4,7 +4,7 @@
 - Doc: Reusable development tools for the LazyOwn autonomous loop.
 - Layer: utility
 - Language: py
-- Imported by: [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/e742884c3073d2d60c5eb665eff57b76e5e36d5e/tests/test_lazy_runner.py)
+- Imported by: [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/2100d37cd87b460346f6a2a586add435c4c774e8/tests/test_lazy_runner.py)
 
 ## modules/tools/loop_smoke.py
 - Doc: End-to-end smoke of the shared loop runner (no LLM, no network).
@@ -21,7 +21,7 @@
   - `set_concurrency` (method, line 48) `def set_concurrency(self, value)`
   - `create_task` (method, line 52) `def create_task(self, goal, description)`
   - `orchestrate` (method, line 56) `def orchestrate(self)`
-- Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/e742884c3073d2d60c5eb665eff57b76e5e36d5e/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/e742884c3073d2d60c5eb665eff57b76e5e36d5e/modules/lazy_loop.py), [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/e742884c3073d2d60c5eb665eff57b76e5e36d5e/modules/lazy_runner.py)
+- Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/2100d37cd87b460346f6a2a586add435c4c774e8/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/2100d37cd87b460346f6a2a586add435c4c774e8/modules/lazy_loop.py), [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/2100d37cd87b460346f6a2a586add435c4c774e8/modules/lazy_runner.py)
 
 ## modules/tools/monitor_smoke.py
 - Doc: Headless smoke of the Textual worker monitor (``lazy_view``).
@@ -31,4 +31,4 @@
   - `run` (function, line 20) `def run()`
   - `main` (function, line 59) `def main()`
   - `_drive` (function, line 40) `def _drive()`
-- Depends on: [`cli/lazy_monitor.py`](https://github.com/grisuno/LazyOwn/blob/e742884c3073d2d60c5eb665eff57b76e5e36d5e/cli/lazy_monitor.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/e742884c3073d2d60c5eb665eff57b76e5e36d5e/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/e742884c3073d2d60c5eb665eff57b76e5e36d5e/modules/lazy_loop.py)
+- Depends on: [`cli/lazy_monitor.py`](https://github.com/grisuno/LazyOwn/blob/2100d37cd87b460346f6a2a586add435c4c774e8/cli/lazy_monitor.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/2100d37cd87b460346f6a2a586add435c4c774e8/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/2100d37cd87b460346f6a2a586add435c4c774e8/modules/lazy_loop.py)
