@@ -24,8 +24,8 @@
   - `_service_rules` (method, line 138) `def _service_rules(self)`
   - `_credential_rules` (method, line 157) `def _credential_rules(self)`
   - `_hermes_rules` (method, line 170) `def _hermes_rules(self)`
-- Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/constants.py)
-- Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/mcp_server.py)
+- Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/constants.py)
+- Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/mcp_server.py)
 
 ## skills/hermes-lazyown/config_bridge.py
 - Doc: Configuration bridge: unifies LazyOwn payload.json, environment variables, and fallback defaults...
@@ -48,8 +48,8 @@
   - `_from_env` (method, line 117) `def _from_env(self, key)`
   - `_from_payload` (method, line 134) `def _from_payload(self, key)`
   - `_load_payload` (method, line 139) `def _load_payload(self)`
-- Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/constants.py)
-- Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/mcp_server.py)
+- Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/constants.py)
+- Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/mcp_server.py)
 
 ## skills/hermes-lazyown/constants.py
 - Doc: Central constants for the Hermes-LazyOwn integration layer.
@@ -71,8 +71,8 @@
   - `tasks_file` (method, line 145) `def tasks_file()`
   - `soul_file` (method, line 150) `def soul_file()`
   - `claude_md_file` (method, line 155) `def claude_md_file()`
-- Depends on: [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/killchain.py)
-- Imported by: [`skills/hermes-lazyown/claudemd_rules.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/claudemd_rules.py), [`skills/hermes-lazyown/config_bridge.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/config_bridge.py), [`skills/hermes-lazyown/executor.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/executor.py), [`skills/hermes-lazyown/hermes_sync.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/hermes_sync.py), [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/mcp_server.py), [`skills/hermes-lazyown/output_compactor.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/output_compactor.py)
+- Depends on: [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/killchain.py)
+- Imported by: [`skills/hermes-lazyown/claudemd_rules.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/claudemd_rules.py), [`skills/hermes-lazyown/config_bridge.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/config_bridge.py), [`skills/hermes-lazyown/executor.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/executor.py), [`skills/hermes-lazyown/hermes_sync.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/hermes_sync.py), [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/mcp_server.py), [`skills/hermes-lazyown/output_compactor.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/output_compactor.py)
 
 ## skills/hermes-lazyown/executor.py
 - Doc: LazyOwn command executor for the Hermes-LazyOwn integration.
@@ -92,8 +92,8 @@
   - `_run_without_pty` (method, line 149) `def _run_without_pty(self, argv, command, timeout, env)`
   - `_run_with_pty` (method, line 177) `def _run_with_pty(self, argv, command, timeout, env)`
   - `_has_pty` (method, line 229) `def _has_pty(self)`
-- Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/constants.py)
-- Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/mcp_server.py)
+- Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/constants.py)
+- Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/mcp_server.py)
 
 ## skills/hermes-lazyown/hermes_sync.py
 - Doc: Hermes-native synchronization layer.
@@ -114,8 +114,8 @@
   - `inject_objective` (method, line 127) `def inject_objective(self, text, priority, notes)`
   - `plan_for_service` (method, line 154) `def plan_for_service(self, service, port, rhost)`
   - `plan_for_credential` (method, line 233) `def plan_for_credential(self, cred_type, value, rhost)`
-- Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/constants.py)
-- Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/mcp_server.py)
+- Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/constants.py)
+- Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/mcp_server.py)
 
 ## skills/hermes-lazyown/mcp_server.py
 - Doc: Hermes-native MCP server for LazyOwn.
@@ -150,7 +150,7 @@
   - `_c2_status` (function, line 706) `def _c2_status()`
   - `_c2_get_beacons` (function, line 727) `def _c2_get_beacons()`
   - `main` (function, line 751) `def main()`
-- Depends on: [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/backdoor/server.c), [`skills/hermes-lazyown/claudemd_rules.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/claudemd_rules.py), [`skills/hermes-lazyown/config_bridge.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/config_bridge.py), [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/constants.py), [`skills/hermes-lazyown/executor.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/executor.py), [`skills/hermes-lazyown/hermes_sync.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/hermes_sync.py), [`skills/hermes-lazyown/output_compactor.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/output_compactor.py)
+- Depends on: [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/backdoor/server.c), [`skills/hermes-lazyown/claudemd_rules.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/claudemd_rules.py), [`skills/hermes-lazyown/config_bridge.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/config_bridge.py), [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/constants.py), [`skills/hermes-lazyown/executor.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/executor.py), [`skills/hermes-lazyown/hermes_sync.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/hermes_sync.py), [`skills/hermes-lazyown/output_compactor.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/output_compactor.py)
 
 ## skills/hermes-lazyown/output_compactor.py
 - Doc: Phase-aware output compaction for the Hermes-LazyOwn integration.
@@ -177,5 +177,5 @@
   - `compact` (method, line 168) `def compact(self, raw_output, tool_name)`
   - `__init__` (method, line 196) `def __init__(self, default_max_lines)`
   - `compact` (method, line 200) `def compact(self, raw_output, phase, tool_name)`
-- Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/constants.py)
-- Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/hermes-lazyown/mcp_server.py)
+- Depends on: [`skills/hermes-lazyown/constants.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/constants.py)
+- Imported by: [`skills/hermes-lazyown/mcp_server.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/skills/hermes-lazyown/mcp_server.py)

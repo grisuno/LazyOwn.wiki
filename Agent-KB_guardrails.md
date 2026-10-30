@@ -4,8 +4,8 @@
 - Doc: Operator-facing guardrail harness: tiers, capacity, checkpoints.
 - Layer: utility
 - Language: py
-- Depends on: [`modules/guardrails/advisories.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/advisories.py), [`modules/guardrails/budget.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/budget.py), [`modules/guardrails/checkpoints.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/checkpoints.py), [`modules/guardrails/contracts.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/contracts.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/harness.py)
-- Imported by: [`cli/apt_chain_support.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/cli/apt_chain_support.py), [`cli/orchestrator_assets_tabs.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/cli/orchestrator_assets_tabs.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/lazy_loop.py), [`tests/test_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_guardrails.py)
+- Depends on: [`modules/guardrails/advisories.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/advisories.py), [`modules/guardrails/budget.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/budget.py), [`modules/guardrails/checkpoints.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/checkpoints.py), [`modules/guardrails/contracts.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/contracts.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/harness.py)
+- Imported by: [`cli/apt_chain_support.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/cli/apt_chain_support.py), [`cli/orchestrator_assets_tabs.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/cli/orchestrator_assets_tabs.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/lazy_loop.py), [`tests/test_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/tests/test_guardrails.py)
 
 ## modules/guardrails/advisories.py
 - Doc: Non-blocking advisories and feature degradation.
@@ -27,7 +27,7 @@
   - `is_suspended` (method, line 115) `def is_suspended(self, feature)`
   - `suspended` (method, line 120) `def suspended(self)`
   - `describe` (method, line 125) `def describe(self)`
-- Imported by: [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/__init__.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/harness.py)
+- Imported by: [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/__init__.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/harness.py)
 
 ## modules/guardrails/budget.py
 - Doc: Bounded capacity accounting with strict priority reservation.
@@ -50,8 +50,8 @@
   - `describe` (method, line 166) `def describe(self)`
   - `_usage_ratio` (method, line 171) `def _usage_ratio(self, tier)`
   - `_snapshot_locked` (method, line 176) `def _snapshot_locked(self)`
-- Depends on: [`modules/guardrails/contracts.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/contracts.py)
-- Imported by: [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/__init__.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/harness.py)
+- Depends on: [`modules/guardrails/contracts.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/contracts.py)
+- Imported by: [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/__init__.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/harness.py)
 
 ## modules/guardrails/checkpoints.py
 - Doc: Checkpoint ledger with warm-restart recovery.
@@ -65,7 +65,7 @@
   - `keys` (method, line 59) `def keys(self)`
   - `warm_restart` (method, line 64) `def warm_restart(self, core_key)`
   - `describe` (method, line 92) `def describe(self)`
-- Imported by: [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/__init__.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/harness.py)
+- Imported by: [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/__init__.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/harness.py)
 
 ## modules/guardrails/contracts.py
 - Doc: Contracts for the execution guardrail harness.
@@ -82,8 +82,8 @@
   - `warm_restart` (method, line 68) `def warm_restart(self)`
   - `configure` (method, line 76) `def configure(self, settings)`
   - `rearm` (method, line 80) `def rearm(self)`
-- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/cli/commands/enum.py)
-- Imported by: [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/__init__.py), [`modules/guardrails/budget.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/budget.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/harness.py)
+- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/cli/commands/enum.py)
+- Imported by: [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/__init__.py), [`modules/guardrails/budget.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/budget.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/harness.py)
 
 ## modules/guardrails/harness.py
 - Doc: Execution harness facade: guarded runs, warm restart, degradation.
@@ -101,5 +101,5 @@
   - `rearm` (method, line 153) `def rearm(self)`
   - `describe` (method, line 165) `def describe(self)`
   - `_on_failure` (method, line 174) `def _on_failure(self, tier, ticket, key, fn, args, kwargs, exc)`
-- Depends on: [`modules/guardrails/advisories.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/advisories.py), [`modules/guardrails/budget.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/budget.py), [`modules/guardrails/checkpoints.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/checkpoints.py), [`modules/guardrails/contracts.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/contracts.py)
-- Imported by: [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/__init__.py), [`tests/conftest.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/conftest.py)
+- Depends on: [`modules/guardrails/advisories.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/advisories.py), [`modules/guardrails/budget.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/budget.py), [`modules/guardrails/checkpoints.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/checkpoints.py), [`modules/guardrails/contracts.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/contracts.py)
+- Imported by: [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/guardrails/__init__.py), [`tests/conftest.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/tests/conftest.py)
