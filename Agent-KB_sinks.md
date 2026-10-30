@@ -4,6 +4,7 @@
 - Doc: Outcome sink adapters.
 - Layer: utility
 - Language: py
+- Imported by: [`tests/test_lazy_ledger.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_lazy_ledger.py)
 
 ## modules/sinks/attack_graph.py
 - Doc: Attack-graph sink: rebuild the attack surface after meaningful outcomes.
@@ -11,8 +12,8 @@
 - Language: py
 - Symbols:
   - `apply` (function, line 13) `def apply(event)`
-- Depends on: [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/attack_surface3d.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py)
-- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/test_outcome_bus.py)
+- Depends on: [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/attack_surface3d.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py)
+- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_outcome_bus.py)
 
 ## modules/sinks/beacon_dispatch.py
 - Doc: Beacon dispatch sink: on a foothold, stage the catch-back command.
@@ -22,8 +23,8 @@
   - `_load_payload` (function, line 23) `def _load_payload()`
   - `_copy_clipboard` (function, line 34) `def _copy_clipboard(text)`
   - `apply` (function, line 46) `def apply(event)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/core/config.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/core/hardening.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py), [`modules/payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/payload_factory.py)
-- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/test_outcome_bus.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/core/config.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/core/hardening.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py), [`modules/payload_factory.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/payload_factory.py)
+- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_outcome_bus.py)
 
 ## modules/sinks/c2_surfaces.py
 - Doc: C2 dashboard sink: banners, CVEs and operator notes.
@@ -31,8 +32,8 @@
 - Language: py
 - Symbols:
   - `apply` (function, line 11) `def apply(event)`
-- Depends on: [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/c2_surfaces.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py)
-- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/test_outcome_bus.py)
+- Depends on: [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/c2_surfaces.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py)
+- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_outcome_bus.py)
 
 ## modules/sinks/campaign_db.py
 - Doc: Campaign database sink: opt-in host and vulnerability mirror.
@@ -40,7 +41,16 @@
 - Language: py
 - Symbols:
   - `apply` (function, line 9) `def apply(event)`
-- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/db.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py)
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/db.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py)
+
+## modules/sinks/chain_feed.py
+- Doc: Chain-feed sink: stream chain steps into the autonomous loop.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `apply` (function, line 22) `def apply(event)`
+- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/lazy_loop.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py)
+- Imported by: [`tests/test_sink_chain_feed.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_sink_chain_feed.py)
 
 ## modules/sinks/event_bus.py
 - Doc: Unified event-bus sink: publish every outcome once.
@@ -48,7 +58,20 @@
 - Language: py
 - Symbols:
   - `apply` (function, line 9) `def apply(event)`
-- Depends on: [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/event_bus.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py)
+- Depends on: [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/event_bus.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py)
+
+## modules/sinks/findings.py
+- Doc: Findings sink: append engagement finding transitions to the ledger.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `limits_for` (function, line 22) `def limits_for()`
+  - `apply` (function, line 42) `def apply(event)`
+  - `ledger_for` (function, line 72) `def ledger_for(engagement_id)`
+  - `handoff` (function, line 88) `def handoff(engagement_id, status, rounds)`
+  - `ingest_discarded` (function, line 107) `def ingest_discarded(engagement_id, entries)`
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/core/logging.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/__init__.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/orchestrator_config.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py)
+- Imported by: [`cli/commands/lazyloop.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/cli/commands/lazyloop.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/lazy_loop.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/autonomous_daemon.py)
 
 ## modules/sinks/intel_graph.py
 - Doc: Intel-graph sink: rebuild the fused graph after meaningful outcomes.
@@ -56,8 +79,8 @@
 - Language: py
 - Symbols:
   - `apply` (function, line 13) `def apply(event)`
-- Depends on: [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/intel_fusion.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py)
-- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/test_outcome_bus.py)
+- Depends on: [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/intel_fusion.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py)
+- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_outcome_bus.py)
 
 ## modules/sinks/killchain.py
 - Doc: Kill-chain sink: advance the unified phase from proven outcomes.
@@ -65,8 +88,8 @@
 - Language: py
 - Symbols:
   - `apply` (function, line 11) `def apply(event)`
-- Depends on: [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/killchain.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py)
-- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/test_outcome_bus.py)
+- Depends on: [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/killchain.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py)
+- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_outcome_bus.py)
 
 ## modules/sinks/objectives.py
 - Doc: Objectives sink: turn proven outcomes into follow-up work.
@@ -74,8 +97,8 @@
 - Language: py
 - Symbols:
   - `apply` (function, line 16) `def apply(event)`
-- Depends on: [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py)
-- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/test_outcome_bus.py)
+- Depends on: [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py)
+- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_outcome_bus.py)
 
 ## modules/sinks/routing.py
 - Doc: Routing-prior sink: learn from terminal outcomes.
@@ -83,8 +106,8 @@
 - Language: py
 - Symbols:
   - `apply` (function, line 9) `def apply(event)`
-- Depends on: [`modules/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/lazy_intel.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py)
-- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/skills/lazyown_mcp.py)
+- Depends on: [`modules/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/lazy_intel.py), [`modules/lazy_ledger.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/lazy_ledger.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py)
+- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/lazyown_mcp.py)
 
 ## modules/sinks/world_diff.py
 - Doc: World-diff sink: snapshot hosts and record what changed per outcome.
@@ -95,8 +118,8 @@
   - `_stored_host` (function, line 52) `def _stored_host(root, host)`
   - `_current_host` (function, line 58) `def _current_host(root, host)`
   - `_store_host` (function, line 65) `def _store_host(root, host, snapshot)`
-- Depends on: [`modules/lazy_world_diff.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/lazy_world_diff.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/world_model.py)
-- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/test_outcome_bus.py)
+- Depends on: [`modules/lazy_world_diff.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/lazy_world_diff.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/world_model.py)
+- Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_outcome_bus.py), [`tests/test_world_diff_retest.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/test_world_diff_retest.py)
 
 ## modules/sinks/world_model.py
 - Doc: World-model sink: hosts, services, vulnerabilities and credentials.
@@ -104,4 +127,4 @@
 - Language: py
 - Symbols:
   - `apply` (function, line 12) `def apply(event)`
-- Depends on: [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/obs_parser.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/outcome_bus.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/world_model.py)
+- Depends on: [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/obs_parser.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/outcome_bus.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/world_model.py)

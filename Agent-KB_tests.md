@@ -1,5 +1,5 @@
-# Subsystem: tests (page 1 of 21)
-Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_tests_p3.md](Agent-KB_tests_p3), [KB_tests_p4.md](Agent-KB_tests_p4), [KB_tests_p5.md](Agent-KB_tests_p5), [KB_tests_p6.md](Agent-KB_tests_p6), [KB_tests_p7.md](Agent-KB_tests_p7), [KB_tests_p8.md](Agent-KB_tests_p8), [KB_tests_p9.md](Agent-KB_tests_p9), [KB_tests_p10.md](Agent-KB_tests_p10), [KB_tests_p11.md](Agent-KB_tests_p11), [KB_tests_p12.md](Agent-KB_tests_p12), [KB_tests_p13.md](Agent-KB_tests_p13), [KB_tests_p14.md](Agent-KB_tests_p14), [KB_tests_p15.md](Agent-KB_tests_p15), [KB_tests_p16.md](Agent-KB_tests_p16), [KB_tests_p17.md](Agent-KB_tests_p17), [KB_tests_p18.md](Agent-KB_tests_p18), [KB_tests_p19.md](Agent-KB_tests_p19), [KB_tests_p20.md](Agent-KB_tests_p20), [KB_tests_p21.md](Agent-KB_tests_p21)
+# Subsystem: tests (page 1 of 22)
+Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_tests_p3.md](Agent-KB_tests_p3), [KB_tests_p4.md](Agent-KB_tests_p4), [KB_tests_p5.md](Agent-KB_tests_p5), [KB_tests_p6.md](Agent-KB_tests_p6), [KB_tests_p7.md](Agent-KB_tests_p7), [KB_tests_p8.md](Agent-KB_tests_p8), [KB_tests_p9.md](Agent-KB_tests_p9), [KB_tests_p10.md](Agent-KB_tests_p10), [KB_tests_p11.md](Agent-KB_tests_p11), [KB_tests_p12.md](Agent-KB_tests_p12), [KB_tests_p13.md](Agent-KB_tests_p13), [KB_tests_p14.md](Agent-KB_tests_p14), [KB_tests_p15.md](Agent-KB_tests_p15), [KB_tests_p16.md](Agent-KB_tests_p16), [KB_tests_p17.md](Agent-KB_tests_p17), [KB_tests_p18.md](Agent-KB_tests_p18), [KB_tests_p19.md](Agent-KB_tests_p19), [KB_tests_p20.md](Agent-KB_tests_p20), [KB_tests_p21.md](Agent-KB_tests_p21), [KB_tests_p22.md](Agent-KB_tests_p22)
 
 ## tests/__init__.py
 - Layer: testing
@@ -21,7 +21,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `healthy` (method, line 116) `def healthy(self, name)`
   - `report_failure` (method, line 119) `def report_failure(self, name, reason)`
   - `report_success` (method, line 122) `def report_success(self, name)`
-- Depends on: [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/guardrails/harness.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/lazy_agent.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/lazy_bridge.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/lazy_loop.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/llm_factory.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/llm_pool.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/loop_ai_bridge.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/world_model.py)
+- Depends on: [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/guardrails/harness.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/lazy_agent.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/lazy_bridge.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/lazy_loop.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/llm_factory.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/llm_pool.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/loop_ai_bridge.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/world_model.py)
 
 ## tests/integration_autonomous_flow.py
 - Doc: test_autonomous_flow_integration: Simulates a simplified autonomous flow to verify module...
@@ -29,7 +29,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
 - Language: py
 - Symbols:
   - `test_autonomous_flow_integration` (function, line 15) `def test_autonomous_flow_integration()`
-- Depends on: [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/moe_router.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/obs_parser.py), [`modules/session_rag.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/session_rag.py)
+- Depends on: [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/moe_router.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/obs_parser.py), [`modules/session_rag.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/session_rag.py)
 
 ## tests/mutation_common.py
 - Doc: Shared driver for curated mutation runners.
@@ -41,7 +41,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `run_tests` (function, line 37) `def run_tests(test_targets)`
   - `title` (function, line 49) `def title(name)`
   - `run_all` (function, line 56) `def run_all(mutations, test_targets)`
-- Imported by: [`tests/run_mutation_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/run_mutation_loop_cli_catalog.py), [`tests/run_mutation_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/run_mutation_trigger_policy.py), [`tests/run_mutation_verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/run_mutation_verb_catalog.py)
+- Imported by: [`tests/run_mutation_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/run_mutation_loop_cli_catalog.py), [`tests/run_mutation_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/run_mutation_trigger_policy.py), [`tests/run_mutation_verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/run_mutation_verb_catalog.py)
 
 ## tests/run_mutation_addon_creator.py
 - Doc: Manual mutation testing runner for the LazyAddon creator contract.
@@ -195,7 +195,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
 - Language: py
 - Symbols:
   - `main` (function, line 50) `def main()`
-- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/mutation_common.py)
+- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/mutation_common.py)
 
 ## tests/run_mutation_no_shell.py
 - Doc: Mutation gate for the no-shell execution contract.
@@ -279,7 +279,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
 - Language: py
 - Symbols:
   - `main` (function, line 52) `def main()`
-- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/mutation_common.py)
+- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/mutation_common.py)
 
 ## tests/run_mutation_ux_usability.py
 - Doc: Mutation testing runner for the UX usability contracts.
@@ -297,7 +297,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
 - Language: py
 - Symbols:
   - `main` (function, line 52) `def main()`
-- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/tests/mutation_common.py)
+- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/tests/mutation_common.py)
 
 ## tests/run_mutation_world_diff.py
 - Doc: Mutation runner for the lazy world-diff contract.
@@ -409,39 +409,39 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_replan_command_no_plan` (method, line 940) `def test_replan_command_no_plan(self, tmp_path, capsys)`
   - `test_no_subcommand_returns_nonzero` (method, line 954) `def test_no_subcommand_returns_nonzero(self, tmp_path)`
   - `test_reflect_command_no_plan` (method, line 960) `def test_reflect_command_no_plan(self, tmp_path, capsys)`
-- Depends on: [`skills/aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/skills/aci_planner.py)
+- Depends on: [`skills/aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/skills/aci_planner.py)
 
 ## tests/test_ad_lab_gym.py
 - Doc: Contract tests for the AD lab gym (Docker Samba DC) matrix and capture.
 - Layer: testing
 - Language: py
 - Symbols:
-  - `AdLabCatalogueSpec` (class, line 13) `class AdLabCatalogueSpec(TestCase)`
-  - `AdLabCaptureSpec` (class, line 40) `class AdLabCaptureSpec(TestCase)`
-  - `AdLabRuntimeSpec` (class, line 97) `class AdLabRuntimeSpec(TestCase)`
-  - `AdLabGymDefinitionsSpec` (class, line 170) `class AdLabGymDefinitionsSpec(TestCase)`
-  - `test_matrix_validates` (method, line 16) `def test_matrix_validates(self)`
-  - `test_summary_shape` (method, line 19) `def test_summary_shape(self)`
-  - `test_all_vectors_resolve` (method, line 25) `def test_all_vectors_resolve(self)`
-  - `test_get_unknown_is_none` (method, line 36) `def test_get_unknown_is_none(self)`
-  - `test_kerberos_ticket_checker_direct` (method, line 43) `def test_kerberos_ticket_checker_direct(self)`
-  - `test_domain_enum_capture` (method, line 48) `def test_domain_enum_capture(self)`
-  - `test_smb_shares_capture` (method, line 60) `def test_smb_shares_capture(self)`
-  - `test_credentials_capture_for_default_creds` (method, line 72) `def test_credentials_capture_for_default_creds(self)`
-  - `test_samr_enum_capture` (method, line 84) `def test_samr_enum_capture(self)`
-  - `test_scenario_targets_samba_image` (method, line 100) `def test_scenario_targets_samba_image(self)`
-  - `test_start_rejects_unknown_scenario` (method, line 107) `def test_start_rejects_unknown_scenario(self)`
-  - `test_ensure_ad_lab_probe_failure_is_quiet` (method, line 112) `def test_ensure_ad_lab_probe_failure_is_quiet(self)`
-  - `test_ensure_ad_lab_creates_fixture_once` (method, line 122) `def test_ensure_ad_lab_creates_fixture_once(self)`
-  - `test_ensure_ad_lab_skips_existing_fixture` (method, line 143) `def test_ensure_ad_lab_skips_existing_fixture(self)`
-  - `test_readiness_without_docker` (method, line 163) `def test_readiness_without_docker(self)`
-  - `test_ad_lab_apt_definition_valid` (method, line 173) `def test_ad_lab_apt_definition_valid(self)`
-  - `test_ad_domain_enum_definition_valid` (method, line 179) `def test_ad_domain_enum_definition_valid(self)`
-  - `fake_docker` (function, line 126) `def fake_docker()`
-  - `fake_docker2` (function, line 131) `def fake_docker2()`
-  - `fake_docker` (function, line 147) `def fake_docker()`
-  - `fake_docker2` (function, line 154) `def fake_docker2()`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/27adabfcf3a409d438f902c6bf85643758299844/modules/__init__.py)
+  - `AdLabCatalogueSpec` (class, line 30) `class AdLabCatalogueSpec(TestCase)`
+  - `AdLabCaptureSpec` (class, line 57) `class AdLabCaptureSpec(TestCase)`
+  - `AdLabRuntimeSpec` (class, line 114) `class AdLabRuntimeSpec(TestCase)`
+  - `AdLabGymDefinitionsSpec` (class, line 187) `class AdLabGymDefinitionsSpec(TestCase)`
+  - `test_matrix_validates` (method, line 33) `def test_matrix_validates(self)`
+  - `test_summary_shape` (method, line 36) `def test_summary_shape(self)`
+  - `test_all_vectors_resolve` (method, line 42) `def test_all_vectors_resolve(self)`
+  - `test_get_unknown_is_none` (method, line 53) `def test_get_unknown_is_none(self)`
+  - `test_kerberos_ticket_checker_direct` (method, line 60) `def test_kerberos_ticket_checker_direct(self)`
+  - `test_domain_enum_capture` (method, line 65) `def test_domain_enum_capture(self)`
+  - `test_smb_shares_capture` (method, line 77) `def test_smb_shares_capture(self)`
+  - `test_credentials_capture_for_default_creds` (method, line 89) `def test_credentials_capture_for_default_creds(self)`
+  - `test_samr_enum_capture` (method, line 101) `def test_samr_enum_capture(self)`
+  - `test_scenario_targets_samba_image` (method, line 117) `def test_scenario_targets_samba_image(self)`
+  - `test_start_rejects_unknown_scenario` (method, line 124) `def test_start_rejects_unknown_scenario(self)`
+  - `test_ensure_ad_lab_probe_failure_is_quiet` (method, line 129) `def test_ensure_ad_lab_probe_failure_is_quiet(self)`
+  - `test_ensure_ad_lab_creates_fixture_once` (method, line 139) `def test_ensure_ad_lab_creates_fixture_once(self)`
+  - `test_ensure_ad_lab_skips_existing_fixture` (method, line 160) `def test_ensure_ad_lab_skips_existing_fixture(self)`
+  - `test_readiness_without_docker` (method, line 180) `def test_readiness_without_docker(self)`
+  - `test_ad_lab_apt_definition_valid` (method, line 190) `def test_ad_lab_apt_definition_valid(self)`
+  - `test_ad_domain_enum_definition_valid` (method, line 196) `def test_ad_domain_enum_definition_valid(self)`
+  - `fake_docker` (function, line 143) `def fake_docker()`
+  - `fake_docker2` (function, line 148) `def fake_docker2()`
+  - `fake_docker` (function, line 164) `def fake_docker()`
+  - `fake_docker2` (function, line 171) `def fake_docker2()`
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/230476b2426943131a687f43b7fbe8fae092f17e/modules/__init__.py)
 
 
 Next: [KB_tests_p2.md](Agent-KB_tests_p2)
