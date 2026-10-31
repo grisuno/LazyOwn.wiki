@@ -3,7 +3,7 @@
 ## lazyc2/__init__.py
 - Layer: utility
 - Language: py
-- Imported by: [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/lazyc2/blueprints/auth.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/lazyc2/extensions/users.py)
+- Imported by: [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/lazyc2/blueprints/auth.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/lazyc2/extensions/users.py)
 
 ## lazyc2/addon_creator.py
 - Doc: LazyAddon creator contract for the LazyOwn C2 web interface.
@@ -49,8 +49,8 @@
   - `load` (method, line 1009) `def load(self, name)`
   - `delete` (method, line 1032) `def delete(self, name)`
   - `list_all` (method, line 1048) `def list_all(self)`
-- Depends on: [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/core/param_registry.py)
-- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/lazyc2/blueprints/addons.py), [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/tests/test_addon_creator.py), [`tests/test_param_registry.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/tests/test_param_registry.py), [`tests/test_php2shell_addon.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/tests/test_php2shell_addon.py), [`tests/test_placeholder_coverage.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/tests/test_placeholder_coverage.py)
+- Depends on: [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/core/param_registry.py)
+- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/lazyc2/blueprints/addons.py), [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/tests/test_addon_creator.py), [`tests/test_param_registry.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/tests/test_param_registry.py), [`tests/test_php2shell_addon.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/tests/test_php2shell_addon.py), [`tests/test_placeholder_coverage.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/tests/test_placeholder_coverage.py)
 
 ## lazyc2/app_factory.py
 - Doc: Flask application factory for the LazyOwn C2 server.
@@ -69,7 +69,7 @@
   - `_add_security_headers` (function, line 188) `def _add_security_headers(response)`
   - `_FactoryUser` (class, line 141) `class _FactoryUser(UserMixin)`
   - `__init__` (method, line 142) `def __init__(self, data)`
-- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/core/api_authz.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/lazyc2/blueprints/__init__.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/lazyc2/blueprints/orchestrator.py), [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/lazyc2/extensions/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/lazyc2/security/services.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/lazy_rbac.py)
+- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/core/api_authz.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/lazyc2/blueprints/__init__.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/lazyc2/blueprints/orchestrator.py), [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/lazyc2/extensions/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/lazyc2/security/services.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/lazy_rbac.py)
 
 ## lazyc2/models.py
 - Doc: C2 data models extracted from lazyc2.py.
@@ -78,10 +78,10 @@
 - Symbols:
   - `User` (class, line 16) `class User(UserMixin)`
   - `__init__` (method, line 17) `def __init__(self, user_data)`
-- Depends on: [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/modules/lazy_rbac.py)
+- Depends on: [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/lazy_rbac.py)
 
 ## lazyc2/state.py
 - Doc: Global C2 server state — namespace for shared mutable objects.
 - Layer: utility
 - Language: py
-- Imported by: [`static/js/jquery-3.5.1.slim.min.js`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/static/js/jquery-3.5.1.slim.min.js)
+- Imported by: [`static/js/jquery-3.5.1.slim.min.js`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/static/js/jquery-3.5.1.slim.min.js)

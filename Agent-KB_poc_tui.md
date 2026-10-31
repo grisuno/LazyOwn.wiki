@@ -4,7 +4,7 @@
 - Doc: Entry point: python3 -m poc_tui
 - Layer: utility
 - Language: py
-- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/poc_tui/app.py)
+- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/poc_tui/app.py)
 
 ## poc_tui/app.py
 - Doc: LazyOwn TUI Shell — Proof of Concept.  cmd2 as backend, Textual as frontend.
@@ -58,8 +58,8 @@
   - `_tab_complete` (method, line 605) `def _tab_complete(self, inp)`
   - `_init_backend` (function, line 429) `def _init_backend()`
   - `_work` (function, line 510) `def _work()`
-- Depends on: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/cli/commands/containers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/lazyown.py)
-- Imported by: [`poc_tui/__main__.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/poc_tui/__main__.py), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/poc_tui/run.py), [`poc_tui/test_app.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/poc_tui/test_app.py)
+- Depends on: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/cli/commands/containers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/lazyown.py)
+- Imported by: [`poc_tui/__main__.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/poc_tui/__main__.py), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/poc_tui/run.py), [`poc_tui/test_app.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/poc_tui/test_app.py)
 
 ## poc_tui/config.py
 - Doc: Payload.json configuration manager for the TUI shell.
@@ -77,7 +77,7 @@
   - `__getitem__` (method, line 47) `def __getitem__(self, key)`
   - `__setitem__` (method, line 50) `def __setitem__(self, key, value)`
   - `__contains__` (method, line 53) `def __contains__(self, key)`
-- Imported by: [`poc_tui/plugin_loader.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/poc_tui/plugin_loader.py)
+- Imported by: [`poc_tui/plugin_loader.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/poc_tui/plugin_loader.py)
 
 ## poc_tui/plugin_loader.py
 - Doc: Unified plugin loader — YAML addons, Lua plugins, and .tool files.
@@ -106,7 +106,7 @@
   - `wrapper` (function, line 117) `def wrapper(arg)`
   - `wrapper` (function, line 172) `def wrapper(arg)`
   - `wrapper` (function, line 269) `def wrapper(arg)`
-- Depends on: [`poc_tui/config.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/poc_tui/config.py)
+- Depends on: [`poc_tui/config.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/poc_tui/config.py)
 
 ## poc_tui/run.py
 - Doc: Convenience launcher that symlinks LazyOwn dirs and starts the TUI.
@@ -114,7 +114,7 @@
 - Language: py
 - Symbols:
   - `main` (function, line 9) `def main()`
-- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/poc_tui/app.py)
+- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/poc_tui/app.py)
 
 ## poc_tui/test_app.py
 - Doc: Pytest tests for LazyOwn TUI Shell POC.
@@ -177,4 +177,4 @@
   - `_t` (function, line 374) `def _t()`
   - `_t` (function, line 399) `def _t()`
   - `_t` (function, line 414) `def _t()`
-- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/2a7c5e2d9d9a8927bbf0310c19804f2a0468a98a/poc_tui/app.py)
+- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/poc_tui/app.py)
