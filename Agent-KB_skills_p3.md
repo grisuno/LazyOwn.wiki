@@ -1,59 +1,6 @@
 # Subsystem: skills (page 3 of 5)
 Previous: [KB_skills_p2.md](Agent-KB_skills_p2)
 
-## skills/lazyown_parquet_db.py
-- Doc: LazyOwn Parquet Knowledge Base
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_build_cmd2_category_map` (function, line 146) `def _build_cmd2_category_map(lazyown_py)`
-  - `_stable_id` (function, line 178) `def _stable_id(start, cmd, args, dest_ip)`
-  - `_classify_row` (function, line 203) `def _classify_row(command, args, phase_hint)`
-  - `ParquetDB` (class, line 244) `class ParquetDB`
-  - `verify_model_integrity` (function, line 894) `def verify_model_integrity(model_path, encoder_path, hash_path)`
-  - `_slim` (function, line 932) `def _slim(row)`
-  - `get_pdb` (function, line 950) `def get_pdb(lazyown_dir)`
-  - `main` (function, line 963) `def main()`
-  - `__init__` (method, line 295) `def __init__(self, lazyown_dir)`
-  - `_load_session` (method, line 307) `def _load_session(self)`
-  - `sync` (method, line 316) `def sync(self, csv_path)`
-  - `annotate` (method, line 405) `def annotate(self, row_id, success, category, outcome)`
-  - `annotate_rich` (method, line 434) `def annotate_rich(self, row_id, output, finding_type, target_service, target_port, campaign_id, success, category...`
-  - `query_session` (method, line 490) `def query_session(self, phase, target, success_only, limit)`
-  - `query_knowledge` (method, line 526) `def query_knowledge(self, keyword, parquet_name, columns, limit)`
-  - `query_atomic` (method, line 578) `def query_atomic(self, keyword, mitre_id, platform, scope, has_prereqs, complexity, limit, include_command)`
-  - `context_for_phase` (method, line 632) `def context_for_phase(self, phase, target, limit)`
-  - `stats` (method, line 731) `def stats(self)`
-  - `list_parquets` (method, line 745) `def list_parquets(self)`
-  - `train_classifier` (method, line 750) `def train_classifier(self, min_rows)`
-  - `predict_success` (method, line 845) `def predict_success(self, command, category)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/logging.py), [`modules/atomic_enricher.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/atomic_enricher.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/lazyown_policy.py)
-- Imported by: [`cli/commands/mcp_bridge.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/mcp_bridge.py), [`modules/ttpscope_bridge.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/ttpscope_bridge.py), [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/hive_mind.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/lazyown_groq_agents.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/lazyown_mcp.py), [`skills/tests/test_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/tests/test_parquet_db.py), [`skills/update_knowledge.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/update_knowledge.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/test_core_modules.py)
-
-## skills/lazyown_permissions.py
-- Doc: LazyOwn Permission System — Deny-First Rule Evaluation (Claude Code style)  Deny rules ALWAYS...
-- Layer: utility
-- Language: py
-- Symbols:
-  - `PermissionMode` (class, line 18) `class PermissionMode(Enum)`
-  - `PermissionRule` (class, line 29) `class PermissionRule`
-  - `PermissionSystem` (class, line 91) `class PermissionSystem`
-  - `to_dict` (method, line 36) `def to_dict(self)`
-  - `__init__` (method, line 103) `def __init__(self, sessions_dir)`
-  - `_load` (method, line 113) `def _load(self)`
-  - `_save` (method, line 124) `def _save(self)`
-  - `_audit` (method, line 132) `def _audit(self, tool, decision, reason, args)`
-  - `add_rule` (method, line 145) `def add_rule(self, tool_pattern, action, condition, description)`
-  - `remove_rule` (method, line 151) `def remove_rule(self, tool_pattern, action)`
-  - `set_mode` (method, line 157) `def set_mode(self, mode)`
-  - `list_rules` (method, line 162) `def list_rules(self)`
-  - `evaluate` (method, line 167) `def evaluate(self, tool_name, arguments)`
-  - `_matches` (method, line 219) `def _matches(self, rule, tool_name, args)`
-  - `metrics` (method, line 237) `def metrics(self)`
-  - `status_text` (method, line 279) `def status_text(self)`
-- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/enum.py)
-- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/lazyown_mcp.py), [`skills/tests/test_harness_e2e.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/tests/test_harness_e2e.py)
-
 ## skills/lazyown_policy.py
 - Doc: LazyOwn Policy Engine
 - Layer: business_logic
@@ -185,8 +132,8 @@ Previous: [KB_skills_p2.md](Agent-KB_skills_p2)
   - `request` (method, line 1866) `def request(self, target, phase, command, reason)`
   - `__init__` (method, line 1928) `def __init__(self, cfg)`
   - `run` (method, line 1934) `def run(self)`
-- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/enum.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/logging.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/detection_oracle.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/logging_config.py)
-- Imported by: [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/recommendation_signals.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/lazy_loop.py), [`modules/unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/unified_dashboard.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/autonomous_daemon.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/lazyown_mcp.py), [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/lazyown_parquet_db.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/swan_agent.py), [`tests/test_engage_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/test_engage_orchestrator.py), [`tests/test_moe_rl_swan.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/test_moe_rl_swan.py), [`tests/test_scope_bound_auto_gate.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/test_scope_bound_auto_gate.py)
+- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/enum.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/logging.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/detection_oracle.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/logging_config.py)
+- Imported by: [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/recommendation_signals.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/lazy_loop.py), [`modules/unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/unified_dashboard.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/skills/autonomous_daemon.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/skills/lazyown_mcp.py), [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/skills/lazyown_parquet_db.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/skills/swan_agent.py), [`tests/test_engage_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/tests/test_engage_orchestrator.py), [`tests/test_moe_rl_swan.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/tests/test_moe_rl_swan.py), [`tests/test_scope_bound_auto_gate.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/tests/test_scope_bound_auto_gate.py)
 
 ## skills/lazyown_session.py
 - Doc: LazyOwn Append-Only Session Transcripts (Claude Code style)  All writes are append-only JSONL.
@@ -207,8 +154,8 @@ Previous: [KB_skills_p2.md](Agent-KB_skills_p2)
   - `add_compact_boundary` (method, line 209) `def add_compact_boundary(self, summary, preserved_uuids)`
   - `fork` (method, line 227) `def fork(self, new_id)`
   - `status_text` (method, line 257) `def status_text(self)`
-- Depends on: [`skills/lazyown_context.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/lazyown_context.py)
-- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/lazyown_mcp.py), [`skills/tests/test_harness_e2e.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/tests/test_harness_e2e.py)
+- Depends on: [`skills/lazyown_context.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/skills/lazyown_context.py)
+- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/skills/lazyown_mcp.py), [`skills/tests/test_harness_e2e.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/skills/tests/test_harness_e2e.py)
 
 
 Next: [KB_skills_p4.md](Agent-KB_skills_p4)

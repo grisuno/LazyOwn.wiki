@@ -1,4 +1,4 @@
-# Subsystem: tests (page 11 of 24)
+# Subsystem: tests (page 11 of 25)
 Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
 
 ## tests/test_guardrails.py
@@ -65,7 +65,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `_load` (function, line 361) `def _load(target)`
   - `_save` (function, line 364) `def _save(data, target)`
   - `_drive` (function, line 385) `def _drive()`
-- Depends on: [`cli/apt_chain_support.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/apt_chain_support.py), [`cli/commands/lazyloop.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/lazyloop.py), [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/lazy_orchestrator.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/config.py), [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/guardrails/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/lazy_loop.py), [`modules/mediation/chain_mediator.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/mediation/chain_mediator.py)
+- Depends on: [`cli/apt_chain_support.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/apt_chain_support.py), [`cli/commands/lazyloop.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/lazyloop.py), [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/lazy_orchestrator.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/config.py), [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/guardrails/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/lazy_loop.py), [`modules/mediation/chain_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/mediation/chain_mediator.py)
 
 ## tests/test_gui_xss_sinks.py
 - Doc: Regression gate for XSS sinks in the C2 dashboard template.
@@ -95,7 +95,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_gym_top_aliases_leaderboard` (function, line 97) `def test_gym_top_aliases_leaderboard(sandbox, capsys)`
   - `test_gym_status_filters_hosts_by_current_target` (function, line 103) `def test_gym_status_filters_hosts_by_current_target(sandbox, monkeypatch, capsys)`
   - `test_atomic_shell_marks_target_compromised` (function, line 123) `def test_atomic_shell_marks_target_compromised(sandbox, monkeypatch, capsys)`
-- Depends on: [`cli/commands/command_and_control_migrated.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/command_and_control_migrated.py), [`cli/commands/redteam_gym.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/redteam_gym.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/__init__.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/atomic_exploit_bridge.py), [`modules/gym_registry.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/gym_registry.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/outcome_bus.py), [`modules/redteam_gym.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/redteam_gym.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/world_model.py)
+- Depends on: [`cli/commands/command_and_control_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/command_and_control_migrated.py), [`cli/commands/redteam_gym.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/redteam_gym.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/__init__.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/atomic_exploit_bridge.py), [`modules/gym_registry.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/gym_registry.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/outcome_bus.py), [`modules/redteam_gym.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/redteam_gym.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/world_model.py)
 
 ## tests/test_gym_lifecycle.py
 - Doc: Gym lifecycle: lab spin-up on start, teardown on stop and exit cleanup.
@@ -115,7 +115,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `__init__` (method, line 41) `def __init__(self, responses)`
   - `__call__` (method, line 45) `def __call__(self)`
   - `__init__` (method, line 54) `def __init__(self, returncode, stdout, stderr)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/config.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/__init__.py), [`modules/gym_cleanup.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/gym_cleanup.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/outcome_bus.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/world_model.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/config.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/__init__.py), [`modules/gym_cleanup.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/gym_cleanup.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/outcome_bus.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/world_model.py)
 
 ## tests/test_gym_matrix_ctf.py
 - Doc: Contract tests for gym matrix runner and CTF capture.
@@ -138,14 +138,14 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_run_matrix_flags_missing_chain` (method, line 110) `def test_run_matrix_flags_missing_chain(self)`
   - `test_captured_findings_enter_report` (method, line 123) `def test_captured_findings_enter_report(self)`
   - `executor` (function, line 92) `def executor(cmd)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/__init__.py), [`modules/professional_report.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/professional_report.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/__init__.py), [`modules/professional_report.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/professional_report.py)
 
 ## tests/test_gym_ms2_cli.py
 - Layer: testing
 - Language: py
 - Symbols:
   - `test_gym_ms2_chains_lists_index` (function, line 4) `def test_gym_ms2_chains_lists_index(capsys)`
-- Depends on: [`cli/commands/redteam_gym.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/redteam_gym.py)
+- Depends on: [`cli/commands/redteam_gym.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/redteam_gym.py)
 
 ## tests/test_gym_registry.py
 - Doc: Gym YAML catalogue and persistent world-model run state.
@@ -161,7 +161,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_submit_requires_disambiguation` (function, line 129) `def test_submit_requires_disambiguation(sandbox)`
   - `test_delete_refuses_active_definition` (function, line 145) `def test_delete_refuses_active_definition(sandbox)`
   - `test_legacy_active_files_are_imported_once` (function, line 156) `def test_legacy_active_files_are_imported_once(sandbox, monkeypatch)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/__init__.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/outcome_bus.py), [`modules/redteam_gym.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/redteam_gym.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/world_model.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/__init__.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/outcome_bus.py), [`modules/redteam_gym.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/redteam_gym.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/world_model.py)
 
 ## tests/test_harness_mode.py
 - Doc: Harness deterministic-mode contract tests.
@@ -191,7 +191,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_push_objective_text_carries_directive` (method, line 147) `def test_push_objective_text_carries_directive(self)`
   - `_explode` (function, line 93) `def _explode()`
   - `_llm_steps` (function, line 112) `def _llm_steps(_intent, _prior)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/__init__.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/auto_registry.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/lazy_loop.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/orchestrator_config.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/__init__.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/auto_registry.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/lazy_loop.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/orchestrator_config.py)
 
 ## tests/test_hash_cracker.py
 - Doc: Tests for modules/hash_cracker.py
@@ -220,7 +220,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_all_patterns_exist` (method, line 115) `def test_all_patterns_exist(self)`
   - `test_wordlist_paths_are_strings` (method, line 123) `def test_wordlist_paths_are_strings(self)`
   - `test_hash_identifier_fields` (method, line 130) `def test_hash_identifier_fields(self)`
-- Depends on: [`modules/hash_cracker.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/hash_cracker.py)
+- Depends on: [`modules/hash_cracker.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/hash_cracker.py)
 
 ## tests/test_help_ui_command_set.py
 - Doc: Help/UI command set extraction tests.
@@ -236,7 +236,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_source_no_longer_defines_cluster` (function, line 99) `def test_source_no_longer_defines_cluster()`
   - `test_registry_registers_target` (function, line 105) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (function, line 112) `def test_no_command_collisions_with_source()`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/_dormancy.py), [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/help_ui.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/misc_migrated.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/registry.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/_dormancy.py), [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/help_ui.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/misc_migrated.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/registry.py)
 
 ## tests/test_host_policy.py
 - Doc: Single host-validation policy shared by CLI gates and hardening.
@@ -252,7 +252,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_check_rhost_matches_policy` (method, line 74) `def test_check_rhost_matches_policy(self, capsys)`
   - `test_check_lhost_matches_policy` (method, line 81) `def test_check_lhost_matches_policy(self, capsys)`
   - `test_check_lport_unchanged` (method, line 88) `def test_check_lport_unchanged(self, capsys)`
-- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/hardening.py), [`core/host_policy.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/host_policy.py), [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/validators.py)
+- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/hardening.py), [`core/host_policy.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/host_policy.py), [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/validators.py)
 
 ## tests/test_html_sanitizer.py
 - Doc: TDD tests for the bleach-based HTML sanitizer contract.
@@ -275,7 +275,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_lists_preserved` (method, line 81) `def test_lists_preserved(self)`
   - `test_headings_preserved` (method, line 86) `def test_headings_preserved(self)`
   - `test_strict_allowlist_strips_more` (method, line 96) `def test_strict_allowlist_strips_more(self)`
-- Depends on: [`lazyc2/security/html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/lazyc2/security/html_sanitizer.py)
+- Depends on: [`lazyc2/security/html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/lazyc2/security/html_sanitizer.py)
 
 ## tests/test_https_redirect.py
 - Doc: TDD tests for the HTTPS redirect contract.
@@ -293,7 +293,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_query_string_preserved` (method, line 60) `def test_query_string_preserved(self)`
   - `test_root_path_preserved` (method, line 67) `def test_root_path_preserved(self)`
   - `test_response_is_named_tuple_like` (method, line 77) `def test_response_is_named_tuple_like(self)`
-- Depends on: [`lazyc2/security/https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/lazyc2/security/https_redirect.py)
+- Depends on: [`lazyc2/security/https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/lazyc2/security/https_redirect.py)
 
 ## tests/test_hunt_verify.py
 - Doc: Hunt verification: verdict taxonomy, scope gate and dependency gating.
@@ -312,7 +312,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_validate_specs_checks_dependencies` (function, line 109) `def test_validate_specs_checks_dependencies()`
   - `test_caps_enforced` (function, line 118) `def test_caps_enforced()`
   - `test_field_present_helper` (function, line 126) `def test_field_present_helper()`
-- Depends on: [`modules/hunt_verify.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/hunt_verify.py)
+- Depends on: [`modules/hunt_verify.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/hunt_verify.py)
 
 ## tests/test_implant_session_secrets.py
 - Doc: ImplantSessionSecretsSpec: Contract: lab Go implant templates bind rotating session secrets.
@@ -327,7 +327,7 @@ Previous: [KB_tests_p10.md](Agent-KB_tests_p10)
   - `test_rootkit_listener_default_is_neutral` (method, line 53) `def test_rootkit_listener_default_is_neutral(self)`
   - `test_lkm_makefile_carries_deployment_values` (method, line 57) `def test_lkm_makefile_carries_deployment_values(self)`
   - `test_url_traffic_template_keys_match_builder_context` (method, line 64) `def test_url_traffic_template_keys_match_builder_context(self)`
-- Depends on: [`modules/c2_builder.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/c2_builder.py)
+- Depends on: [`modules/c2_builder.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/c2_builder.py)
 
 
 Next: [KB_tests_p12.md](Agent-KB_tests_p12)

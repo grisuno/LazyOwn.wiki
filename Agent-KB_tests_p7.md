@@ -1,4 +1,4 @@
-# Subsystem: tests (page 7 of 24)
+# Subsystem: tests (page 7 of 25)
 Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
 
 ## tests/test_command_form.py
@@ -19,7 +19,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_launch_form_runner_returns_state` (function, line 147) `def test_launch_form_runner_returns_state()`
   - `test_build_state_loads_from_default_index` (function, line 162) `def test_build_state_loads_from_default_index(monkeypatch)`
   - `runner` (function, line 151) `def runner(context)`
-- Depends on: [`cli/command_form.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/command_form.py)
+- Depends on: [`cli/command_form.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/command_form.py)
 
 ## tests/test_command_namespace_uniqueness.py
 - Doc: Cross-CommandSet command-name uniqueness contract.  cmd2 refuses to register a second...
@@ -59,23 +59,23 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `TestPaletteJsonRenderer` (class, line 1075) `class TestPaletteJsonRenderer`
   - `TestPaletteViewBuilder` (class, line 1192) `class TestPaletteViewBuilder`
   - `TestMcpPaletteWiring` (class, line 1338) `class TestMcpPaletteWiring`
-  - `TestC2PaletteRoute` (class, line 1405) `class TestC2PaletteRoute`
-  - `_build_synthetic_graph` (function, line 1484) `def _build_synthetic_graph()`
-  - `synthetic_graph` (function, line 1518) `def synthetic_graph()`
-  - `TestPaletteGraphLoader` (class, line 1523) `class TestPaletteGraphLoader`
-  - `TestPaletteDetailEnrichment` (class, line 1643) `class TestPaletteDetailEnrichment`
-  - `TestPaletteNextMode` (class, line 1751) `class TestPaletteNextMode`
-  - `TestC2PaletteApiRoute` (class, line 1873) `class TestC2PaletteApiRoute`
-  - `TestBaseTemplateOverlay` (class, line 1920) `class TestBaseTemplateOverlay`
-  - `TestMcpPaletteDescription` (class, line 1952) `class TestMcpPaletteDescription`
-  - `_write_synthetic_csv` (function, line 1970) `def _write_synthetic_csv(target)`
-  - `synthetic_telemetry_path` (function, line 1998) `def synthetic_telemetry_path(tmp_path)`
-  - `_reset_telemetry_cache` (function, line 2006) `def _reset_telemetry_cache()`
-  - `TestPaletteTelemetryLoader` (class, line 2015) `class TestPaletteTelemetryLoader`
-  - `TestPaletteDetailTelemetryRendering` (class, line 2140) `class TestPaletteDetailTelemetryRendering`
-  - `TestC2PaletteApiRateLimit` (class, line 2198) `class TestC2PaletteApiRateLimit`
-  - `TestBaseTemplateOverlayTelemetry` (class, line 2225) `class TestBaseTemplateOverlayTelemetry`
-  - `TestPaletteEnrichmentBlend` (class, line 2249) `class TestPaletteEnrichmentBlend`
+  - `TestC2PaletteRoute` (class, line 1403) `class TestC2PaletteRoute`
+  - `_build_synthetic_graph` (function, line 1482) `def _build_synthetic_graph()`
+  - `synthetic_graph` (function, line 1516) `def synthetic_graph()`
+  - `TestPaletteGraphLoader` (class, line 1521) `class TestPaletteGraphLoader`
+  - `TestPaletteDetailEnrichment` (class, line 1641) `class TestPaletteDetailEnrichment`
+  - `TestPaletteNextMode` (class, line 1749) `class TestPaletteNextMode`
+  - `TestC2PaletteApiRoute` (class, line 1871) `class TestC2PaletteApiRoute`
+  - `TestBaseTemplateOverlay` (class, line 1918) `class TestBaseTemplateOverlay`
+  - `TestMcpPaletteDescription` (class, line 1950) `class TestMcpPaletteDescription`
+  - `_write_synthetic_csv` (function, line 1969) `def _write_synthetic_csv(target)`
+  - `synthetic_telemetry_path` (function, line 1997) `def synthetic_telemetry_path(tmp_path)`
+  - `_reset_telemetry_cache` (function, line 2005) `def _reset_telemetry_cache()`
+  - `TestPaletteTelemetryLoader` (class, line 2014) `class TestPaletteTelemetryLoader`
+  - `TestPaletteDetailTelemetryRendering` (class, line 2139) `class TestPaletteDetailTelemetryRendering`
+  - `TestC2PaletteApiRateLimit` (class, line 2197) `class TestC2PaletteApiRateLimit`
+  - `TestBaseTemplateOverlayTelemetry` (class, line 2224) `class TestBaseTemplateOverlayTelemetry`
+  - `TestPaletteEnrichmentBlend` (class, line 2248) `class TestPaletteEnrichmentBlend`
   - `repo_root` (method, line 159) `def repo_root(self)`
   - `index_path` (method, line 164) `def index_path(self)`
   - `lazyown_path` (method, line 169) `def lazyown_path(self)`
@@ -181,99 +181,99 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_custom_view_config_overrides_labels` (method, line 1313) `def test_custom_view_config_overrides_labels(self, synthetic_index)`
   - `test_empty_index_yields_zero_totals` (method, line 1325) `def test_empty_index_yields_zero_totals(self, suite_config)`
   - `src` (method, line 1342) `def src(self, suite_config)`
-  - `test_tool_declared_in_list_tools` (method, line 1346) `def test_tool_declared_in_list_tools(self, src, suite_config)`
-  - `test_input_schema_documents_line_property` (method, line 1350) `def test_input_schema_documents_line_property(self, src, suite_config)`
-  - `test_dispatcher_branch_present` (method, line 1356) `def test_dispatcher_branch_present(self, src, suite_config)`
-  - `test_dispatcher_branch_imports_render_json` (method, line 1360) `def test_dispatcher_branch_imports_render_json(self, src, suite_config)`
-  - `test_dispatcher_branch_handles_missing_index` (method, line 1367) `def test_dispatcher_branch_handles_missing_index(self, src, suite_config)`
-  - `test_dispatcher_branch_calls_render_json` (method, line 1374) `def test_dispatcher_branch_calls_render_json(self, src, suite_config)`
-  - `_tool_declaration_block` (method, line 1381) `def _tool_declaration_block(src, tool_name)`
+  - `test_tool_declared_in_list_tools` (method, line 1347) `def test_tool_declared_in_list_tools(self, src, suite_config)`
+  - `test_input_schema_documents_line_property` (method, line 1351) `def test_input_schema_documents_line_property(self, src, suite_config)`
+  - `test_dispatcher_branch_present` (method, line 1357) `def test_dispatcher_branch_present(self, src, suite_config)`
+  - `test_dispatcher_branch_imports_render_json` (method, line 1361) `def test_dispatcher_branch_imports_render_json(self, src, suite_config)`
+  - `test_dispatcher_branch_handles_missing_index` (method, line 1368) `def test_dispatcher_branch_handles_missing_index(self, src, suite_config)`
+  - `test_dispatcher_branch_calls_render_json` (method, line 1375) `def test_dispatcher_branch_calls_render_json(self, src, suite_config)`
+  - `_tool_declaration_block` (method, line 1382) `def _tool_declaration_block(src, tool_name)`
   - `_dispatcher_branch` (method, line 1396) `def _dispatcher_branch(src, tool_name)`
-  - `src` (method, line 1409) `def src(self, suite_config)`
-  - `template_src` (method, line 1414) `def template_src(self, suite_config)`
-  - `test_required_imports_present` (method, line 1420) `def test_required_imports_present(self, src, suite_config)`
-  - `test_route_decorator_present` (method, line 1425) `def test_route_decorator_present(self, src, suite_config)`
-  - `test_route_function_defined` (method, line 1429) `def test_route_function_defined(self, src, suite_config)`
-  - `test_route_uses_requires_auth` (method, line 1435) `def test_route_uses_requires_auth(self, src, suite_config)`
-  - `test_route_loads_index_and_builds_view` (method, line 1450) `def test_route_loads_index_and_builds_view(self, src, suite_config)`
-  - `test_route_renders_palette_template` (method, line 1456) `def test_route_renders_palette_template(self, src, suite_config)`
-  - `test_route_handles_missing_index` (method, line 1461) `def test_route_handles_missing_index(self, src, suite_config)`
-  - `test_template_extends_base_layout` (method, line 1467) `def test_template_extends_base_layout(self, template_src, suite_config)`
-  - `test_template_escapes_user_facing_strings` (method, line 1472) `def test_template_escapes_user_facing_strings(self, template_src)`
-  - `setup_method` (method, line 1526) `def setup_method(self)`
-  - `test_load_graph_against_repo_artefact` (method, line 1532) `def test_load_graph_against_repo_artefact(self, suite_config)`
-  - `test_missing_graph_raises_graph_index_error` (method, line 1543) `def test_missing_graph_raises_graph_index_error(self, tmp_path)`
-  - `test_malformed_graph_raises_graph_index_error` (method, line 1551) `def test_malformed_graph_raises_graph_index_error(self, tmp_path)`
-  - `test_safe_load_graph_returns_none_when_missing` (method, line 1561) `def test_safe_load_graph_returns_none_when_missing(self, tmp_path)`
-  - `test_callees_returns_helpers_only` (method, line 1568) `def test_callees_returns_helpers_only(self, synthetic_graph, tmp_path)`
-  - `test_callees_handles_unknown_command` (method, line 1582) `def test_callees_handles_unknown_command(self, synthetic_graph, tmp_path)`
-  - `test_callees_with_none_graph_is_empty` (method, line 1592) `def test_callees_with_none_graph_is_empty(self)`
-  - `test_related_commands_uses_shared_helpers` (method, line 1598) `def test_related_commands_uses_shared_helpers(self, synthetic_graph, tmp_path)`
-  - `test_related_commands_with_none_graph_is_empty` (method, line 1610) `def test_related_commands_with_none_graph_is_empty(self)`
-  - `test_enrich_detail_attaches_calls_and_related` (method, line 1616) `def test_enrich_detail_attaches_calls_and_related(self, synthetic_graph, tmp_path, suite_config)`
-  - `test_enrich_detail_passes_through_none` (method, line 1636) `def test_enrich_detail_passes_through_none(self)`
-  - `_entry` (method, line 1646) `def _entry(self, suite_config)`
-  - `test_text_detail_includes_calls` (method, line 1659) `def test_text_detail_includes_calls(self, suite_config)`
-  - `test_text_detail_includes_related` (method, line 1668) `def test_text_detail_includes_related(self, suite_config)`
-  - `test_text_detail_truncates_neighbour_list` (method, line 1678) `def test_text_detail_truncates_neighbour_list(self, suite_config)`
-  - `test_text_detail_omits_calls_when_empty` (method, line 1689) `def test_text_detail_omits_calls_when_empty(self, suite_config)`
-  - `test_render_top_level_attaches_neighbour_lists` (method, line 1701) `def test_render_top_level_attaches_neighbour_lists(self, synthetic_index, suite_config)`
-  - `test_render_json_detail_contains_neighbour_keys` (method, line 1712) `def test_render_json_detail_contains_neighbour_keys(self, synthetic_index, suite_config)`
-  - `test_build_palette_view_attaches_neighbour_keys` (method, line 1732) `def test_build_palette_view_attaches_neighbour_keys(self, synthetic_index)`
-  - `test_build_palette_view_exposes_next_flag` (method, line 1742) `def test_build_palette_view_exposes_next_flag(self, synthetic_index)`
-  - `parser` (method, line 1755) `def parser(self)`
-  - `test_next_flag_routes_to_next_mode` (method, line 1761) `def test_next_flag_routes_to_next_mode(self, parser, suite_config)`
-  - `test_next_flag_without_phase` (method, line 1770) `def test_next_flag_without_phase(self, parser, suite_config)`
-  - `test_query_next_phase_returns_following_phase` (method, line 1779) `def test_query_next_phase_returns_following_phase(self, synthetic_index)`
-  - `test_query_next_phase_unknown_returns_none` (method, line 1787) `def test_query_next_phase_unknown_returns_none(self, synthetic_index)`
-  - `test_query_next_phase_at_end_returns_none` (method, line 1795) `def test_query_next_phase_at_end_returns_none(self)`
-  - `test_render_next_returns_phase_listing` (method, line 1808) `def test_render_next_returns_phase_listing(self, synthetic_index)`
-  - `test_render_next_empty_returns_message` (method, line 1817) `def test_render_next_empty_returns_message(self)`
-  - `test_render_json_next_mode` (method, line 1841) `def test_render_json_next_mode(self, synthetic_index)`
-  - `test_completer_offers_next_flag_at_first_position` (method, line 1851) `def test_completer_offers_next_flag_at_first_position(self, synthetic_index)`
-  - `test_completer_after_next_offers_phases` (method, line 1861) `def test_completer_after_next_offers_phases(self, synthetic_index)`
-  - `src` (method, line 1877) `def src(self, suite_config)`
-  - `test_route_decorator_present` (method, line 1881) `def test_route_decorator_present(self, src, suite_config)`
-  - `test_route_function_defined` (method, line 1885) `def test_route_function_defined(self, src, suite_config)`
-  - `test_route_uses_requires_auth` (method, line 1891) `def test_route_uses_requires_auth(self, src, suite_config)`
-  - `test_route_returns_jsonified_view` (method, line 1906) `def test_route_returns_jsonified_view(self, src, suite_config)`
-  - `test_route_handles_missing_index` (method, line 1913) `def test_route_handles_missing_index(self, src, suite_config)`
-  - `base_src` (method, line 1924) `def base_src(self, suite_config)`
-  - `test_overlay_markup_present` (method, line 1930) `def test_overlay_markup_present(self, base_src, suite_config)`
-  - `test_overlay_is_authenticated_only` (method, line 1935) `def test_overlay_is_authenticated_only(self, base_src)`
-  - `test_overlay_escapes_command_strings` (method, line 1942) `def test_overlay_escapes_command_strings(self, base_src)`
-  - `test_overlay_links_to_full_palette` (method, line 1947) `def test_overlay_links_to_full_palette(self, base_src)`
-  - `src` (method, line 1956) `def src(self, suite_config)`
-  - `test_description_mentions_next_mode` (method, line 1960) `def test_description_mentions_next_mode(self, src)`
-  - `test_description_mentions_calls_and_related` (method, line 1964) `def test_description_mentions_calls_and_related(self, src)`
-  - `test_safe_load_returns_empty_index_when_csv_missing` (method, line 2018) `def test_safe_load_returns_empty_index_when_csv_missing(self, tmp_path)`
-  - `test_load_telemetry_counts_invocations` (method, line 2028) `def test_load_telemetry_counts_invocations(self, synthetic_telemetry_path)`
-  - `test_load_telemetry_normalises_prefix` (method, line 2037) `def test_load_telemetry_normalises_prefix(self, synthetic_telemetry_path)`
-  - `test_load_telemetry_skips_excluded_commands` (method, line 2045) `def test_load_telemetry_skips_excluded_commands(self, synthetic_telemetry_path)`
-  - `test_load_telemetry_records_last_seen` (method, line 2053) `def test_load_telemetry_records_last_seen(self, synthetic_telemetry_path)`
-  - `test_recent_order_is_most_recent_first_and_unique` (method, line 2060) `def test_recent_order_is_most_recent_first_and_unique(self, synthetic_telemetry_path)`
-  - `test_cooccurrence_emits_top_followers` (method, line 2070) `def test_cooccurrence_emits_top_followers(self, synthetic_telemetry_path)`
-  - `test_cooccurrence_respects_min_count` (method, line 2079) `def test_cooccurrence_respects_min_count(self, tmp_path)`
-  - `test_command_stats_normalises_lookup_prefix` (method, line 2092) `def test_command_stats_normalises_lookup_prefix(self, synthetic_telemetry_path)`
-  - `test_runs_after_handles_none_telemetry` (method, line 2102) `def test_runs_after_handles_none_telemetry(self)`
-  - `test_enrich_detail_attaches_runs_and_runs_after` (method, line 2110) `def test_enrich_detail_attaches_runs_and_runs_after(self, synthetic_telemetry_path)`
-  - `test_enrich_detail_passes_through_none` (method, line 2123) `def test_enrich_detail_passes_through_none(self)`
-  - `test_load_telemetry_raises_on_unreadable_path` (method, line 2129) `def test_load_telemetry_raises_on_unreadable_path(self, tmp_path)`
-  - `test_render_detail_shows_runs_and_runs_after` (method, line 2143) `def test_render_detail_shows_runs_and_runs_after(self)`
-  - `test_render_detail_skips_telemetry_rows_when_zero` (method, line 2168) `def test_render_detail_skips_telemetry_rows_when_zero(self)`
-  - `test_build_palette_view_includes_recents_key` (method, line 2189) `def test_build_palette_view_includes_recents_key(self, synthetic_index)`
-  - `src` (method, line 2202) `def src(self, suite_config)`
-  - `test_rate_limit_decorator_present` (method, line 2206) `def test_rate_limit_decorator_present(self, src, suite_config)`
-  - `test_rate_limit_constant_defined` (method, line 2210) `def test_rate_limit_constant_defined(self, src, suite_config)`
-  - `test_rate_limit_falls_back_to_default` (method, line 2216) `def test_rate_limit_falls_back_to_default(self, src, suite_config)`
-  - `base_src` (method, line 2229) `def base_src(self, suite_config)`
-  - `test_telemetry_markers_present` (method, line 2233) `def test_telemetry_markers_present(self, base_src, suite_config)`
-  - `test_score_function_uses_runs_signal` (method, line 2238) `def test_score_function_uses_runs_signal(self, base_src)`
-  - `test_recents_section_renders_when_input_empty` (method, line 2243) `def test_recents_section_renders_when_input_empty(self, base_src)`
-  - `test_enrichment_returns_entry_when_both_modules_missing` (method, line 2252) `def test_enrichment_returns_entry_when_both_modules_missing(self, monkeypatch)`
-  - `test_enrichment_passes_through_none` (method, line 2270) `def test_enrichment_passes_through_none(self)`
-  - `blocking_import` (function, line 2260) `def blocking_import(name)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/__init__.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/palette_command.py), [`cli/palette_graph.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/palette_graph.py), [`cli/palette_telemetry.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/palette_telemetry.py)
+  - `src` (method, line 1407) `def src(self, suite_config)`
+  - `template_src` (method, line 1412) `def template_src(self, suite_config)`
+  - `test_required_imports_present` (method, line 1418) `def test_required_imports_present(self, src, suite_config)`
+  - `test_route_decorator_present` (method, line 1423) `def test_route_decorator_present(self, src, suite_config)`
+  - `test_route_function_defined` (method, line 1427) `def test_route_function_defined(self, src, suite_config)`
+  - `test_route_uses_requires_auth` (method, line 1433) `def test_route_uses_requires_auth(self, src, suite_config)`
+  - `test_route_loads_index_and_builds_view` (method, line 1448) `def test_route_loads_index_and_builds_view(self, src, suite_config)`
+  - `test_route_renders_palette_template` (method, line 1454) `def test_route_renders_palette_template(self, src, suite_config)`
+  - `test_route_handles_missing_index` (method, line 1459) `def test_route_handles_missing_index(self, src, suite_config)`
+  - `test_template_extends_base_layout` (method, line 1465) `def test_template_extends_base_layout(self, template_src, suite_config)`
+  - `test_template_escapes_user_facing_strings` (method, line 1470) `def test_template_escapes_user_facing_strings(self, template_src)`
+  - `setup_method` (method, line 1524) `def setup_method(self)`
+  - `test_load_graph_against_repo_artefact` (method, line 1530) `def test_load_graph_against_repo_artefact(self, suite_config)`
+  - `test_missing_graph_raises_graph_index_error` (method, line 1541) `def test_missing_graph_raises_graph_index_error(self, tmp_path)`
+  - `test_malformed_graph_raises_graph_index_error` (method, line 1549) `def test_malformed_graph_raises_graph_index_error(self, tmp_path)`
+  - `test_safe_load_graph_returns_none_when_missing` (method, line 1559) `def test_safe_load_graph_returns_none_when_missing(self, tmp_path)`
+  - `test_callees_returns_helpers_only` (method, line 1566) `def test_callees_returns_helpers_only(self, synthetic_graph, tmp_path)`
+  - `test_callees_handles_unknown_command` (method, line 1580) `def test_callees_handles_unknown_command(self, synthetic_graph, tmp_path)`
+  - `test_callees_with_none_graph_is_empty` (method, line 1590) `def test_callees_with_none_graph_is_empty(self)`
+  - `test_related_commands_uses_shared_helpers` (method, line 1596) `def test_related_commands_uses_shared_helpers(self, synthetic_graph, tmp_path)`
+  - `test_related_commands_with_none_graph_is_empty` (method, line 1608) `def test_related_commands_with_none_graph_is_empty(self)`
+  - `test_enrich_detail_attaches_calls_and_related` (method, line 1614) `def test_enrich_detail_attaches_calls_and_related(self, synthetic_graph, tmp_path, suite_config)`
+  - `test_enrich_detail_passes_through_none` (method, line 1634) `def test_enrich_detail_passes_through_none(self)`
+  - `_entry` (method, line 1644) `def _entry(self, suite_config)`
+  - `test_text_detail_includes_calls` (method, line 1657) `def test_text_detail_includes_calls(self, suite_config)`
+  - `test_text_detail_includes_related` (method, line 1666) `def test_text_detail_includes_related(self, suite_config)`
+  - `test_text_detail_truncates_neighbour_list` (method, line 1676) `def test_text_detail_truncates_neighbour_list(self, suite_config)`
+  - `test_text_detail_omits_calls_when_empty` (method, line 1687) `def test_text_detail_omits_calls_when_empty(self, suite_config)`
+  - `test_render_top_level_attaches_neighbour_lists` (method, line 1699) `def test_render_top_level_attaches_neighbour_lists(self, synthetic_index, suite_config)`
+  - `test_render_json_detail_contains_neighbour_keys` (method, line 1710) `def test_render_json_detail_contains_neighbour_keys(self, synthetic_index, suite_config)`
+  - `test_build_palette_view_attaches_neighbour_keys` (method, line 1730) `def test_build_palette_view_attaches_neighbour_keys(self, synthetic_index)`
+  - `test_build_palette_view_exposes_next_flag` (method, line 1740) `def test_build_palette_view_exposes_next_flag(self, synthetic_index)`
+  - `parser` (method, line 1753) `def parser(self)`
+  - `test_next_flag_routes_to_next_mode` (method, line 1759) `def test_next_flag_routes_to_next_mode(self, parser, suite_config)`
+  - `test_next_flag_without_phase` (method, line 1768) `def test_next_flag_without_phase(self, parser, suite_config)`
+  - `test_query_next_phase_returns_following_phase` (method, line 1777) `def test_query_next_phase_returns_following_phase(self, synthetic_index)`
+  - `test_query_next_phase_unknown_returns_none` (method, line 1785) `def test_query_next_phase_unknown_returns_none(self, synthetic_index)`
+  - `test_query_next_phase_at_end_returns_none` (method, line 1793) `def test_query_next_phase_at_end_returns_none(self)`
+  - `test_render_next_returns_phase_listing` (method, line 1806) `def test_render_next_returns_phase_listing(self, synthetic_index)`
+  - `test_render_next_empty_returns_message` (method, line 1815) `def test_render_next_empty_returns_message(self)`
+  - `test_render_json_next_mode` (method, line 1839) `def test_render_json_next_mode(self, synthetic_index)`
+  - `test_completer_offers_next_flag_at_first_position` (method, line 1849) `def test_completer_offers_next_flag_at_first_position(self, synthetic_index)`
+  - `test_completer_after_next_offers_phases` (method, line 1859) `def test_completer_after_next_offers_phases(self, synthetic_index)`
+  - `src` (method, line 1875) `def src(self, suite_config)`
+  - `test_route_decorator_present` (method, line 1879) `def test_route_decorator_present(self, src, suite_config)`
+  - `test_route_function_defined` (method, line 1883) `def test_route_function_defined(self, src, suite_config)`
+  - `test_route_uses_requires_auth` (method, line 1889) `def test_route_uses_requires_auth(self, src, suite_config)`
+  - `test_route_returns_jsonified_view` (method, line 1904) `def test_route_returns_jsonified_view(self, src, suite_config)`
+  - `test_route_handles_missing_index` (method, line 1911) `def test_route_handles_missing_index(self, src, suite_config)`
+  - `base_src` (method, line 1922) `def base_src(self, suite_config)`
+  - `test_overlay_markup_present` (method, line 1928) `def test_overlay_markup_present(self, base_src, suite_config)`
+  - `test_overlay_is_authenticated_only` (method, line 1933) `def test_overlay_is_authenticated_only(self, base_src)`
+  - `test_overlay_escapes_command_strings` (method, line 1940) `def test_overlay_escapes_command_strings(self, base_src)`
+  - `test_overlay_links_to_full_palette` (method, line 1945) `def test_overlay_links_to_full_palette(self, base_src)`
+  - `src` (method, line 1954) `def src(self, suite_config)`
+  - `test_description_mentions_next_mode` (method, line 1959) `def test_description_mentions_next_mode(self, src)`
+  - `test_description_mentions_calls_and_related` (method, line 1963) `def test_description_mentions_calls_and_related(self, src)`
+  - `test_safe_load_returns_empty_index_when_csv_missing` (method, line 2017) `def test_safe_load_returns_empty_index_when_csv_missing(self, tmp_path)`
+  - `test_load_telemetry_counts_invocations` (method, line 2027) `def test_load_telemetry_counts_invocations(self, synthetic_telemetry_path)`
+  - `test_load_telemetry_normalises_prefix` (method, line 2036) `def test_load_telemetry_normalises_prefix(self, synthetic_telemetry_path)`
+  - `test_load_telemetry_skips_excluded_commands` (method, line 2044) `def test_load_telemetry_skips_excluded_commands(self, synthetic_telemetry_path)`
+  - `test_load_telemetry_records_last_seen` (method, line 2052) `def test_load_telemetry_records_last_seen(self, synthetic_telemetry_path)`
+  - `test_recent_order_is_most_recent_first_and_unique` (method, line 2059) `def test_recent_order_is_most_recent_first_and_unique(self, synthetic_telemetry_path)`
+  - `test_cooccurrence_emits_top_followers` (method, line 2069) `def test_cooccurrence_emits_top_followers(self, synthetic_telemetry_path)`
+  - `test_cooccurrence_respects_min_count` (method, line 2078) `def test_cooccurrence_respects_min_count(self, tmp_path)`
+  - `test_command_stats_normalises_lookup_prefix` (method, line 2091) `def test_command_stats_normalises_lookup_prefix(self, synthetic_telemetry_path)`
+  - `test_runs_after_handles_none_telemetry` (method, line 2101) `def test_runs_after_handles_none_telemetry(self)`
+  - `test_enrich_detail_attaches_runs_and_runs_after` (method, line 2109) `def test_enrich_detail_attaches_runs_and_runs_after(self, synthetic_telemetry_path)`
+  - `test_enrich_detail_passes_through_none` (method, line 2122) `def test_enrich_detail_passes_through_none(self)`
+  - `test_load_telemetry_raises_on_unreadable_path` (method, line 2128) `def test_load_telemetry_raises_on_unreadable_path(self, tmp_path)`
+  - `test_render_detail_shows_runs_and_runs_after` (method, line 2142) `def test_render_detail_shows_runs_and_runs_after(self)`
+  - `test_render_detail_skips_telemetry_rows_when_zero` (method, line 2167) `def test_render_detail_skips_telemetry_rows_when_zero(self)`
+  - `test_build_palette_view_includes_recents_key` (method, line 2188) `def test_build_palette_view_includes_recents_key(self, synthetic_index)`
+  - `src` (method, line 2201) `def src(self, suite_config)`
+  - `test_rate_limit_decorator_present` (method, line 2205) `def test_rate_limit_decorator_present(self, src, suite_config)`
+  - `test_rate_limit_constant_defined` (method, line 2209) `def test_rate_limit_constant_defined(self, src, suite_config)`
+  - `test_rate_limit_falls_back_to_default` (method, line 2215) `def test_rate_limit_falls_back_to_default(self, src, suite_config)`
+  - `base_src` (method, line 2228) `def base_src(self, suite_config)`
+  - `test_telemetry_markers_present` (method, line 2232) `def test_telemetry_markers_present(self, base_src, suite_config)`
+  - `test_score_function_uses_runs_signal` (method, line 2237) `def test_score_function_uses_runs_signal(self, base_src)`
+  - `test_recents_section_renders_when_input_empty` (method, line 2242) `def test_recents_section_renders_when_input_empty(self, base_src)`
+  - `test_enrichment_returns_entry_when_both_modules_missing` (method, line 2251) `def test_enrichment_returns_entry_when_both_modules_missing(self, monkeypatch)`
+  - `test_enrichment_passes_through_none` (method, line 2269) `def test_enrichment_passes_through_none(self)`
+  - `blocking_import` (function, line 2259) `def blocking_import(name)`
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/__init__.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/palette_command.py), [`cli/palette_graph.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/palette_graph.py), [`cli/palette_telemetry.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/palette_telemetry.py)
 
 ## tests/test_command_set_migration.py
 - Doc: Tests for the completed migration of ``LazyOwnShell`` commands.
@@ -322,7 +322,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `__init__` (method, line 220) `def __init__(self)`
   - `__init__` (method, line 235) `def __init__(self)`
   - `cmd` (method, line 239) `def cmd(self, line)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/_dormancy.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/registry.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/_dormancy.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/registry.py)
 
 ## tests/test_conditional_hooks_extended.py
 - Doc: Tests for extended HookEngine trigger matching.
@@ -346,7 +346,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_auto_privesc_windows_rule_exists` (method, line 102) `def test_auto_privesc_windows_rule_exists(self)`
   - `test_auto_crystal_ball_rule_exists` (method, line 107) `def test_auto_crystal_ball_rule_exists(self)`
   - `test_auto_loot_on_owned_rule_exists` (method, line 112) `def test_auto_loot_on_owned_rule_exists(self)`
-- Depends on: [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/conditional_hooks.py)
+- Depends on: [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/conditional_hooks.py)
 
 ## tests/test_console_stdio.py
 - Doc: Non-blocking stdio hardening: logging must never crash the shell.
@@ -367,7 +367,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `write` (method, line 45) `def write(self, data)`
   - `flush` (method, line 49) `def flush(self)`
   - `fileno` (method, line 52) `def fileno(self)`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/console.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/console.py)
 
 ## tests/test_contract_manifest.py
 - Doc: Tests for the contract manifest drift checker.
@@ -378,7 +378,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_missing_module_reference_is_reported` (function, line 24) `def test_missing_module_reference_is_reported(tmp_path)`
   - `test_missing_public_import_is_reported` (function, line 38) `def test_missing_public_import_is_reported(tmp_path)`
   - `test_dotted_symbol_exists_uses_ast_not_import` (function, line 47) `def test_dotted_symbol_exists_uses_ast_not_import(tmp_path)`
-- Depends on: [`scripts/check_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/scripts/check_contract_manifest.py)
+- Depends on: [`scripts/check_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/scripts/check_contract_manifest.py)
 
 ## tests/test_core.py
 - Doc: ``core`` package and ``utils`` re-export tests.
@@ -432,7 +432,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `Dummy` (class, line 250) `class Dummy`
   - `Bogus` (class, line 262) `class Bogus`
   - `suggest` (method, line 253) `def suggest(self, target, phase, context)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/config.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/console.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/crypto.py), [`core/protocols.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/protocols.py), [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/validators.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/config.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/console.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/crypto.py), [`core/protocols.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/protocols.py), [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/validators.py)
 
 ## tests/test_core_command_bridge.py
 - Doc: Tests for core.command_bridge — CommandBridge lazy shell facade.
@@ -453,7 +453,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_execute_alias_returns_string` (method, line 107) `def test_execute_alias_returns_string(self)`
   - `test_nonexistent_lazy_loaded_cmd_returns_error` (method, line 116) `def test_nonexistent_lazy_loaded_cmd_returns_error(self)`
   - `call_onecmd` (function, line 81) `def call_onecmd()`
-- Depends on: [`core/command_bridge.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/command_bridge.py)
+- Depends on: [`core/command_bridge.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/command_bridge.py)
 
 ## tests/test_core_config.py
 - Doc: Tests for core.config — Config wrapper, load_payload, save_payload, load_and_validate.
@@ -479,7 +479,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_returns_validation_results_dict` (method, line 152) `def test_returns_validation_results_dict(self, tmp_path)`
   - `test_missing_required_fields_reported_as_errors` (method, line 169) `def test_missing_required_fields_reported_as_errors(self, tmp_path)`
   - `test_invalid_types_reported_as_warnings` (method, line 180) `def test_invalid_types_reported_as_warnings(self, tmp_path)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/config.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/payload_schema.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/config.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/payload_schema.py)
 
 
 Next: [KB_tests_p8.md](Agent-KB_tests_p8)
