@@ -1,5 +1,5 @@
-# Subsystem: tests (page 1 of 23)
-Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_tests_p3.md](Agent-KB_tests_p3), [KB_tests_p4.md](Agent-KB_tests_p4), [KB_tests_p5.md](Agent-KB_tests_p5), [KB_tests_p6.md](Agent-KB_tests_p6), [KB_tests_p7.md](Agent-KB_tests_p7), [KB_tests_p8.md](Agent-KB_tests_p8), [KB_tests_p9.md](Agent-KB_tests_p9), [KB_tests_p10.md](Agent-KB_tests_p10), [KB_tests_p11.md](Agent-KB_tests_p11), [KB_tests_p12.md](Agent-KB_tests_p12), [KB_tests_p13.md](Agent-KB_tests_p13), [KB_tests_p14.md](Agent-KB_tests_p14), [KB_tests_p15.md](Agent-KB_tests_p15), [KB_tests_p16.md](Agent-KB_tests_p16), [KB_tests_p17.md](Agent-KB_tests_p17), [KB_tests_p18.md](Agent-KB_tests_p18), [KB_tests_p19.md](Agent-KB_tests_p19), [KB_tests_p20.md](Agent-KB_tests_p20), [KB_tests_p21.md](Agent-KB_tests_p21), [KB_tests_p22.md](Agent-KB_tests_p22), [KB_tests_p23.md](Agent-KB_tests_p23)
+# Subsystem: tests (page 1 of 24)
+Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_tests_p3.md](Agent-KB_tests_p3), [KB_tests_p4.md](Agent-KB_tests_p4), [KB_tests_p5.md](Agent-KB_tests_p5), [KB_tests_p6.md](Agent-KB_tests_p6), [KB_tests_p7.md](Agent-KB_tests_p7), [KB_tests_p8.md](Agent-KB_tests_p8), [KB_tests_p9.md](Agent-KB_tests_p9), [KB_tests_p10.md](Agent-KB_tests_p10), [KB_tests_p11.md](Agent-KB_tests_p11), [KB_tests_p12.md](Agent-KB_tests_p12), [KB_tests_p13.md](Agent-KB_tests_p13), [KB_tests_p14.md](Agent-KB_tests_p14), [KB_tests_p15.md](Agent-KB_tests_p15), [KB_tests_p16.md](Agent-KB_tests_p16), [KB_tests_p17.md](Agent-KB_tests_p17), [KB_tests_p18.md](Agent-KB_tests_p18), [KB_tests_p19.md](Agent-KB_tests_p19), [KB_tests_p20.md](Agent-KB_tests_p20), [KB_tests_p21.md](Agent-KB_tests_p21), [KB_tests_p22.md](Agent-KB_tests_p22), [KB_tests_p23.md](Agent-KB_tests_p23), [KB_tests_p24.md](Agent-KB_tests_p24)
 
 ## tests/__init__.py
 - Layer: testing
@@ -21,7 +21,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `healthy` (method, line 116) `def healthy(self, name)`
   - `report_failure` (method, line 119) `def report_failure(self, name, reason)`
   - `report_success` (method, line 122) `def report_success(self, name)`
-- Depends on: [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/guardrails/harness.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/lazy_agent.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/lazy_bridge.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/lazy_loop.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/llm_factory.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/llm_pool.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/loop_ai_bridge.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/world_model.py)
+- Depends on: [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/guardrails/harness.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/lazy_agent.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/lazy_bridge.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/lazy_loop.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/llm_factory.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/llm_pool.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/loop_ai_bridge.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/world_model.py)
 
 ## tests/integration_autonomous_flow.py
 - Doc: test_autonomous_flow_integration: Simulates a simplified autonomous flow to verify module...
@@ -29,7 +29,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
 - Language: py
 - Symbols:
   - `test_autonomous_flow_integration` (function, line 15) `def test_autonomous_flow_integration()`
-- Depends on: [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/moe_router.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/obs_parser.py), [`modules/session_rag.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/session_rag.py)
+- Depends on: [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/moe_router.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/obs_parser.py), [`modules/session_rag.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/session_rag.py)
 
 ## tests/mutation_common.py
 - Doc: Shared driver for curated mutation runners.
@@ -41,7 +41,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `run_tests` (function, line 37) `def run_tests(test_targets)`
   - `title` (function, line 49) `def title(name)`
   - `run_all` (function, line 56) `def run_all(mutations, test_targets)`
-- Imported by: [`tests/run_mutation_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/tests/run_mutation_loop_cli_catalog.py), [`tests/run_mutation_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/tests/run_mutation_trigger_policy.py), [`tests/run_mutation_verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/tests/run_mutation_verb_catalog.py)
+- Imported by: [`tests/run_mutation_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/run_mutation_loop_cli_catalog.py), [`tests/run_mutation_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/run_mutation_trigger_policy.py), [`tests/run_mutation_verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/run_mutation_verb_catalog.py)
 
 ## tests/run_mutation_addon_creator.py
 - Doc: Manual mutation testing runner for the LazyAddon creator contract.
@@ -195,7 +195,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
 - Language: py
 - Symbols:
   - `main` (function, line 50) `def main()`
-- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/tests/mutation_common.py)
+- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/mutation_common.py)
 
 ## tests/run_mutation_no_shell.py
 - Doc: Mutation gate for the no-shell execution contract.
@@ -279,7 +279,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
 - Language: py
 - Symbols:
   - `main` (function, line 52) `def main()`
-- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/tests/mutation_common.py)
+- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/mutation_common.py)
 
 ## tests/run_mutation_ux_usability.py
 - Doc: Mutation testing runner for the UX usability contracts.
@@ -297,7 +297,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
 - Language: py
 - Symbols:
   - `main` (function, line 52) `def main()`
-- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/tests/mutation_common.py)
+- Depends on: [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/mutation_common.py)
 
 ## tests/run_mutation_world_diff.py
 - Doc: Mutation runner for the lazy world-diff contract.
@@ -409,7 +409,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_replan_command_no_plan` (method, line 940) `def test_replan_command_no_plan(self, tmp_path, capsys)`
   - `test_no_subcommand_returns_nonzero` (method, line 954) `def test_no_subcommand_returns_nonzero(self, tmp_path)`
   - `test_reflect_command_no_plan` (method, line 960) `def test_reflect_command_no_plan(self, tmp_path, capsys)`
-- Depends on: [`skills/aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/skills/aci_planner.py)
+- Depends on: [`skills/aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/aci_planner.py)
 
 ## tests/test_ad_lab_gym.py
 - Doc: Contract tests for the AD lab gym (Docker Samba DC) matrix and capture.
@@ -441,7 +441,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `fake_docker2` (function, line 148) `def fake_docker2()`
   - `fake_docker` (function, line 164) `def fake_docker()`
   - `fake_docker2` (function, line 171) `def fake_docker2()`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/58d2c970e22d15f3945d89c5917fb18537018cda/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/__init__.py)
 
 
 Next: [KB_tests_p2.md](Agent-KB_tests_p2)
