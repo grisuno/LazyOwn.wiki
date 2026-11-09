@@ -140,7 +140,6 @@ This community groups 126 file(s) rooted at `tests` with dominant language py (c
 ## Risks
 
 - [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/banner_config.py) -> [`core/dependencies.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/dependencies.py) via `subprocess` (5 hops)
-- [taint high] [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/banner_config.py) -> [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/process.py) via `subprocess` (5 hops)
 - [layer strict] [`tests/test_exploration_and_addons.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/test_exploration_and_addons.py) (testing) -> [`cli/exploration_view.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/exploration_view.py) (presentation)
 - [layer strict] [`tests/test_help_ui_command_set.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/test_help_ui_command_set.py) (testing) -> [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/help_ui.py) (presentation)
 - [layer strict] [`tests/test_help_ui_command_set.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/tests/test_help_ui_command_set.py) (testing) -> [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/commands/help_ui.py) (presentation)
@@ -154,6 +153,7 @@ This community groups 126 file(s) rooted at `tests` with dominant language py (c
 - [dataflow DEAD_STORE] [`modules/exp.c:340`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/exp.c#L340) `set_stable_table_and_set` `set_id`: `set_id` assigned at line 340 but never read afterwards.
 - [dataflow DEAD_STORE] [`modules/exp.c:344`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/exp.c#L344) `set_stable_table_and_set` `exprid`: `exprid` assigned at line 344 but never read afterwards.
 - [dataflow DEAD_STORE] [`modules/exp.c:371`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/exp.c#L371) `set_stable_table_and_set` `seq`: `seq` assigned at line 371 but never read afterwards.
+- [dataflow DEAD_STORE] [`modules/exp.c:356`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/exp.c#L356) `set_stable_table_and_set` `table_seq`: `table_seq` assigned at line 356 but never read afterwards.
 
 ## Open Questions
 

@@ -21,14 +21,14 @@ Editing these files can break the listed number of dependents. Run their tests a
 
 - [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/logging.py) -- 50 direct, 159 total dependents
 - [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/cli/engagement_hooks.py) -- 10 direct, 148 total dependents
-- [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/backdoor/server.c) -- 13 direct, 129 total dependents
 - [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/claude_md_orchestrator/models.py) -- 11 direct, 128 total dependents
+- [`core/credential_vault.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/credential_vault.py) -- 4 direct, 127 total dependents
 - [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/skills/claude_md_orchestrator/config.py) -- 10 direct, 126 total dependents
-- [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/crypto.py) -- 11 direct, 123 total dependents
-- [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/process.py) -- 13 direct, 122 total dependents
-- [`modules/lazy_cve_feed.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/lazy_cve_feed.py) -- 5 direct, 120 total dependents
-- [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/selection/base.py) -- 22 direct, 120 total dependents
-- [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/validators.py) -- 12 direct, 119 total dependents
+- [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/validators.py) -- 12 direct, 124 total dependents
+- [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/parsers.py) -- 9 direct, 123 total dependents
+- [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/backdoor/server.c) -- 13 direct, 123 total dependents
+- [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/core/safe_subprocess.py) -- 6 direct, 118 total dependents
+- [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/2430151d59fb329902eab4276e029a30c1725841/modules/__init__.py) -- 50 direct, 118 total dependents
 
 ## Hotspots (complexity + centrality)
 
