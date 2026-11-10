@@ -10,7 +10,7 @@ Previous: [KB_commands_p4.md](Agent-KB_commands_p4)
   - `do_socks_config` (method, line 25) `def do_socks_config(self, line)`
   - `do_socks_sessions` (method, line 75) `def do_socks_sessions(self, line)`
   - `do_socks_export` (method, line 94) `def do_socks_export(self, line)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/_base.py), [`modules/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/socks_proxy.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/utils.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/commands/_base.py), [`modules/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/socks_proxy.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/utils.py)
 
 ## cli/commands/supply_chain.py
 - Doc: Supply Chain Attack command set.
@@ -30,7 +30,7 @@ Previous: [KB_commands_p4.md](Agent-KB_commands_p4)
   - `do_depconfuse` (method, line 95) `def do_depconfuse(self, line)`
   - `do_package_squat` (method, line 140) `def do_package_squat(self, line)`
   - `do_depscan` (method, line 216) `def do_depscan(self, line)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/_base.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/utils.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/commands/_base.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/utils.py)
 
 ## cli/commands/surface.py
 - Doc: Attack-surface operations: confirmed discovery scans, estorides fusion.
@@ -40,7 +40,7 @@ Previous: [KB_commands_p4.md](Agent-KB_commands_p4)
   - `SurfaceCommandSet` (class, line 36) `class SurfaceCommandSet(LazyOwnCommandSet)`
   - `do_scandiscovery` (method, line 43) `def do_scandiscovery(self, line)`
   - `do_estorides_intel` (method, line 86) `def do_estorides_intel(self, line)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/_base.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/attack_surface3d.py), [`modules/estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/estorides_fusion.py), [`modules/surface_ops.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/surface_ops.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/utils.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/commands/_base.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/attack_surface3d.py), [`modules/estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/estorides_fusion.py), [`modules/surface_ops.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/surface_ops.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/utils.py)
 
 ## cli/commands/ux.py
 - Doc: Usability commands: hud, undo, config_diff, cheat, suggest.
@@ -56,7 +56,7 @@ Previous: [KB_commands_p4.md](Agent-KB_commands_p4)
   - `do_suggest` (method, line 261) `def do_suggest(self, line)`
   - `_candidate_commands` (method, line 281) `def _candidate_commands(self)`
   - `_find_cheat_section` (method, line 298) `def _find_cheat_section(query)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/_base.py), [`cli/config_history.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/config_history.py), [`cli/fuzzy_match.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/fuzzy_match.py), [`cli/output_mode.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/output_mode.py), [`cli/session_hud.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/session_hud.py), [`cli/toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/toast_bus.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/config.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/console.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/utils.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/commands/_base.py), [`cli/config_history.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/config_history.py), [`cli/fuzzy_match.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/fuzzy_match.py), [`cli/output_mode.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/output_mode.py), [`cli/session_hud.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/session_hud.py), [`cli/toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/toast_bus.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/core/config.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/core/console.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/utils.py)
 
 ## cli/commands/verb_admin.py
 - Doc: Operator administration of the autonomous-loop verb catalog.
@@ -67,7 +67,7 @@ Previous: [KB_commands_p4.md](Agent-KB_commands_p4)
   - `_row_text` (function, line 35) `def _row_text(entry)`
   - `VerbCommandSet` (class, line 45) `class VerbCommandSet(LazyOwnCommandSet)`
   - `do_verb` (method, line 52) `def do_verb(self, line)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/_base.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/verb_catalog.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/utils.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/commands/_base.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/verb_catalog.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/utils.py)
 
 ## cli/commands/winbox_gym.py
 - Doc: WinBox lab CommandSet — VM lifecycle, guest execution and gym matrix.
@@ -96,5 +96,5 @@ Previous: [KB_commands_p4.md](Agent-KB_commands_p4)
   - `_gym_matrix` (method, line 418) `def _gym_matrix(self, action, rest)`
   - `_confirmed` (method, line 501) `def _confirmed(self, rest)`
   - `_lab_notify` (function, line 215) `def _lab_notify(message)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/commands/_base.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/modules/__init__.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/utils.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/commands/_base.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/__init__.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/utils.py)
 

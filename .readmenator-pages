@@ -77,6 +77,7 @@ Agent-KB_loop.md
 Agent-KB_mcp_tools.md
 Agent-KB_mcp_tools_p2.md
 Agent-KB_mcp_tools_p3.md
+Agent-KB_mcp_tools_p4.md
 Agent-KB_mediation.md
 Agent-KB_misc.md
 Agent-KB_modules.md
@@ -213,7 +214,7 @@ _Footer.md
 _Sidebar.md
 community_0_skills_mcp_tools.md
 community_10_modules_llm_budget.md
-community_11_modules_guardrails.md
+community_11_modules_bof_registry.md
 community_12_modules_dashboard_engine.md
 community_13_skills_claude_md_orchestrator.md
 community_14_modules_defense_eval.md
@@ -239,7 +240,7 @@ community_3_cli.md
 community_4_modules_lazy_loop.md
 community_5_modules_lazyown.md
 community_6_modules_chain_runner.md
-community_7_modules_atomic_exploit_bridge.md
+community_7_modules_intel_fusion.md
 community_8_lazygui_panels.md
 community_9_static_js.md
 concepts.md

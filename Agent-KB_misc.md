@@ -67,4 +67,4 @@
   - `drawPrompt` (method, line 146)
   - `draw` (method, line 152)
   - `dispose` (method, line 206)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/cli/assign.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/core/prompt.py), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/poc_tui/run.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/cli/assign.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/core/prompt.py), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/poc_tui/run.py)

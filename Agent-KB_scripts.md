@@ -78,7 +78,7 @@
   - `main` (function, line 229) `def main(argv)`
   - `__post_init__` (method, line 53) `def __post_init__(self)`
   - `_resolve` (method, line 58) `def _resolve(self, path)`
-- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/tests/test_contract_manifest.py)
+- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/tests/test_contract_manifest.py)
 
 ## scripts/dirtyinit_drive.sh
 - Doc: operator-side driver for the DirtyInit Android root chain.
@@ -148,7 +148,7 @@
   - `category_id` (method, line 192) `def category_id(self)`
   - `post` (method, line 206) `def post(self, title, body)`
   - `entries` (method, line 223) `def entries(self, limit)`
-- Imported by: [`scripts/read_journal.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/scripts/read_journal.py), [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/tests/test_journal.py)
+- Imported by: [`scripts/read_journal.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/scripts/read_journal.py), [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/tests/test_journal.py)
 
 ## scripts/lazy_hermes_ask.sh
 - Doc: — detached Hermes task runner for LazyOwn.
@@ -185,7 +185,7 @@
   - `patch_opencode` (function, line 46) `def patch_opencode(set_default, host)`
   - `patch_hermes` (function, line 93) `def patch_hermes(host)`
   - `main` (function, line 150) `def main(argv)`
-- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/skills/mcp_tools/opencode_config.py)
+- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/skills/mcp_tools/opencode_config.py)
 
 ## scripts/mcp_call.py
 - Doc: Call one LazyOwn MCP tool over stdio and print its text content.
@@ -225,7 +225,7 @@
   - `rewrite_globals` (function, line 96) `def rewrite_globals(method_source)`
   - `build_migrated_module` (function, line 124) `def build_migrated_module(phase, category, methods)`
   - `main` (function, line 173) `def main()`
-- Imported by: [`tests/test_migrate_lazyown_generator.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/tests/test_migrate_lazyown_generator.py)
+- Imported by: [`tests/test_migrate_lazyown_generator.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/tests/test_migrate_lazyown_generator.py)
 
 ## scripts/mutate.sh
 - Doc: Mutation gate for LazyOwn.
@@ -276,7 +276,7 @@
 - Symbols:
   - `_build_parser` (function, line 19) `def _build_parser()`
   - `main` (function, line 29) `def main(argv)`
-- Depends on: [`scripts/journal.py`](https://github.com/grisuno/LazyOwn/blob/b597c3dbb844024086c85ea2189e8698f91eb5bd/scripts/journal.py)
+- Depends on: [`scripts/journal.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/scripts/journal.py)
 
 ## scripts/setup_hermes_mcp.sh
 - Doc: — register LazyOwn MCP server in Hermes Agent config Usage: bash scripts/setup_hermes_mcp.sh...
