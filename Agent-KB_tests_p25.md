@@ -28,7 +28,7 @@ Previous: [KB_tests_p24.md](Agent-KB_tests_p24)
   - `test_phase_post_exploitation_on_owned` (method, line 95) `def test_phase_post_exploitation_on_owned(self, world_model)`
   - `test_phase_complete_when_all_owned` (method, line 100) `def test_phase_complete_when_all_owned(self, world_model)`
   - `test_phase_recon_when_no_hosts` (method, line 105) `def test_phase_recon_when_no_hosts(self, world_model)`
-- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/world_model.py)
+- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/world_model.py)
 
 ## tests/test_xss_sanitization.py
 - Doc: Untrusted data rendered into the DOM must be neutralized.

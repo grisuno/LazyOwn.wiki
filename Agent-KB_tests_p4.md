@@ -24,7 +24,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_hosts_services_ledger_and_outcome` (method, line 96) `def test_hosts_services_ledger_and_outcome(self)`
   - `test_rerun_is_idempotent_for_hosts_and_services` (method, line 114) `def test_rerun_is_idempotent_for_hosts_and_services(self)`
   - `test_noop_without_data_and_without_ip` (method, line 124) `def test_noop_without_data_and_without_ip(self)`
-- Depends on: [`modules/beacon_recon.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/beacon_recon.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/outcome_bus.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/world_model.py)
+- Depends on: [`modules/beacon_recon.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/beacon_recon.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/outcome_bus.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/world_model.py)
 
 ## tests/test_blacksandbeacon_addon.py
 - Doc: tests/test_blacksandbeacon_addon.py  Validation suite for the blacksandbeacon and...
@@ -124,7 +124,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_scan_reports_invalid_file` (method, line 153) `def test_scan_reports_invalid_file(self, bofs_dir)`
   - `test_preview_bounded` (method, line 165) `def test_preview_bounded(self, bofs_dir)`
   - `test_slugify` (method, line 172) `def test_slugify(self)`
-- Depends on: [`modules/bof_admin.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/bof_admin.py)
+- Depends on: [`modules/bof_admin.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/bof_admin.py)
 
 ## tests/test_bof_delivery.py
 - Doc: Tests for modules/bof_delivery.py — client articulation and delivery.
@@ -157,7 +157,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_wait_times_out_on_absent_beacon` (method, line 112) `def test_wait_times_out_on_absent_beacon(self, cfg)`
   - `test_stage_unknown_bof_raises` (method, line 118) `def test_stage_unknown_bof_raises(self, tmp_path)`
   - `test_run_bof_reaches_c2_and_fails_softly` (method, line 125) `def test_run_bof_reaches_c2_and_fails_softly(self, tmp_path, monkeypatch)`
-- Depends on: [`modules/beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/beacon_config_builder.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/bof_delivery.py)
+- Depends on: [`modules/beacon_config_builder.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/beacon_config_builder.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/bof_delivery.py)
 
 ## tests/test_bof_registry.py
 - Doc: Tests for modules/bof_registry.py — BofEntry, BofCatalog, BofRegistry, BofMarketplace...
@@ -215,7 +215,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_bulk_install` (method, line 352) `def test_bulk_install(self, tmp_sessions)`
   - `test_platform_values` (method, line 360) `def test_platform_values(self)`
   - `test_category_values` (method, line 364) `def test_category_values(self)`
-- Depends on: [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/bof_registry.py)
+- Depends on: [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/bof_registry.py)
 
 ## tests/test_bof_repo_contract.py
 - Doc: Repository-level BOF.yaml consistency for the lazyaddon beacon clients.
@@ -228,7 +228,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_local_artifacts_resolve_through_the_lazyaddons` (function, line 43) `def test_local_artifacts_resolve_through_the_lazyaddons()`
   - `test_linux_bofs_stage_for_gym` (function, line 54) `def test_linux_bofs_stage_for_gym()`
   - `test_gym_chain_bofs_are_catalogued` (function, line 63) `def test_gym_chain_bofs_are_catalogued()`
-- Depends on: [`modules/bof_admin.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/bof_admin.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/bof_delivery.py), [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/bof_registry.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/chain_registry.py)
+- Depends on: [`modules/bof_admin.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/bof_admin.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/bof_delivery.py), [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/bof_registry.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/chain_registry.py)
 
 ## tests/test_bootstrap_installer.py
 - Doc: Integration tests for the installer scripts (no network, no apt).
@@ -270,7 +270,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `__init__` (method, line 86) `def __init__(self)`
   - `list_tools` (method, line 89) `def list_tools(self)`
   - `call_tool` (method, line 93) `def call_tool(self)`
-- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/skills/lazyown_mcp.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/utils.py)
+- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/skills/lazyown_mcp.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/utils.py)
 
 ## tests/test_bridge_catalog_filtered.py
 - Doc: tests/test_bridge_catalog_filtered.py  Tests for ``BridgeDispatcher.catalog_summary_filtered``...
@@ -297,7 +297,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_os_hint_only_appears_in_header` (method, line 127) `def test_os_hint_only_appears_in_header(self)`
   - `test_unknown_phase_returns_friendly_no_match` (method, line 134) `def test_unknown_phase_returns_friendly_no_match(self)`
   - `test_registry_exposes_optional_phase_and_os` (method, line 140) `def test_registry_exposes_optional_phase_and_os(self)`
-- Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/lazyown_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/skills/lazyown_groq_agents.py)
+- Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/lazyown_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/skills/lazyown_groq_agents.py)
 
 ## tests/test_broadcom_wps_addon.py
 - Doc: tests/test_broadcom_wps_addon.py  Validation suite for the broadcom_wps lazyaddon and its...
@@ -380,7 +380,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `_Stub` (class, line 179) `class _Stub`
   - `__init__` (method, line 160) `def __init__(self)`
   - `__init__` (method, line 183) `def __init__(self)`
-- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/lazyown.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/__init__.py)
+- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/lazyown.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/__init__.py)
 
 ## tests/test_c2_agent_dual.py
 - Doc: Dual C2 client profiles (lowpriv/root) contract tests.
@@ -418,7 +418,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `run` (method, line 122) `def run(self, cmd, timeout)`
   - `run` (method, line 164) `def run(self, cmd, timeout)`
   - `run` (method, line 181) `def run(self, cmd, timeout)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/modules/__init__.py)
 
 ## tests/test_c2_credential_bootstrap.py
 - Doc: C2 boot credential contract: file, console and RBAC registration.
@@ -446,7 +446,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `find_by_username` (method, line 34) `def find_by_username(self, username)`
   - `save` (method, line 42) `def save(self, user)`
   - `create_user` (method, line 45) `def create_user(self, username, password_hash, role)`
-- Depends on: [`lazyc2/security/cli_credentials.py`](https://github.com/grisuno/LazyOwn/blob/298c33e689499f82d5a99bb800ee73f23e1628d8/lazyc2/security/cli_credentials.py)
+- Depends on: [`lazyc2/security/cli_credentials.py`](https://github.com/grisuno/LazyOwn/blob/5d4fe75100b1ce6f2316d2a087af166b0125c305/lazyc2/security/cli_credentials.py)
 
 
 Next: [KB_tests_p5.md](Agent-KB_tests_p5)
