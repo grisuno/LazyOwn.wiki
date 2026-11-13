@@ -4,7 +4,7 @@
 - Doc: Reusable development tools for the LazyOwn autonomous loop.
 - Layer: utility
 - Language: py
-- Imported by: [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/a6df91cbbdf55a113a4626c4d68310af271b5d29/tests/test_lazy_runner.py)
+- Imported by: [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_lazy_runner.py)
 
 ## modules/tools/loop_smoke.py
 - Doc: End-to-end smoke of the shared loop runner (no LLM, no network).
@@ -14,14 +14,14 @@
   - `FakeShell` (class, line 22) `class FakeShell`
   - `FakeEngine` (class, line 31) `class FakeEngine`
   - `run` (function, line 77) `def run()`
-  - `main` (function, line 114) `def main()`
+  - `main` (function, line 116) `def main()`
   - `onecmd_plus_hooks` (method, line 25) `def onecmd_plus_hooks(self, command)`
   - `__init__` (method, line 36) `def __init__(self)`
   - `bind_shell` (method, line 44) `def bind_shell(self, shell)`
   - `set_concurrency` (method, line 48) `def set_concurrency(self, value)`
   - `create_task` (method, line 52) `def create_task(self, goal, description)`
   - `orchestrate` (method, line 56) `def orchestrate(self)`
-- Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/a6df91cbbdf55a113a4626c4d68310af271b5d29/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/a6df91cbbdf55a113a4626c4d68310af271b5d29/modules/lazy_loop.py), [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/a6df91cbbdf55a113a4626c4d68310af271b5d29/modules/lazy_runner.py)
+- Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_loop.py), [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_runner.py)
 
 ## modules/tools/monitor_smoke.py
 - Doc: Headless smoke of the Textual worker monitor (``lazy_view``).
@@ -31,4 +31,4 @@
   - `run` (function, line 20) `def run()`
   - `main` (function, line 59) `def main()`
   - `_drive` (function, line 40) `def _drive()`
-- Depends on: [`cli/lazy_monitor.py`](https://github.com/grisuno/LazyOwn/blob/a6df91cbbdf55a113a4626c4d68310af271b5d29/cli/lazy_monitor.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/a6df91cbbdf55a113a4626c4d68310af271b5d29/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/a6df91cbbdf55a113a4626c4d68310af271b5d29/modules/lazy_loop.py)
+- Depends on: [`cli/lazy_monitor.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/lazy_monitor.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_loop.py)
