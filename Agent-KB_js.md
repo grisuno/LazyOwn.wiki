@@ -182,7 +182,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `extends` (class, line 5)
   - `extends` (class, line 5)
   - `extends` (class, line 5)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/assign.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/lazyown-docker/init.sh), [`modules/exp.c`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/exp.c)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/assign.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/lazyown-docker/init.sh), [`modules/exp.c`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/exp.c)
 
 ## static/js/bootstrap-4.5.2.min.js
 - Doc: r: !
@@ -196,7 +196,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `d` (function, line 6)
   - `h` (function, line 6)
   - `i` (function, line 6)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/show.py)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/show.py)
 
 ## static/js/bootstrap-5.3.0.bundle.min.js
 - Doc: W: !
@@ -231,7 +231,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `_n` (class, line 6)
   - `xn` (class, line 6)
   - `Nn` (class, line 6)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/show.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/show.py)
 
 ## static/js/chart.min.js
 - Doc: xt: !
@@ -326,7 +326,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `ya` (class, line 13)
   - `wa` (class, line 13)
   - `Wa` (class, line 13)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/show.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/lazyown-docker/init.sh), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/notify.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/show.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/lazyown-docker/init.sh), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/notify.py)
 
 ## static/js/force-graph-1.43.5.min.js
 - Doc: Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph...
@@ -364,7 +364,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `as` (class, line 5)
   - `Ho` (class, line 5)
   - `Jo` (class, line 5)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/assign.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/style.py), [`modules/exp.c`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/exp.c)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/assign.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/style.py), [`modules/exp.c`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/exp.c)
 
 
 Next: [KB_js_p2.md](Agent-KB_js_p2)

@@ -4,8 +4,8 @@
 - Doc: Mediation layer for LazyOwn cross-module coordination.
 - Layer: utility
 - Language: py
-- Depends on: [`modules/mediation/chain_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/chain_mediator.py), [`modules/mediation/contracts.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/contracts.py), [`modules/mediation/feedback_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/feedback_mediator.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/hub.py), [`modules/mediation/intel_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/intel_mediator.py), [`modules/mediation/telemetry_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/telemetry_mediator.py)
-- Imported by: [`cli/apt_chain_support.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/apt_chain_support.py), [`modules/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_intel.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_loop.py), [`tests/test_engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_engine_mediator.py), [`tests/test_mediation.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_mediation.py)
+- Depends on: [`modules/mediation/chain_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/chain_mediator.py), [`modules/mediation/contracts.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/contracts.py), [`modules/mediation/feedback_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/feedback_mediator.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/hub.py), [`modules/mediation/intel_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/intel_mediator.py), [`modules/mediation/telemetry_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/telemetry_mediator.py)
+- Imported by: [`cli/apt_chain_support.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/apt_chain_support.py), [`modules/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/lazy_intel.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/lazy_loop.py), [`tests/test_engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_engine_mediator.py), [`tests/test_mediation.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_mediation.py)
 
 ## modules/mediation/chain_mediator.py
 - Doc: Specialised mediator for the APT chain pipeline.
@@ -20,8 +20,8 @@
   - `register_llm_port` (method, line 57) `def register_llm_port(self, port)`
   - `llm` (method, line 65) `def llm(self)`
   - `describe` (method, line 73) `def describe(self)`
-- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_loop.py)
-- Imported by: [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/__init__.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/hub.py), [`tests/test_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_guardrails.py)
+- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/lazy_loop.py)
+- Imported by: [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/__init__.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/hub.py), [`tests/test_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_guardrails.py)
 
 ## modules/mediation/contracts.py
 - Doc: Mediation contracts: the abstractions every participant depends on.
@@ -40,27 +40,24 @@
   - `has_members` (method, line 79) `def has_members(self)`
   - `describe` (method, line 90) `def describe(self)`
   - `mediator_for` (method, line 99) `def mediator_for(self, domain)`
-- Depends on: [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/hub.py)
-- Imported by: [`modules/loop/worker_memory.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/loop/worker_memory.py), [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/__init__.py), [`modules/mediation/engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/engine_mediator.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/hub.py), [`tests/test_engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_engine_mediator.py)
+- Depends on: [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/hub.py)
+- Imported by: [`modules/loop/worker_memory.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/loop/worker_memory.py), [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/__init__.py), [`modules/mediation/engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/engine_mediator.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/hub.py), [`tests/test_engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_engine_mediator.py)
 
 ## modules/mediation/engine_mediator.py
 - Doc: Engine mediator: the loop's single coordination point to the engines.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `ExploitRetryPort` (class, line 34) `class ExploitRetryPort(Protocol)`
-  - `ReactionPort` (class, line 51) `class ReactionPort(Protocol)`
-  - `ReasoningPort` (class, line 69) `class ReasoningPort(Protocol)`
-  - `EngineMediator` (class, line 84) `class EngineMediator`
-  - `retry_with_credentials` (method, line 37) `def retry_with_credentials(self, target, credentials)`
-  - `analyse` (method, line 54) `def analyse(self, output, command, platform)`
-  - `reason` (method, line 72) `def reason(self, target)`
-  - `describe` (method, line 89) `def describe(self)`
-  - `retry_with_credentials` (method, line 97) `def retry_with_credentials(self, target, credentials)`
-  - `analyse` (method, line 118) `def analyse(self, output, command, platform)`
-  - `reason` (method, line 136) `def reason(self, target)`
-- Depends on: [`modules/ai_exploit_chain.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/ai_exploit_chain.py), [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/autonomous_exploit_engine.py), [`modules/mediation/contracts.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/contracts.py), [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/reactive_engine.py)
-- Imported by: [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/hub.py), [`tests/test_engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_engine_mediator.py)
+  - `ExploitRetryPort` (class, line 32) `class ExploitRetryPort(Protocol)`
+  - `ReactionPort` (class, line 49) `class ReactionPort(Protocol)`
+  - `EngineMediator` (class, line 66) `class EngineMediator`
+  - `retry_with_credentials` (method, line 35) `def retry_with_credentials(self, target, credentials)`
+  - `analyse` (method, line 52) `def analyse(self, output, command, platform)`
+  - `describe` (method, line 71) `def describe(self)`
+  - `retry_with_credentials` (method, line 79) `def retry_with_credentials(self, target, credentials)`
+  - `analyse` (method, line 100) `def analyse(self, output, command, platform)`
+- Depends on: [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/autonomous_exploit_engine.py), [`modules/mediation/contracts.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/contracts.py), [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/reactive_engine.py)
+- Imported by: [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/hub.py), [`tests/test_engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_engine_mediator.py)
 
 ## modules/mediation/feedback_mediator.py
 - Doc: Specialised mediator for step-ordering feedback coordination.
@@ -70,8 +67,8 @@
   - `FeedbackMediator` (class, line 13) `class FeedbackMediator`
   - `describe` (method, line 18) `def describe(self)`
   - `order_steps` (method, line 22) `def order_steps(self, steps, stack)`
-- Depends on: [`modules/lazy_orchestrator_feedback.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_orchestrator_feedback.py)
-- Imported by: [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/__init__.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/hub.py)
+- Depends on: [`modules/lazy_orchestrator_feedback.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/lazy_orchestrator_feedback.py)
+- Imported by: [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/__init__.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/hub.py)
 
 ## modules/mediation/hub.py
 - Doc: Thin routing hub for specialised mediators.
@@ -86,8 +83,8 @@
   - `register` (method, line 26) `def register(self, mediator)`
   - `mediator_for` (method, line 35) `def mediator_for(self, domain)`
   - `snapshot` (method, line 46) `def snapshot(self)`
-- Depends on: [`modules/mediation/chain_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/chain_mediator.py), [`modules/mediation/contracts.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/contracts.py), [`modules/mediation/engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/engine_mediator.py), [`modules/mediation/feedback_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/feedback_mediator.py), [`modules/mediation/intel_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/intel_mediator.py), [`modules/mediation/telemetry_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/telemetry_mediator.py)
-- Imported by: [`modules/loop/worker_memory.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/loop/worker_memory.py), [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/__init__.py), [`modules/mediation/contracts.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/contracts.py), [`tests/test_mediation.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_mediation.py)
+- Depends on: [`modules/mediation/chain_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/chain_mediator.py), [`modules/mediation/contracts.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/contracts.py), [`modules/mediation/engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/engine_mediator.py), [`modules/mediation/feedback_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/feedback_mediator.py), [`modules/mediation/intel_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/intel_mediator.py), [`modules/mediation/telemetry_mediator.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/telemetry_mediator.py)
+- Imported by: [`modules/loop/worker_memory.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/loop/worker_memory.py), [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/__init__.py), [`modules/mediation/contracts.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/contracts.py), [`tests/test_mediation.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_mediation.py)
 
 ## modules/mediation/intel_mediator.py
 - Doc: specialised mediator for recon-intel coordination.
@@ -103,8 +100,8 @@
   - `record_routing_outcome` (method, line 97) `def record_routing_outcome(self, task_id, intent_id, command, state, facts, findings, stack)`
   - `mask_configured` (method, line 133) `def mask_configured(self, text)`
   - `stack_signature` (method, line 149) `def stack_signature(self, assets)`
-- Depends on: [`modules/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_intel.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_loop.py)
-- Imported by: [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/__init__.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/hub.py)
+- Depends on: [`modules/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/lazy_intel.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/lazy_loop.py)
+- Imported by: [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/__init__.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/hub.py)
 
 ## modules/mediation/telemetry_mediator.py
 - Doc: Specialised mediator for loop telemetry coordination.
@@ -125,5 +122,5 @@
   - `rl_select` (method, line 178) `def rl_select(self, task_type, phase, candidates, deterministic)`
   - `moe_record_outcome` (method, line 203) `def moe_record_outcome(self, expert_id, task_type, reward, detection_prob)`
   - `rl_update` (method, line 219) `def rl_update(self, task_type, phase, action, reward, candidates, detection_prob)`
-- Depends on: [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/loop_ai_bridge.py)
-- Imported by: [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/__init__.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/hub.py)
+- Depends on: [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/loop_ai_bridge.py)
+- Imported by: [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/__init__.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/hub.py)

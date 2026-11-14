@@ -1,64 +1,6 @@
 # Subsystem: tests (page 22 of 26)
 Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
 
-## tests/test_reactive_engine_semantic.py
-- Doc: Tests for the semantic context advisor in `[`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/reactive_engine.py)`.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_FakeRAG` (class, line 33) `class _FakeRAG`
-  - `test_returns_empty_when_rag_unavailable` (function, line 46) `def test_returns_empty_when_rag_unavailable(monkeypatch)`
-  - `test_returns_empty_when_disabled_via_payload` (function, line 55) `def test_returns_empty_when_disabled_via_payload()`
-  - `test_emits_priority_five_suggestion` (function, line 75) `def test_emits_priority_five_suggestion()`
-  - `test_skips_low_score_hits` (function, line 99) `def test_skips_low_score_hits()`
-  - `test_skips_same_command_and_dedupes` (function, line 115) `def test_skips_same_command_and_dedupes()`
-  - `test_skips_hits_without_command_prefix` (function, line 142) `def test_skips_hits_without_command_prefix()`
-  - `test_engine_uses_semantic_advisor_when_supplied` (function, line 158) `def test_engine_uses_semantic_advisor_when_supplied()`
-  - `test_advisor_swallows_rag_query_errors` (function, line 186) `def test_advisor_swallows_rag_query_errors()`
-  - `__init__` (method, line 36) `def __init__(self, hits, ready)`
-  - `query` (method, line 41) `def query(self, text, n)`
-  - `_ExplodingRAG` (class, line 189) `class _ExplodingRAG`
-  - `query` (method, line 192) `def query(self, text, n)`
-- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/reactive_engine.py)
-
-## tests/test_reactive_hints.py
-- Doc: Tests for cli/reactive_hints.py.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_FakeAdvisor` (class, line 29) `class _FakeAdvisor`
-  - `advisor_with_three_hints` (function, line 42) `def advisor_with_three_hints()`
-  - `empty_advisor` (function, line 53) `def empty_advisor()`
-  - `TestFirstToken` (class, line 57) `class TestFirstToken`
-  - `TestTruncate` (class, line 71) `class TestTruncate`
-  - `TestExtractLabels` (class, line 88) `class TestExtractLabels`
-  - `TestRenderInlineHints` (class, line 111) `class TestRenderInlineHints`
-  - `__init__` (method, line 32) `def __init__(self, suggestions)`
-  - `suggest_next` (method, line 36) `def suggest_next(self, recent_commands, limit)`
-  - `test_extracts_first_word` (method, line 58) `def test_extracts_first_word(self)`
-  - `test_single_word` (method, line 61) `def test_single_word(self)`
-  - `test_empty_string` (method, line 64) `def test_empty_string(self)`
-  - `test_whitespace_only` (method, line 67) `def test_whitespace_only(self)`
-  - `test_short_string_unchanged` (method, line 72) `def test_short_string_unchanged(self)`
-  - `test_exact_length_unchanged` (method, line 75) `def test_exact_length_unchanged(self)`
-  - `test_long_string_truncated` (method, line 78) `def test_long_string_truncated(self)`
-  - `test_truncation_preserves_start` (method, line 83) `def test_truncation_preserves_start(self)`
-  - `test_picks_label_over_id` (method, line 89) `def test_picks_label_over_id(self)`
-  - `test_falls_back_to_id_when_no_label` (method, line 93) `def test_falls_back_to_id_when_no_label(self)`
-  - `test_skips_empty_entries` (method, line 97) `def test_skips_empty_entries(self)`
-  - `test_respects_limit` (method, line 101) `def test_respects_limit(self)`
-  - `test_truncates_long_labels` (method, line 105) `def test_truncates_long_labels(self)`
-  - `test_disabled_flag_skips_render` (method, line 112) `def test_disabled_flag_skips_render(self, advisor_with_three_hints)`
-  - `test_skip_command_skips_render` (method, line 117) `def test_skip_command_skips_render(self, advisor_with_three_hints)`
-  - `test_empty_command_skips_render` (method, line 122) `def test_empty_command_skips_render(self, advisor_with_three_hints)`
-  - `test_empty_suggestions_skips_render` (method, line 127) `def test_empty_suggestions_skips_render(self, empty_advisor)`
-  - `test_normal_command_renders_hint` (method, line 132) `def test_normal_command_renders_hint(self, advisor_with_three_hints)`
-  - `test_advisor_called_with_correct_command` (method, line 137) `def test_advisor_called_with_correct_command(self, advisor_with_three_hints)`
-  - `test_exception_in_advisor_does_not_propagate` (method, line 142) `def test_exception_in_advisor_does_not_propagate(self)`
-  - `test_all_skip_commands_are_skipped` (method, line 149) `def test_all_skip_commands_are_skipped(self, advisor_with_three_hints)`
-  - `test_limit_is_passed_to_advisor` (method, line 155) `def test_limit_is_passed_to_advisor(self, advisor_with_three_hints)`
-- Depends on: [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/reactive_hints.py)
-
 ## tests/test_reactive_hints_expanded.py
 - Doc: Tests for cli.reactive_hints — expanded kill-chain tables.
 - Layer: testing
@@ -91,7 +33,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_os_windows_detection` (method, line 169) `def test_os_windows_detection(self)`
   - `test_after_trigger` (method, line 175) `def test_after_trigger(self)`
   - `test_phase_in_trigger` (method, line 181) `def test_phase_in_trigger(self)`
-- Depends on: [`cli/protips.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/protips.py), [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/reactive_hints.py)
+- Depends on: [`cli/protips.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/protips.py), [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/reactive_hints.py)
 
 ## tests/test_reactive_lateral_data.py
 - Doc: Tests for new reactive engine matchers.
@@ -124,7 +66,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_lateral_signals_produce_decisions` (method, line 132) `def test_lateral_signals_produce_decisions(self)`
   - `test_data_signals_produce_decisions` (method, line 146) `def test_data_signals_produce_decisions(self)`
   - `test_decisions_sorted_by_priority` (method, line 161) `def test_decisions_sorted_by_priority(self)`
-- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/reactive_engine.py)
+- Depends on: [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/reactive_engine.py)
 
 ## tests/test_reasoning_stream.py
 - Doc: Tests for cli/reasoning_stream.py.
@@ -144,7 +86,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_format_size_threshold` (function, line 117) `def test_format_size_threshold()`
   - `test_truncate_adds_ellipsis` (function, line 122) `def test_truncate_adds_ellipsis()`
   - `test_latest_reasoning_end_to_end` (function, line 127) `def test_latest_reasoning_end_to_end(tmp_path)`
-- Depends on: [`cli/reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/reasoning_stream.py)
+- Depends on: [`cli/reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/reasoning_stream.py)
 
 ## tests/test_recommendation.py
 - Doc: Behaviour tests for the unified recommendation engine and its signals.
@@ -187,7 +129,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `suggest_next` (method, line 161) `def suggest_next(self, recent_commands, limit)`
   - `get_recommendations` (method, line 169) `def get_recommendations(self, target)`
   - `__init__` (method, line 179) `def __init__(self, kind, name, reason)`
-- Depends on: [`cli/recommendation.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/recommendation.py), [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/recommendation_signals.py)
+- Depends on: [`cli/recommendation.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/recommendation.py), [`cli/recommendation_signals.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/recommendation_signals.py)
 
 ## tests/test_recon_plan.py
 - Doc: Spec coverage for :mod:`cli.recon_plan`.
@@ -228,7 +170,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_renders_one_line_per_item` (method, line 389) `def test_renders_one_line_per_item(self)`
   - `test_renders_friendly_message_when_empty` (method, line 406) `def test_renders_friendly_message_when_empty(self)`
   - `print` (method, line 386) `def print(self, line)`
-- Depends on: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/exploration.py), [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/recon_plan.py)
+- Depends on: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/exploration.py), [`cli/recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/recon_plan.py)
 
 ## tests/test_repeat_shapes.py
 - Doc: Stuck-loop shapes contract: AAAA plus ABABAB oscillation detection.
@@ -245,7 +187,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_periodic_cycle_never_fires_below_two_rounds` (function, line 82) `def test_periodic_cycle_never_fires_below_two_rounds()`
   - `test_describe_reports_cycle_shape` (function, line 90) `def test_describe_reports_cycle_shape()`
   - `test_nine_step_round_family_is_caught_after_two_rounds` (function, line 99) `def test_nine_step_round_family_is_caught_after_two_rounds()`
-- Depends on: [`modules/loop_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/loop_guardrails.py)
+- Depends on: [`modules/loop_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/loop_guardrails.py)
 
 ## tests/test_report_banners_endpoints.py
 - Doc: Tests for /report and /banners endpoints error handling.
@@ -295,7 +237,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_missing_keys_fail_closed_without_keyerror` (method, line 29) `def test_missing_keys_fail_closed_without_keyerror(self, capsys)`
   - `test_invalid_values_rejected` (method, line 35) `def test_invalid_values_rejected(self, capsys)`
   - `test_equivalent_to_checkers_on_present_values` (method, line 41) `def test_equivalent_to_checkers_on_present_values(self, capsys)`
-- Depends on: [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/validators.py)
+- Depends on: [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/validators.py)
 
 ## tests/test_resource_script.py
 - Doc: Tests for modules/resource_script.py — ScriptContext and ResourceScriptEngine.
@@ -334,7 +276,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_undefined_macro_raises` (method, line 253) `def test_undefined_macro_raises(self)`
   - `test_unset_variable` (method, line 258) `def test_unset_variable(self)`
   - `test_nested_if` (method, line 267) `def test_nested_if(self)`
-- Depends on: [`modules/resource_script.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/resource_script.py)
+- Depends on: [`modules/resource_script.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/resource_script.py)
 
 ## tests/test_retry_session.py
 - Doc: BDD tests for retry sessions, support relaunch and the retry command set.
@@ -366,7 +308,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_snapshot_shape` (method, line 260) `def test_snapshot_shape(self, checkpoint)`
   - `fake_scan` (function, line 193) `def fake_scan(chains_dir)`
   - `capture` (function, line 208) `def capture(command)`
-- Depends on: [`cli/retry_support.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/retry_support.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/chain_state.py), [`modules/retry_session.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/retry_session.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/utils.py)
+- Depends on: [`cli/retry_support.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/retry_support.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/chain_state.py), [`modules/retry_session.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/retry_session.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/utils.py)
 
 ## tests/test_safe_console.py
 - Doc: Terminal-safe console: colors and glyphs degrade, never leak.
@@ -377,7 +319,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_glyphs_unicode_on_utf8` (function, line 32) `def test_glyphs_unicode_on_utf8(monkeypatch, capsys)`
   - `test_console_never_forces_color` (function, line 41) `def test_console_never_forces_color()`
   - `test_panel_box_ascii_fallback` (function, line 52) `def test_panel_box_ascii_fallback(monkeypatch)`
-- Depends on: [`core/safe_console.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/safe_console.py)
+- Depends on: [`core/safe_console.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/safe_console.py)
 
 ## tests/test_safe_subprocess.py
 - Doc: TDD tests for the safe subprocess runner contract.
@@ -395,7 +337,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_allowed_is_audited` (method, line 84) `def test_allowed_is_audited(self, tmp_path)`
   - `test_empty_reason_rejected` (method, line 94) `def test_empty_reason_rejected(self)`
   - `test_failed_command_returns_nonzero` (method, line 99) `def test_failed_command_returns_nonzero(self)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/safe_subprocess.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/safe_subprocess.py)
 
 ## tests/test_safe_subprocess_behavior.py
 - Doc: BDD behavior scenarios for the safe subprocess contract.
@@ -405,7 +347,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_given_argv_when_run_then_executes_without_audit` (function, line 12) `def test_given_argv_when_run_then_executes_without_audit(tmp_path)`
   - `test_given_shell_without_allow_when_called_then_denied` (function, line 22) `def test_given_shell_without_allow_when_called_then_denied(tmp_path)`
   - `test_given_shell_with_allow_and_reason_when_called_then_executes` (function, line 36) `def test_given_shell_with_allow_and_reason_when_called_then_executes(tmp_path)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/safe_subprocess.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/safe_subprocess.py)
 
 ## tests/test_safety_gates.py
 - Doc: BDD scoped tests for safety gates C01-C03.
@@ -420,7 +362,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_c02_path_traversal_blocked` (function, line 67) `def test_c02_path_traversal_blocked(tmp_path)`
   - `test_c03_put_get_and_gc` (function, line 78) `def test_c03_put_get_and_gc(tmp_path)`
   - `test_c03_tamper_detected` (function, line 100) `def test_c03_tamper_detected(tmp_path)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/__init__.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/evidence.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/intercept.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/traffic_recorder.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/__init__.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/evidence.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/intercept.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/traffic_recorder.py)
 
 ## tests/test_scan_brief.py
 - Doc: Tests for the loop scan-reuse layer and the nmap scan brief module.
@@ -435,7 +377,7 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `test_brief_built_from_scan` (function, line 72) `def test_brief_built_from_scan(scan_xml, temp_sessions)`
   - `test_brief_write_and_reload` (function, line 87) `def test_brief_write_and_reload(scan_xml, temp_sessions)`
   - `test_brief_degrades_without_scan` (function, line 97) `def test_brief_degrades_without_scan(temp_sessions)`
-- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_loop.py), [`modules/scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/scan_brief.py)
+- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/lazy_loop.py), [`modules/scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/scan_brief.py)
 
 ## tests/test_scope_bound_auto_gate.py
 - Doc: tests/test_scope_bound_auto_gate.py  Coverage for the fully autonomous engage mode ("real auto...
@@ -479,7 +421,78 @@ Previous: [KB_tests_p21.md](Agent-KB_tests_p21)
   - `run` (method, line 197) `def run(self)`
   - `__init__` (method, line 212) `def __init__(self, target, max_switches_per_step, approval_gate)`
   - `run` (method, line 216) `def run(self)`
-- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/skills/lazyown_policy.py)
+- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/lazyown_policy.py)
+
+## tests/test_scope_deny_priority.py
+- Doc: Tests for scope denylist priority (engine lab scope + CLI guard).
+- Layer: testing
+- Language: py
+- Symbols:
+  - `scope_module` (function, line 18) `def scope_module()`
+  - `guard_module` (function, line 25) `def guard_module()`
+  - `TestEngineDeny` (class, line 31) `class TestEngineDeny`
+  - `TestCliGuardDeny` (class, line 58) `class TestCliGuardDeny`
+  - `test_read_denylist` (method, line 32) `def test_read_denylist(self, scope_module, tmp_path)`
+  - `test_deny_literal_priority` (method, line 38) `def test_deny_literal_priority(self, scope_module)`
+  - `test_deny_cidr_priority` (method, line 43) `def test_deny_cidr_priority(self, scope_module)`
+  - `test_no_deny_keeps_allow` (method, line 52) `def test_no_deny_keeps_allow(self, scope_module)`
+  - `test_deny_blocks_even_warn` (method, line 59) `def test_deny_blocks_even_warn(self, guard_module)`
+  - `test_deny_outside_allow_equal` (method, line 66) `def test_deny_outside_allow_equal(self, guard_module)`
+  - `test_deny_spares_off_command` (method, line 72) `def test_deny_spares_off_command(self, guard_module)`
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/__init__.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/__init__.py)
+
+## tests/test_scope_guard.py
+- Doc: Test suite for cli/scope_guard.py.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `TestScopeMode` (class, line 33) `class TestScopeMode`
+  - `TestNormalizeScope` (class, line 53) `class TestNormalizeScope`
+  - `TestTargetInScope` (class, line 80) `class TestTargetInScope`
+  - `TestBuildOffensiveCommands` (class, line 119) `class TestBuildOffensiveCommands`
+  - `_guard` (function, line 135) `def _guard(scope, mode, offensive_names)`
+  - `TestScopeGuardEvaluate` (class, line 140) `class TestScopeGuardEvaluate`
+  - `TestScopeExemptions` (class, line 194) `class TestScopeExemptions`
+  - `TestOffensiveCategoryDrift` (class, line 210) `class TestOffensiveCategoryDrift`
+  - `test_from_value_passthrough` (method, line 34) `def test_from_value_passthrough(self)`
+  - `test_from_value_strings` (method, line 45) `def test_from_value_strings(self, raw, expected)`
+  - `test_unknown_defaults_to_warn` (method, line 49) `def test_unknown_defaults_to_warn(self, raw)`
+  - `test_none` (method, line 54) `def test_none(self)`
+  - `test_list` (method, line 57) `def test_list(self)`
+  - `test_tuple_and_set` (method, line 60) `def test_tuple_and_set(self)`
+  - `test_json_array_string` (method, line 64) `def test_json_array_string(self)`
+  - `test_comma_separated_string` (method, line 67) `def test_comma_separated_string(self)`
+  - `test_space_separated_string` (method, line 70) `def test_space_separated_string(self)`
+  - `test_empty_string` (method, line 73) `def test_empty_string(self)`
+  - `test_unsupported_type` (method, line 76) `def test_unsupported_type(self)`
+  - `test_empty_target` (method, line 81) `def test_empty_target(self)`
+  - `test_ip_in_cidr` (method, line 84) `def test_ip_in_cidr(self)`
+  - `test_ip_outside_cidr` (method, line 87) `def test_ip_outside_cidr(self)`
+  - `test_bare_ip_match` (method, line 90) `def test_bare_ip_match(self)`
+  - `test_bare_ip_mismatch` (method, line 93) `def test_bare_ip_mismatch(self)`
+  - `test_exact_hostname` (method, line 96) `def test_exact_hostname(self)`
+  - `test_subdomain_match` (method, line 99) `def test_subdomain_match(self)`
+  - `test_wildcard_match` (method, line 102) `def test_wildcard_match(self)`
+  - `test_hostname_not_in_cidr` (method, line 106) `def test_hostname_not_in_cidr(self)`
+  - `test_ip_not_matched_by_hostname_entry` (method, line 109) `def test_ip_not_matched_by_hostname_entry(self)`
+  - `test_ipv6_in_cidr` (method, line 112) `def test_ipv6_in_cidr(self)`
+  - `test_blank_entries_ignored` (method, line 115) `def test_blank_entries_ignored(self)`
+  - `test_selects_offensive_only` (method, line 120) `def test_selects_offensive_only(self)`
+  - `test_empty` (method, line 131) `def test_empty(self)`
+  - `test_mode_off_is_noop` (method, line 141) `def test_mode_off_is_noop(self)`
+  - `test_no_scope_allows` (method, line 146) `def test_no_scope_allows(self)`
+  - `test_benign_command_allowed` (method, line 151) `def test_benign_command_allowed(self)`
+  - `test_empty_target_allowed` (method, line 156) `def test_empty_target_allowed(self)`
+  - `test_in_scope_allowed` (method, line 160) `def test_in_scope_allowed(self)`
+  - `test_out_of_scope_warn_allows_with_reason` (method, line 165) `def test_out_of_scope_warn_allows_with_reason(self)`
+  - `test_out_of_scope_enforce_blocks` (method, line 172) `def test_out_of_scope_enforce_blocks(self)`
+  - `test_classifier_exception_fails_open` (method, line 179) `def test_classifier_exception_fails_open(self)`
+  - `test_decision_is_value_object` (method, line 187) `def test_decision_is_value_object(self)`
+  - `test_exempt_command_allowed_out_of_scope` (method, line 197) `def test_exempt_command_allowed_out_of_scope(self)`
+  - `test_exempt_set_covers_offensive_operational_surfaces` (method, line 203) `def test_exempt_set_covers_offensive_operational_surfaces(self)`
+  - `test_categories_exist_in_utils` (method, line 213) `def test_categories_exist_in_utils(self)`
+  - `boom` (function, line 180) `def boom(_name)`
+- Depends on: [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/scope_guard.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/utils.py)
 
 
 Next: [KB_tests_p23.md](Agent-KB_tests_p23)

@@ -5,8 +5,8 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
 - Doc: LazyOwn CLI infrastructure.
 - Layer: utility
 - Language: py
-- Depends on: [`cli/aliases.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/aliases.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/registry.py)
-- Imported by: [`tests/test_cli_command_sets.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_cli_command_sets.py), [`tests/test_command_palette.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_command_palette.py), [`tests/test_doctor.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_doctor.py), [`tests/test_improvements_spec.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_improvements_spec.py), [`tests/test_marketplace_config.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_marketplace_config.py), [`tests/test_mediation.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_mediation.py), [`tests/test_scope_deny_priority.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_scope_deny_priority.py), [`tests/test_tui_style.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_tui_style.py), [`tests/test_tui_theme_command.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_tui_theme_command.py), [`tests/test_tui_themes.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_tui_themes.py), [`tests/test_wizard_binary_check.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_wizard_binary_check.py)
+- Depends on: [`cli/aliases.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/aliases.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/registry.py)
+- Imported by: [`tests/test_cli_command_sets.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_cli_command_sets.py), [`tests/test_command_palette.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_command_palette.py), [`tests/test_doctor.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_doctor.py), [`tests/test_improvements_spec.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_improvements_spec.py), [`tests/test_marketplace_config.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_marketplace_config.py), [`tests/test_mediation.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_mediation.py), [`tests/test_scope_deny_priority.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_scope_deny_priority.py), [`tests/test_tui_style.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_tui_style.py), [`tests/test_tui_theme_command.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_tui_theme_command.py), [`tests/test_tui_themes.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_tui_themes.py), [`tests/test_wizard_binary_check.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_wizard_binary_check.py)
 
 ## cli/aliases.py
 - Doc: Declarative cmd2 alias loader.
@@ -21,42 +21,45 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `load_aliases` (function, line 100) `def load_aliases(payload, path, lazy)`
   - `__missing__` (method, line 32) `def __missing__(self, key)`
   - `__getitem__` (method, line 35) `def __getitem__(self, key)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/config.py)
-- Imported by: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/__init__.py), [`cli/commands/command_and_control_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/command_and_control_migrated.py), [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/help_ui.py), [`cli/commands/mcp_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/mcp_bridge.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/misc_migrated.py), [`cli/commands/recon_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/recon_migrated.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/session_ops.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/lazyown.py), [`tests/test_cli_command_sets.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_cli_command_sets.py), [`tests/test_cli_enhancements.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_cli_enhancements.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/config.py)
+- Imported by: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/__init__.py), [`cli/commands/command_and_control_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/command_and_control_migrated.py), [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/help_ui.py), [`cli/commands/mcp_bridge.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/mcp_bridge.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/misc_migrated.py), [`cli/commands/recon_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/recon_migrated.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/session_ops.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/lazyown.py), [`tests/test_cli_command_sets.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_cli_command_sets.py), [`tests/test_cli_enhancements.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_cli_enhancements.py)
 
 ## cli/apt_chain_support.py
 - Doc: Parsing, printing and replanning support for the ``apt_chain`` CLI.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `_parse_admin_flags` (function, line 46) `def _parse_admin_flags(args, tokens)`
-  - `_token_name_ok` (function, line 77) `def _token_name_ok(name)`
-  - `ChainArgs` (class, line 83) `class ChainArgs`
-  - `parse_chain_args` (function, line 109) `def parse_chain_args(line)`
-  - `_set_value` (function, line 177) `def _set_value(args, flag, value)`
+  - `_apply_limit` (function, line 46) `def _apply_limit(args, value)`
+  - `_parse_admin_flags` (function, line 54) `def _parse_admin_flags(args, tokens)`
+  - `_token_name_ok` (function, line 82) `def _token_name_ok(name)`
+  - `ChainArgs` (class, line 88) `class ChainArgs`
+  - `parse_chain_args` (function, line 114) `def parse_chain_args(line)`
+  - `_set_value` (function, line 180) `def _set_value(args, flag, value)`
   - `_synth_from_playbook` (function, line 205) `def _synth_from_playbook(playbook, target)`
-  - `resolve_admin` (function, line 234) `def resolve_admin(args)`
-  - `select_step_ids` (function, line 369) `def select_step_ids(chain, args)`
-  - `adversarial_continue` (function, line 401) `def adversarial_continue(chain)`
-  - `render_result` (function, line 409) `def render_result(result)`
-  - `render_admin` (function, line 450) `def render_admin(payload, action)`
-  - `build_cli_approver` (function, line 528) `def build_cli_approver(printer, input_fn)`
-  - `_step_from_alternative` (function, line 550) `def _step_from_alternative(alternative, outcome, target)`
-  - `_observed_conditions` (function, line 567) `def _observed_conditions(target)`
-  - `build_adaptive_replanner` (function, line 588) `def build_adaptive_replanner()`
-  - `compose_replanners` (function, line 626) `def compose_replanners(replanners)`
-  - `build_reactive_replanner` (function, line 646) `def build_reactive_replanner()`
-  - `_decision_command` (function, line 671) `def _decision_command(decision)`
-  - `_step_from_decision` (function, line 680) `def _step_from_decision(command, outcome, executed_count)`
-  - `_recent_changes_block` (function, line 702) `def _recent_changes_block(target)`
-  - `build_llm_recovery_chain` (function, line 730) `def build_llm_recovery_chain(result, target, task_id)`
-  - `_platform` (function, line 804) `def _platform()`
-  - `approve` (function, line 536) `def approve(step_id, command)`
-  - `replan` (function, line 601) `def replan(context)`
-  - `composed` (function, line 639) `def composed(context)`
-  - `replan` (function, line 649) `def replan(context)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/__init__.py), [`modules/apt_playbooks.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/apt_playbooks.py), [`modules/chain_approval.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/chain_approval.py), [`modules/chain_family.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/chain_family.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/chain_state.py), [`modules/chain_synth.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/chain_synth.py), [`modules/failure_verdict.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/failure_verdict.py), [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/guardrails/__init__.py), [`modules/lazy_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/lazy_fallback.py), [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/mediation/__init__.py), [`modules/playbook_chain.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/playbook_chain.py), [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/reactive_engine.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/skills/lazyown_facts.py)
-- Imported by: [`cli/commands/command_and_control_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/command_and_control_migrated.py), [`cli/retry_support.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/retry_support.py), [`modules/chain_loop.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/chain_loop.py), [`tests/test_apt_chain_admin.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_apt_chain_admin.py), [`tests/test_chain_approval_cli_wiring.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_chain_approval_cli_wiring.py), [`tests/test_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_guardrails.py), [`tests/test_lazy_adaptive_replan.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_lazy_adaptive_replan.py), [`tests/test_playbook_chain.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_playbook_chain.py)
+  - `resolve_invocation` (function, line 234) `def resolve_invocation(positionals, target_seed, preset_target, playbook_engine, playbook_seed, policy)`
+  - `resolve_admin` (function, line 322) `def resolve_admin(args)`
+  - `select_step_ids` (function, line 457) `def select_step_ids(chain, args)`
+  - `adversarial_continue` (function, line 489) `def adversarial_continue(chain)`
+  - `render_result` (function, line 497) `def render_result(result)`
+  - `render_admin` (function, line 538) `def render_admin(payload, action)`
+  - `build_cli_approver` (function, line 616) `def build_cli_approver(printer, input_fn)`
+  - `_step_from_alternative` (function, line 638) `def _step_from_alternative(alternative, outcome, target)`
+  - `_observed_conditions` (function, line 655) `def _observed_conditions(target)`
+  - `build_adaptive_replanner` (function, line 676) `def build_adaptive_replanner()`
+  - `compose_replanners` (function, line 714) `def compose_replanners(replanners)`
+  - `build_reactive_replanner` (function, line 734) `def build_reactive_replanner()`
+  - `_decision_command` (function, line 759) `def _decision_command(decision)`
+  - `_step_from_decision` (function, line 768) `def _step_from_decision(command, outcome, executed_count)`
+  - `_recent_changes_block` (function, line 790) `def _recent_changes_block(target)`
+  - `build_llm_recovery_chain` (function, line 818) `def build_llm_recovery_chain(result, target, task_id)`
+  - `_platform` (function, line 892) `def _platform()`
+  - `chain_file_exists` (function, line 275) `def chain_file_exists(name)`
+  - `approve` (function, line 624) `def approve(step_id, command)`
+  - `replan` (function, line 689) `def replan(context)`
+  - `composed` (function, line 727) `def composed(context)`
+  - `replan` (function, line 737) `def replan(context)`
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/__init__.py), [`modules/apt_playbooks.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/apt_playbooks.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/auto_registry.py), [`modules/chain_approval.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/chain_approval.py), [`modules/chain_family.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/chain_family.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/chain_state.py), [`modules/chain_synth.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/chain_synth.py), [`modules/failure_verdict.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/failure_verdict.py), [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/guardrails/__init__.py), [`modules/lazy_fallback.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/lazy_fallback.py), [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/mediation/__init__.py), [`modules/playbook_chain.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/playbook_chain.py), [`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/reactive_engine.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/lazyown_facts.py)
+- Imported by: [`cli/commands/command_and_control_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/command_and_control_migrated.py), [`cli/retry_support.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/retry_support.py), [`modules/chain_loop.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/chain_loop.py), [`tests/test_apt_chain_admin.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_apt_chain_admin.py), [`tests/test_chain_approval_cli_wiring.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_chain_approval_cli_wiring.py), [`tests/test_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_guardrails.py), [`tests/test_lazy_adaptive_replan.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_lazy_adaptive_replan.py), [`tests/test_playbook_chain.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_playbook_chain.py)
 
 ## cli/assign.py
 - Doc: ``assign`` business logic.
@@ -64,8 +67,8 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
 - Language: py
 - Symbols:
   - `apply_assign` (function, line 42) `def apply_assign(params, key, value)`
-- Depends on: [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/payload_schema.py)
-- Imported by: [`cli/commands/command_and_control_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/command_and_control_migrated.py), [`cli/commands/defaults.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/defaults.py), [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/help_ui.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/misc_migrated.py), [`cli/commands/params_ops.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/params_ops.py), [`cli/commands/persist_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/persist_migrated.py), [`cli/commands/recon_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/recon_migrated.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/session_ops.py), [`static/hexabot/hexabot-spinner.js`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/static/hexabot/hexabot-spinner.js), [`static/js/3d-force-graph-1.73.4.min.js`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/static/js/3d-force-graph-1.73.4.min.js), [`static/js/bootstrap-5.3.0.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/static/js/bootstrap-5.3.0.bundle.min.js), [`static/js/chart.min.js`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/static/js/chart.min.js), [`static/js/force-graph-1.43.5.min.js`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/static/js/force-graph-1.43.5.min.js), [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/static/js/html2pdf.bundle.min.js), [`static/js/popper-2.5.4.min.js`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/static/js/popper-2.5.4.min.js), [`static/js/tippy-6.js`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/static/js/tippy-6.js), [`tests/test_cli_assign.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_cli_assign.py), [`tests/test_payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_payload_schema.py)
+- Depends on: [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/payload_schema.py)
+- Imported by: [`cli/commands/command_and_control_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/command_and_control_migrated.py), [`cli/commands/defaults.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/defaults.py), [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/help_ui.py), [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/misc_migrated.py), [`cli/commands/params_ops.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/params_ops.py), [`cli/commands/persist_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/persist_migrated.py), [`cli/commands/recon_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/recon_migrated.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/session_ops.py), [`static/hexabot/hexabot-spinner.js`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/static/hexabot/hexabot-spinner.js), [`static/js/3d-force-graph-1.73.4.min.js`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/static/js/3d-force-graph-1.73.4.min.js), [`static/js/bootstrap-5.3.0.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/static/js/bootstrap-5.3.0.bundle.min.js), [`static/js/chart.min.js`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/static/js/chart.min.js), [`static/js/force-graph-1.43.5.min.js`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/static/js/force-graph-1.43.5.min.js), [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/static/js/html2pdf.bundle.min.js), [`static/js/popper-2.5.4.min.js`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/static/js/popper-2.5.4.min.js), [`static/js/tippy-6.js`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/static/js/tippy-6.js), [`tests/test_cli_assign.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_cli_assign.py), [`tests/test_payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_payload_schema.py)
 
 ## cli/auto_crypto.py
 - Doc: Automatic encryption of sensitive session data on app open/close.
@@ -85,8 +88,8 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `_load_or_create_salt` (method, line 260) `def _load_or_create_salt(self)`
   - `_derive_key` (method, line 291) `def _derive_key(password, salt)`
   - `_provider` (function, line 310) `def _provider()`
-- Depends on: [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/crypto.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/logging.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/cli_auth.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/lazyc2.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/lazyown.py), [`tests/test_auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_auto_crypto.py)
+- Depends on: [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/crypto.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/logging.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/cli_auth.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/lazyc2.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/lazyown.py), [`tests/test_auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_auto_crypto.py)
 
 ## cli/autosuggest.py
 - Doc: Ghost-text autosuggest engine for the LazyOwn cmd2 shell.
@@ -120,8 +123,8 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `refresh` (method, line 292) `def refresh(self, context)`
   - `accept` (method, line 309) `def accept(self)`
   - `display_text` (method, line 317) `def display_text(self)`
-- Depends on: [`core/safe_console.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/safe_console.py), [`core/text_utils.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/text_utils.py)
-- Imported by: [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/misc_migrated.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/session_ops.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/tips_engine.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/lazyown.py), [`tests/test_autosuggest.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_autosuggest.py)
+- Depends on: [`core/safe_console.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/safe_console.py), [`core/text_utils.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/text_utils.py)
+- Imported by: [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/misc_migrated.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/session_ops.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/tips_engine.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/lazyown.py), [`tests/test_autosuggest.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_autosuggest.py)
 
 ## cli/banner_config.py
 - Doc: Configurable Neon Box banner for the LazyOwn interactive shell.
@@ -248,8 +251,8 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `_draw_preview` (method, line 1318) `def _draw_preview(self, stdscr, top, left, width, lines)`
   - `_draw_footer` (method, line 1330) `def _draw_footer(self, stdscr, row_y, left, width)`
   - `_color` (method, line 1344) `def _color(self, pair)`
-- Depends on: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/engagement_hooks.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/parsers.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/safe_exec.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/modules/cli_auth.py)
-- Imported by: [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/misc_migrated.py), [`tests/test_banner_config.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_banner_config.py), [`tests/test_fuzzy_picker.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_fuzzy_picker.py), [`tests/test_prompt_readline_markers.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_prompt_readline_markers.py), [`tests/test_prompt_refresh.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_prompt_refresh.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/utils.py)
+- Depends on: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/engagement_hooks.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/parsers.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/safe_exec.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/cli_auth.py)
+- Imported by: [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/misc_migrated.py), [`tests/test_banner_config.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_banner_config.py), [`tests/test_fuzzy_picker.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_fuzzy_picker.py), [`tests/test_prompt_readline_markers.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_prompt_readline_markers.py), [`tests/test_prompt_refresh.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_prompt_refresh.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/utils.py)
 
 ## cli/chain_mode.py
 - Doc: Interactive kill-chain chaining coordinator.
@@ -279,8 +282,8 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `_render_menu` (method, line 468) `def _render_menu(self, verb, suggestions)`
   - `_run` (method, line 485) `def _run(self, command)`
   - `_disable` (method, line 491) `def _disable(self, reason)`
-- Depends on: [`cli/noise_verbs.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/noise_verbs.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/logging.py)
-- Imported by: [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/session_ops.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/lazyown.py), [`tests/test_chain_mode.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_chain_mode.py)
+- Depends on: [`cli/noise_verbs.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/noise_verbs.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/logging.py)
+- Imported by: [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/session_ops.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/lazyown.py), [`tests/test_chain_mode.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_chain_mode.py)
 
 ## cli/cli_enhancements.py
 - Doc: CLI enhancement primitives for the LazyOwn interactive shell.
@@ -356,7 +359,7 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `__init__` (method, line 654) `def __init__(self, commands)`
   - `commands` (method, line 657) `def commands(self)`
   - `_sub` (function, line 256) `def _sub(m)`
-- Imported by: [`cli/commands/audit.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/audit.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/lazyown.py), [`tests/test_cli_enhancements.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_cli_enhancements.py)
+- Imported by: [`cli/commands/audit.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/audit.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/lazyown.py), [`tests/test_cli_enhancements.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_cli_enhancements.py)
 
 ## cli/command_chain.py
 - Doc: Command chain registry: explicit prerequisites and dynamic next steps.
@@ -367,29 +370,26 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `NextStep` (class, line 132) `class NextStep`
   - `_normalise` (function, line 145) `def _normalise(name)`
   - `PrerequisiteRegistry` (class, line 156) `class PrerequisiteRegistry`
-  - `StaticNextRegistry` (class, line 177) `class StaticNextRegistry`
-  - `ServiceNextResolver` (class, line 193) `class ServiceNextResolver`
-  - `DynamicNextResolver` (class, line 219) `class DynamicNextResolver`
-  - `CommandChain` (class, line 335) `class CommandChain`
+  - `StaticNextRegistry` (class, line 171) `class StaticNextRegistry`
+  - `ServiceNextResolver` (class, line 187) `class ServiceNextResolver`
+  - `DynamicNextResolver` (class, line 213) `class DynamicNextResolver`
+  - `CommandChain` (class, line 329) `class CommandChain`
   - `to_dict` (method, line 139) `def to_dict(self)`
   - `__init__` (method, line 159) `def __init__(self, config)`
   - `prerequisites` (method, line 164) `def prerequisites(self, cmd)`
-  - `missing` (method, line 170) `def missing(self, cmd, history)`
-  - `next_for` (method, line 180) `def next_for(self, cmd)`
-  - `phase_priority` (method, line 186) `def phase_priority(self, phase)`
-  - `__init__` (method, line 196) `def __init__(self, config)`
-  - `followups` (method, line 201) `def followups(self, services)`
-  - `__init__` (method, line 222) `def __init__(self, config, static_registry, service_resolver, exploration_engine)`
-  - `resolve` (method, line 236) `def resolve(self, cmd, params, target, phase, limit)`
-  - `_ensure_engine` (method, line 308) `def _ensure_engine(self, params)`
-  - `_append` (method, line 318) `def _append(steps, seen, name, source, reason, history)`
-  - `__init__` (method, line 338) `def __init__(self, config, prerequisites, next_resolver)`
-  - `prev` (method, line 350) `def prev(self, cmd)`
-  - `missing_prerequisites` (method, line 355) `def missing_prerequisites(self, cmd, history)`
-  - `next` (method, line 360) `def next(self, cmd, params, target, phase, limit)`
-  - `chain` (method, line 372) `def chain(self, cmd, params, target, phase, limit)`
-- Depends on: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/exploration.py), [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/reactive_hints.py)
-- Imported by: [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/misc_migrated.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/lazyown.py), [`skills/mcp_tools/command_next.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/skills/mcp_tools/command_next.py), [`skills/mcp_tools/command_prev.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/skills/mcp_tools/command_prev.py), [`tests/test_command_chain.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_command_chain.py)
+  - `next_for` (method, line 174) `def next_for(self, cmd)`
+  - `phase_priority` (method, line 180) `def phase_priority(self, phase)`
+  - `__init__` (method, line 190) `def __init__(self, config)`
+  - `followups` (method, line 195) `def followups(self, services)`
+  - `__init__` (method, line 216) `def __init__(self, config, static_registry, service_resolver, exploration_engine)`
+  - `resolve` (method, line 230) `def resolve(self, cmd, params, target, phase, limit)`
+  - `_ensure_engine` (method, line 302) `def _ensure_engine(self, params)`
+  - `_append` (method, line 312) `def _append(steps, seen, name, source, reason, history)`
+  - `__init__` (method, line 332) `def __init__(self, config, prerequisites, next_resolver)`
+  - `prev` (method, line 344) `def prev(self, cmd)`
+  - `next` (method, line 349) `def next(self, cmd, params, target, phase, limit)`
+- Depends on: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/exploration.py), [`cli/reactive_hints.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/reactive_hints.py)
+- Imported by: [`cli/commands/misc_migrated.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/misc_migrated.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/lazyown.py), [`skills/mcp_tools/command_next.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/mcp_tools/command_next.py), [`skills/mcp_tools/command_prev.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/mcp_tools/command_prev.py), [`tests/test_command_chain.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_command_chain.py)
 
 ## cli/command_explorer.py
 - Doc: Interactive command explorer by phase and goal for the LazyOwn shell.
@@ -403,8 +403,8 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `render_goals_overview` (method, line 227) `def render_goals_overview(self)`
   - `render_goal_commands` (method, line 240) `def render_goal_commands(self, goal_key)`
   - `render_search` (method, line 260) `def render_search(self, query)`
-- Depends on: [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/palette.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/console.py)
-- Imported by: [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/help_ui.py)
+- Depends on: [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/palette.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/console.py)
+- Imported by: [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/help_ui.py)
 
 ## cli/command_form.py
 - Doc: Textual form-mode launcher for LazyOwn commands.
@@ -442,8 +442,8 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `action_submit` (method, line 363) `def action_submit(self)`
   - `action_cancel` (method, line 366) `def action_cancel(self)`
   - `_refresh_preview` (method, line 369) `def _refresh_preview(self)`
-- Depends on: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/containers.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/palette.py), [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/themes.py)
-- Imported by: [`tests/test_command_form.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/tests/test_command_form.py)
+- Depends on: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/containers.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/palette.py), [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/themes.py)
+- Imported by: [`tests/test_command_form.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/tests/test_command_form.py)
 
 ## cli/config_history.py
 - Doc: In-memory configuration history with undo and diff.
@@ -459,7 +459,7 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `undo` (method, line 48) `def undo(self)`
   - `diff` (method, line 58) `def diff(self, current)`
   - `depth` (method, line 76) `def depth(self)`
-- Imported by: [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/session_ops.py), [`cli/commands/ux.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/ux.py)
+- Imported by: [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/session_ops.py), [`cli/commands/ux.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/ux.py)
 
 ## cli/config_status.py
 - Doc: Simplified configuration status display for the LazyOwn shell.
@@ -472,8 +472,8 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
   - `_field_status` (method, line 78) `def _field_status(self, key, value)`
   - `render_status` (method, line 89) `def render_status(self)`
   - `render_quick_check` (method, line 129) `def render_quick_check(self)`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/core/console.py)
-- Imported by: [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/help_ui.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/console.py)
+- Imported by: [`cli/commands/help_ui.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/help_ui.py)
 
 ## cli/confirm.py
 - Doc: Shared interactive confirmation helpers with safe non-TTY behaviour.
@@ -482,7 +482,7 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
 - Symbols:
   - `_read_line` (function, line 20) `def _read_line(prompt)`
   - `confirm` (function, line 27) `def confirm(question, default, yes_values)`
-- Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/ai.py), [`cli/commands/anti_forensics.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/anti_forensics.py), [`cli/commands/cloud.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/cloud.py), [`cli/commands/infra.py`](https://github.com/grisuno/LazyOwn/blob/f0e3b81c873bdcf22416a0e209c800c723c42e22/cli/commands/infra.py)
+- Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/ai.py), [`cli/commands/anti_forensics.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/anti_forensics.py), [`cli/commands/cloud.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/cloud.py), [`cli/commands/infra.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/infra.py)
 
 
 Next: [KB_cli_p2.md](Agent-KB_cli_p2)
