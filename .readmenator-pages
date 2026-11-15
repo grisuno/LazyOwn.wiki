@@ -29,6 +29,7 @@ Agent-API_p9.md
 Agent-ARCHITECTURE.md
 Agent-ARCHITECTURE_p10.md
 Agent-ARCHITECTURE_p11.md
+Agent-ARCHITECTURE_p12.md
 Agent-ARCHITECTURE_p2.md
 Agent-ARCHITECTURE_p3.md
 Agent-ARCHITECTURE_p4.md
@@ -143,6 +144,7 @@ Agent-KB_tests_p23.md
 Agent-KB_tests_p24.md
 Agent-KB_tests_p25.md
 Agent-KB_tests_p26.md
+Agent-KB_tests_p27.md
 Agent-KB_tests_p3.md
 Agent-KB_tests_p4.md
 Agent-KB_tests_p5.md
@@ -205,6 +207,7 @@ Agent-SYMBOLS_p5.md
 Agent-SYMBOLS_p50.md
 Agent-SYMBOLS_p51.md
 Agent-SYMBOLS_p52.md
+Agent-SYMBOLS_p53.md
 Agent-SYMBOLS_p6.md
 Agent-SYMBOLS_p7.md
 Agent-SYMBOLS_p8.md
@@ -220,7 +223,7 @@ Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
 community_0_skills_mcp_tools.md
-community_10_modules_llm_budget.md
+community_10_static_js.md
 community_11_modules_bof_registry.md
 community_12_modules_selection.md
 community_13_skills_claude_md_orchestrator.md
@@ -242,12 +245,12 @@ community_27_scripts_migrate_lazyown.md
 community_28_tools.md
 community_29_orphans.md
 community_2_cli_commands.md
-community_3_modules_lazyown.md
-community_4_modules_lazyc2.md
-community_5_cli.md
+community_3_modules_lazyc2.md
+community_4_cli.md
+community_5_modules_lazyown_facts.md
 community_6_modules_world_model.md
-community_7_modules_lazyown_facts.md
+community_7_modules_lazyown.md
 community_8_lazygui_panels.md
-community_9_static_js.md
+community_9_modules_llm_budget.md
 concepts.md
 queries.md

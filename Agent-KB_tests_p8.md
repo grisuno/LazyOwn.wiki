@@ -1,4 +1,4 @@
-# Subsystem: tests (page 8 of 26)
+# Subsystem: tests (page 8 of 27)
 Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
 
 ## tests/test_command_palette.py
@@ -244,7 +244,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_enrichment_returns_entry_when_both_modules_missing` (method, line 2251) `def test_enrichment_returns_entry_when_both_modules_missing(self, monkeypatch)`
   - `test_enrichment_passes_through_none` (method, line 2269) `def test_enrichment_passes_through_none(self)`
   - `blocking_import` (function, line 2259) `def blocking_import(name)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/__init__.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/palette_command.py), [`cli/palette_graph.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/palette_graph.py), [`cli/palette_telemetry.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/palette_telemetry.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/cli/__init__.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/cli/palette_command.py), [`cli/palette_graph.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/cli/palette_graph.py), [`cli/palette_telemetry.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/cli/palette_telemetry.py)
 
 ## tests/test_command_set_migration.py
 - Doc: Tests for the completed migration of ``LazyOwnShell`` commands.
@@ -293,7 +293,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `__init__` (method, line 220) `def __init__(self)`
   - `__init__` (method, line 235) `def __init__(self)`
   - `cmd` (method, line 239) `def cmd(self, line)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/commands/_dormancy.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/cli/registry.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/cli/commands/_dormancy.py), [`cli/registry.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/cli/registry.py)
 
 ## tests/test_conditional_hooks_extended.py
 - Doc: Tests for extended HookEngine trigger matching.
@@ -317,7 +317,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_auto_privesc_windows_rule_exists` (method, line 102) `def test_auto_privesc_windows_rule_exists(self)`
   - `test_auto_crystal_ball_rule_exists` (method, line 107) `def test_auto_crystal_ball_rule_exists(self)`
   - `test_auto_loot_on_owned_rule_exists` (method, line 112) `def test_auto_loot_on_owned_rule_exists(self)`
-- Depends on: [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/conditional_hooks.py)
+- Depends on: [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/modules/conditional_hooks.py)
 
 ## tests/test_console_stdio.py
 - Doc: Non-blocking stdio hardening: logging must never crash the shell.
@@ -338,7 +338,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `write` (method, line 45) `def write(self, data)`
   - `flush` (method, line 49) `def flush(self)`
   - `fileno` (method, line 52) `def fileno(self)`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/console.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/console.py)
 
 ## tests/test_contract_manifest.py
 - Doc: Tests for the contract manifest drift checker.
@@ -349,7 +349,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_missing_module_reference_is_reported` (function, line 24) `def test_missing_module_reference_is_reported(tmp_path)`
   - `test_missing_public_import_is_reported` (function, line 38) `def test_missing_public_import_is_reported(tmp_path)`
   - `test_dotted_symbol_exists_uses_ast_not_import` (function, line 47) `def test_dotted_symbol_exists_uses_ast_not_import(tmp_path)`
-- Depends on: [`scripts/check_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/scripts/check_contract_manifest.py)
+- Depends on: [`scripts/check_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/scripts/check_contract_manifest.py)
 
 ## tests/test_core.py
 - Doc: ``core`` package and ``utils`` re-export tests.
@@ -403,7 +403,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `Dummy` (class, line 250) `class Dummy`
   - `Bogus` (class, line 262) `class Bogus`
   - `suggest` (method, line 253) `def suggest(self, target, phase, context)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/config.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/console.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/crypto.py), [`core/protocols.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/protocols.py), [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/validators.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/config.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/console.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/crypto.py), [`core/protocols.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/protocols.py), [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/validators.py)
 
 ## tests/test_core_command_bridge.py
 - Doc: Tests for core.command_bridge — CommandBridge lazy shell facade.
@@ -424,7 +424,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_execute_alias_returns_string` (method, line 107) `def test_execute_alias_returns_string(self)`
   - `test_nonexistent_lazy_loaded_cmd_returns_error` (method, line 116) `def test_nonexistent_lazy_loaded_cmd_returns_error(self)`
   - `call_onecmd` (function, line 81) `def call_onecmd()`
-- Depends on: [`core/command_bridge.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/command_bridge.py)
+- Depends on: [`core/command_bridge.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/command_bridge.py)
 
 ## tests/test_core_config.py
 - Doc: Tests for core.config — Config wrapper, load_payload, save_payload, load_and_validate.
@@ -450,7 +450,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_returns_validation_results_dict` (method, line 152) `def test_returns_validation_results_dict(self, tmp_path)`
   - `test_missing_required_fields_reported_as_errors` (method, line 169) `def test_missing_required_fields_reported_as_errors(self, tmp_path)`
   - `test_invalid_types_reported_as_warnings` (method, line 180) `def test_invalid_types_reported_as_warnings(self, tmp_path)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/config.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/payload_schema.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/config.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/payload_schema.py)
 
 ## tests/test_core_defaults.py
 - Doc: Build-time defaults are data, not literals.
@@ -477,7 +477,7 @@ Previous: [KB_tests_p7.md](Agent-KB_tests_p7)
   - `test_get_defaults` (method, line 130) `def test_get_defaults(self, client)`
   - `test_post_defaults_rejects_unknown` (method, line 137) `def test_post_defaults_rejects_unknown(self, client)`
   - `test_post_defaults_rejects_bad_port` (method, line 141) `def test_post_defaults_rejects_bad_port(self, client)`
-- Depends on: [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/__init__.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/core/payload_schema.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/lazyc2/blueprints/api.py)
+- Depends on: [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/__init__.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/payload_schema.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyc2/blueprints/api.py)
 
 
 Next: [KB_tests_p9.md](Agent-KB_tests_p9)

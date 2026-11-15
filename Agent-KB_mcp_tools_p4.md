@@ -7,7 +7,7 @@ Previous: [KB_mcp_tools_p3.md](Agent-KB_mcp_tools_p3)
 - Language: py
 - Symbols:
   - `handle` (function, line 21) `def handle(arguments, tool_name, ctx)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/mcp_tools/_context.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/skills/mcp_tools/_context.py)
 
 ## skills/mcp_tools/winbox_gym_plan.py
 - Doc: MCP tool ``lazyown_winbox_gym_plan``: build the WinBox gym attack plan.
@@ -15,7 +15,7 @@ Previous: [KB_mcp_tools_p3.md](Agent-KB_mcp_tools_p3)
 - Language: py
 - Symbols:
   - `handle` (function, line 32) `def handle(arguments, tool_name, ctx)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/mcp_tools/_context.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/skills/mcp_tools/_context.py)
 
 ## skills/mcp_tools/winbox_gym_run.py
 - Doc: MCP tool ``lazyown_winbox_gym_run``: run the WinBox gym matrix on the lab.
@@ -23,7 +23,7 @@ Previous: [KB_mcp_tools_p3.md](Agent-KB_mcp_tools_p3)
 - Language: py
 - Symbols:
   - `handle` (function, line 33) `def handle(arguments, tool_name, ctx)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/mcp_tools/_context.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/skills/mcp_tools/_context.py)
 
 ## skills/mcp_tools/winbox_snapshot.py
 - Doc: MCP tool ``lazyown_winbox_snapshot``: manage WinBox lab snapshots.
@@ -31,7 +31,7 @@ Previous: [KB_mcp_tools_p3.md](Agent-KB_mcp_tools_p3)
 - Language: py
 - Symbols:
   - `handle` (function, line 29) `def handle(arguments, tool_name, ctx)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/mcp_tools/_context.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/skills/mcp_tools/_context.py)
 
 ## skills/mcp_tools/winbox_status.py
 - Doc: MCP tool ``lazyown_winbox_status``: report WinBox lab readiness.
@@ -39,7 +39,7 @@ Previous: [KB_mcp_tools_p3.md](Agent-KB_mcp_tools_p3)
 - Language: py
 - Symbols:
   - `handle` (function, line 22) `def handle(arguments, tool_name, ctx)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/mcp_tools/_context.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/skills/mcp_tools/_context.py)
 
 ## skills/mcp_tools/winbox_tools.py
 - Doc: MCP tool ``lazyown_winbox_tools``: manage tools staged in the WinBox guest.
@@ -47,7 +47,7 @@ Previous: [KB_mcp_tools_p3.md](Agent-KB_mcp_tools_p3)
 - Language: py
 - Symbols:
   - `handle` (function, line 29) `def handle(arguments, tool_name, ctx)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/mcp_tools/_context.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/skills/mcp_tools/_context.py)
 
 ## skills/mcp_tools/winbox_vm.py
 - Doc: MCP tool ``lazyown_winbox_vm``: drive the WinBox lab VM lifecycle.
@@ -55,5 +55,5 @@ Previous: [KB_mcp_tools_p3.md](Agent-KB_mcp_tools_p3)
 - Language: py
 - Symbols:
   - `handle` (function, line 36) `def handle(arguments, tool_name, ctx)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/b03f8662db72299089df901340d9ba71ab2b92c5/skills/mcp_tools/_context.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/skills/mcp_tools/_context.py)
 
