@@ -5,6 +5,46 @@
 - Layer: infrastructure
 - Language: sh
 
+## 2026-11-19_154944/jquery-1.11.3.min.js
+- Doc: ! jQuery v1.11.3 | (c) 2005, 2015 jQuery Foundation, Inc. | jquery.org/license
+- Layer: utility
+- Language: js
+- Symbols:
+  - `s` (function, line 2)
+  - `c` (function, line 4)
+  - `d` (function, line 5)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/style.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/lazyown-docker/init.sh), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/poc_tui/run.py)
+
+## 2026-11-19_162254/jquery-1.11.3.min.js
+- Doc: ! jQuery v1.11.3 | (c) 2005, 2015 jQuery Foundation, Inc. | jquery.org/license
+- Layer: utility
+- Language: js
+- Symbols:
+  - `s` (function, line 2)
+  - `c` (function, line 4)
+  - `d` (function, line 5)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/style.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/lazyown-docker/init.sh), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/poc_tui/run.py)
+
+## 2026-11-19_164345/jquery-1.11.3.min.js
+- Doc: ! jQuery v1.11.3 | (c) 2005, 2015 jQuery Foundation, Inc. | jquery.org/license
+- Layer: utility
+- Language: js
+- Symbols:
+  - `s` (function, line 2)
+  - `c` (function, line 4)
+  - `d` (function, line 5)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/style.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/lazyown-docker/init.sh), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/poc_tui/run.py)
+
+## 2026-11-19_170839/jquery-1.11.3.min.js
+- Doc: ! jQuery v1.11.3 | (c) 2005, 2015 jQuery Foundation, Inc. | jquery.org/license
+- Layer: utility
+- Language: js
+- Symbols:
+  - `s` (function, line 2)
+  - `c` (function, line 4)
+  - `d` (function, line 5)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/style.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/lazyown-docker/init.sh), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/poc_tui/run.py)
+
 ## deploy/range/ad-mini/traffic-gen.py
 - Doc: Fake network traffic generator for the AD mini range.
 - Layer: utility
@@ -67,4 +107,4 @@
   - `drawPrompt` (method, line 146)
   - `draw` (method, line 152)
   - `dispose` (method, line 206)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/cli/assign.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/core/prompt.py), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/poc_tui/run.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/assign.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/core/prompt.py), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/poc_tui/run.py)

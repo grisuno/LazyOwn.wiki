@@ -2,84 +2,84 @@
 Previous: [API_p25.md](Agent-API_p25)
 
 ## static/js/chart.min.js
-Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/cli/show.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyown-docker/init.sh), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/modules/notify.py)
-- `i` (function) [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L7) -- !
-- `h` (function) [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L7) -- !
-- `r` (function) [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L7) -- !
-- `it` (function) [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L7) -- !
-- `yt` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `ye` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `o` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `m` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `Ue` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `Ge` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `i` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `y` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `a` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `Xs` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `a` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `bn` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `a` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `l` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `o` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `t` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `p` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `a` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `Se` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `r` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `i` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `d` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `n` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `o` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `n` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `o` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `y` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `g` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
-- `p` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/chart.min.js#L13)
+Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/show.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/lazyown-docker/init.sh), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/modules/notify.py)
+- `i` (function) [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L7) -- !
+- `h` (function) [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L7) -- !
+- `r` (function) [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L7) -- !
+- `it` (function) [`static/js/chart.min.js:7`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L7) -- !
+- `yt` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `ye` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `o` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `m` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `Ue` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `Ge` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `i` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `y` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `a` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `Xs` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `a` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `bn` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `a` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `l` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `o` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `t` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `p` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `a` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `Se` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `r` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `i` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `d` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `e` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `n` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `o` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `s` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `n` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `o` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `y` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `g` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
+- `p` (function) [`static/js/chart.min.js:13`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/chart.min.js#L13)
 
 ## static/js/force-graph-1.43.5.min.js
-Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/cli/assign.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/cli/style.py), [`modules/exp.c`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/modules/exp.c)
-- `n` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
-- `n` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
-- `Cn` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
-- `Tr` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
-- `o` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
-- `ti` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
-- `e` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
-- `t` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `h` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `u` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `y` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `l` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `b` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `h` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `s` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `f` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `i` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `e` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `Fi` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `r` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `n` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `sa` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `ha` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `v` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `o` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
-- `c` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/assign.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/style.py), [`modules/exp.c`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/modules/exp.c)
+- `n` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
+- `n` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
+- `Cn` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
+- `Tr` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
+- `o` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
+- `ti` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
+- `e` (function) [`static/js/force-graph-1.43.5.min.js:2`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L2) -- Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph
+- `t` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `h` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `u` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `y` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `l` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `b` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `h` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `s` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `f` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `i` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `e` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `Fi` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `r` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `n` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `sa` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `ha` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `v` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `o` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
+- `c` (function) [`static/js/force-graph-1.43.5.min.js:5`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/static/js/force-graph-1.43.5.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
 
 
 Next: [API_p27.md](Agent-API_p27)
