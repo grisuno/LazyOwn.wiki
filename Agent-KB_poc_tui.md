@@ -4,7 +4,7 @@
 - Doc: Entry point: python3 -m poc_tui
 - Layer: utility
 - Language: py
-- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/poc_tui/app.py)
+- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/poc_tui/app.py)
 
 ## poc_tui/app.py
 - Doc: LazyOwn TUI Shell — Proof of Concept.  cmd2 as backend, Textual as frontend.
@@ -58,8 +58,8 @@
   - `_tab_complete` (method, line 605) `def _tab_complete(self, inp)`
   - `_init_backend` (function, line 429) `def _init_backend()`
   - `_work` (function, line 510) `def _work()`
-- Depends on: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/cli/commands/containers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyown.py)
-- Imported by: [`poc_tui/__main__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/poc_tui/__main__.py), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/poc_tui/run.py), [`poc_tui/test_app.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/poc_tui/test_app.py)
+- Depends on: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/cli/commands/containers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyown.py)
+- Imported by: [`poc_tui/__main__.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/poc_tui/__main__.py), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/poc_tui/run.py), [`poc_tui/test_app.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/poc_tui/test_app.py)
 
 ## poc_tui/config.py
 - Doc: Payload.json configuration manager for the TUI shell.
@@ -77,7 +77,7 @@
   - `__getitem__` (method, line 47) `def __getitem__(self, key)`
   - `__setitem__` (method, line 50) `def __setitem__(self, key, value)`
   - `__contains__` (method, line 53) `def __contains__(self, key)`
-- Imported by: [`poc_tui/plugin_loader.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/poc_tui/plugin_loader.py)
+- Imported by: [`poc_tui/plugin_loader.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/poc_tui/plugin_loader.py)
 
 ## poc_tui/plugin_loader.py
 - Doc: Unified plugin loader — YAML addons, Lua plugins, and .tool files.
@@ -106,7 +106,7 @@
   - `wrapper` (function, line 117) `def wrapper(arg)`
   - `wrapper` (function, line 172) `def wrapper(arg)`
   - `wrapper` (function, line 269) `def wrapper(arg)`
-- Depends on: [`poc_tui/config.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/poc_tui/config.py)
+- Depends on: [`poc_tui/config.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/poc_tui/config.py)
 
 ## poc_tui/run.py
 - Doc: Convenience launcher that symlinks LazyOwn dirs and starts the TUI.
@@ -114,8 +114,8 @@
 - Language: py
 - Symbols:
   - `main` (function, line 9) `def main()`
-- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/poc_tui/app.py)
-- Imported by: [`static/hexabot/hexabot-spinner.js`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/static/hexabot/hexabot-spinner.js)
+- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/poc_tui/app.py)
+- Imported by: [`static/hexabot/hexabot-spinner.js`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/hexabot/hexabot-spinner.js)
 
 ## poc_tui/test_app.py
 - Doc: Pytest tests for LazyOwn TUI Shell POC.
@@ -178,4 +178,4 @@
   - `_t` (function, line 374) `def _t()`
   - `_t` (function, line 399) `def _t()`
   - `_t` (function, line 414) `def _t()`
-- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/poc_tui/app.py)
+- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/poc_tui/app.py)

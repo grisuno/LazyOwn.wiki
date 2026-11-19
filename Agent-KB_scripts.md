@@ -5,19 +5,6 @@
 - Layer: utility
 - Language: py
 
-## scripts/activate_migrations.py
-- Doc: Activate dormant CommandSet migrations.
-- Layer: data_access
-- Language: py
-- Symbols:
-  - `MigrationError` (class, line 28) `class MigrationError(Exception)`
-  - `find_migrated_sets` (function, line 32) `def find_migrated_sets()`
-  - `extract_command_names` (function, line 42) `def extract_command_names(migrated_path)`
-  - `find_in_lazyown` (function, line 52) `def find_in_lazyown(command_names)`
-  - `remove_from_lazyown` (function, line 62) `def remove_from_lazyown(locations, dry_run)`
-  - `activate_migrated_file` (function, line 75) `def activate_migrated_file(migrated_path, dry_run)`
-  - `main` (function, line 88) `def main()`
-
 ## scripts/backfill_addon_os_trigger.py
 - Doc: One-shot backfill: add ``os`` and ``trigger`` keys to every lazyaddon.
 - Layer: utility
@@ -78,7 +65,7 @@
   - `main` (function, line 229) `def main(argv)`
   - `__post_init__` (method, line 53) `def __post_init__(self)`
   - `_resolve` (method, line 58) `def _resolve(self, path)`
-- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/tests/test_contract_manifest.py)
+- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/tests/test_contract_manifest.py)
 
 ## scripts/dirtyinit_drive.sh
 - Doc: operator-side driver for the DirtyInit Android root chain.
@@ -114,10 +101,6 @@
   - `do_help` (function, line 525)
   - `main` (function, line 529)
 
-## scripts/fix_migrated_classes.py
-- Layer: utility
-- Language: py
-
 ## scripts/generate_sbom.py
 - Doc: Generate a minimal CycloneDX SBOM from the pinned requirements files.
 - Layer: utility
@@ -148,7 +131,7 @@
   - `category_id` (method, line 192) `def category_id(self)`
   - `post` (method, line 206) `def post(self, title, body)`
   - `entries` (method, line 223) `def entries(self, limit)`
-- Imported by: [`scripts/read_journal.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/scripts/read_journal.py), [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/tests/test_journal.py)
+- Imported by: [`scripts/read_journal.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/scripts/read_journal.py), [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/tests/test_journal.py)
 
 ## scripts/lazy_hermes_ask.sh
 - Doc: — detached Hermes task runner for LazyOwn.
@@ -185,7 +168,7 @@
   - `patch_opencode` (function, line 46) `def patch_opencode(set_default, host)`
   - `patch_hermes` (function, line 93) `def patch_hermes(host)`
   - `main` (function, line 150) `def main(argv)`
-- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/skills/mcp_tools/opencode_config.py)
+- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/skills/mcp_tools/opencode_config.py)
 
 ## scripts/mcp_call.py
 - Doc: Call one LazyOwn MCP tool over stdio and print its text content.
@@ -201,31 +184,6 @@
   - `_build_parser` (function, line 152) `def _build_parser()`
   - `main` (function, line 173) `def main(argv)`
   - `__init__` (method, line 46) `def __init__(self, text, is_error)`
-
-## scripts/migrate_commandsets.py
-- Doc: Merge _migrated.py CommandSet methods into clean phase modules.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_extract_method_source` (function, line 38) `def _extract_method_source(source, method_name)`
-  - `_method_names_from_file` (function, line 52) `def _method_names_from_file(filepath)`
-  - `_find_class_end` (function, line 69) `def _find_class_end(source_lines)`
-  - `_append_methods` (function, line 83) `def _append_methods(clean_path, methods)`
-  - `merge_phase` (function, line 117) `def merge_phase(phase, dry_run)`
-  - `main` (function, line 158) `def main()`
-
-## scripts/migrate_lazyown.py
-- Doc: Staged migration script: extract do_* methods from lazyown.py into cli/commands/.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_category_from_decorator` (function, line 70) `def _category_from_decorator(decorator)`
-  - `_indent_level` (function, line 84) `def _indent_level(line)`
-  - `extract_method` (function, line 88) `def extract_method(source, node)`
-  - `rewrite_globals` (function, line 96) `def rewrite_globals(method_source)`
-  - `build_migrated_module` (function, line 124) `def build_migrated_module(phase, category, methods)`
-  - `main` (function, line 173) `def main()`
-- Imported by: [`tests/test_migrate_lazyown_generator.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/tests/test_migrate_lazyown_generator.py)
 
 ## scripts/mutate.sh
 - Doc: Mutation gate for LazyOwn.
@@ -276,7 +234,7 @@
 - Symbols:
   - `_build_parser` (function, line 19) `def _build_parser()`
   - `main` (function, line 29) `def main(argv)`
-- Depends on: [`scripts/journal.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/scripts/journal.py)
+- Depends on: [`scripts/journal.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/scripts/journal.py)
 
 ## scripts/setup_hermes_mcp.sh
 - Doc: — register LazyOwn MCP server in Hermes Agent config Usage: bash scripts/setup_hermes_mcp.sh...

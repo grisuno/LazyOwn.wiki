@@ -3,7 +3,7 @@
 ## lazyc2/__init__.py
 - Layer: utility
 - Language: py
-- Imported by: [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyc2/blueprints/auth.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyc2/extensions/users.py)
+- Imported by: [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyc2/blueprints/auth.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyc2/extensions/users.py)
 
 ## lazyc2/addon_creator.py
 - Doc: LazyAddon creator contract for the LazyOwn C2 web interface.
@@ -11,46 +11,46 @@
 - Language: py
 - Symbols:
   - `AddonCreatorConfig` (class, line 71) `class AddonCreatorConfig`
-  - `ParamSpec` (class, line 410) `class ParamSpec`
-  - `AddonDraft` (class, line 443) `class AddonDraft`
-  - `ValidationIssue` (class, line 470) `class ValidationIssue`
-  - `AddonValidationError` (class, line 477) `class AddonValidationError(ValueError)`
-  - `AddonValidator` (class, line 490) `class AddonValidator`
-  - `AddonYamlRenderer` (class, line 793) `class AddonYamlRenderer`
-  - `AddonStore` (class, line 878) `class AddonStore`
-  - `_multi_values` (function, line 1100) `def _multi_values(form, key)`
-  - `_first_value` (function, line 1121) `def _first_value(form, key)`
-  - `_parse_bool` (function, line 1132) `def _parse_bool(value)`
-  - `parse_addon_form` (function, line 1145) `def parse_addon_form(form)`
-  - `_parse_param_rows` (function, line 1184) `def _parse_param_rows(form)`
-  - `live_placeholders` (method, line 387) `def live_placeholders(cls)`
-  - `to_dict` (method, line 428) `def to_dict(self)`
-  - `__init__` (method, line 484) `def __init__(self, issues)`
-  - `__init__` (method, line 497) `def __init__(self, draft, config)`
-  - `validate` (method, line 511) `def validate(self)`
-  - `is_valid` (method, line 525) `def is_valid(self)`
-  - `_check_identity` (method, line 529) `def _check_identity(self)`
-  - `_check_targeting` (method, line 573) `def _check_targeting(self)`
-  - `_check_tool` (method, line 620) `def _check_tool(self)`
-  - `_check_params` (method, line 671) `def _check_params(self)`
-  - `_check_placeholders` (method, line 744) `def _check_placeholders(self, text, field)`
-  - `_is_valid_repo_url` (method, line 784) `def _is_valid_repo_url(value)`
-  - `__init__` (method, line 796) `def __init__(self, config)`
-  - `render` (method, line 804) `def render(self, draft)`
-  - `to_document` (method, line 822) `def to_document(self, draft)`
-  - `_render_tool` (method, line 852) `def _render_tool(self, draft)`
-  - `__init__` (method, line 887) `def __init__(self, config, base_dir)`
-  - `resolve_path` (method, line 902) `def resolve_path(self, name)`
-  - `resolve_existing_path` (method, line 917) `def resolve_existing_path(self, name)`
-  - `_resolve_target` (method, line 939) `def _resolve_target(self, name, pattern)`
-  - `exists` (method, line 961) `def exists(self, name)`
-  - `save` (method, line 972) `def save(self, name, yaml_text)`
-  - `_atomic_write` (method, line 996) `def _atomic_write(self, target, text)`
-  - `load` (method, line 1026) `def load(self, name)`
-  - `delete` (method, line 1049) `def delete(self, name)`
-  - `list_all` (method, line 1065) `def list_all(self)`
-- Depends on: [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/param_registry.py)
-- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyc2/blueprints/addons.py), [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/tests/test_addon_creator.py), [`tests/test_param_registry.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/tests/test_param_registry.py), [`tests/test_php2shell_addon.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/tests/test_php2shell_addon.py), [`tests/test_placeholder_coverage.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/tests/test_placeholder_coverage.py)
+  - `ParamSpec` (class, line 418) `class ParamSpec`
+  - `AddonDraft` (class, line 451) `class AddonDraft`
+  - `ValidationIssue` (class, line 478) `class ValidationIssue`
+  - `AddonValidationError` (class, line 485) `class AddonValidationError(ValueError)`
+  - `AddonValidator` (class, line 498) `class AddonValidator`
+  - `AddonYamlRenderer` (class, line 801) `class AddonYamlRenderer`
+  - `AddonStore` (class, line 886) `class AddonStore`
+  - `_multi_values` (function, line 1108) `def _multi_values(form, key)`
+  - `_first_value` (function, line 1129) `def _first_value(form, key)`
+  - `_parse_bool` (function, line 1140) `def _parse_bool(value)`
+  - `parse_addon_form` (function, line 1153) `def parse_addon_form(form)`
+  - `_parse_param_rows` (function, line 1192) `def _parse_param_rows(form)`
+  - `live_placeholders` (method, line 395) `def live_placeholders(cls)`
+  - `to_dict` (method, line 436) `def to_dict(self)`
+  - `__init__` (method, line 492) `def __init__(self, issues)`
+  - `__init__` (method, line 505) `def __init__(self, draft, config)`
+  - `validate` (method, line 519) `def validate(self)`
+  - `is_valid` (method, line 533) `def is_valid(self)`
+  - `_check_identity` (method, line 537) `def _check_identity(self)`
+  - `_check_targeting` (method, line 581) `def _check_targeting(self)`
+  - `_check_tool` (method, line 628) `def _check_tool(self)`
+  - `_check_params` (method, line 679) `def _check_params(self)`
+  - `_check_placeholders` (method, line 752) `def _check_placeholders(self, text, field)`
+  - `_is_valid_repo_url` (method, line 792) `def _is_valid_repo_url(value)`
+  - `__init__` (method, line 804) `def __init__(self, config)`
+  - `render` (method, line 812) `def render(self, draft)`
+  - `to_document` (method, line 830) `def to_document(self, draft)`
+  - `_render_tool` (method, line 860) `def _render_tool(self, draft)`
+  - `__init__` (method, line 895) `def __init__(self, config, base_dir)`
+  - `resolve_path` (method, line 910) `def resolve_path(self, name)`
+  - `resolve_existing_path` (method, line 925) `def resolve_existing_path(self, name)`
+  - `_resolve_target` (method, line 947) `def _resolve_target(self, name, pattern)`
+  - `exists` (method, line 969) `def exists(self, name)`
+  - `save` (method, line 980) `def save(self, name, yaml_text)`
+  - `_atomic_write` (method, line 1004) `def _atomic_write(self, target, text)`
+  - `load` (method, line 1034) `def load(self, name)`
+  - `delete` (method, line 1057) `def delete(self, name)`
+  - `list_all` (method, line 1073) `def list_all(self)`
+- Depends on: [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/core/param_registry.py)
+- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyc2/blueprints/addons.py), [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/tests/test_addon_creator.py), [`tests/test_param_registry.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/tests/test_param_registry.py), [`tests/test_php2shell_addon.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/tests/test_php2shell_addon.py), [`tests/test_placeholder_coverage.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/tests/test_placeholder_coverage.py)
 
 ## lazyc2/app_factory.py
 - Doc: Flask application factory for the LazyOwn C2 server.
@@ -69,7 +69,7 @@
   - `_add_security_headers` (function, line 193) `def _add_security_headers(response)`
   - `_FactoryUser` (class, line 143) `class _FactoryUser(UserMixin)`
   - `__init__` (method, line 144) `def __init__(self, data)`
-- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/core/api_authz.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyc2/blueprints/__init__.py), [`lazyc2/blueprints/gym.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyc2/blueprints/gym.py), [`lazyc2/blueprints/loops.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyc2/blueprints/loops.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyc2/blueprints/orchestrator.py), [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyc2/extensions/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/lazyc2/security/services.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/modules/lazy_rbac.py)
+- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/core/api_authz.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyc2/blueprints/__init__.py), [`lazyc2/blueprints/gym.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyc2/blueprints/gym.py), [`lazyc2/blueprints/loops.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyc2/blueprints/loops.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyc2/blueprints/orchestrator.py), [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyc2/extensions/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/lazyc2/security/services.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/modules/lazy_rbac.py)
 
 ## lazyc2/models.py
 - Doc: C2 data models extracted from lazyc2.py.
@@ -78,10 +78,10 @@
 - Symbols:
   - `User` (class, line 16) `class User(UserMixin)`
   - `__init__` (method, line 17) `def __init__(self, user_data)`
-- Depends on: [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/modules/lazy_rbac.py)
+- Depends on: [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/modules/lazy_rbac.py)
 
 ## lazyc2/state.py
 - Doc: Global C2 server state — namespace for shared mutable objects.
 - Layer: utility
 - Language: py
-- Imported by: [`static/js/jquery-3.5.1.slim.min.js`](https://github.com/grisuno/LazyOwn/blob/07f6203c25354ff8db5342fb5619a37e2dd43196/static/js/jquery-3.5.1.slim.min.js)
+- Imported by: [`static/js/jquery-3.5.1.slim.min.js`](https://github.com/grisuno/LazyOwn/blob/53fa09d490364d755e145f9cb952e3b27562d712/static/js/jquery-3.5.1.slim.min.js)
