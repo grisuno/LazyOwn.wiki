@@ -18,7 +18,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_seeds_use_lazy_creds` (method, line 54) `def test_seeds_use_lazy_creds(self, passgen)`
   - `test_export` (method, line 58) `def test_export(self, passgen, tmp_path)`
   - `test_export_empty` (method, line 65) `def test_export_empty(self, passgen, tmp_path)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py)
 
 ## tests/test_lazypoophish.py
 - Doc: Tests for modules.lazypoophish — loop phishing fallback.
@@ -41,7 +41,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `raising` (function, line 63) `def raising()`
   - `fake_shorten` (function, line 89) `def fake_shorten(url, provider)`
   - `forbidden` (function, line 113) `def forbidden()`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py)
 
 ## tests/test_lazyshortener.py
 - Doc: Tests for modules.lazyshortener — keyless URL shortener bridge.
@@ -62,7 +62,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_transport_failure` (method, line 74) `def test_transport_failure(self, shortener, monkeypatch)`
   - `fake_get` (function, line 56) `def fake_get(endpoint, params)`
   - `raising` (function, line 75) `def raising()`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py)
 
 ## tests/test_legacy_shims.py
 - Doc: Legacy shim contract plus referenced-script existence.
@@ -91,7 +91,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_load_from_file` (method, line 99) `def test_load_from_file(self, tmp_path)`
   - `test_load_from_file_missing` (method, line 119) `def test_load_from_file_missing(self, tmp_path)`
   - `test_ingest_all` (method, line 124) `def test_ingest_all(self, tmp_path)`
-- Depends on: [`modules/lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lesson_ingestor.py)
+- Depends on: [`modules/lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lesson_ingestor.py)
 
 ## tests/test_lesson_ingestor_startup.py
 - Doc: Loop-to-loop learning: new campaign lessons feed the RL/MoE once per lesson.
@@ -109,7 +109,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `encode_state` (method, line 28) `def encode_state(self, topic, phase)`
   - `update` (method, line 31) `def update(self)`
   - `save` (method, line 34) `def save(self)`
-- Depends on: [`modules/lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lesson_ingestor.py)
+- Depends on: [`modules/lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lesson_ingestor.py)
 
 ## tests/test_lint_quality.py
 - Doc: Lint quality gate.
@@ -137,7 +137,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_stats_block_counts` (function, line 102) `def test_stats_block_counts()`
   - `test_malformed_host_entry_is_skipped` (function, line 109) `def test_malformed_host_entry_is_skipped()`
   - `test_compromised_states_constant_matches_world_model` (function, line 116) `def test_compromised_states_constant_matches_world_model()`
-- Depends on: [`modules/live_surface.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/live_surface.py)
+- Depends on: [`modules/live_surface.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/live_surface.py)
 
 ## tests/test_llm_adapter_parity.py
 - Doc: Parity contract tests for the self-contained Groq adapter family.
@@ -186,7 +186,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_backend_error_string_not_remembered` (method, line 254) `def test_backend_error_string_not_remembered(self, patched, cfg, monkeypatch)`
   - `test_successful_answer_remembered` (method, line 263) `def test_successful_answer_remembered(self, patched, cfg, monkeypatch)`
   - `test_exported` (method, line 274) `def test_exported(self)`
-- Depends on: [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_adapter.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_factory.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_orchestrator.py), [`modules/llm_prompts.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_prompts.py)
+- Depends on: [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_adapter.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_factory.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_orchestrator.py), [`modules/llm_prompts.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_prompts.py)
 
 ## tests/test_llm_budget.py
 - Doc: Contract tests for the LLM budget cap.
@@ -220,7 +220,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `generate` (method, line 356) `def generate(self, prompt)`
   - `stream_generate` (method, line 359) `def stream_generate(self, prompt)`
   - `complete` (method, line 362) `def complete(self, system, user, max_tokens, temperature)`
-- Depends on: [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/__init__.py), [`core/llm_budget.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/llm_budget.py)
+- Depends on: [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/__init__.py), [`core/llm_budget.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/llm_budget.py)
 
 ## tests/test_llm_contract.py
 - Doc: LLM subsystem contract tests.
@@ -265,7 +265,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_resolve_pooled_key_is_noop_without_a_pool` (function, line 76) `def test_resolve_pooled_key_is_noop_without_a_pool()`
   - `test_resolve_pooled_key_rotates_with_a_pool` (function, line 82) `def test_resolve_pooled_key_rotates_with_a_pool()`
   - `test_note_quota_error_parks_global_key` (function, line 91) `def test_note_quota_error_parks_global_key()`
-- Depends on: [`core/llm_key_pool.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/llm_key_pool.py)
+- Depends on: [`core/llm_key_pool.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/llm_key_pool.py)
 
 ## tests/test_llm_legacy_isolation.py
 - Doc: Watchdog: core must not depend on the retired legacy Groq LLM scripts.
@@ -371,7 +371,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `executor` (function, line 282) `def executor(model_spec, prompt, max_tokens)`
   - `executor` (function, line 302) `def executor(model_spec, prompt, max_tokens)`
   - `_spy` (function, line 786) `def _spy(model_spec, prompt, max_tokens)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py), [`modules/ai_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/ai_fallback.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_loop.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_adapter.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_factory.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_orchestrator.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_pool.py), [`modules/llm_prompts.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_prompts.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py), [`modules/ai_fallback.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/ai_fallback.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_loop.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_adapter.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_factory.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_orchestrator.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_pool.py), [`modules/llm_prompts.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_prompts.py)
 
 ## tests/test_llm_prompts.py
 - Doc: Contract tests for :mod:`modules.llm_prompts`.
@@ -405,7 +405,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_vuln_embeds_payload_rhost` (method, line 150) `def test_vuln_embeds_payload_rhost(self, tmp_path)`
   - `test_kb_domains_are_valid_file_names` (method, line 158) `def test_kb_domains_are_valid_file_names(self)`
   - `test_all_templates_have_registered_kb_domain` (method, line 164) `def test_all_templates_have_registered_kb_domain(self)`
-- Depends on: [`modules/llm_prompts.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_prompts.py)
+- Depends on: [`modules/llm_prompts.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_prompts.py)
 
 ## tests/test_logging_config.py
 - Doc: Tests for ``modules.logging_config`` — resilient file logging.
@@ -417,7 +417,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_writes_normally_when_dir_writable` (method, line 22) `def test_writes_normally_when_dir_writable(self, tmp_path)`
   - `test_detaches_silently_when_file_unwritable` (method, line 32) `def test_detaches_silently_when_file_unwritable(self, tmp_path, capsys)`
   - `test_rotating_file_is_exposed` (method, line 47) `def test_rotating_file_is_exposed(self)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/logging_config.py)
+- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/logging_config.py)
 
 ## tests/test_loop_ai_bridge.py
 - Doc: Loop AI-stack bridge: event bus, oracle, MoE/RL and SWAN wiring.
@@ -459,7 +459,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `encode_state` (method, line 183) `def encode_state(self, task_type, phase, ema)`
   - `update` (method, line 186) `def update(self, state, action, reward, next_state, candidates, detection_prob)`
   - `q_values_for_state` (method, line 192) `def q_values_for_state(self, state, candidates)`
-- Depends on: [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/detection_oracle.py), [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/event_bus.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_loop.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_factory.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/loop_ai_bridge.py)
+- Depends on: [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/detection_oracle.py), [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/event_bus.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_loop.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_factory.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/loop_ai_bridge.py)
 
 ## tests/test_loop_audit.py
 - Doc: Loop audit trail: timeline events, step context and rendering.
@@ -478,7 +478,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_list_runs_summarizes` (function, line 145) `def test_list_runs_summarizes(audit_dir)`
   - `test_render_summary_empty` (function, line 166) `def test_render_summary_empty(audit_dir)`
   - `test_cap_trims_oldest` (function, line 172) `def test_cap_trims_oldest(audit_dir, monkeypatch)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py)
 
 ## tests/test_loop_audit_feedback.py
 - Doc: Traceability feeds the process: repeatedly gate-blocked verbs become vetoes.
@@ -491,7 +491,7 @@ Previous: [KB_tests_p16.md](Agent-KB_tests_p16)
   - `test_blocked_verbs_threshold_respected` (function, line 45) `def test_blocked_verbs_threshold_respected(audit)`
   - `test_blocked_verbs_empty_for_unknown_task` (function, line 51) `def test_blocked_verbs_empty_for_unknown_task(audit)`
   - `test_blocked_verbs_ignores_executed_commands` (function, line 55) `def test_blocked_verbs_ignores_executed_commands(audit)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py)
 
 
 Next: [KB_tests_p18.md](Agent-KB_tests_p18)

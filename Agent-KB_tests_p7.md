@@ -97,7 +97,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_collab_join_uses_c2_port` (method, line 489) `def test_collab_join_uses_c2_port(self, command_src)`
   - `test_collab_join_prints_ui_url` (method, line 492) `def test_collab_join_prints_ui_url(self, command_src)`
   - `test_collab_join_has_docstring` (method, line 495) `def test_collab_join_has_docstring(self, command_src)`
-- Depends on: [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/collab_bp.py)
+- Depends on: [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/collab_bp.py)
 
 ## tests/test_command_allowlist.py
 - Doc: TDD tests for the command allowlist contract.
@@ -118,7 +118,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_uppercase_token_matches` (method, line 95) `def test_uppercase_token_matches(self)`
   - `test_audit_log_appends_jsonl` (method, line 104) `def test_audit_log_appends_jsonl(self, tmp_path)`
   - `test_audit_log_disabled_is_noop` (method, line 116) `def test_audit_log_disabled_is_noop(self, tmp_path)`
-- Depends on: [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/lazyc2/security/command_allowlist.py)
+- Depends on: [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/security/command_allowlist.py)
 
 ## tests/test_command_allowlist_behavior.py
 - Doc: BDD behavior scenarios for the command allowlist contract.
@@ -128,7 +128,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_given_allowlisted_ping_when_checked_then_allowed` (function, line 11) `def test_given_allowlisted_ping_when_checked_then_allowed()`
   - `test_given_rm_when_checked_then_denied` (function, line 18) `def test_given_rm_when_checked_then_denied()`
   - `test_given_injection_when_checked_then_denied` (function, line 26) `def test_given_injection_when_checked_then_denied(tmp_path)`
-- Depends on: [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/lazyc2/security/command_allowlist.py)
+- Depends on: [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/security/command_allowlist.py)
 
 ## tests/test_command_chain.py
 - Doc: Tests for cli/command_chain.py.
@@ -156,7 +156,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `unexplored_addons` (method, line 61) `def unexplored_addons(self, target)`
   - `unexplored_tools` (method, line 64) `def unexplored_tools(self, target)`
   - `history` (method, line 67) `def history(self)`
-- Depends on: [`cli/command_chain.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/command_chain.py), [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/exploration.py)
+- Depends on: [`cli/command_chain.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/command_chain.py), [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/exploration.py)
 
 ## tests/test_command_chaining.py
 - Doc: Tests for the extracted command-chaining mixin.
@@ -173,7 +173,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `perror` (method, line 20) `def perror(self)`
   - `get_command_func` (method, line 23) `def get_command_func(self, name)`
   - `onecmd_plus_hooks` (method, line 26) `def onecmd_plus_hooks(self, part, add_to_history, raise_keyboard_interrupt)`
-- Depends on: [`cli/command_chaining.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/command_chaining.py)
+- Depends on: [`cli/command_chaining.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/command_chaining.py)
 
 ## tests/test_command_control_agent.py
 - Doc: Agent flavour selection and agent-staging regression tests.
@@ -192,7 +192,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_agent_scripts_derived_from_current_run` (method, line 64) `def test_agent_scripts_derived_from_current_run(self)`
   - `test_stale_glob_counting_removed` (method, line 70) `def test_stale_glob_counting_removed(self)`
   - `test_atomic_agent_extension_from_latest_script` (method, line 76) `def test_atomic_agent_extension_from_latest_script(self)`
-- Depends on: [`cli/commands/command_and_control.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/commands/command_and_control.py)
+- Depends on: [`cli/commands/command_and_control.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/commands/command_and_control.py)
 
 ## tests/test_command_form.py
 - Doc: Tests for cli/command_form.py.
@@ -212,7 +212,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_launch_form_runner_returns_state` (function, line 147) `def test_launch_form_runner_returns_state()`
   - `test_build_state_loads_from_default_index` (function, line 162) `def test_build_state_loads_from_default_index(monkeypatch)`
   - `runner` (function, line 151) `def runner(context)`
-- Depends on: [`cli/command_form.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/command_form.py)
+- Depends on: [`cli/command_form.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/command_form.py)
 
 ## tests/test_command_namespace_uniqueness.py
 - Doc: Cross-CommandSet command-name uniqueness contract.  cmd2 refuses to register a second...
@@ -466,7 +466,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `test_enrichment_returns_entry_when_both_modules_missing` (method, line 2251) `def test_enrichment_returns_entry_when_both_modules_missing(self, monkeypatch)`
   - `test_enrichment_passes_through_none` (method, line 2269) `def test_enrichment_passes_through_none(self)`
   - `blocking_import` (function, line 2259) `def blocking_import(name)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/__init__.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/palette_command.py), [`cli/palette_graph.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/palette_graph.py), [`cli/palette_telemetry.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/palette_telemetry.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/__init__.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/palette_command.py), [`cli/palette_graph.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/palette_graph.py), [`cli/palette_telemetry.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/palette_telemetry.py)
 
 ## tests/test_command_registration.py
 - Doc: Tests for the extracted command-registration mixin.
@@ -483,7 +483,7 @@ Previous: [KB_tests_p6.md](Agent-KB_tests_p6)
   - `onecmd` (method, line 23) `def onecmd(self, line)`
   - `display_toastr` (method, line 26) `def display_toastr(self, message, type)`
   - `do_adversary_yaml` (method, line 29) `def do_adversary_yaml(self, line)`
-- Depends on: [`cli/command_registration.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/command_registration.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/utils.py)
+- Depends on: [`cli/command_registration.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/command_registration.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/utils.py)
 
 
 Next: [KB_tests_p8.md](Agent-KB_tests_p8)

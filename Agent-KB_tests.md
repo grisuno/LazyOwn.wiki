@@ -27,7 +27,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `healthy` (method, line 180) `def healthy(self, name)`
   - `report_failure` (method, line 183) `def report_failure(self, name, reason)`
   - `report_success` (method, line 186) `def report_success(self, name)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/config.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py), [`modules/browser_sync.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/browser_sync.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/db.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/guardrails/harness.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_agent.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_bridge.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_loop.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_factory.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_pool.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/loop/__init__.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/loop_ai_bridge.py), [`modules/sinks/findings.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/sinks/findings.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/world_model.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/config.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py), [`modules/browser_sync.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/browser_sync.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/db.py), [`modules/guardrails/harness.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/guardrails/harness.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_agent.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_bridge.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_loop.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_factory.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_pool.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/loop/__init__.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/loop_ai_bridge.py), [`modules/sinks/findings.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/sinks/findings.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/world_model.py)
 
 ## tests/integration_autonomous_flow.py
 - Doc: test_autonomous_flow_integration: Simulates a simplified autonomous flow to verify module...
@@ -35,7 +35,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
 - Language: py
 - Symbols:
   - `test_autonomous_flow_integration` (function, line 15) `def test_autonomous_flow_integration()`
-- Depends on: [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/moe_router.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/obs_parser.py), [`modules/session_rag.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/session_rag.py)
+- Depends on: [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/moe_router.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/obs_parser.py), [`modules/session_rag.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/session_rag.py)
 
 ## tests/mutation_common.py
 - Doc: Shared driver for curated mutation runners.
@@ -148,7 +148,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_replan_command_no_plan` (method, line 940) `def test_replan_command_no_plan(self, tmp_path, capsys)`
   - `test_no_subcommand_returns_nonzero` (method, line 954) `def test_no_subcommand_returns_nonzero(self, tmp_path)`
   - `test_reflect_command_no_plan` (method, line 960) `def test_reflect_command_no_plan(self, tmp_path, capsys)`
-- Depends on: [`skills/aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/skills/aci_planner.py)
+- Depends on: [`skills/aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/aci_planner.py)
 
 ## tests/test_ad_lab_gym.py
 - Doc: Contract tests for the AD lab gym (Docker Samba DC) matrix and capture.
@@ -180,7 +180,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `fake_docker2` (function, line 148) `def fake_docker2()`
   - `fake_docker` (function, line 164) `def fake_docker()`
   - `fake_docker2` (function, line 171) `def fake_docker2()`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py)
 
 ## tests/test_addon_creator.py
 - Doc: Tests for the LazyAddon creator contract and C2 blueprint.
@@ -273,7 +273,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_creator_template_has_help_affordances` (method, line 808) `def test_creator_template_has_help_affordances(self)`
   - `test_creator_template_forbids_emojis_and_console_spam` (method, line 816) `def test_creator_template_forbids_emojis_and_console_spam(self)`
   - `test_tools_creator_template_has_no_broken_js` (method, line 821) `def test_tools_creator_template_has_no_broken_js(self)`
-- Depends on: [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/lazyc2/addon_creator.py), [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/lazyc2/blueprints/addons.py)
+- Depends on: [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/addon_creator.py), [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/blueprints/addons.py)
 
 ## tests/test_addon_updater.py
 - Doc: Lazyaddon update BDD contract: opt-in, path-safe, dirty-tree aware.
@@ -293,7 +293,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_dirty_worktree_is_skipped` (function, line 127) `def test_dirty_worktree_is_skipped(tmp_path)`
   - `test_update_all_audits_summary` (function, line 137) `def test_update_all_audits_summary(tmp_path)`
   - `test_unknown_addon_fails` (function, line 149) `def test_unknown_addon_fails(tmp_path)`
-- Depends on: [`modules/addon_updater.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/addon_updater.py)
+- Depends on: [`modules/addon_updater.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/addon_updater.py)
 
 ## tests/test_aes_key_propagation.py
 - Doc: TDD tests for the AES key resolution contract.
@@ -312,7 +312,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_generated_key_is_persisted` (method, line 75) `def test_generated_key_is_persisted(self, tmp_path)`
   - `test_config_has_aes_key_attribute` (method, line 86) `def test_config_has_aes_key_attribute(self)`
   - `test_config_exposes_params_dict` (method, line 91) `def test_config_exposes_params_dict(self)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/config.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/config.py)
 
 ## tests/test_ai_commands_llm.py
 - Doc: Behavioural tests for the resurrected ``ask``/``groq`` commands.
@@ -337,7 +337,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `complete` (method, line 72) `def complete(self, system, user)`
   - `complete` (method, line 94) `def complete(self, system, user)`
   - `complete` (method, line 107) `def complete(self, system, user)`
-- Depends on: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/commands/ai.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/llm_factory.py)
+- Depends on: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/commands/ai.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/llm_factory.py)
 
 ## tests/test_api_authz.py
 - Doc: Tests for ``core.api_authz`` — tenant-bound API authorization.
@@ -392,7 +392,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `secure` (function, line 313) `def secure()`
   - `g_check` (function, line 318) `def g_check()`
   - `admin_only` (function, line 328) `def admin_only()`
-- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/api_authz.py)
+- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/api_authz.py)
 
 ## tests/test_api_key_resolution.py
 - Doc: API-key resolution contract tests.
@@ -408,7 +408,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_single_brace_substitution` (method, line 47) `def test_single_brace_substitution(self)`
   - `test_mixed_braces_in_one_command` (method, line 56) `def test_mixed_braces_in_one_command(self)`
   - `test_missing_key_left_intact` (method, line 63) `def test_missing_key_left_intact(self)`
-- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/utils.py)
+- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/utils.py)
 
 ## tests/test_api_v1.py
 - Doc: Integration tests for the versioned C2 REST API (``/api/v1``).
@@ -428,7 +428,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_webhook_crud` (function, line 109) `def test_webhook_crud(api_client)`
   - `test_webhook_rejects_bad_url` (function, line 126) `def test_webhook_rejects_bad_url(api_client)`
   - `test_mutating_endpoints_require_auth` (function, line 134) `def test_mutating_endpoints_require_auth(api_client)`
-- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/api_authz.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/lazyc2/blueprints/api_v1.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/beacon_history.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/db.py)
+- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/api_authz.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/blueprints/api_v1.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/beacon_history.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/db.py)
 
 ## tests/test_apt_chain_admin.py
 - Doc: apt_chain admin & run options BDD contract.
@@ -465,7 +465,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `__init__` (method, line 295) `def __init__(self)`
   - `parse_all` (method, line 299) `def parse_all()`
   - `get_host` (method, line 304) `def get_host(host)`
-- Depends on: [`cli/apt_chain_support.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/apt_chain_support.py), [`cli/commands/command_and_control.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/commands/command_and_control.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/chain_registry.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/chain_state.py), [`modules/chain_tokens.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/chain_tokens.py)
+- Depends on: [`cli/apt_chain_support.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/apt_chain_support.py), [`cli/commands/command_and_control.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/commands/command_and_control.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/chain_registry.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/chain_state.py), [`modules/chain_tokens.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/chain_tokens.py)
 
 ## tests/test_apt_chain_integration.py
 - Doc: BDD integration: apt_chain runs real cmd2 verbs, raw commands and shell.
@@ -478,7 +478,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `do_atomic_shell` (method, line 22) `def do_atomic_shell(self, line)`
   - `__init__` (method, line 31) `def __init__(self)`
   - `do_assign` (method, line 37) `def do_assign(self, line)`
-- Depends on: [`cli/commands/command_and_control.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/commands/command_and_control.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/chain_registry.py)
+- Depends on: [`cli/commands/command_and_control.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/commands/command_and_control.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/chain_registry.py)
 
 ## tests/test_askpass.py
 - Doc: Tests for the graphical sudo askpass helpers.
@@ -490,7 +490,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_create_zenity_askpass_writes_helper` (function, line 26) `def test_create_zenity_askpass_writes_helper(monkeypatch, tmp_path)`
   - `test_sudo_graphical_requested_defaults_on` (function, line 38) `def test_sudo_graphical_requested_defaults_on(monkeypatch)`
   - `test_sudo_graphical_requested_off_in_autonomous_loop` (function, line 45) `def test_sudo_graphical_requested_off_in_autonomous_loop(monkeypatch)`
-- Depends on: [`modules/askpass.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/askpass.py)
+- Depends on: [`modules/askpass.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/askpass.py)
 
 
 Next: [KB_tests_p2.md](Agent-KB_tests_p2)

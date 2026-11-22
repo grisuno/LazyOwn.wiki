@@ -69,7 +69,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_snapshot_shape` (method, line 260) `def test_snapshot_shape(self, checkpoint)`
   - `fake_scan` (function, line 193) `def fake_scan(chains_dir)`
   - `capture` (function, line 208) `def capture(command)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/chain_state.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/utils.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/chain_state.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/utils.py)
 
 ## tests/test_rl_trainer_singleton_contract.py
 - Doc: Watchdog: the RL trainer and MoE router are single shared singletons.
@@ -89,7 +89,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_glyphs_unicode_on_utf8` (function, line 32) `def test_glyphs_unicode_on_utf8(monkeypatch, capsys)`
   - `test_console_never_forces_color` (function, line 41) `def test_console_never_forces_color()`
   - `test_panel_box_ascii_fallback` (function, line 52) `def test_panel_box_ascii_fallback(monkeypatch)`
-- Depends on: [`core/safe_console.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/safe_console.py)
+- Depends on: [`core/safe_console.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/safe_console.py)
 
 ## tests/test_safe_subprocess.py
 - Doc: TDD tests for the safe subprocess runner contract.
@@ -107,7 +107,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_allowed_is_audited` (method, line 84) `def test_allowed_is_audited(self, tmp_path)`
   - `test_empty_reason_rejected` (method, line 94) `def test_empty_reason_rejected(self)`
   - `test_failed_command_returns_nonzero` (method, line 99) `def test_failed_command_returns_nonzero(self)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/safe_subprocess.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/safe_subprocess.py)
 
 ## tests/test_safe_subprocess_behavior.py
 - Doc: BDD behavior scenarios for the safe subprocess contract.
@@ -117,7 +117,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_given_argv_when_run_then_executes_without_audit` (function, line 12) `def test_given_argv_when_run_then_executes_without_audit(tmp_path)`
   - `test_given_shell_without_allow_when_called_then_denied` (function, line 22) `def test_given_shell_without_allow_when_called_then_denied(tmp_path)`
   - `test_given_shell_with_allow_and_reason_when_called_then_executes` (function, line 36) `def test_given_shell_with_allow_and_reason_when_called_then_executes(tmp_path)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/safe_subprocess.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/safe_subprocess.py)
 
 ## tests/test_safety_gates.py
 - Doc: BDD scoped tests for safety gates C01-C03.
@@ -132,7 +132,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_c02_path_traversal_blocked` (function, line 67) `def test_c02_path_traversal_blocked(tmp_path)`
   - `test_c03_put_get_and_gc` (function, line 78) `def test_c03_put_get_and_gc(tmp_path)`
   - `test_c03_tamper_detected` (function, line 100) `def test_c03_tamper_detected(tmp_path)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/evidence.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/intercept.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/traffic_recorder.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/evidence.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/intercept.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/traffic_recorder.py)
 
 ## tests/test_scan_brief.py
 - Doc: Tests for the loop scan-reuse layer and the nmap scan brief module.
@@ -147,7 +147,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_brief_built_from_scan` (function, line 72) `def test_brief_built_from_scan(scan_xml, temp_sessions)`
   - `test_brief_write_and_reload` (function, line 87) `def test_brief_write_and_reload(scan_xml, temp_sessions)`
   - `test_brief_degrades_without_scan` (function, line 97) `def test_brief_degrades_without_scan(temp_sessions)`
-- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_loop.py), [`modules/scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/scan_brief.py)
+- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_loop.py), [`modules/scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/scan_brief.py)
 
 ## tests/test_scope_bound_auto_gate.py
 - Doc: tests/test_scope_bound_auto_gate.py  Coverage for the fully autonomous engage mode ("real auto...
@@ -191,7 +191,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `run` (method, line 197) `def run(self)`
   - `__init__` (method, line 212) `def __init__(self, target, max_switches_per_step, approval_gate)`
   - `run` (method, line 216) `def run(self)`
-- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/skills/lazyown_policy.py)
+- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/lazyown_policy.py)
 
 ## tests/test_scope_deny_priority.py
 - Doc: Tests for scope denylist priority (engine lab scope + CLI guard).
@@ -209,7 +209,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_deny_blocks_even_warn` (method, line 59) `def test_deny_blocks_even_warn(self, guard_module)`
   - `test_deny_outside_allow_equal` (method, line 66) `def test_deny_outside_allow_equal(self, guard_module)`
   - `test_deny_spares_off_command` (method, line 72) `def test_deny_spares_off_command(self, guard_module)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/__init__.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/__init__.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/__init__.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/__init__.py)
 
 ## tests/test_scope_guard.py
 - Doc: Test suite for cli/scope_guard.py.
@@ -262,7 +262,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_exempt_set_covers_offensive_operational_surfaces` (method, line 203) `def test_exempt_set_covers_offensive_operational_surfaces(self)`
   - `test_categories_exist_in_utils` (method, line 213) `def test_categories_exist_in_utils(self)`
   - `boom` (function, line 180) `def boom(_name)`
-- Depends on: [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/scope_guard.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/utils.py)
+- Depends on: [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/scope_guard.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/utils.py)
 
 ## tests/test_scope_guard_integration.py
 - Doc: Integration tests for the scope guard wired into LazyOwnShell.
@@ -299,7 +299,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_default_classification_kept_without_force` (method, line 215) `def test_default_classification_kept_without_force(self)`
   - `_do_offensive` (function, line 144) `def _do_offensive()`
   - `_do_benign` (function, line 147) `def _do_benign()`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/console.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/lazyown.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/console.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyown.py)
 
 ## tests/test_sdk_facade.py
 - Doc: Behaviour tests for the LazyOwn programmatic SDK facade.
@@ -321,7 +321,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `fake_runner` (function, line 80) `def fake_runner(command, timeout)`
   - `enforcing` (function, line 94) `def enforcing(command, target)`
   - `fake_runner` (function, line 111) `def fake_runner(command, timeout)`
-- Depends on: [`sdk/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/sdk/__init__.py)
+- Depends on: [`sdk/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/sdk/__init__.py)
 
 ## tests/test_security_alerts_fix.py
 - Doc: Regression tests for CodeQL alerts #941-#972 (SSRF, TLS, clear-text, ReDoS, paths).
@@ -352,7 +352,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `FakeSock` (class, line 82) `class FakeSock`
   - `fake_create_connection` (function, line 86) `def fake_create_connection(address, timeout)`
   - `close` (method, line 83) `def close(self)`
-- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/hardening.py), [`modules/domain_dominance.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/domain_dominance.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_loop.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_proxy.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/skills/claude_md_orchestrator/validators.py)
+- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/hardening.py), [`modules/domain_dominance.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/domain_dominance.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_loop.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_proxy.py), [`skills/claude_md_orchestrator/validators.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/claude_md_orchestrator/validators.py)
 
 ## tests/test_security_codeql_batch.py
 - Doc: SDD regression tests for the CodeQL security batch.
@@ -396,7 +396,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_no_mega_range_in_source` (method, line 368) `def test_no_mega_range_in_source(self)`
   - `_boom` (function, line 317) `def _boom()`
   - `_boom` (function, line 347) `def _boom()`
-- Depends on: [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/defaults.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/logging.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/lazyc2/blueprints/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_loop.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_mentions.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/lazy_proxy.py), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/notify.py), [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/skills/claude_md_orchestrator/__init__.py)
+- Depends on: [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/defaults.py), [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/logging.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/blueprints/__init__.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_loop.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_mentions.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_proxy.py), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/notify.py), [`skills/claude_md_orchestrator/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/claude_md_orchestrator/__init__.py)
 
 ## tests/test_security_hardening.py
 - Doc: SDD+TDD+BDD tests for security hardening contracts.
@@ -439,7 +439,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_openssl_conf_uses_setdefault` (method, line 361) `def test_openssl_conf_uses_setdefault(self)`
   - `test_check_auth_returns_false_for_wrong_credentials` (method, line 380) `def test_check_auth_returns_false_for_wrong_credentials(self)`
   - `test_hmac_module_imported_in_lazyc2` (method, line 390) `def test_hmac_module_imported_in_lazyc2(self)`
-- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/safe_subprocess.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/modules/db.py)
+- Depends on: [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/safe_subprocess.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/db.py)
 
 ## tests/test_security_hardening_v2.py
 - Doc: SDD+TDD+BDD tests for security hardening batch v2.

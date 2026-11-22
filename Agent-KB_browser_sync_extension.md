@@ -11,7 +11,7 @@
   - `collectProfile` (function, line 68)
   - `syncNow` (function, line 94)
   - `armAlarm` (function, line 123)
-- Imported by: [`core/scheduler.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/scheduler.py)
+- Imported by: [`core/scheduler.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/scheduler.py)
 
 ## browser_sync_extension/popup.js
 - Layer: infrastructure

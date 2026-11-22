@@ -65,7 +65,7 @@
   - `main` (function, line 229) `def main(argv)`
   - `__post_init__` (method, line 53) `def __post_init__(self)`
   - `_resolve` (method, line 58) `def _resolve(self, path)`
-- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/tests/test_contract_manifest.py)
+- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/tests/test_contract_manifest.py)
 
 ## scripts/dirtyinit_drive.sh
 - Doc: operator-side driver for the DirtyInit Android root chain.
@@ -136,7 +136,7 @@
   - `category_id` (method, line 192) `def category_id(self)`
   - `post` (method, line 206) `def post(self, title, body)`
   - `entries` (method, line 223) `def entries(self, limit)`
-- Imported by: [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/tests/test_journal.py)
+- Imported by: [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/tests/test_journal.py)
 
 ## scripts/lazy_hermes_ask.sh
 - Doc: — detached Hermes task runner for LazyOwn.
@@ -173,7 +173,7 @@
   - `patch_opencode` (function, line 46) `def patch_opencode(set_default, host)`
   - `patch_hermes` (function, line 93) `def patch_hermes(host)`
   - `main` (function, line 150) `def main(argv)`
-- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/skills/mcp_tools/opencode_config.py)
+- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/mcp_tools/opencode_config.py)
 
 ## scripts/mcp_call.py
 - Doc: Call one LazyOwn MCP tool over stdio and print its text content.

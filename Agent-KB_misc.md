@@ -1,15 +1,5 @@
 # Subsystem: misc
 
-## 2026-11-22_020411/jquery-1.11.3.min.js
-- Doc: ! jQuery v1.11.3 | (c) 2005, 2015 jQuery Foundation, Inc. | jquery.org/license
-- Layer: utility
-- Language: js
-- Symbols:
-  - `s` (function, line 2)
-  - `c` (function, line 4)
-  - `d` (function, line 5)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/style.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/lazyown-docker/init.sh)
-
 ## external/install_external.sh
 - Doc: Nombre del script: download_resources.sh Autor: Gris Iscomeback Correo electrónico...
 - Layer: utility
@@ -64,4 +54,4 @@
   - `drawPrompt` (method, line 146)
   - `draw` (method, line 152)
   - `dispose` (method, line 206)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/assign.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/prompt.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/cli/assign.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/prompt.py)
