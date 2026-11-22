@@ -135,27 +135,6 @@
 - Symbols:
   - `parse_nmap_with_xmlstarlet` (function, line 1)
 
-## plugins/run_nuclei_on_nmap_files.lua
-- Layer: infrastructure
-- Language: lua
-- Symbols:
-  - `run_nuclei_on_nmap_files` (function, line 1)
-
-## plugins/run_python_rev_c2.lua
-- Layer: infrastructure
-- Language: lua
-- Symbols:
-  - `run_python_rev_c2` (function, line 2)
-
-## plugins/rundll32_sct_from_url.lua
-- Layer: infrastructure
-- Language: lua
-- Symbols:
-  - `write_file` (function, line 4)
-  - `read_file` (function, line 12)
-  - `base64_encode` (function, line 22)
-  - `generate_sct` (function, line 58)
-
 ## plugins/validate_shellcode.lua
 - Layer: infrastructure
 - Language: lua

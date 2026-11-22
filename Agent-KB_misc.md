@@ -1,11 +1,6 @@
 # Subsystem: misc
 
-## .claude/skills/run-lazyown/driver.sh
-- Doc: Build and drive LazyOwn inside its Docker sandbox (Debian container).
-- Layer: infrastructure
-- Language: sh
-
-## 2026-11-19_154944/jquery-1.11.3.min.js
+## 2026-11-22_020411/jquery-1.11.3.min.js
 - Doc: ! jQuery v1.11.3 | (c) 2005, 2015 jQuery Foundation, Inc. | jquery.org/license
 - Layer: utility
 - Language: js
@@ -13,45 +8,7 @@
   - `s` (function, line 2)
   - `c` (function, line 4)
   - `d` (function, line 5)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/style.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/lazyown-docker/init.sh), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/poc_tui/run.py)
-
-## 2026-11-19_162254/jquery-1.11.3.min.js
-- Doc: ! jQuery v1.11.3 | (c) 2005, 2015 jQuery Foundation, Inc. | jquery.org/license
-- Layer: utility
-- Language: js
-- Symbols:
-  - `s` (function, line 2)
-  - `c` (function, line 4)
-  - `d` (function, line 5)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/style.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/lazyown-docker/init.sh), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/poc_tui/run.py)
-
-## 2026-11-19_164345/jquery-1.11.3.min.js
-- Doc: ! jQuery v1.11.3 | (c) 2005, 2015 jQuery Foundation, Inc. | jquery.org/license
-- Layer: utility
-- Language: js
-- Symbols:
-  - `s` (function, line 2)
-  - `c` (function, line 4)
-  - `d` (function, line 5)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/style.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/lazyown-docker/init.sh), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/poc_tui/run.py)
-
-## 2026-11-19_170839/jquery-1.11.3.min.js
-- Doc: ! jQuery v1.11.3 | (c) 2005, 2015 jQuery Foundation, Inc. | jquery.org/license
-- Layer: utility
-- Language: js
-- Symbols:
-  - `s` (function, line 2)
-  - `c` (function, line 4)
-  - `d` (function, line 5)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/style.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/lazyown-docker/init.sh), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/poc_tui/run.py)
-
-## deploy/range/ad-mini/traffic-gen.py
-- Doc: Fake network traffic generator for the AD mini range.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_probe` (function, line 21) `def _probe(host, port)`
-  - `main` (function, line 35) `def main()`
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/style.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/lazyown-docker/init.sh)
 
 ## external/install_external.sh
 - Doc: Nombre del script: download_resources.sh Autor: Gris Iscomeback Correo electrónico...
@@ -107,4 +64,4 @@
   - `drawPrompt` (method, line 146)
   - `draw` (method, line 152)
   - `dispose` (method, line 206)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/cli/assign.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/core/prompt.py), [`poc_tui/run.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/poc_tui/run.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/cli/assign.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/core/prompt.py)

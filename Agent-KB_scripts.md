@@ -65,7 +65,7 @@
   - `main` (function, line 229) `def main(argv)`
   - `__post_init__` (method, line 53) `def __post_init__(self)`
   - `_resolve` (method, line 58) `def _resolve(self, path)`
-- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/tests/test_contract_manifest.py)
+- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/tests/test_contract_manifest.py)
 
 ## scripts/dirtyinit_drive.sh
 - Doc: operator-side driver for the DirtyInit Android root chain.
@@ -101,6 +101,11 @@
   - `do_help` (function, line 525)
   - `main` (function, line 529)
 
+## scripts/docker_escape.sh
+- Doc: docker.sock escape: privileged container with host root bind mount.
+- Layer: utility
+- Language: sh
+
 ## scripts/generate_sbom.py
 - Doc: Generate a minimal CycloneDX SBOM from the pinned requirements files.
 - Layer: utility
@@ -131,7 +136,7 @@
   - `category_id` (method, line 192) `def category_id(self)`
   - `post` (method, line 206) `def post(self, title, body)`
   - `entries` (method, line 223) `def entries(self, limit)`
-- Imported by: [`scripts/read_journal.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/scripts/read_journal.py), [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/tests/test_journal.py)
+- Imported by: [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/tests/test_journal.py)
 
 ## scripts/lazy_hermes_ask.sh
 - Doc: — detached Hermes task runner for LazyOwn.
@@ -168,7 +173,7 @@
   - `patch_opencode` (function, line 46) `def patch_opencode(set_default, host)`
   - `patch_hermes` (function, line 93) `def patch_hermes(host)`
   - `main` (function, line 150) `def main(argv)`
-- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/skills/mcp_tools/opencode_config.py)
+- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/f4f18d885baee22e93df4d09da1316a0dc068ba9/skills/mcp_tools/opencode_config.py)
 
 ## scripts/mcp_call.py
 - Doc: Call one LazyOwn MCP tool over stdio and print its text content.
@@ -227,15 +232,6 @@
   - `write_sidebar` (function, line 188)
   - `write_footer` (function, line 207)
 
-## scripts/read_journal.py
-- Doc: Print the recent engineering journal before a change is written.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_build_parser` (function, line 19) `def _build_parser()`
-  - `main` (function, line 29) `def main(argv)`
-- Depends on: [`scripts/journal.py`](https://github.com/grisuno/LazyOwn/blob/77ea5bf94ff881ac827386d4fc51727831bf4f6d/scripts/journal.py)
-
 ## scripts/setup_hermes_mcp.sh
 - Doc: — register LazyOwn MCP server in Hermes Agent config Usage: bash scripts/setup_hermes_mcp.sh...
 - Layer: infrastructure
@@ -253,12 +249,12 @@
 - Layer: utility
 - Language: py
 - Symbols:
-  - `canonical_command_count` (function, line 87) `def canonical_command_count(root)`
-  - `project_version` (function, line 100) `def project_version(root)`
-  - `measure_stats` (function, line 109) `def measure_stats(root)`
-  - `render` (function, line 136) `def render(template, stats)`
-  - `sync` (function, line 141) `def sync(check, stats, root)`
-  - `main` (function, line 165) `def main()`
+  - `canonical_command_count` (function, line 93) `def canonical_command_count(root)`
+  - `project_version` (function, line 106) `def project_version(root)`
+  - `measure_stats` (function, line 115) `def measure_stats(root)`
+  - `render` (function, line 147) `def render(template, stats)`
+  - `sync` (function, line 152) `def sync(check, stats, root)`
+  - `main` (function, line 176) `def main()`
 
 ## scripts/test_bdd.sh
 - Doc: Behavior-driven (BDD) suite gate for LazyOwn.
