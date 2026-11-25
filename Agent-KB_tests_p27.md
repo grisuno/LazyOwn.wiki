@@ -17,7 +17,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_default_selectors_contains_chain` (function, line 98) `def test_default_selectors_contains_chain()`
   - `_Empty` (class, line 85) `class _Empty`
   - `suggest` (method, line 86) `def suggest(self)`
-- Depends on: [`modules/chain_match.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_match.py), [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazyown_bridge.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/base.py), [`modules/selection/chain.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/chain.py), [`modules/selection/parquet.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/parquet.py)
+- Depends on: [`modules/chain_match.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_match.py), [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazyown_bridge.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/base.py), [`modules/selection/chain.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/chain.py), [`modules/selection/parquet.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/parquet.py)
 
 ## tests/test_selectors_capabilities.py
 - Doc: Capability selector contracts: playbook, adversary and atomic strategies.
@@ -36,7 +36,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_cred_spray_fires_with_creds_and_service` (function, line 98) `def test_cred_spray_fires_with_creds_and_service()`
   - `test_cred_spray_abstains_without_creds` (function, line 109) `def test_cred_spray_abstains_without_creds()`
   - `test_default_selectors_respects_orchestrator_toggle` (function, line 117) `def test_default_selectors_respects_orchestrator_toggle(monkeypatch)`
-- Depends on: [`modules/apt_playbooks.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/apt_playbooks.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_registry.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/orchestrator_config.py), [`modules/selection/adversary.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/adversary.py), [`modules/selection/atomic.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/atomic.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/base.py), [`modules/selection/cred_spray.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/cred_spray.py), [`modules/selection/playbook.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/playbook.py)
+- Depends on: [`modules/apt_playbooks.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/apt_playbooks.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_registry.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/orchestrator_config.py), [`modules/selection/adversary.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/adversary.py), [`modules/selection/atomic.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/atomic.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/base.py), [`modules/selection/cred_spray.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/cred_spray.py), [`modules/selection/playbook.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/playbook.py)
 
 ## tests/test_session_brief.py
 - Doc: BDD tests for the consolidated session-start brief.
@@ -49,7 +49,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_brief_never_raises_on_empty_stores` (function, line 62) `def test_brief_never_raises_on_empty_stores(tmp_path, monkeypatch)`
   - `test_brief_shows_newest_task` (function, line 74) `def test_brief_shows_newest_task(sandbox)`
   - `test_console_brief_respects_hints_off` (function, line 85) `def test_console_brief_respects_hints_off(tmp_path, monkeypatch)`
-- Depends on: [`cli/session_brief.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/session_brief.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/console.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/__init__.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_loop.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/verb_catalog.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/world_model.py)
+- Depends on: [`cli/session_brief.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/session_brief.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/console.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/__init__.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazy_loop.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/verb_catalog.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/world_model.py)
 
 ## tests/test_session_index.py
 - Doc: Contract tests for the Campaign Explorer (SessionIndex + C2 blueprint).
@@ -77,7 +77,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `_auto_login` (function, line 261) `def _auto_login()`
   - `login` (function, line 359) `def login()`
   - `get_id` (method, line 257) `def get_id(self)`
-- Depends on: [`lazyc2/blueprints/campaign.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/blueprints/campaign.py), [`modules/session_index.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/session_index.py)
+- Depends on: [`lazyc2/blueprints/campaign.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/blueprints/campaign.py), [`modules/session_index.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/session_index.py)
 
 ## tests/test_session_lifecycle.py
 - Doc: Tests for the extracted session crypto + lifecycle mixin.
@@ -99,7 +99,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `decrypt_session` (method, line 22) `def decrypt_session(self)`
   - `encrypt_session` (method, line 26) `def encrypt_session(self)`
   - `__init__` (method, line 34) `def __init__(self, crypto)`
-- Depends on: [`cli/session_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/session_lifecycle.py)
+- Depends on: [`cli/session_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/session_lifecycle.py)
 
 ## tests/test_session_ops_command_set.py
 - Doc: Session ops command set extraction tests.
@@ -115,7 +115,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_source_no_longer_defines_cluster` (function, line 116) `def test_source_no_longer_defines_cluster()`
   - `test_registry_registers_target` (function, line 122) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (function, line 129) `def test_no_command_collisions_with_source()`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/_dormancy.py), [`cli/commands/misc.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/misc.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/session_ops.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/_dormancy.py), [`cli/commands/misc.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/misc.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/session_ops.py)
 
 ## tests/test_session_reclaim.py
 - Doc: Contract tests for the audited sessions cleanup planner.
@@ -140,7 +140,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_do_clean_dry_run_deletes_nothing` (function, line 208) `def test_do_clean_dry_run_deletes_nothing(monkeypatch, sessions_tree)`
   - `test_do_clean_subset_force_removes_only_subset` (function, line 218) `def test_do_clean_subset_force_removes_only_subset(monkeypatch, sessions_tree)`
   - `test_do_clean_rejects_unknown_argument` (function, line 229) `def test_do_clean_rejects_unknown_argument(monkeypatch, sessions_tree)`
-- Depends on: [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/shellsys.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/__init__.py)
+- Depends on: [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/shellsys.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/__init__.py)
 
 ## tests/test_session_secrets.py
 - Doc: SessionSecretsSpec: Contract for session-scoped secret rotation.
@@ -155,7 +155,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_ensure_keeps_valid_values` (method, line 56) `def test_ensure_keeps_valid_values(self)`
   - `test_ensure_force_rotation` (method, line 63) `def test_ensure_force_rotation(self)`
   - `test_mirror_updates_config_object` (method, line 68) `def test_mirror_updates_config_object(self)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/config.py), [`core/session_secrets.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/session_secrets.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/config.py), [`core/session_secrets.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/session_secrets.py)
 
 ## tests/test_sessions_browser.py
 - Doc: Tests for cli/sessions_browser.py.
@@ -170,7 +170,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_preview_rejects_path_traversal` (function, line 71) `def test_preview_rejects_path_traversal(tmp_path)`
   - `test_state_filter_keeps_matching_entries` (function, line 79) `def test_state_filter_keeps_matching_entries(tmp_path)`
   - `test_category_label_for_known_identifier` (function, line 89) `def test_category_label_for_known_identifier(tmp_path)`
-- Depends on: [`cli/sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/sessions_browser.py)
+- Depends on: [`cli/sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/sessions_browser.py)
 
 ## tests/test_shell_params_seeding.py
 - Doc: Regression guard: the shell seeds ``self.params`` from the one config source.
@@ -181,7 +181,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_merge_covers_every_schema_key` (function, line 37) `def test_merge_covers_every_schema_key()`
   - `test_shell_seeds_params_from_config_source` (function, line 43) `def test_shell_seeds_params_from_config_source()`
   - `test_shell_no_longer_hardcodes_drifted_literals` (function, line 48) `def test_shell_no_longer_hardcodes_drifted_literals()`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/config.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/payload_schema.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/config.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/payload_schema.py)
 
 ## tests/test_shell_semantics.py
 - Doc: Contract tests for shell-semantics detection and colored child output.
@@ -198,7 +198,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_safe_runner_interprets_shell_syntax` (function, line 87) `def test_safe_runner_interprets_shell_syntax()`
   - `_FakePopen` (class, line 75) `class _FakePopen`
   - `__init__` (method, line 76) `def __init__(self, argv)`
-- Depends on: [`cli/commands/privilege_escalation.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/privilege_escalation.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/hardening.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/process.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/safe_exec.py), [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/safe_subprocess.py)
+- Depends on: [`cli/commands/privilege_escalation.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/privilege_escalation.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/hardening.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/process.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/safe_exec.py), [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/safe_subprocess.py)
 
 ## tests/test_shell_session_store.py
 - Doc: Resumable, hash-identified shell sessions.
@@ -215,7 +215,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_resume_marks_stale_when_primitive_dead` (function, line 93) `def test_resume_marks_stale_when_primitive_dead(sandbox, monkeypatch)`
   - `test_corrupt_descriptor_is_skipped` (function, line 101) `def test_corrupt_descriptor_is_skipped(sandbox)`
   - `fake_reopen` (function, line 74) `def fake_reopen(target, via, lhost)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/__init__.py)
 
 ## tests/test_shellsys_command_set.py
 - Doc: Shell/sys command set extraction tests.
@@ -231,7 +231,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_source_no_longer_defines_cluster` (function, line 95) `def test_source_no_longer_defines_cluster()`
   - `test_registry_registers_target` (function, line 101) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (function, line 108) `def test_no_command_collisions_with_source()`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/_dormancy.py), [`cli/commands/misc.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/misc.py), [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/shellsys.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/_dormancy.py), [`cli/commands/misc.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/misc.py), [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/shellsys.py)
 
 ## tests/test_short_url_file_containment.py
 - Doc: Containment contract for short-URL file serving.
@@ -254,7 +254,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_empty_rejected` (method, line 74) `def test_empty_rejected(self, sessions_dir)`
   - `test_abort_propagates` (method, line 86) `def test_abort_propagates(self)`
   - `test_blueprint_redirect_uses_contained_resolver` (method, line 112) `def test_blueprint_redirect_uses_contained_resolver(self)`
-- Depends on: [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/security/validators.py)
+- Depends on: [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/security/validators.py)
 
 ## tests/test_sidequest.py
 - Doc: Tests for read-only side questions over immutable decision checkpoints.
@@ -274,7 +274,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_ask_is_read_only_and_records` (function, line 88) `def test_ask_is_read_only_and_records(tmp_path, monkeypatch)`
   - `test_ask_handles_model_failure` (function, line 103) `def test_ask_handles_model_failure(tmp_path, monkeypatch)`
   - `_boom` (function, line 106) `def _boom()`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/__init__.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/loop/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/__init__.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/loop/__init__.py)
 
 ## tests/test_single_implementation.py
 - Doc: Single-implementation rule for extracted helpers.
@@ -286,7 +286,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_no_divergent_copies_in_core_namespace` (method, line 59) `def test_no_divergent_copies_in_core_namespace(self)`
   - `test_shared_kernel_still_available` (method, line 63) `def test_shared_kernel_still_available(self)`
   - `test_live_utils_implementations_intact` (method, line 68) `def test_live_utils_implementations_intact(self)`
-- Depends on: [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/__init__.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/parsers.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/utils.py)
+- Depends on: [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/__init__.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/parsers.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/utils.py)
 
 ## tests/test_single_source_of_truth.py
 - Doc: Single-source-of-truth contract tests.
@@ -319,7 +319,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_fact_records_produce_findings` (method, line 356) `def test_fact_records_produce_findings(self)`
   - `test_cve_record` (method, line 361) `def test_cve_record(self)`
   - `test_host_map_resolves_nested_records` (method, line 371) `def test_host_map_resolves_nested_records(self)`
-- Depends on: [`cli/lazynmap_post.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/lazynmap_post.py), [`modules/compliance.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/compliance.py), [`modules/factsio.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/factsio.py), [`modules/integrations/misp_export.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/integrations/misp_export.py), [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/intelligence_engine.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/killchain.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/state_manager.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/world_model.py)
+- Depends on: [`cli/lazynmap_post.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/lazynmap_post.py), [`modules/compliance.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/compliance.py), [`modules/factsio.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/factsio.py), [`modules/integrations/misp_export.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/integrations/misp_export.py), [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/intelligence_engine.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/killchain.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/state_manager.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/world_model.py)
 
 ## tests/test_sink_chain_feed.py
 - Doc: Chain-feed sink contract: live step visibility and unhandled-failure steering.
@@ -334,7 +334,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_unhandled_failure_plants_one_pending_hint` (function, line 77) `def test_unhandled_failure_plants_one_pending_hint(monkeypatch, tmp_path)`
   - `test_steer_hint_dedupe_is_per_run` (function, line 95) `def test_steer_hint_dedupe_is_per_run(monkeypatch, tmp_path)`
   - `test_chain_step_activity_maps_to_planner_trigger` (function, line 111) `def test_chain_step_activity_maps_to_planner_trigger(monkeypatch, tmp_path)`
-- Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_loop.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/outcome_bus.py), [`modules/sinks/chain_feed.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/sinks/chain_feed.py)
+- Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazy_loop.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/outcome_bus.py), [`modules/sinks/chain_feed.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/sinks/chain_feed.py)
 
 ## tests/test_sink_lazy_intel.py
 - Doc: BDD tests for the dedicated lazy_intel sink.
@@ -354,7 +354,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_vuln_row_inserted_with_refs` (method, line 95) `def test_vuln_row_inserted_with_refs(self, rigged)`
   - `test_db_dedupe` (method, line 106) `def test_db_dedupe(self, rigged)`
   - `test_severity_follows_tier` (method, line 114) `def test_severity_follows_tier(self, rigged)`
-- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/db.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/outcome_bus.py), [`modules/sinks/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/sinks/__init__.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/world_model.py)
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/db.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/outcome_bus.py), [`modules/sinks/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/sinks/__init__.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/world_model.py)
 
 ## tests/test_sleep_obfuscation.py
 - Doc: Tests for modules/sleep_obfuscation.py — SleepTechnique, SleepObfuscationConfig...
@@ -402,7 +402,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_custom_catalog` (method, line 293) `def test_custom_catalog(self)`
   - `test_os_platform_values` (method, line 308) `def test_os_platform_values(self)`
   - `test_technique_risk_values` (method, line 312) `def test_technique_risk_values(self)`
-- Depends on: [`modules/sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/sleep_obfuscation.py)
+- Depends on: [`modules/sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/sleep_obfuscation.py)
 
 ## tests/test_socks_proxy.py
 - Doc: Tests for modules/socks_proxy.py — SocksProxyConfig, SocksSession, SocksValidator...
@@ -461,7 +461,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_auth_method_values` (method, line 374) `def test_auth_method_values(self)`
   - `test_command_values` (method, line 379) `def test_command_values(self)`
   - `test_address_type_values` (method, line 384) `def test_address_type_values(self)`
-- Depends on: [`modules/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/socks_proxy.py)
+- Depends on: [`modules/socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/socks_proxy.py)
 
 ## tests/test_ss_cve_context.py
 - Doc: Tests for the loop_state outcome sink and ss CVE context builder.
@@ -481,7 +481,7 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_llm_summary_injectable` (method, line 100) `def test_llm_summary_injectable(self)`
   - `test_save_context` (method, line 121) `def test_save_context(self)`
   - `fake_complete` (function, line 113) `def fake_complete(prompt, max_tokens)`
-- Depends on: [`cli/exploit_advisor.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/exploit_advisor.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/__init__.py), [`modules/loop/event_store.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/loop/event_store.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/outcome_bus.py), [`modules/sinks/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/sinks/__init__.py)
+- Depends on: [`cli/exploit_advisor.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/exploit_advisor.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/__init__.py), [`modules/loop/event_store.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/loop/event_store.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/outcome_bus.py), [`modules/sinks/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/sinks/__init__.py)
 
 
 Next: [KB_tests_p28.md](Agent-KB_tests_p28)

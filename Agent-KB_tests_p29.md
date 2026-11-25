@@ -24,7 +24,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `test_render_contains_sections` (method, line 80) `def test_render_contains_sections(self, tmp_path)`
   - `test_render_contains_timestamp` (method, line 89) `def test_render_contains_timestamp(self, tmp_path)`
   - `test_export_json` (method, line 96) `def test_export_json(self, tmp_path)`
-- Depends on: [`modules/unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/unified_dashboard.py)
+- Depends on: [`modules/unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/unified_dashboard.py)
 
 ## tests/test_utils_import_silent.py
 - Doc: utils as a library: importing it must never parse the importer's argv.
@@ -59,7 +59,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `test_entries_default_phases_is_single_phase` (function, line 237) `def test_entries_default_phases_is_single_phase(sandbox)`
   - `test_entries_multi_phase_list_is_honoured` (function, line 249) `def test_entries_multi_phase_list_is_honoured(sandbox)`
   - `test_validate_catalog_rejects_non_string_phases` (function, line 262) `def test_validate_catalog_rejects_non_string_phases(sandbox)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/__init__.py)
 
 ## tests/test_verb_manifest.py
 - Doc: BDD tests for the typed verb manifest store.
@@ -79,7 +79,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `test_fallback_when_store_empty` (method, line 112) `def test_fallback_when_store_empty(self, tmp_path)`
   - `test_noise_clamped` (method, line 121) `def test_noise_clamped(self)`
   - `test_cost_tolerates_junk` (method, line 129) `def test_cost_tolerates_junk(self)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_registry.py), [`modules/verb_manifest.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/verb_manifest.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_registry.py), [`modules/verb_manifest.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/verb_manifest.py)
 
 ## tests/test_viral_adoption.py
 - Doc: Viral adoption assets: GIFs, smoke script, drift CI, launch kit.
@@ -158,7 +158,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `generate` (method, line 159) `def generate(self, prompt)`
   - `stream_generate` (method, line 191) `def stream_generate(self, prompt)`
   - `stream_generate` (method, line 216) `def stream_generate(self, prompt)`
-- Depends on: [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/llm_factory.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/llm_orchestrator.py), [`modules/vulnbot.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/vulnbot.py)
+- Depends on: [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/llm_factory.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/llm_orchestrator.py), [`modules/vulnbot.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/vulnbot.py)
 
 ## tests/test_web_state.py
 - Doc: Web-app state machine: token-aware sessions for DVWA/Mutillidae/phpMyAdmin.
@@ -184,7 +184,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `get` (method, line 45) `def get(self, url, timeout, verify)`
   - `post` (method, line 48) `def post(self, url, data, timeout, verify)`
   - `no_login` (function, line 106) `def no_login(method, url, data)`
-- Depends on: [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/autonomous_exploit_engine.py), [`modules/exploit_engine/outcomes.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/exploit_engine/outcomes.py), [`modules/web_state.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/web_state.py)
+- Depends on: [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/autonomous_exploit_engine.py), [`modules/exploit_engine/outcomes.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/exploit_engine/outcomes.py), [`modules/web_state.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/web_state.py)
 
 ## tests/test_winbox_gym.py
 - Doc: Contract tests for the WinBox gym catalogue, adapter and matrix runner.
@@ -261,7 +261,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `fake_run_cli` (function, line 502) `def fake_run_cli(args, timeout)`
   - `fake_run_cli` (function, line 523) `def fake_run_cli(args, timeout)`
   - `fake_run_cli` (function, line 546) `def fake_run_cli(args, timeout)`
-- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/hardening.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/__init__.py), [`modules/gym_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/gym_registry.py)
+- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/hardening.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/__init__.py), [`modules/gym_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/gym_registry.py)
 
 ## tests/test_wire_capture.py
 - Doc: Tests for durable raw wire capture and its TrafficLog wiring.
@@ -279,7 +279,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `test_trafficlog_captures_truncated_and_reconstructs` (function, line 69) `def test_trafficlog_captures_truncated_and_reconstructs(tmp_path, monkeypatch)`
   - `test_trafficlog_small_output_not_captured` (function, line 89) `def test_trafficlog_small_output_not_captured(tmp_path, monkeypatch)`
   - `test_trafficlog_capture_disabled` (function, line 104) `def test_trafficlog_capture_disabled(tmp_path, monkeypatch)`
-- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_loop.py), [`modules/wire_capture.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/wire_capture.py)
+- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazy_loop.py), [`modules/wire_capture.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/wire_capture.py)
 
 ## tests/test_wizard_binary_check.py
 - Doc: tests/test_wizard_binary_check.py  Tests for the wizard binary-readiness check added to...
@@ -312,7 +312,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `_fail` (function, line 127) `def _fail()`
   - `fake_check` (function, line 160) `def fake_check()`
   - `fake_check` (function, line 179) `def fake_check()`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/__init__.py)
+- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/__init__.py)
 
 ## tests/test_wizard_llm.py
 - Doc: Contract tests for the wizard LLM provider setup step.
@@ -350,7 +350,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `test_sensitive_values_masked` (method, line 150) `def test_sensitive_values_masked(self)`
   - `_fake` (function, line 92) `def _fake(message)`
   - `_fake` (function, line 109) `def _fake(message)`
-- Depends on: [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/wizard.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/llm_factory.py)
+- Depends on: [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/wizard.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/llm_factory.py)
 
 ## tests/test_world_diff_retest.py
 - Doc: World-diff retest loop contract: detected changes steer the planner.
@@ -361,7 +361,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `test_record_and_recent_roundtrip` (function, line 26) `def test_record_and_recent_roundtrip(tmp_path)`
   - `test_planner_mines_changes_into_retest_intents` (function, line 43) `def test_planner_mines_changes_into_retest_intents(tmp_path, monkeypatch)`
   - `test_outcome_event_shape_typed` (function, line 68) `def test_outcome_event_shape_typed(tmp_path)`
-- Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_loop.py), [`modules/lazy_world_diff.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_world_diff.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/outcome_bus.py), [`modules/sinks/world_diff.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/sinks/world_diff.py)
+- Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazy_loop.py), [`modules/lazy_world_diff.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazy_world_diff.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/outcome_bus.py), [`modules/sinks/world_diff.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/sinks/world_diff.py)
 
 ## tests/test_world_model_extended.py
 - Doc: Tests for extended WorldModel methods: set_os_hint, get_host, get_hosts_summary.
@@ -390,7 +390,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `test_phase_post_exploitation_on_owned` (method, line 95) `def test_phase_post_exploitation_on_owned(self, world_model)`
   - `test_phase_complete_when_all_owned` (method, line 100) `def test_phase_complete_when_all_owned(self, world_model)`
   - `test_phase_recon_when_no_hosts` (method, line 105) `def test_phase_recon_when_no_hosts(self, world_model)`
-- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/world_model.py)
+- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/world_model.py)
 
 ## tests/test_writeback_hygiene.py
 - Doc: Worker writeback hygiene: listing walls never become facts, finding PoCs or bound evidence.
@@ -416,7 +416,7 @@ Previous: [KB_tests_p28.md](Agent-KB_tests_p28)
   - `record` (method, line 48) `def record(self)`
   - `read` (method, line 51) `def read(self, _n)`
   - `bind` (method, line 54) `def bind(self)`
-- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_loop.py), [`modules/loop_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/loop_guardrails.py)
+- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazy_loop.py), [`modules/loop_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/loop_guardrails.py)
 
 ## tests/test_xss_sanitization.py
 - Doc: Untrusted data rendered into the DOM must be neutralized.

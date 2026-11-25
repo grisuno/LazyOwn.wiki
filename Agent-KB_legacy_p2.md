@@ -12,7 +12,7 @@ Previous: [KB_legacy.md](Agent-KB_legacy)
   - `__init__` (method, line 42) `def __init__(self)`
   - `handleData` (method, line 46) `def handleData(self)`
   - `execute_remote_command` (method, line 50) `def execute_remote_command(self)`
-- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/utils.py)
+- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/utils.py)
 
 ## contrib/legacy/lazysniff.py
 - Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
@@ -54,7 +54,7 @@ Previous: [KB_legacy.md](Agent-KB_legacy)
   - `connect` (function, line 7) `def connect(host, port)`
   - `exploit` (function, line 16) `def exploit(host, port)`
   - `handle_backdoor` (function, line 61) `def handle_backdoor(s)`
-- Depends on: [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/pwn.py)
+- Depends on: [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/pwn.py)
 
 ## contrib/legacy/lazywerkzeug.py
 - Layer: utility
@@ -67,5 +67,5 @@ Previous: [KB_legacy.md](Agent-KB_legacy)
   - `def_handler` (function, line 8) `def def_handler(sig, frame)`
   - `getUnicode` (function, line 15) `def getUnicode(sqli)`
   - `makeRequest` (function, line 22) `def makeRequest(sqli_modified)`
-- Depends on: [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/pwn.py)
+- Depends on: [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/pwn.py)
 

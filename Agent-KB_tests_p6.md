@@ -15,7 +15,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `test_runner_skips_fresh_step` (function, line 92) `def test_runner_skips_fresh_step(tmp_path)`
   - `executor` (function, line 75) `def executor(command)`
   - `executor` (function, line 97) `def executor(command)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_runner.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_runner.py)
 
 ## tests/test_chain_list_command.py
 - Doc: BDD: chain list exposes the YAML chain registry.
@@ -24,7 +24,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
 - Symbols:
   - `test_chain_list_lists_registry` (function, line 12) `def test_chain_list_lists_registry(capsys)`
   - `test_chain_list_filters` (function, line 22) `def test_chain_list_filters(capsys)`
-- Depends on: [`cli/commands/exploit.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/exploit.py)
+- Depends on: [`cli/commands/exploit.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/exploit.py)
 
 ## tests/test_chain_loop.py
 - Doc: Chain-aware loop execution: stepwise apt_chain decisions inside the worker, subprocess fallback...
@@ -54,7 +54,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `_target_for` (method, line 38) `def _target_for(self, intent)`
   - `_guard_step` (method, line 41) `def _guard_step(self, intent, command, executor, budget, intercept, retry_state)`
   - `spy_runner` (function, line 188) `def spy_runner(chain, guarded, tokens, total_timeout, run_id, worker, intent)`
-- Depends on: [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/auto_registry.py), [`modules/chain_facts.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_facts.py), [`modules/chain_loop.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_loop.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_registry.py)
+- Depends on: [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/auto_registry.py), [`modules/chain_facts.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_facts.py), [`modules/chain_loop.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_loop.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_registry.py)
 
 ## tests/test_chain_match_determinism.py
 - Doc: Determinism tests for chain selection tie-breaking and selector resilience.
@@ -74,7 +74,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `propose` (method, line 55) `def propose(self, ctx)`
   - `propose` (method, line 64) `def propose(self, ctx)`
   - `propose` (method, line 73) `def propose(self, ctx)`
-- Depends on: [`modules/chain_match.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_match.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/base.py)
+- Depends on: [`modules/chain_match.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_match.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/base.py)
 
 ## tests/test_chain_mode.py
 - Doc: Tests for cli/chain_mode.py.
@@ -109,7 +109,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `fake_input` (function, line 63) `def fake_input(prompt)`
   - `raise_ki` (function, line 179) `def raise_ki(prompt)`
   - `broken` (function, line 212) `def broken(cmd, phase)`
-- Depends on: [`cli/chain_mode.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/chain_mode.py)
+- Depends on: [`cli/chain_mode.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/chain_mode.py)
 
 ## tests/test_chain_parallel_fallback.py
 - Doc: Chain v2 adaptive execution: parallel groups, fallback, pre-checks.
@@ -142,7 +142,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `executor` (function, line 212) `def executor(command)`
   - `loader` (function, line 220) `def loader(name)`
   - `__call__` (method, line 51) `def __call__(self, command)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_runner.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_runner.py)
 
 ## tests/test_chain_prompt.py
 - Doc: Tests for the extracted chain-prompt engine wiring mixin.
@@ -162,7 +162,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `set_enabled` (method, line 23) `def set_enabled(self, value, persist)`
   - `__init__` (method, line 35) `def __init__(self, engine, params)`
   - `onecmd_plus_hooks` (method, line 42) `def onecmd_plus_hooks(self, command)`
-- Depends on: [`cli/chain_prompt.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/chain_prompt.py)
+- Depends on: [`cli/chain_prompt.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/chain_prompt.py)
 
 ## tests/test_chain_registry.py
 - Doc: Chain registry: orchestration from chains/*.yaml, never hardcoded steps.
@@ -178,7 +178,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `test_extends_cycle_and_unknown_parent_rejected` (function, line 110) `def test_extends_cycle_and_unknown_parent_rejected(tmp_path)`
   - `test_disabled_chains_skip_but_stay_visible` (function, line 124) `def test_disabled_chains_skip_but_stay_visible(tmp_path)`
   - `test_generate_for_playbook_roundtrip` (function, line 143) `def test_generate_for_playbook_roundtrip(tmp_path)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_registry.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_registry.py)
 
 ## tests/test_chain_runner.py
 - Doc: Chain v2 BDD contract: safe conditions, retries, capture and error policy.
@@ -238,7 +238,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `observe` (method, line 395) `def observe(self)`
   - `inter_step_delay` (method, line 398) `def inter_step_delay(self)`
   - `decay` (method, line 401) `def decay(self)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_runner.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_runner.py)
 
 ## tests/test_chain_selector.py
 - Doc: Tests for the shared chain selector and its cascade master switch.
@@ -259,7 +259,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `test_disabled_and_invalid_chains_ignored` (function, line 140) `def test_disabled_and_invalid_chains_ignored(monkeypatch)`
   - `test_master_switch_off_drops_chain_selector` (function, line 150) `def test_master_switch_off_drops_chain_selector(monkeypatch)`
   - `test_master_switch_on_includes_chain_selector` (function, line 156) `def test_master_switch_on_includes_chain_selector(monkeypatch)`
-- Depends on: [`modules/chain_match.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_match.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/base.py), [`modules/selection/chain.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/chain.py)
+- Depends on: [`modules/chain_match.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_match.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/base.py), [`modules/selection/chain.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/chain.py)
 
 ## tests/test_chain_step_streaming.py
 - Doc: Chain step streaming contract: chain_step events reach the bus per step.
@@ -289,7 +289,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `execute` (function, line 83) `def execute(command)`
   - `boom` (function, line 149) `def boom(event, sinks)`
   - `fake_record` (function, line 210) `def fake_record(event, sinks)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_runner.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/outcome_bus.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_runner.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/outcome_bus.py)
 
 ## tests/test_chain_synth.py
 - Doc: BDD tests for runtime chain synthesis.
@@ -309,7 +309,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `test_unknown_target_empty` (method, line 79) `def test_unknown_target_empty(self)`
   - `test_technique_steps_staged` (method, line 89) `def test_technique_steps_staged(self)`
   - `test_no_techniques_unchanged` (method, line 99) `def test_no_techniques_unchanged(self)`
-- Depends on: [`modules/chain_synth.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_synth.py)
+- Depends on: [`modules/chain_synth.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_synth.py)
 
 ## tests/test_chain_token_hardening.py
 - Doc: Shell-metacharacter containment contract for chain tokens.
@@ -334,7 +334,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `executor` (function, line 133) `def executor(command)`
   - `do_lazynmap` (method, line 85) `def do_lazynmap(self, line)`
   - `do_lazynmap` (method, line 107) `def do_lazynmap(self, line)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_runner.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_runner.py)
 
 ## tests/test_chain_v24_core.py
 - Doc: Chain v2.4 BDD contract: branching, verify, captures, gates, checkpoints.
@@ -374,7 +374,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `replanner` (function, line 279) `def replanner(context)`
   - `executor` (function, line 305) `def executor(command)`
   - `replanner` (function, line 308) `def replanner(context)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/chain_state.py)
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/chain_state.py)
 
 ## tests/test_ci_strict.py
 - Doc: Contract tests for the strict CI workflow.
@@ -402,7 +402,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `test_claude_md_does_not_reference_deduplicated_config` (function, line 41) `def test_claude_md_does_not_reference_deduplicated_config(claude_md_text)`
 
 ## tests/test_claudemd_size.py
-- Doc: Enforce a hard cap on `[`CLAUDE.md`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/CLAUDE.md)` size.
+- Doc: Enforce a hard cap on `[`CLAUDE.md`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/CLAUDE.md)` size.
 - Layer: testing
 - Language: py
 - Symbols:
@@ -457,7 +457,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `test_warn_saves_invalid_but_present` (method, line 302) `def test_warn_saves_invalid_but_present(self)`
   - `test_auto_populate_refuses_shell_less_save` (method, line 310) `def test_auto_populate_refuses_shell_less_save(self)`
   - `saver` (function, line 72) `def saver(p)`
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/assign.py), [`cli/commands/mcp_bridge.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/mcp_bridge.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/session_ops.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/show.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/config.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/assign.py), [`cli/commands/mcp_bridge.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/mcp_bridge.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/session_ops.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/show.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/config.py)
 
 ## tests/test_cli_auth_remember.py
 - Doc: Remember-me token comparison must be timing-safe.
@@ -471,7 +471,7 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `test_comparison_is_timing_safe` (method, line 76) `def test_comparison_is_timing_safe(self)`
   - `test_save_delegates_to_canonical_writer` (method, line 87) `def test_save_delegates_to_canonical_writer(self)`
   - `test_save_writes_valid_json_and_audits` (method, line 102) `def test_save_writes_valid_json_and_audits(self, isolated_auth)`
-- Depends on: [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/cli_auth.py)
+- Depends on: [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/cli_auth.py)
 
 
 Next: [KB_tests_p7.md](Agent-KB_tests_p7)

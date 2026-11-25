@@ -35,7 +35,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_target_extraction_from_lazy_poc_line` (method, line 159) `def test_target_extraction_from_lazy_poc_line(self)`
   - `test_poc_pseudo_verbs_in_discoveries` (method, line 170) `def test_poc_pseudo_verbs_in_discoveries(self, tmp_path)`
   - `test_sandbox_config_has_no_poc_discoveries` (method, line 183) `def test_sandbox_config_has_no_poc_discoveries(self, tmp_path)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/__init__.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/auto_registry.py), [`modules/selection/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/__init__.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/base.py), [`modules/selection/poc.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/selection/poc.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/verb_catalog.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/__init__.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/auto_registry.py), [`modules/selection/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/__init__.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/base.py), [`modules/selection/poc.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/poc.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/verb_catalog.py)
 
 ## tests/test_policy_planner_signal.py
 - Doc: Policy planner signal contract: ranked categories become safe intents.
@@ -52,7 +52,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `get_recommendations` (method, line 22) `def get_recommendations(self, target)`
   - `_Broken` (class, line 64) `class _Broken(_StubPolicy)`
   - `get_recommendations` (method, line 67) `def get_recommendations(self, target)`
-- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_loop.py)
+- Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/lazy_loop.py)
 
 ## tests/test_profiles.py
 - Doc: Tests for runtime install profiles (``core.profiles``).
@@ -70,7 +70,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_light_lock_is_a_subset_of_full_lock` (function, line 79) `def test_light_lock_is_a_subset_of_full_lock()`
   - `test_light_lock_drops_analytics_and_ai` (function, line 88) `def test_light_lock_drops_analytics_and_ai()`
   - `__init__` (method, line 27) `def __init__(self, import_name)`
-- Depends on: [`core/profiles.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/profiles.py)
+- Depends on: [`core/profiles.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/profiles.py)
 
 ## tests/test_progress_ledger.py
 - Doc: Tests for modules.progress_ledger — objective-progress strike rule.
@@ -90,7 +90,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_reproduced_verdict_counts` (method, line 75) `def test_reproduced_verdict_counts(self, ledger_module, tmp_base)`
   - `test_cap_disabled_keeps_strike` (method, line 85) `def test_cap_disabled_keeps_strike(self, ledger_module, tmp_base)`
   - `test_reload_keeps_strikes` (method, line 93) `def test_reload_keeps_strikes(self, ledger_module, tmp_base)`
-- Depends on: [`modules/progress_ledger.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/progress_ledger.py)
+- Depends on: [`modules/progress_ledger.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/progress_ledger.py)
 
 ## tests/test_prompt_readline_markers.py
 - Doc: Regression tests for readline marker handling in the Neon Box prompt.
@@ -105,7 +105,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_render_prompt_raw_has_no_markers` (function, line 70) `def test_render_prompt_raw_has_no_markers()`
   - `test_strip_readline_markers_restores_raw` (function, line 79) `def test_strip_readline_markers_restores_raw()`
   - `test_stripped_prompt_matches_box_shape` (function, line 87) `def test_stripped_prompt_matches_box_shape()`
-- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/banner_config.py)
+- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/banner_config.py)
 
 ## tests/test_prompt_refresh.py
 - Doc: Contract tests for live prompt refresh after a payload change.
@@ -121,7 +121,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_render_prompt_includes_rhost` (function, line 65) `def test_render_prompt_includes_rhost()`
   - `test_no_bracket_replace_hack` (function, line 71) `def test_no_bracket_replace_hack()`
   - `test_rhost_commands_use_refresh_prompt` (function, line 78) `def test_rhost_commands_use_refresh_prompt()`
-- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/banner_config.py), [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/commands/_base.py)
+- Depends on: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/banner_config.py), [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/commands/_base.py)
 
 ## tests/test_purple_sync.py
 - Doc: Purple Sync tests: spool, adapters, redaction, config persistence.
@@ -156,7 +156,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `sender` (function, line 113) `def sender(url, headers, body, timeout)`
   - `fake_save` (function, line 173) `def fake_save(config)`
   - `sender` (function, line 190) `def sender(url, headers, body, timeout)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/__init__.py), [`modules/purple_sync.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/purple_sync.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/__init__.py), [`modules/purple_sync.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/purple_sync.py)
 
 ## tests/test_pwntomate_tools.py
 - Doc: Regression guard for pwntomate tool templates (tools/*.tool).
@@ -204,7 +204,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `__init__` (method, line 49) `def __init__(self)`
   - `list_tools` (method, line 52) `def list_tools(self)`
   - `call_tool` (method, line 55) `def call_tool(self)`
-- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/lazyown_mcp.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/mcp_tools/_context.py)
+- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/skills/lazyown_mcp.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/skills/mcp_tools/_context.py)
 
 ## tests/test_reaction_bridge.py
 - Doc: BDD tests for the reaction bridge (planner injections + cred reuse).
@@ -221,7 +221,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_hash_detected` (method, line 60) `def test_hash_detected(self)`
 
 ## tests/test_reactive_engine_semantic.py
-- Doc: Tests for the semantic context advisor in `[`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/reactive_engine.py)`.
+- Doc: Tests for the semantic context advisor in `[`modules/reactive_engine.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/reactive_engine.py)`.
 - Layer: testing
 - Language: py
 - Symbols:
@@ -308,7 +308,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_os_windows_detection` (method, line 169) `def test_os_windows_detection(self)`
   - `test_after_trigger` (method, line 175) `def test_after_trigger(self)`
   - `test_phase_in_trigger` (method, line 181) `def test_phase_in_trigger(self)`
-- Depends on: [`cli/protips.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/protips.py)
+- Depends on: [`cli/protips.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/protips.py)
 
 ## tests/test_reactive_lateral_data.py
 - Doc: Tests for new reactive engine matchers.
@@ -442,7 +442,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_renders_one_line_per_item` (method, line 389) `def test_renders_one_line_per_item(self)`
   - `test_renders_friendly_message_when_empty` (method, line 406) `def test_renders_friendly_message_when_empty(self)`
   - `print` (method, line 386) `def print(self, line)`
-- Depends on: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/cli/exploration.py)
+- Depends on: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/exploration.py)
 
 ## tests/test_repeat_shapes.py
 - Doc: Stuck-loop shapes contract: AAAA plus ABABAB oscillation detection.
@@ -459,7 +459,7 @@ Previous: [KB_tests_p23.md](Agent-KB_tests_p23)
   - `test_periodic_cycle_never_fires_below_two_rounds` (function, line 99) `def test_periodic_cycle_never_fires_below_two_rounds()`
   - `test_describe_reports_cycle_shape` (function, line 107) `def test_describe_reports_cycle_shape()`
   - `test_nine_step_round_family_is_caught_after_two_rounds` (function, line 116) `def test_nine_step_round_family_is_caught_after_two_rounds()`
-- Depends on: [`modules/loop_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/loop_guardrails.py)
+- Depends on: [`modules/loop_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/loop_guardrails.py)
 
 ## tests/test_report_autogen.py
 - Doc: Tests for the engagement report auto-generation contract.

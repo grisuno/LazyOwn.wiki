@@ -4,7 +4,7 @@
 - Doc: Phishing domain contracts for the C2 server.
 - Layer: utility
 - Language: py
-- Depends on: [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/paths.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/short_urls_store.py)
+- Depends on: [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/phishing/paths.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/phishing/short_urls_store.py)
 
 ## lazyc2/phishing/campaigns.py
 - Doc: Campaign REST blueprint for the phishing domain.
@@ -29,8 +29,8 @@
   - `parse_access_log_for_short_url` (function, line 641) `def parse_access_log_for_short_url(short_url)`
   - `parse_execution_log` (function, line 660) `def parse_execution_log(implante)`
   - `load_implant_config` (function, line 686) `def load_implant_config(implante)`
-- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/core/hardening.py), [`lazyc2/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/__init__.py), [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/paths.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/short_urls_store.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/llm_orchestrator.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2.py)
+- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/hardening.py), [`lazyc2/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/__init__.py), [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/phishing/paths.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/phishing/short_urls_store.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/llm_orchestrator.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2.py)
 
 ## lazyc2/phishing/paths.py
 - Doc: Canonical storage layout for the phishing domain.
@@ -38,7 +38,7 @@
 - Language: py
 - Symbols:
   - `ensure_storage` (function, line 23) `def ensure_storage()`
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2.py), [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/blueprints/phishing.py), [`lazyc2/extensions/short_urls.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/extensions/short_urls.py), [`lazyc2/phishing/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/__init__.py), [`lazyc2/phishing/campaigns.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/campaigns.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/short_urls_store.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2.py), [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/blueprints/phishing.py), [`lazyc2/extensions/short_urls.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/extensions/short_urls.py), [`lazyc2/phishing/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/phishing/__init__.py), [`lazyc2/phishing/campaigns.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/phishing/campaigns.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/phishing/short_urls_store.py)
 
 ## lazyc2/phishing/short_urls_store.py
 - Doc: Short-URL registry persistence for the phishing domain.
@@ -47,5 +47,5 @@
 - Symbols:
   - `load_short_urls` (function, line 19) `def load_short_urls()`
   - `save_short_urls` (function, line 44) `def save_short_urls(data)`
-- Depends on: [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/paths.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2.py), [`lazyc2/extensions/short_urls.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/extensions/short_urls.py), [`lazyc2/phishing/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/__init__.py), [`lazyc2/phishing/campaigns.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/campaigns.py)
+- Depends on: [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/phishing/paths.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2.py), [`lazyc2/extensions/short_urls.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/extensions/short_urls.py), [`lazyc2/phishing/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/phishing/__init__.py), [`lazyc2/phishing/campaigns.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/phishing/campaigns.py)

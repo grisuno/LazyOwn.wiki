@@ -4,7 +4,7 @@
 - Doc: Terminal namespaces for the C2 server.
 - Layer: utility
 - Language: py
-- Depends on: [`lazyc2/terminal/glue.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/terminal/glue.py)
+- Depends on: [`lazyc2/terminal/glue.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/terminal/glue.py)
 
 ## lazyc2/terminal/glue.py
 - Doc: Socket.IO terminal glue for the C2 web terminal.
@@ -28,4 +28,4 @@
   - `terminal_input` (function, line 220) `def terminal_input(data)`
   - `terminal_command` (function, line 233) `def terminal_command(data)`
   - `terminal_resize` (function, line 247) `def terminal_resize(data)`
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2.py), [`lazyc2/terminal/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/terminal/__init__.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2.py), [`lazyc2/terminal/__init__.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/terminal/__init__.py)
