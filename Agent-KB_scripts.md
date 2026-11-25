@@ -65,7 +65,7 @@
   - `main` (function, line 229) `def main(argv)`
   - `__post_init__` (method, line 53) `def __post_init__(self)`
   - `_resolve` (method, line 58) `def _resolve(self, path)`
-- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/tests/test_contract_manifest.py)
+- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/tests/test_contract_manifest.py)
 
 ## scripts/dirtyinit_drive.sh
 - Doc: operator-side driver for the DirtyInit Android root chain.
@@ -136,7 +136,7 @@
   - `category_id` (method, line 192) `def category_id(self)`
   - `post` (method, line 206) `def post(self, title, body)`
   - `entries` (method, line 223) `def entries(self, limit)`
-- Imported by: [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/tests/test_journal.py)
+- Imported by: [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/tests/test_journal.py)
 
 ## scripts/lazy_hermes_ask.sh
 - Doc: — detached Hermes task runner for LazyOwn.
@@ -173,7 +173,7 @@
   - `patch_opencode` (function, line 46) `def patch_opencode(set_default, host)`
   - `patch_hermes` (function, line 93) `def patch_hermes(host)`
   - `main` (function, line 150) `def main(argv)`
-- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/mcp_tools/opencode_config.py)
+- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/mcp_tools/opencode_config.py)
 
 ## scripts/mcp_call.py
 - Doc: Call one LazyOwn MCP tool over stdio and print its text content.
@@ -273,12 +273,12 @@
   - `ok` (function, line 28) `def ok(message)`
   - `count_cli_commands` (function, line 32) `def count_cli_commands()`
   - `count_mcp_tools` (function, line 43) `def count_mcp_tools()`
-  - `count_addons` (function, line 48) `def count_addons()`
-  - `check_versions` (function, line 52) `def check_versions()`
-  - `check_doc_counts` (function, line 70) `def check_doc_counts(commands, mcp, addons)`
-  - `check_tracked_secrets` (function, line 81) `def check_tracked_secrets()`
-  - `check_release_inputs` (function, line 108) `def check_release_inputs()`
-  - `main` (function, line 116) `def main()`
+  - `count_addons` (function, line 58) `def count_addons()`
+  - `check_versions` (function, line 62) `def check_versions()`
+  - `check_doc_counts` (function, line 80) `def check_doc_counts(commands, mcp, addons)`
+  - `check_tracked_secrets` (function, line 91) `def check_tracked_secrets()`
+  - `check_release_inputs` (function, line 118) `def check_release_inputs()`
+  - `main` (function, line 126) `def main()`
 
 ## scripts/update_apt_atomic_ids.py
 - Doc: Update APT playbooks with real Atomic Red Team test IDs.

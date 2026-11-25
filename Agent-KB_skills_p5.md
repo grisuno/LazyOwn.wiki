@@ -157,15 +157,15 @@ Previous: [KB_skills_p4.md](Agent-KB_skills_p4)
   - `_gen_xss` (function, line 5820) `def _gen_xss(arguments, tool_name, _cmd)`
   - `_gen_xsstrike` (function, line 5828) `def _gen_xsstrike(arguments, tool_name, _cmd)`
   - `_gen_yara_scan` (function, line 5836) `def _gen_yara_scan(arguments, tool_name, _cmd)`
-- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/lazyown_mcp.py)
+- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/lazyown_mcp.py)
 
 ## skills/mcp_lazy.py
 - Doc: Single helper behind every lazy optional import of the MCP server.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `ensure_optional` (function, line 18) `def ensure_optional(namespace, flag, loader)`
-- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/lazyown_mcp.py), [`tests/test_mcp_lazy.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/tests/test_mcp_lazy.py)
+  - `ensure_optional` (function, line 19) `def ensure_optional(namespace, flag, loader)`
+- Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/lazyown_mcp.py), [`tests/test_mcp_lazy.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/tests/test_mcp_lazy.py)
 
 ## skills/mcp_restart.sh
 - Doc: LazyOwn MCP restart helper  Kills ALL lazyown_mcp instances (stdio + SSE) and relaunches the SSE...
@@ -210,8 +210,8 @@ Previous: [KB_skills_p4.md](Agent-KB_skills_p4)
   - `_append_event` (function, line 96) `def _append_event(ev)`
   - `on_created` (method, line 376) `def on_created(self, event)`
   - `on_modified` (method, line 380) `def on_modified(self, event)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/logging.py), [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/event_engine.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/logging_config.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/lazyown_facts.py), [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/lazyown_objective.py)
-- Imported by: [`skills/lazyown_daemon.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/lazyown_daemon.py)
+- Depends on: [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/event_engine.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/logging_config.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/lazyown_facts.py), [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/lazyown_objective.py)
+- Imported by: [`skills/lazyown_daemon.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/lazyown_daemon.py)
 
 ## skills/setup.sh
 - Doc: paths_for_sudo: Collect paths that exist on this system
@@ -273,8 +273,8 @@ Previous: [KB_skills_p4.md](Agent-KB_skills_p4)
   - `_get_trainer` (method, line 914) `def _get_trainer(self)`
   - `_get_hive_memory` (method, line 919) `def _get_hive_memory(self)`
   - `_load_key` (method, line 930) `def _load_key()`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/logging.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/detection_oracle.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/logging_config.py), [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/moe_router.py), [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/hive_mind.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/lazyown_groq_agents.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/lazyown_policy.py)
-- Imported by: [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/daemon_selectors.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/loop_ai_bridge.py), [`skills/mcp_tools/swan_ensemble.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/mcp_tools/swan_ensemble.py), [`skills/mcp_tools/swan_route.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/mcp_tools/swan_route.py), [`skills/mcp_tools/swan_run.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/mcp_tools/swan_run.py), [`skills/mcp_tools/swan_status.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/mcp_tools/swan_status.py), [`skills/unified_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/unified_orchestrator.py), [`tests/test_moe_rl_swan.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/tests/test_moe_rl_swan.py)
+- Depends on: [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/detection_oracle.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/logging_config.py), [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/moe_router.py), [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/hive_mind.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/lazyown_groq_agents.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/lazyown_policy.py)
+- Imported by: [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/daemon_selectors.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/loop_ai_bridge.py), [`skills/mcp_tools/swan_ensemble.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/mcp_tools/swan_ensemble.py), [`skills/mcp_tools/swan_route.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/mcp_tools/swan_route.py), [`skills/mcp_tools/swan_run.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/mcp_tools/swan_run.py), [`skills/mcp_tools/swan_status.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/mcp_tools/swan_status.py), [`skills/unified_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/unified_orchestrator.py), [`tests/test_moe_rl_swan.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/tests/test_moe_rl_swan.py)
 
 ## skills/toposwarm_autonomous.py
 - Doc: skills/toposwarm_autonomous.py
@@ -296,7 +296,7 @@ Previous: [KB_skills_p4.md](Agent-KB_skills_p4)
   - `_run_phase` (method, line 386) `def _run_phase(self, phase_idx)`
   - `_save_state` (method, line 418) `def _save_state(self)`
   - `run` (method, line 432) `def run(self, start_phase)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/logging_config.py), [`modules/toposwarm_bridge.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/toposwarm_bridge.py)
+- Depends on: [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/logging_config.py), [`modules/toposwarm_bridge.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/toposwarm_bridge.py)
 
 ## skills/unified_orchestrator.py
 - Doc: Unified orchestrator facade collapsing daemon, hive and SWAN into one surface.
@@ -311,13 +311,13 @@ Previous: [KB_skills_p4.md](Agent-KB_skills_p4)
   - `BackendRegistry` (class, line 300) `class BackendRegistry`
   - `RouterPolicy` (class, line 340) `class RouterPolicy`
   - `DaemonBackend` (class, line 408) `class DaemonBackend`
-  - `HiveBackend` (class, line 605) `class HiveBackend`
-  - `SwanBackend` (class, line 706) `class SwanBackend`
-  - `GoalValidator` (class, line 806) `class GoalValidator`
-  - `UnifiedOrchestrator` (class, line 871) `class UnifiedOrchestrator`
-  - `_new_request_id` (function, line 963) `def _new_request_id()`
-  - `_make_result` (function, line 968) `def _make_result(request_id, backend, status, summary, artefacts, events, duration, raw)`
-  - `build_default_orchestrator` (function, line 995) `def build_default_orchestrator(payload, sessions_dir)`
+  - `HiveBackend` (class, line 617) `class HiveBackend`
+  - `SwanBackend` (class, line 718) `class SwanBackend`
+  - `GoalValidator` (class, line 818) `class GoalValidator`
+  - `UnifiedOrchestrator` (class, line 883) `class UnifiedOrchestrator`
+  - `_new_request_id` (function, line 975) `def _new_request_id()`
+  - `_make_result` (function, line 980) `def _make_result(request_id, backend, status, summary, artefacts, events, duration, raw)`
+  - `build_default_orchestrator` (function, line 1007) `def build_default_orchestrator(payload, sessions_dir)`
   - `from_payload` (method, line 111) `def from_payload(cls, payload)`
   - `with_defaults` (method, line 156) `def with_defaults(self, config)`
   - `to_dict` (method, line 197) `def to_dict(self)`
@@ -342,28 +342,28 @@ Previous: [KB_skills_p4.md](Agent-KB_skills_p4)
   - `_build` (method, line 513) `def _build(self, goal, target)`
   - `_import_class` (method, line 535) `def _import_class()`
   - `_summarise` (method, line 541) `def _summarise(raw, target)`
-  - `_artefacts` (method, line 585) `def _artefacts(raw)`
-  - `__init__` (method, line 610) `def __init__(self, config, factory)`
-  - `available` (method, line 619) `def available(self)`
-  - `run` (method, line 629) `def run(self, goal)`
-  - `_build` (method, line 677) `def _build(self)`
-  - `_import_factory` (method, line 687) `def _import_factory()`
-  - `_summarise` (method, line 698) `def _summarise(tasks, synthesis)`
-  - `__init__` (method, line 711) `def __init__(self, config, factory)`
-  - `available` (method, line 720) `def available(self)`
-  - `run` (method, line 730) `def run(self, goal)`
-  - `_build` (method, line 772) `def _build(self, api_key)`
-  - `_import_factory` (method, line 779) `def _import_factory()`
-  - `_summarise` (method, line 785) `def _summarise(swan_result)`
-  - `_artefacts` (method, line 795) `def _artefacts(swan_result)`
-  - `__init__` (method, line 814) `def __init__(self, config)`
-  - `validate` (method, line 818) `def validate(self, goal, mode, phase, task_type, target, drones, timeout, api_key, metadata)`
-  - `__init__` (method, line 874) `def __init__(self, config, registry, router, validator, bus)`
-  - `backends` (method, line 890) `def backends(self)`
-  - `execute` (method, line 894) `def execute(self, goal, mode, phase, task_type, target, drones, timeout, api_key, metadata)`
-  - `_emit` (method, line 948) `def _emit(self, result, mode, goal)`
-- Depends on: [`modules/engage_summary.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/engage_summary.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/autonomous_daemon.py), [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/hive_mind.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/swan_agent.py)
-- Imported by: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyown.py), [`tests/test_improvements_spec.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/tests/test_improvements_spec.py)
+  - `_artefacts` (method, line 587) `def _artefacts(raw)`
+  - `__init__` (method, line 622) `def __init__(self, config, factory)`
+  - `available` (method, line 631) `def available(self)`
+  - `run` (method, line 641) `def run(self, goal)`
+  - `_build` (method, line 689) `def _build(self)`
+  - `_import_factory` (method, line 699) `def _import_factory()`
+  - `_summarise` (method, line 710) `def _summarise(tasks, synthesis)`
+  - `__init__` (method, line 723) `def __init__(self, config, factory)`
+  - `available` (method, line 732) `def available(self)`
+  - `run` (method, line 742) `def run(self, goal)`
+  - `_build` (method, line 784) `def _build(self, api_key)`
+  - `_import_factory` (method, line 791) `def _import_factory()`
+  - `_summarise` (method, line 797) `def _summarise(swan_result)`
+  - `_artefacts` (method, line 807) `def _artefacts(swan_result)`
+  - `__init__` (method, line 826) `def __init__(self, config)`
+  - `validate` (method, line 830) `def validate(self, goal, mode, phase, task_type, target, drones, timeout, api_key, metadata)`
+  - `__init__` (method, line 886) `def __init__(self, config, registry, router, validator, bus)`
+  - `backends` (method, line 902) `def backends(self)`
+  - `execute` (method, line 906) `def execute(self, goal, mode, phase, task_type, target, drones, timeout, api_key, metadata)`
+  - `_emit` (method, line 960) `def _emit(self, result, mode, goal)`
+- Depends on: [`modules/engage_summary.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/engage_summary.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/autonomous_daemon.py), [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/hive_mind.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/swan_agent.py)
+- Imported by: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyown.py), [`tests/test_improvements_spec.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/tests/test_improvements_spec.py)
 
 ## skills/update_knowledge.py
 - Doc: LazyOwn Knowledge Refresh
@@ -371,5 +371,5 @@ Previous: [KB_skills_p4.md](Agent-KB_skills_p4)
 - Language: py
 - Symbols:
   - `main` (function, line 40) `def main(argv)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/logging.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/logging_config.py), [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/skills/lazyown_parquet_db.py)
+- Depends on: [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/logging_config.py), [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/skills/lazyown_parquet_db.py)
 

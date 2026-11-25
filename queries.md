@@ -4,23 +4,23 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 ## Suggested
 
-### Q: What does lazy_loop.py depend on, and what depends on it? (183 connections)
+### Q: What does lazy_loop.py depend on, and what depends on it? (186 connections)
 
 - Status: unanswered
 
-### Q: What does _context.py depend on, and what depends on it? (182 connections)
+### Q: What does __init__.py depend on, and what depends on it? (188 connections)
 
 - Status: unanswered
 
-### Q: What does __init__.py depend on, and what depends on it? (175 connections)
+### Q: What does _context.py depend on, and what depends on it? (185 connections)
 
 - Status: unanswered
 
-### Q: How are the 220 files in 'skills/mcp_tools' related to each other?
+### Q: How are the 250 files in 'skills/mcp_tools' related to each other?
 
 - Status: unanswered
 
-### Q: Why are kerberos_core.py and search.py connected through 9 hops across 4 communities?
+### Q: Why are __init__.py and __init__.py connected through 9 hops across 4 communities?
 
 - Status: unanswered
 

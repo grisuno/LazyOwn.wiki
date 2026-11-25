@@ -4,7 +4,7 @@
 - Doc: Shared C2 extension modules.
 - Layer: infrastructure
 - Language: py
-- Imported by: [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/app_factory.py)
+- Imported by: [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/app_factory.py)
 
 ## lazyc2/extensions/decoy.py
 - Doc: Decoy / honeypot page for unauthenticated visitors.
@@ -12,20 +12,18 @@
 - Language: py
 - Symbols:
   - `decoy_response` (function, line 12) `def decoy_response()`
-- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/blueprints/auth.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/blueprints/operations.py)
+- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/blueprints/auth.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/blueprints/operations.py)
 
 ## lazyc2/extensions/short_urls.py
-- Doc: Short URL management utilities for the C2 phishing module.
+- Doc: Short URL management shim for the C2 phishing module.
 - Layer: infrastructure
 - Language: py
 - Symbols:
-  - `configure` (function, line 21) `def configure(sessions_phishing_dir)`
-  - `load_short_urls` (function, line 33) `def load_short_urls()`
-  - `save_short_urls` (function, line 59) `def save_short_urls(data)`
-  - `_get_safe_file_path` (function, line 74) `def _get_safe_file_path(user_path)`
-  - `is_valid_url` (function, line 104) `def is_valid_url(url)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/logging.py)
-- Imported by: [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/blueprints/phishing.py)
+  - `configure` (function, line 32) `def configure(sessions_phishing_dir)`
+  - `_get_safe_file_path` (function, line 46) `def _get_safe_file_path(user_path)`
+  - `is_valid_url` (function, line 76) `def is_valid_url(url)`
+- Depends on: [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/paths.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/phishing/short_urls_store.py)
+- Imported by: [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/blueprints/phishing.py)
 
 ## lazyc2/extensions/storage.py
 - Doc: JSON-file storage helpers for the C2 web interface.
@@ -44,8 +42,7 @@
   - `load_banners` (function, line 154) `def load_banners()`
   - `load_routes` (function, line 179) `def load_routes()`
   - `save_routes` (function, line 194) `def save_routes(routes)`
-- Depends on: [`core/logging.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/core/logging.py)
-- Imported by: [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/blueprints/operations.py)
+- Imported by: [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/blueprints/operations.py)
 
 ## lazyc2/extensions/users.py
 - Doc: User management utilities for the C2 auth module.
@@ -55,5 +52,5 @@
   - `configure` (function, line 16) `def configure(users_path)`
   - `load_users` (function, line 26) `def load_users()`
   - `save_users` (function, line 48) `def save_users(users)`
-- Depends on: [`lazyc2/__init__.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/__init__.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/modules/lazy_rbac.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/aaa7a430f0d378dc1a5ec4ab4df89f073435af46/lazyc2/blueprints/auth.py)
+- Depends on: [`lazyc2/__init__.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/__init__.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/modules/lazy_rbac.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/468fa8a838a7abefa91d6c7473b0293c75a2a237/lazyc2/blueprints/auth.py)
