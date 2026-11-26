@@ -52,68 +52,69 @@ Previous: [KB_tests_p25.md](Agent-KB_tests_p25)
 - Language: py
 - Symbols:
   - `TestSafeSubprocessRun` (class, line 20) `class TestSafeSubprocessRun`
-  - `TestSafeClipboardCopy` (class, line 115) `class TestSafeClipboardCopy`
-  - `TestBuildSshpassCommand` (class, line 133) `class TestBuildSshpassCommand`
-  - `TestSetSshpassEnv` (class, line 158) `class TestSetSshpassEnv`
-  - `TestEscapeHtmlContent` (class, line 181) `class TestEscapeHtmlContent`
-  - `TestSafePathJoin` (class, line 212) `class TestSafePathJoin`
-  - `TestValidateNetworkCidr` (class, line 243) `class TestValidateNetworkCidr`
-  - `TestValidatePortSpec` (class, line 265) `class TestValidatePortSpec`
-  - `TestValidateHost` (class, line 283) `class TestValidateHost`
-  - `TestRequireEncryptionKey` (class, line 304) `class TestRequireEncryptionKey`
-  - `TestSanitizeFilename` (class, line 331) `class TestSanitizeFilename`
-  - `TestPhishingOrchestratorKey` (class, line 355) `class TestPhishingOrchestratorKey`
-  - `TestRemovedLegacyCryptoModules` (class, line 378) `class TestRemovedLegacyCryptoModules`
-  - `TestResourceScriptEngine` (class, line 409) `class TestResourceScriptEngine`
-  - `TestPivotingCommands` (class, line 424) `class TestPivotingCommands`
-  - `TestAntiForensicsCommands` (class, line 443) `class TestAntiForensicsCommands`
+  - `TestSafeClipboardCopy` (class, line 116) `class TestSafeClipboardCopy`
+  - `TestBuildSshpassCommand` (class, line 134) `class TestBuildSshpassCommand`
+  - `TestSetSshpassEnv` (class, line 159) `class TestSetSshpassEnv`
+  - `TestEscapeHtmlContent` (class, line 182) `class TestEscapeHtmlContent`
+  - `TestSafePathJoin` (class, line 213) `class TestSafePathJoin`
+  - `TestValidateNetworkCidr` (class, line 244) `class TestValidateNetworkCidr`
+  - `TestValidatePortSpec` (class, line 266) `class TestValidatePortSpec`
+  - `TestValidateHost` (class, line 284) `class TestValidateHost`
+  - `TestRequireEncryptionKey` (class, line 305) `class TestRequireEncryptionKey`
+  - `TestSanitizeFilename` (class, line 332) `class TestSanitizeFilename`
+  - `TestPhishingOrchestratorKey` (class, line 356) `class TestPhishingOrchestratorKey`
+  - `TestRemovedLegacyCryptoModules` (class, line 379) `class TestRemovedLegacyCryptoModules`
+  - `TestResourceScriptEngine` (class, line 410) `class TestResourceScriptEngine`
+  - `TestPivotingCommands` (class, line 425) `class TestPivotingCommands`
+  - `TestAntiForensicsCommands` (class, line 444) `class TestAntiForensicsCommands`
   - `test_rejects_empty_argv` (method, line 24) `def test_rejects_empty_argv(self)`
   - `test_rejects_null_bytes` (method, line 30) `def test_rejects_null_bytes(self)`
   - `test_runs_command_without_shell` (method, line 36) `def test_runs_command_without_shell(self)`
   - `test_captures_stderr` (method, line 43) `def test_captures_stderr(self)`
   - `test_shell_false_enforced` (method, line 50) `def test_shell_false_enforced(self)`
-  - `test_returns_completed_process_fields` (method, line 61) `def test_returns_completed_process_fields(self)`
-  - `test_timeout_passed_through` (method, line 70) `def test_timeout_passed_through(self)`
-  - `test_capture_output_default_true` (method, line 81) `def test_capture_output_default_true(self)`
+  - `test_returns_completed_process_fields` (method, line 63) `def test_returns_completed_process_fields(self)`
+  - `test_timeout_passed_through` (method, line 72) `def test_timeout_passed_through(self)`
+  - `test_capture_output_default_true` (method, line 82) `def test_capture_output_default_true(self)`
   - `test_check_false` (method, line 92) `def test_check_false(self)`
-  - `test_text_mode_enabled` (method, line 103) `def test_text_mode_enabled(self)`
-  - `test_rejects_oversized_content` (method, line 119) `def test_rejects_oversized_content(self)`
-  - `test_returns_false_without_clipboard_tool` (method, line 125) `def test_returns_false_without_clipboard_tool(self)`
-  - `test_uses_e_flag_not_p` (method, line 137) `def test_uses_e_flag_not_p(self)`
-  - `test_rejects_oversized_password` (method, line 145) `def test_rejects_oversized_password(self)`
-  - `test_rejects_null_bytes_in_password` (method, line 151) `def test_rejects_null_bytes_in_password(self)`
-  - `test_sets_ssplash_env` (method, line 162) `def test_sets_ssplash_env(self)`
-  - `test_preserves_existing_env` (method, line 168) `def test_preserves_existing_env(self)`
-  - `test_rejects_null_bytes` (method, line 174) `def test_rejects_null_bytes(self)`
-  - `test_escapes_script_tags` (method, line 185) `def test_escapes_script_tags(self)`
-  - `test_escapes_quotes` (method, line 192) `def test_escapes_quotes(self)`
-  - `test_preserves_safe_content` (method, line 199) `def test_preserves_safe_content(self)`
-  - `test_handles_empty_string` (method, line 205) `def test_handles_empty_string(self)`
-  - `test_allows_safe_paths` (method, line 216) `def test_allows_safe_paths(self, tmp_path)`
-  - `test_blocks_traversal` (method, line 222) `def test_blocks_traversal(self, tmp_path)`
-  - `test_blocks_symlink_escape` (method, line 228) `def test_blocks_symlink_escape(self, tmp_path)`
-  - `test_rejects_empty_path` (method, line 236) `def test_rejects_empty_path(self, tmp_path)`
-  - `test_accepts_valid_cidr` (method, line 247) `def test_accepts_valid_cidr(self)`
-  - `test_rejects_invalid_cidr` (method, line 253) `def test_rejects_invalid_cidr(self)`
-  - `test_rejects_empty` (method, line 259) `def test_rejects_empty(self)`
-  - `test_accepts_valid_ports` (method, line 269) `def test_accepts_valid_ports(self)`
-  - `test_rejects_invalid_ports` (method, line 276) `def test_rejects_invalid_ports(self)`
-  - `test_accepts_valid_ip` (method, line 287) `def test_accepts_valid_ip(self)`
-  - `test_accepts_valid_hostname` (method, line 292) `def test_accepts_valid_hostname(self)`
-  - `test_rejects_invalid` (method, line 297) `def test_rejects_invalid(self)`
-  - `test_raises_without_key` (method, line 308) `def test_raises_without_key(self)`
-  - `test_reads_from_env` (method, line 315) `def test_reads_from_env(self)`
-  - `test_reads_from_file` (method, line 322) `def test_reads_from_file(self, tmp_path)`
-  - `test_removes_dangerous_chars` (method, line 335) `def test_removes_dangerous_chars(self)`
-  - `test_handles_empty` (method, line 342) `def test_handles_empty(self)`
-  - `test_truncates_long_names` (method, line 348) `def test_truncates_long_names(self)`
-  - `test_raises_without_key` (method, line 359) `def test_raises_without_key(self)`
-  - `test_works_with_env_key` (method, line 370) `def test_works_with_env_key(self)`
-  - `test_module_is_gone` (method, line 391) `def test_module_is_gone(self, mod)`
-  - `test_source_file_is_gone` (method, line 405) `def test_source_file_is_gone(self, rel)`
-  - `test_run_command_uses_list_form` (method, line 413) `def test_run_command_uses_list_form(self)`
-  - `test_pivoting_module_has_no_shell_true` (method, line 428) `def test_pivoting_module_has_no_shell_true(self)`
-  - `test_anti_forensics_has_no_shell_true` (method, line 447) `def test_anti_forensics_has_no_shell_true(self)`
+  - `test_text_mode_enabled` (method, line 98) `def test_text_mode_enabled(self)`
+  - `test_extra_env_forwarded` (method, line 105) `def test_extra_env_forwarded(self)`
+  - `test_rejects_oversized_content` (method, line 120) `def test_rejects_oversized_content(self)`
+  - `test_returns_false_without_clipboard_tool` (method, line 126) `def test_returns_false_without_clipboard_tool(self)`
+  - `test_uses_e_flag_not_p` (method, line 138) `def test_uses_e_flag_not_p(self)`
+  - `test_rejects_oversized_password` (method, line 146) `def test_rejects_oversized_password(self)`
+  - `test_rejects_null_bytes_in_password` (method, line 152) `def test_rejects_null_bytes_in_password(self)`
+  - `test_sets_ssplash_env` (method, line 163) `def test_sets_ssplash_env(self)`
+  - `test_preserves_existing_env` (method, line 169) `def test_preserves_existing_env(self)`
+  - `test_rejects_null_bytes` (method, line 175) `def test_rejects_null_bytes(self)`
+  - `test_escapes_script_tags` (method, line 186) `def test_escapes_script_tags(self)`
+  - `test_escapes_quotes` (method, line 193) `def test_escapes_quotes(self)`
+  - `test_preserves_safe_content` (method, line 200) `def test_preserves_safe_content(self)`
+  - `test_handles_empty_string` (method, line 206) `def test_handles_empty_string(self)`
+  - `test_allows_safe_paths` (method, line 217) `def test_allows_safe_paths(self, tmp_path)`
+  - `test_blocks_traversal` (method, line 223) `def test_blocks_traversal(self, tmp_path)`
+  - `test_blocks_symlink_escape` (method, line 229) `def test_blocks_symlink_escape(self, tmp_path)`
+  - `test_rejects_empty_path` (method, line 237) `def test_rejects_empty_path(self, tmp_path)`
+  - `test_accepts_valid_cidr` (method, line 248) `def test_accepts_valid_cidr(self)`
+  - `test_rejects_invalid_cidr` (method, line 254) `def test_rejects_invalid_cidr(self)`
+  - `test_rejects_empty` (method, line 260) `def test_rejects_empty(self)`
+  - `test_accepts_valid_ports` (method, line 270) `def test_accepts_valid_ports(self)`
+  - `test_rejects_invalid_ports` (method, line 277) `def test_rejects_invalid_ports(self)`
+  - `test_accepts_valid_ip` (method, line 288) `def test_accepts_valid_ip(self)`
+  - `test_accepts_valid_hostname` (method, line 293) `def test_accepts_valid_hostname(self)`
+  - `test_rejects_invalid` (method, line 298) `def test_rejects_invalid(self)`
+  - `test_raises_without_key` (method, line 309) `def test_raises_without_key(self)`
+  - `test_reads_from_env` (method, line 316) `def test_reads_from_env(self)`
+  - `test_reads_from_file` (method, line 323) `def test_reads_from_file(self, tmp_path)`
+  - `test_removes_dangerous_chars` (method, line 336) `def test_removes_dangerous_chars(self)`
+  - `test_handles_empty` (method, line 343) `def test_handles_empty(self)`
+  - `test_truncates_long_names` (method, line 349) `def test_truncates_long_names(self)`
+  - `test_raises_without_key` (method, line 360) `def test_raises_without_key(self)`
+  - `test_works_with_env_key` (method, line 371) `def test_works_with_env_key(self)`
+  - `test_module_is_gone` (method, line 392) `def test_module_is_gone(self, mod)`
+  - `test_source_file_is_gone` (method, line 406) `def test_source_file_is_gone(self, rel)`
+  - `test_run_command_uses_list_form` (method, line 414) `def test_run_command_uses_list_form(self)`
+  - `test_pivoting_module_has_no_shell_true` (method, line 429) `def test_pivoting_module_has_no_shell_true(self)`
+  - `test_anti_forensics_has_no_shell_true` (method, line 448) `def test_anti_forensics_has_no_shell_true(self)`
 - Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/phishing_orchestrator.py)
 
 ## tests/test_security_hardening_v4.py

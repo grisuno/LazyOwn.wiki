@@ -1,10 +1,10 @@
 # orphans
 
-*Community 30 | 229 files | cohesion 0.00*
+*Community 30 | 233 files | cohesion 0.00*
 
 ## Definition
 
-This community groups 229 file(s) rooted at `modules` with dominant language py (cohesion 0.00). Central symbols: `AMS1patch_E_ACCESSDENIED`, `AMS1patch_E_HANDLE`, `AMS1patch_E_OUTOFMEMORY`, `AMS1patch_OpenSession_jne`, `AMS1patch_OpenSession_ret`, `AMS1patch_RastaMouse`, `AMS1patch_ScanBuffer_ret`, `ATTACKERS_IP`. Core file: [`tests/test_attack_surface_addons.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_attack_surface_addons.py) (76 symbols). Documented purpose: LazyOwn bootstrap installer (one-liner entry point).  Clones the repository into a target directory (default: $HOME/LazyOwn), runs install.sh, then asks whether.
+This community groups 233 file(s) rooted at `modules` with dominant language py (cohesion 0.00). Central symbols: `AMS1patch_E_ACCESSDENIED`, `AMS1patch_E_HANDLE`, `AMS1patch_E_OUTOFMEMORY`, `AMS1patch_OpenSession_jne`, `AMS1patch_OpenSession_ret`, `AMS1patch_RastaMouse`, `AMS1patch_ScanBuffer_ret`, `ATTACKERS_IP`. Core file: [`tests/test_attack_surface_addons.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_attack_surface_addons.py) (76 symbols). Documented purpose: LazyOwn bootstrap installer (one-liner entry point).  Clones the repository into a target directory (default: $HOME/LazyOwn), runs install.sh, then asks whether.
 
 ## Files
 
@@ -14,17 +14,17 @@ This community groups 229 file(s) rooted at `modules` with dominant language py 
 |------|----------|-------|---------|-----|
 | [`modules/49803.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/49803.py) | py | utility | 3 | yes |
 
-### `tests` (52 files)
+### `tests` (56 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`tests/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/__init__.py) | py | testing | 0 | no |
 
-### `contrib/legacy` (23 files)
+### `scripts` (24 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`contrib/legacy/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/__init__.py) | py | utility | 0 | yes |
+| [`scripts/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/__init__.py) | py | utility | 0 | yes |
 
 ### `plugins` (23 files)
 
@@ -32,13 +32,13 @@ This community groups 229 file(s) rooted at `modules` with dominant language py 
 |------|----------|-------|---------|-----|
 | [`plugins/generate_c_reverse_shell.lua`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/plugins/generate_c_reverse_shell.lua) | lua | infrastructure | 2 | no |
 
-### `scripts` (23 files)
+### `contrib/legacy` (22 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`scripts/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/__init__.py) | py | utility | 0 | yes |
+| [`contrib/legacy/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/__init__.py) | py | utility | 0 | yes |
 
-### `.` (11 files)
+### `.` (10 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -110,6 +110,12 @@ This community groups 229 file(s) rooted at `modules` with dominant language py 
 |------|----------|-------|---------|-----|
 | [`external/install_external.sh`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/external/install_external.sh) | sh | utility | 2 | yes |
 
+### `generated` (1 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`generated/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/generated/__init__.py) | py | utility | 0 | no |
+
 ### `gyms/docker/php2shell/src` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
@@ -122,13 +128,7 @@ This community groups 229 file(s) rooted at `modules` with dominant language py 
 |------|----------|-------|---------|-----|
 | [`gyms/docker/php2shell/www/index.php`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/gyms/docker/php2shell/www/index.php) | php | utility | 0 | no |
 
-### `modules/legacy` (1 files)
-
-| File | Language | Layer | Symbols | Doc |
-|------|----------|-------|---------|-----|
-| [`modules/legacy/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/legacy/__init__.py) | py | utility | 0 | yes |
-
-*... and 209 more files in this community.*
+*... and 213 more files in this community.*
 
 
 ## Key Symbols
@@ -177,7 +177,6 @@ This community groups 229 file(s) rooted at `modules` with dominant language py 
 
 - [dataflow UNCHECKED_ALLOC] [`contrib/legacy/lazy_http_bof.py:30`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazy_http_bof.py#L30) `exploit` `sock`: Result of allocator stored in `sock` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] [`contrib/legacy/lazyarpspoofing.py:42`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyarpspoofing.py#L42) `get_local_ip` `s`: Result of allocator stored in `s` is never checked against NULL.
-- [dataflow UNCHECKED_ALLOC] [`contrib/legacy/lazyhoneypot.py:181`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyhoneypot.py#L181) `main` `server`: Result of allocator stored in `server` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] [`contrib/legacy/lazylfi2rce.py:86`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazylfi2rce.py#L86) `main` `wordlist`: Result of allocator stored in `wordlist` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] [`contrib/legacy/lazyopenssh77enum2.py:51`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyopenssh77enum2.py#L51) `check_user` `sock`: Result of allocator stored in `sock` is never checked against NULL.
 - [dataflow UNCHECKED_ALLOC] [`contrib/legacy/lazyssh.py:14`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyssh.py#L14) `execute` `sock`: Result of allocator stored in `sock` is never checked against NULL.
@@ -186,7 +185,7 @@ This community groups 229 file(s) rooted at `modules` with dominant language py 
 
 ## Open Questions
 
-- Why do 77 file(s) lack file-level docs (e.g. [`DEPLOY.sh`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/DEPLOY.sh))? What purpose do they serve?
+- Why do 78 file(s) lack file-level docs (e.g. [`DEPLOY.sh`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/DEPLOY.sh))? What purpose do they serve?
 - What would break if the most connected file in orphans changed?
 - Should orphans be split, given cohesion 0.00?
 
@@ -202,7 +201,6 @@ This community groups 229 file(s) rooted at `modules` with dominant language py 
 - [`contrib/legacy/lazycam.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazycam.py)
 - [`contrib/legacy/lazydisassebler.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazydisassebler.py)
 - [`contrib/legacy/lazyftpsniff.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyftpsniff.py)
-- [`contrib/legacy/lazyhoneypot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyhoneypot.py)
 - [`contrib/legacy/lazylfi2rce.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazylfi2rce.py)
 - [`contrib/legacy/lazymariadb_rce_cve_2016-662.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazymariadb_rce_cve_2016-662.py)
 - [`contrib/legacy/lazymidm.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazymidm.py)
@@ -212,4 +210,5 @@ This community groups 229 file(s) rooted at `modules` with dominant language py 
 - [`contrib/legacy/lazyopenssh77enum2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyopenssh77enum2.py)
 - [`contrib/legacy/lazypwnkit.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazypwnkit.py)
 - [`contrib/legacy/lazypyautogui.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazypyautogui.py)
-- *... and 209 more*
+- [`contrib/legacy/lazysearch.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazysearch.py)
+- *... and 213 more*

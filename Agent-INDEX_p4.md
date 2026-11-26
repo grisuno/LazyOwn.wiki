@@ -3,6 +3,20 @@ Previous: [INDEX_p3.md](Agent-INDEX_p3)
 
 | File | Purpose | Subsystem | Symbols | Used by |
 |------|---------|-----------|---------|---------|
+| [`tests/test_lesson_ingestor_startup.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lesson_ingestor_startup.py) | Loop-to-loop learning: new campaign lessons feed the RL/MoE once per lesson. | tests | 11 | 0 |
+| [`tests/test_lint_quality.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lint_quality.py) | Lint quality gate. | tests | 5 | 0 |
+| [`tests/test_live_surface.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_live_surface.py) | Tests for modules/live_surface.py. | tests | 10 | 0 |
+| [`tests/test_llm_adapter_parity.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_adapter_parity.py) | Parity contract tests for the self-contained Groq adapter family. | tests | 42 | 0 |
+| [`tests/test_llm_budget.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_budget.py) | Contract tests for the LLM budget cap. | tests | 27 | 0 |
+| [`tests/test_llm_contract.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_contract.py) | LLM subsystem contract tests. | tests | 23 | 0 |
+| [`tests/test_llm_key_pool.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_key_pool.py) | LLM key-pool BDD contract: round-robin rotation and quota cooldown. | tests | 9 | 0 |
+| [`tests/test_llm_legacy_isolation.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_legacy_isolation.py) | Watchdog: core must not depend on the retired legacy Groq LLM scripts. | tests | 4 | 0 |
+| [`tests/test_llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_orchestrator.py) | SDD spec and BDD scenarios for the orchestrator-governed LLM failover chain. | tests | 89 | 0 |
+| [`tests/test_llm_prompts.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_prompts.py) | Contract tests for :mod:`modules.llm_prompts`. | tests | 27 | 0 |
+| [`tests/test_logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_logging_config.py) | Tests for ``modules.logging_config`` — resilient file logging. | tests | 5 | 0 |
+| [`tests/test_loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_ai_bridge.py) | Loop AI-stack bridge: event bus, oracle, MoE/RL and SWAN wiring. | tests | 35 | 0 |
+| [`tests/test_loop_audit.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_audit.py) | Loop audit trail: timeline events, step context and rendering. | tests | 12 | 0 |
+| [`tests/test_loop_audit_feedback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_audit_feedback.py) | Traceability feeds the process: repeatedly gate-blocked verbs become vetoes. | tests | 6 | 0 |
 | [`tests/test_loop_auto_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_auto_orchestrator.py) | Loop orchestrates every auto verb plus addon/tool triggers. | tests | 18 | 0 |
 | [`tests/test_loop_boundary.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_boundary.py) | Tests for modules.loop.boundary. | tests | 8 | 0 |
 | [`tests/test_loop_broadcast.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_broadcast.py) | Broadcast board timeline regression tests (lazy 0.3.12 parity). | tests | 3 | 0 |
@@ -151,7 +165,7 @@ Previous: [INDEX_p3.md](Agent-INDEX_p3)
 | [`tests/test_security_codeql_batch.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_codeql_batch.py) | SDD regression tests for the CodeQL security batch. | tests | 37 | 0 |
 | [`tests/test_security_hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening.py) | SDD+TDD+BDD tests for security hardening contracts. | tests | 36 | 0 |
 | [`tests/test_security_hardening_v2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening_v2.py) | SDD+TDD+BDD tests for security hardening batch v2. | tests | 39 | 0 |
-| [`tests/test_security_hardening_v3.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening_v3.py) | Security hardening tests — SDD+TDD+BDD for all boy-scout fixes. | tests | 63 | 0 |
+| [`tests/test_security_hardening_v3.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening_v3.py) | Security hardening tests — SDD+TDD+BDD for all boy-scout fixes. | tests | 64 | 0 |
 | [`tests/test_security_hardening_v4.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening_v4.py) | SDD+TDD+BDD tests for security hardening v4 — command execution, URL injection, and path traversal. | tests | 67 | 0 |
 | [`tests/test_security_hardening_v5.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening_v5.py) | Security hardening v5: operator credential and channel contracts. | tests | 28 | 0 |
 | [`tests/test_security_lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_lazyc2.py) | Security tests for the LazyOwn C2 web layer. | tests | 58 | 0 |
@@ -172,6 +186,7 @@ Previous: [INDEX_p3.md](Agent-INDEX_p3)
 | [`tests/test_session_reclaim.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_session_reclaim.py) | Contract tests for the audited sessions cleanup planner. | tests | 18 | 0 |
 | [`tests/test_session_secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_session_secrets.py) | SessionSecretsSpec: Contract for session-scoped secret rotation. | tests | 8 | 0 |
 | [`tests/test_sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_sessions_browser.py) | Tests for cli/sessions_browser.py. | tests | 8 | 0 |
+| [`tests/test_shell_boot_smoke.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shell_boot_smoke.py) | Boot smoke gate: the real shell must start and dispatch commands. | tests | 2 | 0 |
 | [`tests/test_shell_params_seeding.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shell_params_seeding.py) | Regression guard: the shell seeds ``self.params`` from the one config source. | tests | 4 | 0 |
 | [`tests/test_shell_semantics.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shell_semantics.py) | Contract tests for shell-semantics detection and colored child output. | tests | 10 | 0 |
 | [`tests/test_shell_session_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shell_session_store.py) | Resumable, hash-identified shell sessions. | tests | 10 | 0 |
@@ -197,6 +212,7 @@ Previous: [INDEX_p3.md](Agent-INDEX_p3)
 | [`tests/test_tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_tips_engine.py) | Tests for cli.tips_engine — unified post-command suggestion engine. | tests | 67 | 0 |
 | [`tests/test_toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_toast_bus.py) | Tests for cli/toast_bus.py. | tests | 24 | 0 |
 | [`tests/test_toastr_unify.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_toastr_unify.py) | BDD tests for the unified toastr presentation layer. | tests | 12 | 0 |
+| [`tests/test_token_gate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_token_gate.py) | Contract tests for the C2 session-token gate (estorides parity). | tests | 35 | 0 |
 | [`tests/test_toolchain_pins.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_toolchain_pins.py) | Contract: one ruff/mypy version across every tooling surface. | tests | 5 | 0 |
 | [`tests/test_triage_scheduler.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_triage_scheduler.py) | Difficulty-triage scheduler BDD contract. | tests | 11 | 0 |
 | [`tests/test_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_trigger_policy.py) | BDD contract tests for the declarative trigger policy. | tests | 7 | 0 |
@@ -208,6 +224,7 @@ Previous: [INDEX_p3.md](Agent-INDEX_p3)
 | [`tests/test_tui_themes.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_tui_themes.py) | Tests for the four new themes added on top of the original four. | tests | 15 | 0 |
 | [`tests/test_unified_bridge_delegate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_unified_bridge_delegate.py) | Contract tests for UnifiedBridge.delegate agent polling. | tests | 9 | 0 |
 | [`tests/test_unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_unified_dashboard.py) | Tests for modules/unified_dashboard.py. | tests | 18 | 0 |
+| [`tests/test_utils_barrel_deprecation.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_utils_barrel_deprecation.py) | Deprecation gate for the ``utils`` stdlib barrel. | tests | 5 | 0 |
 | [`tests/test_utils_import_silent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_utils_import_silent.py) | utils as a library: importing it must never parse the importer's argv. | tests | 2 | 0 |
 | [`tests/test_verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_verb_catalog.py) | BDD contract tests for the operator verb catalog. | tests | 20 | 0 |
 | [`tests/test_verb_manifest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_verb_manifest.py) | BDD tests for the typed verb manifest store. | tests | 13 | 0 |
@@ -230,5 +247,5 @@ Previous: [INDEX_p3.md](Agent-INDEX_p3)
 | [`tools/generate_metasploitable_gym.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tools/generate_metasploitable_gym.py) | Generate the Metasploitable 2 gym catalogue. | tools | 6 | 0 |
 | [`tools/set_lazyaddon_updates.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tools/set_lazyaddon_updates.py) | Set or check the ``update`` flag on every lazyaddon YAML. | tools | 3 | 0 |
 | [`user_split.sh`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/user_split.sh) | - | root | 0 | 0 |
-| [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py) | Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Creation date: 09/06/2024... | root | 127 | 119 |
+| [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py) | Author: Gris Iscomeback Email: grisiscomeback[at]gmail[dot]com Creation date: 09/06/2024... | root | 112 | 120 |
 

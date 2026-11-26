@@ -1,4 +1,5 @@
-# Subsystem: loop
+# Subsystem: loop (page 1 of 2)
+Pages: [KB_loop.md](Agent-KB_loop), [KB_loop_p2.md](Agent-KB_loop_p2)
 
 ## modules/loop/__init__.py
 - Layer: utility
@@ -19,7 +20,37 @@
   - `check_leakage` (function, line 79) `def check_leakage(prompt)`
   - `wrap_context_section` (function, line 92) `def wrap_context_section(label, content, sections)`
   - `tail_sections` (function, line 99) `def tail_sections(sections)`
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py)
 - Imported by: [`modules/agent_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/agent_runner.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`tests/test_loop_boundary.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_boundary.py), [`tests/test_loop_citation_judge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_citation_judge.py)
+
+## modules/loop/channel_secrets.py
+- Doc: Channel secret sealing for loop credential stores.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_channel_encryption_key` (function, line 22) `def _channel_encryption_key()`
+  - `_encrypt_channel_secret` (function, line 38) `def _encrypt_channel_secret(plaintext)`
+  - `_decrypt_channel_secret` (function, line 74) `def _decrypt_channel_secret(stored)`
+- Depends on: [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/crypto.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py)
+- Imported by: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py)
+
+## modules/loop/command_sanitize.py
+- Doc: Worker command sanitizer: hallucination and target-drift guards.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `plausible_command` (function, line 183) `def plausible_command(command)`
+  - `looks_like_prose` (function, line 215) `def looks_like_prose(command)`
+  - `_is_host_like_target` (function, line 242) `def _is_host_like_target(value)`
+  - `_is_file_like_value` (function, line 254) `def _is_file_like_value(value)`
+  - `_netcat_idle_timeout` (function, line 303) `def _netcat_idle_timeout(command)`
+  - `_sudo_unavailable` (function, line 371) `def _sudo_unavailable(output)`
+  - `_is_ip_literal` (function, line 377) `def _is_ip_literal(value)`
+  - `_valid_nmap_port_spec` (function, line 391) `def _valid_nmap_port_spec(value)`
+  - `repair_worker_command` (function, line 406) `def repair_worker_command(command, target)`
+  - `_host_from_token` (function, line 488) `def _host_from_token(token)`
+- Depends on: [`core/host_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/host_policy.py)
+- Imported by: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`modules/loop/worker_agentic.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/worker_agentic.py)
 
 ## modules/loop/control_plane.py
 - Doc: Operator control-plane precheck for the autonomous loop.
@@ -400,7 +431,7 @@
   - `shell_send` (function, line 404) `def shell_send(command)`
   - `job_status` (function, line 408) `def job_status(job_id)`
   - `job_output` (function, line 416) `def job_output(job_id)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/auto_registry.py), [`modules/guard_rules.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/guard_rules.py), [`modules/harness.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/harness.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_agent.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`modules/lazy_skills.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_skills.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/__init__.py), [`modules/outcome_attribution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/outcome_attribution.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/auto_registry.py), [`modules/guard_rules.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/guard_rules.py), [`modules/harness.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/harness.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_agent.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`modules/lazy_skills.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_skills.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/__init__.py), [`modules/loop/command_sanitize.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/command_sanitize.py), [`modules/outcome_attribution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/outcome_attribution.py)
 - Imported by: [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/__init__.py), [`tests/test_lazy_worker_safety.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_worker_safety.py), [`tests/test_loop_decision_log.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_decision_log.py), [`tests/test_loop_deterministic_mode.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_deterministic_mode.py), [`tests/test_loop_verb_capabilities.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_verb_capabilities.py), [`tests/test_outcome_attribution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_outcome_attribution.py)
 
 ## modules/loop/worker_execution.py
@@ -461,17 +492,5 @@
 - Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`sdk/lazymode/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/lazymode/__init__.py)
 - Imported by: [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/__init__.py), [`tests/test_t0027_regressions.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_t0027_regressions.py)
 
-## modules/loop/worker_memory.py
-- Doc: WorkerMemoryMixin: Durable and in-session memory behaviour for a loop worker.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `WorkerMemoryMixin` (class, line 11) `class WorkerMemoryMixin`
-  - `_failure_memory` (method, line 23) `def _failure_memory(self)`
-  - `_fact_memory_store` (method, line 43) `def _fact_memory_store(self)`
-  - `_remember_fact` (method, line 51) `def _remember_fact(self, intent, command, output)`
-  - `_recall_facts` (method, line 60) `def _recall_facts(self, query, k)`
-  - `_absorb_reaction` (method, line 67) `def _absorb_reaction(self, intent, command, output)`
-  - `_attribute_outcome` (method, line 127) `def _attribute_outcome(self, intent, command, output)`
-- Depends on: [`modules/auto_loop_memory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/auto_loop_memory.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`modules/loop_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_guardrails.py), [`modules/mediation/contracts.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mediation/contracts.py), [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mediation/hub.py), [`modules/outcome_attribution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/outcome_attribution.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/world_model.py)
-- Imported by: [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/__init__.py), [`tests/test_t0027_regressions.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_t0027_regressions.py)
+
+Next: [KB_loop_p2.md](Agent-KB_loop_p2)

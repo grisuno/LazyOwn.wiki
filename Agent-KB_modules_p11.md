@@ -1,28 +1,6 @@
 # Subsystem: modules (page 11 of 19)
 Previous: [KB_modules_p10.md](Agent-KB_modules_p10)
 
-## modules/lazy_match_policy.py
-- Doc: Match policy doctrine: what may claim a match and what stays a lead.
-- Layer: business_logic
-- Language: py
-- Symbols:
-  - `strand_from_sighting` (function, line 37) `def strand_from_sighting(sighting)`
-  - `_version_in_range` (function, line 66) `def _version_in_range(version, ranges)`
-  - `is_os_sighting` (function, line 79) `def is_os_sighting(product, cpe)`
-  - `strand_rank` (function, line 102) `def strand_rank(strand)`
-  - `has_standing` (function, line 107) `def has_standing(match)`
-  - `MatchStore` (class, line 124) `class MatchStore`
-  - `__init__` (method, line 127) `def __init__(self, sessions_dir)`
-  - `upsert` (method, line 132) `def upsert(self, identity, sighting, now)`
-  - `_key` (method, line 173) `def _key(identity)`
-  - `rows` (method, line 179) `def rows(self)`
-  - `close` (method, line 183) `def close(self, identity, reason, now)`
-  - `closed_reason` (method, line 198) `def closed_reason(self, identity)`
-  - `_load` (method, line 205) `def _load(self)`
-  - `_save_frame` (method, line 216) `def _save_frame(self, store)`
-- Depends on: [`modules/lazy_heat.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_heat.py)
-- Imported by: [`tests/test_lazy_match_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_match_policy.py)
-
 ## modules/lazy_mentions.py
 - Doc: LAZY chat mentions with multi-type search and scroll pagination.
 - Layer: utility
@@ -104,7 +82,7 @@ Previous: [KB_modules_p10.md](Agent-KB_modules_p10)
   - `do_POST` (method, line 97) `def do_POST(self)`
   - `do_HEAD` (method, line 102) `def do_HEAD(self)`
   - `log_message` (method, line 107) `def log_message(self, fmt)`
-- Depends on: [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/backdoor/server.c)
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/backdoor/server.c)
 
 ## modules/lazy_orchestrator_feedback.py
 - Doc: Organic orchestrator training from loop usage.
@@ -333,7 +311,7 @@ Previous: [KB_modules_p10.md](Agent-KB_modules_p10)
   - `gf_mul` (function, line 982) `def gf_mul(a, b)`
   - `decorated` (function, line 599) `def decorated()`
   - `decorated` (function, line 625) `def decorated()`
-- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/enum.py)
+- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/enum.py), [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py)
 - Imported by: [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/session_ops.py), [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/engagement_hooks.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/tips_engine.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/app_factory.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/auth.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/extensions/users.py), [`lazyc2/models.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/models.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/cli_auth.py), [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/collab_bp.py), [`tests/test_rbac_tenant_paths.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_rbac_tenant_paths.py)
 
 ## modules/lazy_reaper.py
@@ -484,6 +462,39 @@ Previous: [KB_modules_p10.md](Agent-KB_modules_p10)
   - `_canon` (function, line 267) `def _canon(key, value)`
 - Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/db.py)
 - Imported by: [`skills/mcp_tools/lazysearch.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/lazysearch.py)
+
+## modules/lazy_sentinel.py
+- Doc: Internal-network sentinel for LazyOwn.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `ingest_spool` (function, line 41) `def ingest_spool(path)`
+  - `_parse_line` (function, line 69) `def _parse_line(line)`
+  - `_parse_grepable` (function, line 77) `def _parse_grepable(line)`
+  - `_parse_tsv` (function, line 104) `def _parse_tsv(line)`
+  - `validate_ranges` (function, line 122) `def validate_ranges(ranges)`
+  - `provision_blob` (function, line 151) `def provision_blob(ranges, spool_path, spool_dir)`
+  - `dispatch_line` (function, line 205) `def dispatch_line(client_id, blob)`
+  - `_split_product_version` (function, line 225) `def _split_product_version(block)`
+  - `_sightings` (function, line 239) `def _sightings(hosts)`
+  - `save_sightings` (function, line 256) `def save_sightings(sightings, path)`
+  - `load_sightings` (function, line 289) `def load_sightings(path)`
+  - `_atomic_json` (function, line 321) `def _atomic_json(path, data)`
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`modules/lazy_feedmatch.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_feedmatch.py)
+
+## modules/lazy_skill_mirror.py
+- Doc: Mirror LazyOwn skills for Hermes discovery.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_split_frontmatter` (function, line 30) `def _split_frontmatter(text)`
+  - `_hermes_frontmatter` (function, line 45) `def _hermes_frontmatter(name, fields)`
+  - `available_skills` (function, line 67) `def available_skills()`
+  - `mirror_skill` (function, line 78) `def mirror_skill(name)`
+  - `mirror_all` (function, line 106) `def mirror_all()`
+  - `_hermes_config_path` (function, line 112) `def _hermes_config_path()`
+  - `register_external_dirs` (function, line 117) `def register_external_dirs()`
+- Imported by: [`cli/commands/lazyops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/lazyops.py)
 
 
 Next: [KB_modules_p12.md](Agent-KB_modules_p12)

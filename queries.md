@@ -4,7 +4,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 ## Suggested
 
-### Q: What does lazy_loop.py depend on, and what depends on it? (187 connections)
+### Q: What does lazy_loop.py depend on, and what depends on it? (188 connections)
 
 - Status: unanswered
 
@@ -16,7 +16,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 - Status: unanswered
 
-### Q: How are the 251 files in 'skills/mcp_tools' related to each other?
+### Q: How are the 244 files in 'skills/mcp_tools' related to each other?
 
 - Status: unanswered
 

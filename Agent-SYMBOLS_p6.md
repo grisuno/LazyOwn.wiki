@@ -3,6 +3,9 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_phase_in` | function | [`cli/protips.py:63`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L63) | `def _phase_in(ctx)` |
+| `_safe_trigger` | function | [`cli/protips.py:381`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L381) | `def _safe_trigger(tip, ctx)` |
+| `get_session_tip` | function | [`cli/protips.py:313`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L313) | `def get_session_tip(ctx)` |
 | `print_session_tip` | function | [`cli/protips.py:369`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L369) | `def print_session_tip(ctx)` |
 | `render_contextual_tip` | function | [`cli/protips.py:339`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L339) | `def render_contextual_tip(last_cmd, ctx)` |
 | `PurpleDashboard` | class | [`cli/purple_tui.py:79`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/purple_tui.py#L79) | `class PurpleDashboard(App)` |
@@ -493,8 +496,5 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 | `heuristic_install_command` | function | [`contrib/legacy/lazyaddon_creator.py:192`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyaddon_creator.py#L192) | `def heuristic_install_command(root_files, language)` |
 | `heuristic_params` | function | [`contrib/legacy/lazyaddon_creator.py:245`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyaddon_creator.py#L245) | `def heuristic_params(name, readme, root_files)` |
 | `main` | function | [`contrib/legacy/lazyaddon_creator.py:357`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyaddon_creator.py#L357) | `def main()` |
-| `parse_github_url` | function | [`contrib/legacy/lazyaddon_creator.py:49`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyaddon_creator.py#L49) | `def parse_github_url(url)` |
-| `save_yaml` | function | [`contrib/legacy/lazyaddon_creator.py:336`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyaddon_creator.py#L336) | `def save_yaml(addon, output_dir)` |
-| `check_sudo` | function | [`contrib/legacy/lazyarpspoofing.py:27`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyarpspoofing.py#L27) | `def check_sudo()` |
 
 Next: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)

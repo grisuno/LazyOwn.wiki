@@ -1,7 +1,7 @@
-# Subsystem: skills (page 4 of 5)
-Previous: [KB_skills_p3.md](Agent-KB_skills_p3)
+# Subsystem: generated (page 2 of 3)
+Previous: [KB_generated.md](Agent-KB_generated)
 
-## skills/mcp_generated_tools.py
+## generated/mcp_generated_tools.py
 - Doc: Auto-generated MCP tool handlers from command_index.json.
 - Layer: utility
 - Language: py
@@ -497,4 +497,4 @@ Previous: [KB_skills_p3.md](Agent-KB_skills_p3)
   - `_gen_rnc` (function, line 4586) `def _gen_rnc(arguments, tool_name, _cmd)`
   - `_gen_rocky` (function, line 4594) `def _gen_rocky(arguments, tool_name, _cmd)`
 
-Next: [KB_skills_p5.md](Agent-KB_skills_p5)
+Next: [KB_generated_p3.md](Agent-KB_generated_p3)

@@ -40,37 +40,37 @@ Previous: [KB_commands_p2.md](Agent-KB_commands_p2)
 - Language: py
 - Symbols:
   - `LateralMovementCommandSet` (class, line 39) `class LateralMovementCommandSet(LazyOwnCommandSet)`
-  - `LateralMigratedCommandSet` (class, line 150) `class LateralMigratedCommandSet(LazyOwnCommandSet)`
+  - `LateralMigratedCommandSet` (class, line 155) `class LateralMigratedCommandSet(LazyOwnCommandSet)`
   - `do_socat` (method, line 46) `def do_socat(self, line)`
   - `do_chisel` (method, line 58) `def do_chisel(self, line)`
   - `do_set_proxychains` (method, line 74) `def do_set_proxychains(self, line)`
-  - `do_ngrok` (method, line 87) `def do_ngrok(self, line)`
-  - `do_ligolo` (method, line 94) `def do_ligolo(self, line)`
-  - `do_nc` (method, line 106) `def do_nc(self, line)`
-  - `do_wmiexec` (method, line 121) `def do_wmiexec(self, line)`
-  - `do_ssh` (method, line 129) `def do_ssh(self, line)`
-  - `do_vpn` (method, line 155) `def do_vpn(self, line)`
-  - `do_id_rsa` (method, line 229) `def do_id_rsa(self, line)`
-  - `do_sshd` (method, line 303) `def do_sshd(self, line)`
-  - `do_wifipass` (method, line 330) `def do_wifipass(self, line)`
-  - `do_bloodyAD` (method, line 360) `def do_bloodyAD(self, line)`
-  - `do_getTGT` (method, line 454) `def do_getTGT(self, line)`
-  - `do_tord` (method, line 502) `def do_tord(self, line)`
-  - `do_shadowsocks` (method, line 537) `def do_shadowsocks(self, line)`
-  - `do_rnc` (method, line 618) `def do_rnc(self, line)`
-  - `do_gospherus` (method, line 680) `def do_gospherus(self, line)`
-  - `do_mssqlcli` (method, line 750) `def do_mssqlcli(self, line)`
-  - `do_penelope` (method, line 803) `def do_penelope(self, line)`
-  - `do_stormbreaker` (method, line 920) `def do_stormbreaker(self, line)`
-  - `do_regeorg` (method, line 966) `def do_regeorg(self, line)`
-  - `do_targetedKerberoas` (method, line 1014) `def do_targetedKerberoas(self, line)`
-  - `do_dcomexec` (method, line 1087) `def do_dcomexec(self, line)`
-  - `do_upload_c2` (method, line 1158) `def do_upload_c2(self, line)`
-  - `do_wmiexecpro` (method, line 1187) `def do_wmiexecpro(self, line)`
-  - `do_lateral_mov_lin` (method, line 1404) `def do_lateral_mov_lin(self, line)`
-  - `do_addcli` (method, line 1465) `def do_addcli(self, line)`
-  - `do_dominion` (method, line 1480) `def do_dominion(self, line)`
-  - `install_wmiexecpro` (function, line 1226) `def install_wmiexecpro()`
+  - `do_ngrok` (method, line 92) `def do_ngrok(self, line)`
+  - `do_ligolo` (method, line 99) `def do_ligolo(self, line)`
+  - `do_nc` (method, line 111) `def do_nc(self, line)`
+  - `do_wmiexec` (method, line 126) `def do_wmiexec(self, line)`
+  - `do_ssh` (method, line 134) `def do_ssh(self, line)`
+  - `do_vpn` (method, line 160) `def do_vpn(self, line)`
+  - `do_id_rsa` (method, line 234) `def do_id_rsa(self, line)`
+  - `do_sshd` (method, line 308) `def do_sshd(self, line)`
+  - `do_wifipass` (method, line 335) `def do_wifipass(self, line)`
+  - `do_bloodyAD` (method, line 365) `def do_bloodyAD(self, line)`
+  - `do_getTGT` (method, line 459) `def do_getTGT(self, line)`
+  - `do_tord` (method, line 507) `def do_tord(self, line)`
+  - `do_shadowsocks` (method, line 542) `def do_shadowsocks(self, line)`
+  - `do_rnc` (method, line 623) `def do_rnc(self, line)`
+  - `do_gospherus` (method, line 685) `def do_gospherus(self, line)`
+  - `do_mssqlcli` (method, line 755) `def do_mssqlcli(self, line)`
+  - `do_penelope` (method, line 808) `def do_penelope(self, line)`
+  - `do_stormbreaker` (method, line 925) `def do_stormbreaker(self, line)`
+  - `do_regeorg` (method, line 971) `def do_regeorg(self, line)`
+  - `do_targetedKerberoas` (method, line 1019) `def do_targetedKerberoas(self, line)`
+  - `do_dcomexec` (method, line 1092) `def do_dcomexec(self, line)`
+  - `do_upload_c2` (method, line 1163) `def do_upload_c2(self, line)`
+  - `do_wmiexecpro` (method, line 1192) `def do_wmiexecpro(self, line)`
+  - `do_lateral_mov_lin` (method, line 1409) `def do_lateral_mov_lin(self, line)`
+  - `do_addcli` (method, line 1470) `def do_addcli(self, line)`
+  - `do_dominion` (method, line 1485) `def do_dominion(self, line)`
+  - `install_wmiexecpro` (function, line 1231) `def install_wmiexecpro()`
 - Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`modules/categories.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/categories.py), [`modules/domain_dominance.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/domain_dominance.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 
 ## cli/commands/lazy_adaptive.py
@@ -109,7 +109,7 @@ Previous: [KB_commands_p2.md](Agent-KB_commands_p2)
 - Language: py
 - Symbols:
   - `LazyHebbCommandSet` (class, line 13) `class LazyHebbCommandSet(LazyOwnCommandSet)`
-  - `do_lazyhebb` (method, line 19) `def do_lazyhebb(self, line)`
+  - `do_lazyhebb` (method, line 20) `def do_lazyhebb(self, line)`
 - Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 
 ## cli/commands/lazy_oob.py
@@ -328,7 +328,7 @@ Previous: [KB_commands_p2.md](Agent-KB_commands_p2)
 - Language: py
 - Symbols:
   - `MiscMigratedCommandSet` (class, line 58) `class MiscMigratedCommandSet(LazyOwnCommandSet)`
-  - `__getattr__` (function, line 1143) `def __getattr__(name)`
+  - `__getattr__` (function, line 1147) `def __getattr__(name)`
   - `do_notify` (method, line 63) `def do_notify(self, arg)`
   - `do_EOF` (method, line 82) `def do_EOF(self, line)`
   - `_handle_killchain_auto` (method, line 121) `def _handle_killchain_auto(self, spec)`
@@ -337,28 +337,28 @@ Previous: [KB_commands_p2.md](Agent-KB_commands_p2)
   - `do_neighbors` (method, line 203) `def do_neighbors(self, line)`
   - `do_god_nodes` (method, line 230) `def do_god_nodes(self, line)`
   - `do_suggest_next` (method, line 249) `def do_suggest_next(self, line)`
-  - `do_recommend_next` (method, line 375) `def do_recommend_next(self, line)`
-  - `do_explore` (method, line 429) `def do_explore(self, line)`
-  - `do_prev` (method, line 460) `def do_prev(self, line)`
-  - `do_dashboard` (method, line 497) `def do_dashboard(self, line)`
-  - `do_palette_k` (method, line 532) `def do_palette_k(self, line)`
-  - `do_browse` (method, line 561) `def do_browse(self, line)`
-  - `do_timeline_browser` (method, line 583) `def do_timeline_browser(self, line)`
-  - `do_graph_overlay` (method, line 602) `def do_graph_overlay(self, line)`
-  - `do_toast_clear` (method, line 622) `def do_toast_clear(self, line)`
-  - `do_exit` (method, line 642) `def do_exit(self, arg)`
-  - `_persist_chainmode` (method, line 697) `def _persist_chainmode(self, enabled)`
-  - `do_banner` (method, line 715) `def do_banner(self, line)`
-  - `do_config_banner` (method, line 725) `def do_config_banner(self, line)`
-  - `do_aliass` (method, line 769) `def do_aliass(self, line)`
-  - `do_graph` (method, line 797) `def do_graph(self, line)`
-  - `do_h` (method, line 857) `def do_h(self, arg)`
-  - `do_v` (method, line 903) `def do_v(self, arg)`
-  - `do_links` (method, line 949) `def do_links(self, line)`
-  - `do_news` (method, line 1012) `def do_news(self, line)`
-  - `do_check_update` (method, line 1025) `def do_check_update(self, line)`
-  - `do_addalias` (method, line 1070) `def do_addalias(self, arglist)`
-  - `do_listaliases` (method, line 1122) `def do_listaliases(self, _)`
+  - `do_recommend_next` (method, line 377) `def do_recommend_next(self, line)`
+  - `do_explore` (method, line 431) `def do_explore(self, line)`
+  - `do_prev` (method, line 462) `def do_prev(self, line)`
+  - `do_dashboard` (method, line 499) `def do_dashboard(self, line)`
+  - `do_palette_k` (method, line 534) `def do_palette_k(self, line)`
+  - `do_browse` (method, line 563) `def do_browse(self, line)`
+  - `do_timeline_browser` (method, line 585) `def do_timeline_browser(self, line)`
+  - `do_graph_overlay` (method, line 604) `def do_graph_overlay(self, line)`
+  - `do_toast_clear` (method, line 624) `def do_toast_clear(self, line)`
+  - `do_exit` (method, line 644) `def do_exit(self, arg)`
+  - `_persist_chainmode` (method, line 699) `def _persist_chainmode(self, enabled)`
+  - `do_banner` (method, line 717) `def do_banner(self, line)`
+  - `do_config_banner` (method, line 727) `def do_config_banner(self, line)`
+  - `do_aliass` (method, line 771) `def do_aliass(self, line)`
+  - `do_graph` (method, line 799) `def do_graph(self, line)`
+  - `do_h` (method, line 859) `def do_h(self, arg)`
+  - `do_v` (method, line 905) `def do_v(self, arg)`
+  - `do_links` (method, line 951) `def do_links(self, line)`
+  - `do_news` (method, line 1014) `def do_news(self, line)`
+  - `do_check_update` (method, line 1027) `def do_check_update(self, line)`
+  - `do_addalias` (method, line 1074) `def do_addalias(self, arglist)`
+  - `do_listaliases` (method, line 1126) `def do_listaliases(self, _)`
 - Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/assign.py), [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/banner_config.py), [`cli/command_chain.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/command_chain.py), [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`cli/dashboard_tui.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/dashboard_tui.py), [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/exploration.py), [`cli/exploration_view.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/exploration_view.py), [`cli/graph_advisor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py), [`cli/graph_overlay.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_overlay.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/palette_command.py), [`cli/palette_overlay.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/palette_overlay.py), [`cli/sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/sessions_browser.py), [`cli/timeline_browser.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/timeline_browser.py), [`cli/toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/toast_bus.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/console.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/process.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 - Imported by: [`tests/test_auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_crypto.py), [`tests/test_daemon_ctl_command_set.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_daemon_ctl_command_set.py), [`tests/test_encoding_command_set.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_encoding_command_set.py), [`tests/test_help_ui_command_set.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_help_ui_command_set.py), [`tests/test_nethelpers_command_set.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_nethelpers_command_set.py), [`tests/test_session_ops_command_set.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_session_ops_command_set.py), [`tests/test_shellsys_command_set.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shellsys_command_set.py)
 

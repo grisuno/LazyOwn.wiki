@@ -19,27 +19,28 @@ Previous: [KB_core.md](Agent-KB_core)
   - `_validate_url` (function, line 239) `def _validate_url(value)`
   - `_validate_path` (function, line 247) `def _validate_path(value)`
   - `_validate_interface` (function, line 253) `def _validate_interface(value)`
-  - `_validate_hex` (function, line 261) `def _validate_hex(value)`
-  - `_validate_os_id` (function, line 269) `def _validate_os_id(value)`
-  - `_validate_json_blob` (function, line 275) `def _validate_json_blob(value)`
-  - `_validate_list` (function, line 287) `def _validate_list(value)`
-  - `_coerce_list` (function, line 312) `def _coerce_list(raw)`
-  - `_validate_opaque` (function, line 326) `def _validate_opaque(_value)`
-  - `_validate_fraction` (function, line 330) `def _validate_fraction(value)`
-  - `_validate_c2_tls_verify` (function, line 349) `def _validate_c2_tls_verify(value)`
-  - `_coerce_int` (function, line 389) `def _coerce_int(raw)`
-  - `_coerce_bool` (function, line 404) `def _coerce_bool(raw)`
-  - `_spec` (function, line 424) `def _spec(name, kind, default, description)`
-  - `register_specs` (function, line 2711) `def register_specs(specs)`
-  - `unregister_specs` (function, line 2734) `def unregister_specs(keys)`
-  - `field_for` (function, line 2752) `def field_for(key)`
-  - `coerce_value` (function, line 2757) `def coerce_value(key, raw)`
-  - `validate_value` (function, line 2780) `def validate_value(key, value)`
-  - `validate_payload` (function, line 2854) `def validate_payload(payload)`
-  - `format_issue` (function, line 2889) `def format_issue(issue)`
-  - `default_payload` (function, line 2907) `def default_payload()`
-  - `categories` (function, line 2915) `def categories()`
-  - `_load_operator_specs` (function, line 2927) `def _load_operator_specs()`
+  - `_value_preview` (function, line 261) `def _value_preview(value, limit)`
+  - `_validate_hex` (function, line 266) `def _validate_hex(value)`
+  - `_validate_os_id` (function, line 274) `def _validate_os_id(value)`
+  - `_validate_json_blob` (function, line 280) `def _validate_json_blob(value)`
+  - `_validate_list` (function, line 292) `def _validate_list(value)`
+  - `_coerce_list` (function, line 317) `def _coerce_list(raw)`
+  - `_validate_opaque` (function, line 331) `def _validate_opaque(_value)`
+  - `_validate_fraction` (function, line 335) `def _validate_fraction(value)`
+  - `_validate_c2_tls_verify` (function, line 354) `def _validate_c2_tls_verify(value)`
+  - `_coerce_int` (function, line 394) `def _coerce_int(raw)`
+  - `_coerce_bool` (function, line 409) `def _coerce_bool(raw)`
+  - `_spec` (function, line 429) `def _spec(name, kind, default, description)`
+  - `register_specs` (function, line 2736) `def register_specs(specs)`
+  - `unregister_specs` (function, line 2759) `def unregister_specs(keys)`
+  - `field_for` (function, line 2777) `def field_for(key)`
+  - `coerce_value` (function, line 2782) `def coerce_value(key, raw)`
+  - `validate_value` (function, line 2805) `def validate_value(key, value)`
+  - `validate_payload` (function, line 2879) `def validate_payload(payload)`
+  - `format_issue` (function, line 2914) `def format_issue(issue)`
+  - `default_payload` (function, line 2932) `def default_payload()`
+  - `categories` (function, line 2940) `def categories()`
+  - `_load_operator_specs` (function, line 2952) `def _load_operator_specs()`
 - Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/enum.py), [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/param_registry.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_factory.py)
 - Imported by: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/assign.py), [`cli/commands/params_ops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/params_ops.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/session_ops.py), [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/wizard.py), [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/__init__.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/param_registry.py), [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/addon_creator.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py), [`scripts/devtools/core_smoke.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/devtools/core_smoke.py), [`sdk/facade.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/facade.py), [`skills/mcp_tools/set_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/set_config.py), [`tests/test_api_key_resolution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_api_key_resolution.py), [`tests/test_audit_remediation.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_audit_remediation.py), [`tests/test_auto_pwn_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_pwn_config.py), [`tests/test_core_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_core_config.py), [`tests/test_core_defaults.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_core_defaults.py), [`tests/test_infra_disposable.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_infra_disposable.py), [`tests/test_param_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_param_registry.py), [`tests/test_payload_native.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_payload_native.py), [`tests/test_payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_payload_schema.py), [`tests/test_php2shell_addon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_php2shell_addon.py), [`tests/test_placeholder_coverage.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_placeholder_coverage.py), [`tests/test_shell_params_seeding.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shell_params_seeding.py)
 
@@ -52,16 +53,15 @@ Previous: [KB_core.md](Agent-KB_core)
   - `is_binary_present` (function, line 54) `def is_binary_present(binary_name)`
   - `handle_multiple_rhosts` (function, line 68) `def handle_multiple_rhosts(func)`
   - `check_sudo` (function, line 97) `def check_sudo()`
-  - `run` (function, line 108) `def run(command)`
-  - `is_package_installed` (function, line 143) `def is_package_installed(package_name)`
-  - `_print_run_command_status` (function, line 159) `def _print_run_command_status(command, elapsed, exit_code)`
-  - `run_command` (function, line 183) `def run_command(command, timeout)`
-  - `_purple_sync_capture` (function, line 255) `def _purple_sync_capture(command, exit_code)`
-  - `ensure_tmux_session` (function, line 272) `def ensure_tmux_session(session_name)`
-  - `activate_server` (function, line 290) `def activate_server(httpd, url, lhost)`
+  - `is_package_installed` (function, line 108) `def is_package_installed(package_name)`
+  - `_print_run_command_status` (function, line 124) `def _print_run_command_status(command, elapsed, exit_code)`
+  - `run_command` (function, line 148) `def run_command(command, timeout)`
+  - `_purple_sync_capture` (function, line 227) `def _purple_sync_capture(command, exit_code)`
+  - `ensure_tmux_session` (function, line 244) `def ensure_tmux_session(session_name)`
+  - `activate_server` (function, line 262) `def activate_server(httpd, url, lhost)`
   - `wrapper` (function, line 82) `def wrapper(self)`
-  - `_drain_stderr` (function, line 221) `def _drain_stderr()`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/console.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/safe_exec.py), [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/safe_subprocess.py), [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/validators.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py)
+  - `_drain_stderr` (function, line 193) `def _drain_stderr()`
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/console.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/safe_exec.py), [`core/validators.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/validators.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py)
 - Imported by: [`cli/commands/lazyops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/lazyops.py), [`cli/commands/misc.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/misc.py), [`cli/commands/mobile_macos.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/mobile_macos.py), [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/__init__.py), [`modules/auto_purple.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/auto_purple.py), [`modules/lazy_verify.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_verify.py), [`sdk/facade.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/facade.py), [`static/js/particles.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/particles.js), [`static/js/vis-network-9.1.2.min.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/vis-network-9.1.2.min.js), [`static/js/vis-network.min.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/vis-network.min.js), [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_runner.py), [`tests/test_shell_semantics.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shell_semantics.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 
 ## core/profiles.py
@@ -88,7 +88,7 @@ Previous: [KB_core.md](Agent-KB_core)
   - `copy2clip` (function, line 109) `def copy2clip(text)`
   - `getprompt` (function, line 127) `def getprompt()`
 - Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py)
-- Imported by: `key.py`, [`static/hexabot/hexabot-spinner.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/hexabot/hexabot-spinner.js), [`static/js/quill-2.0.3.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/quill-2.0.3.js)
+- Imported by: [`scripts/key.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/key.py), [`static/hexabot/hexabot-spinner.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/hexabot/hexabot-spinner.js), [`static/js/quill-2.0.3.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/quill-2.0.3.js)
 
 ## core/protocols.py
 - Doc: Stable structural interfaces (PEP 544 ``Protocol``) for high-level orchestration.
@@ -140,14 +140,14 @@ Previous: [KB_core.md](Agent-KB_core)
   - `_drain_pipe` (function, line 162) `def _drain_pipe(stream, deadline)`
   - `_communicate_group_managed` (function, line 202) `def _communicate_group_managed(process, timeout, input_data, group)`
   - `safe_run_argv` (function, line 242) `def safe_run_argv(argv)`
-  - `safe_run_shell` (function, line 297) `def safe_run_shell(command)`
-  - `safe_clear_screen` (function, line 355) `def safe_clear_screen()`
-  - `validate_url` (function, line 370) `def validate_url(url)`
-  - `safe_git_clone` (function, line 397) `def safe_git_clone(repo_url, target_dir)`
-  - `safe_ip_show` (function, line 431) `def safe_ip_show(interface)`
-  - `safe_find_tool` (function, line 468) `def safe_find_tool(name)`
-  - `safe_file_read` (function, line 484) `def safe_file_read(path)`
-- Imported by: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/banner_config.py), [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/pwn.py), [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/shellsys.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/process.py), [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/safe_subprocess.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/api_v1.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_exploit_bridge.py), [`modules/atomic_resolver.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_resolver.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/bof_delivery.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_runner.py), [`modules/command_executor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/command_executor.py), [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/conditional_hooks.py), [`modules/dns_beacon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/dns_beacon.py), [`modules/exploit_engine/execution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/exploit_engine/execution.py), [`modules/exploit_engine/pivot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/exploit_engine/pivot.py), [`modules/exploit_engine/privesc.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/exploit_engine/privesc.py), [`modules/lazyshortener.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazyshortener.py), [`modules/metasploitable_migrations.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/metasploitable_migrations.py), [`modules/payload_native.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/payload_native.py), [`modules/php2shell_rce.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/php2shell_rce.py), [`modules/playbook_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/playbook_engine.py), [`modules/ttpscope_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ttpscope_bridge.py), [`modules/winbox_gym.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/winbox_gym.py), [`tests/test_atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_atomic_exploit_bridge.py), [`tests/test_executor_kernel.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_executor_kernel.py), [`tests/test_group_kill.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_group_kill.py), [`tests/test_security_hardening_v4.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening_v4.py), [`tests/test_shell_semantics.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shell_semantics.py)
+  - `safe_run_shell` (function, line 305) `def safe_run_shell(command)`
+  - `safe_clear_screen` (function, line 363) `def safe_clear_screen()`
+  - `validate_url` (function, line 378) `def validate_url(url)`
+  - `safe_git_clone` (function, line 405) `def safe_git_clone(repo_url, target_dir)`
+  - `safe_ip_show` (function, line 439) `def safe_ip_show(interface)`
+  - `safe_find_tool` (function, line 476) `def safe_find_tool(name)`
+  - `safe_file_read` (function, line 492) `def safe_file_read(path)`
+- Imported by: [`cli/banner_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/banner_config.py), [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/pwn.py), [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/shellsys.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/process.py), [`core/safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/safe_subprocess.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/api_v1.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_exploit_bridge.py), [`modules/atomic_resolver.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_resolver.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/bof_delivery.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_runner.py), [`modules/command_executor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/command_executor.py), [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/conditional_hooks.py), [`modules/dns_beacon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/dns_beacon.py), [`modules/exploit_engine/execution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/exploit_engine/execution.py), [`modules/exploit_engine/pivot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/exploit_engine/pivot.py), [`modules/exploit_engine/privesc.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/exploit_engine/privesc.py), [`modules/lazyshortener.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazyshortener.py), [`modules/metasploitable_migrations.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/metasploitable_migrations.py), [`modules/payload_native.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/payload_native.py), [`modules/php2shell_rce.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/php2shell_rce.py), [`modules/playbook_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/playbook_engine.py), [`modules/ttpscope_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ttpscope_bridge.py), [`modules/winbox_gym.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/winbox_gym.py), [`tests/test_atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_atomic_exploit_bridge.py), [`tests/test_executor_kernel.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_executor_kernel.py), [`tests/test_group_kill.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_group_kill.py), [`tests/test_security_hardening_v4.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening_v4.py), [`tests/test_shell_semantics.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shell_semantics.py)
 
 ## core/safe_import.py
 - Doc: Fail-closed import of attacker-supplied campaign packages.
@@ -165,15 +165,15 @@ Previous: [KB_core.md](Agent-KB_core)
 - Layer: utility
 - Language: py
 - Symbols:
-  - `ShellNotAllowedError` (class, line 39) `class ShellNotAllowedError(PermissionError)`
-  - `SafeRunResult` (class, line 44) `class SafeRunResult`
-  - `SafeRunner` (class, line 60) `class SafeRunner`
-  - `__init__` (method, line 70) `def __init__(self, audit_log_path)`
-  - `run` (method, line 73) `def run(self, argv)`
-  - `run_shell` (method, line 105) `def run_shell(self, command)`
-  - `_audit` (method, line 176) `def _audit(self, record)`
+  - `ShellNotAllowedError` (class, line 40) `class ShellNotAllowedError(PermissionError)`
+  - `SafeRunResult` (class, line 45) `class SafeRunResult`
+  - `SafeRunner` (class, line 61) `class SafeRunner`
+  - `__init__` (method, line 77) `def __init__(self, audit_log_path)`
+  - `run` (method, line 86) `def run(self, argv)`
+  - `run_shell` (method, line 118) `def run_shell(self, command)`
+  - `_audit` (method, line 189) `def _audit(self, record)`
 - Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/safe_exec.py)
-- Imported by: [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/process.py), [`tests/test_safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_safe_subprocess.py), [`tests/test_safe_subprocess_behavior.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_safe_subprocess_behavior.py), [`tests/test_security_hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening.py), [`tests/test_shell_semantics.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shell_semantics.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
+- Imported by: [`tests/test_safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_safe_subprocess.py), [`tests/test_safe_subprocess_behavior.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_safe_subprocess_behavior.py), [`tests/test_security_hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening.py), [`tests/test_shell_semantics.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_shell_semantics.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 
 ## core/scheduler.py
 - Doc: Centralized task scheduler for the LazyOwn framework.
@@ -199,6 +199,21 @@ Previous: [KB_core.md](Agent-KB_core)
   - `_wrapper` (function, line 257) `def _wrapper()`
 - Depends on: [`browser_sync_extension/background.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/browser_sync_extension/background.js)
 
+## core/secrets.py
+- Doc: Secret storage, sealing and credential environment handling.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `require_encryption_key` (function, line 25) `def require_encryption_key(env_key, secret_file)`
+  - `build_sshpass_command` (function, line 53) `def build_sshpass_command(password, ssh_args)`
+  - `set_sshpass_env` (function, line 82) `def set_sshpass_env(password)`
+  - `store_secret_owner_only` (function, line 101) `def store_secret_owner_only(path, text)`
+  - `_seal_key` (function, line 136) `def _seal_key(sessions_dir)`
+  - `seal_secret` (function, line 150) `def seal_secret(plaintext)`
+  - `unseal_secret` (function, line 181) `def unseal_secret(stored)`
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/credential_vault.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/credential_vault.py), [`core/errors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/errors.py)
+- Imported by: [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py), [`cli/commands/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/bof_registry.py), [`cli/commands/c2_session.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/c2_session.py), [`cli/commands/persist.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/persist.py), [`cli/commands/phishing_wizard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/phishing_wizard.py), [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/wizard.py), [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/api_authz.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/credential_vault.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/credential_vault.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/crypto.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`core/paths.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/paths.py), [`core/session_secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/session_secrets.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/phishing.py), [`lazyc2/phishing/campaigns.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/phishing/campaigns.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/csrf.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/csrf_flow.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/services.py), [`lazyc2/security/token_gate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/token_gate.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_exploit_bridge.py), [`modules/auto_pivot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/auto_pivot.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/bof_delivery.py), [`modules/browser_sync.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/browser_sync.py), [`modules/c2_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/c2_agent.py), [`modules/chain_approval.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_approval.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/cli_auth.py), [`modules/evasion_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/evasion_engine.py), [`modules/gym_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/gym_registry.py), [`modules/lab_runtime.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lab_runtime.py), [`modules/lazy_oob.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_oob.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_rbac.py), [`modules/lazy_sentinel.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_sentinel.py), [`modules/loop/boundary.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/boundary.py), [`modules/php2shell_rce.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/php2shell_rce.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/world_model.py), [`skills/aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/aci_planner.py), [`skills/lazyown_campaign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py), [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_objective.py), [`tests/test_aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_aci_planner.py), [`tests/test_auto_crypto_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_crypto_fallback.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
+
 ## core/security.py
 - Doc: Security helpers for LazyOwn — anti-debug, certificate generation.
 - Layer: utility
@@ -213,10 +228,11 @@ Previous: [KB_core.md](Agent-KB_core)
 - Language: py
 - Symbols:
   - `rotate_session_secrets` (function, line 38) `def rotate_session_secrets(config_obj, sessions_dir)`
-  - `ensure_session_secrets` (function, line 72) `def ensure_session_secrets(config_obj, rotate, sessions_dir)`
-  - `_valid_session_token` (function, line 106) `def _valid_session_token(value, hex_len)`
-  - `_mirror` (function, line 115) `def _mirror(config_obj, aes_hex, rat_key, session_magic)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py)
+  - `_rekey_sealed_credentials` (function, line 74) `def _rekey_sealed_credentials(payload, old_key, new_key)`
+  - `ensure_session_secrets` (function, line 114) `def ensure_session_secrets(config_obj, rotate, sessions_dir)`
+  - `_valid_session_token` (function, line 148) `def _valid_session_token(value, hex_len)`
+  - `_mirror` (function, line 157) `def _mirror(config_obj, aes_hex, rat_key, session_magic)`
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/credential_vault.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/credential_vault.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/crypto.py), [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py)
 - Imported by: [`cli/commands/shellsys.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/shellsys.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`modules/c2_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/c2_agent.py), [`modules/c2_builder.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/c2_builder.py), [`tests/test_session_secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_session_secrets.py)
 
 ## core/terminal_guard.py
@@ -224,15 +240,29 @@ Previous: [KB_core.md](Agent-KB_core)
 - Layer: utility
 - Language: py
 - Symbols:
-  - `_tty_fd` (function, line 30) `def _tty_fd()`
-  - `emit_restore_sequences` (function, line 41) `def emit_restore_sequences()`
-  - `apply_stty_sane` (function, line 62) `def apply_stty_sane()`
-  - `TerminalGuard` (class, line 73) `class TerminalGuard`
-  - `__init__` (method, line 85) `def __init__(self)`
-  - `__enter__` (method, line 91) `def __enter__(self)`
-  - `__exit__` (method, line 104) `def __exit__(self)`
-  - `restore` (method, line 108) `def restore(self)`
+  - `_tty_fd` (function, line 33) `def _tty_fd()`
+  - `emit_restore_sequences` (function, line 44) `def emit_restore_sequences()`
+  - `apply_stty_sane` (function, line 65) `def apply_stty_sane()`
+  - `TerminalGuard` (class, line 76) `class TerminalGuard`
+  - `__init__` (method, line 88) `def __init__(self)`
+  - `__enter__` (method, line 94) `def __enter__(self)`
+  - `__exit__` (method, line 107) `def __exit__(self)`
+  - `restore` (method, line 111) `def restore(self)`
 - Imported by: [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_runner.py), [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_runner.py)
+
+## core/text.py
+- Doc: Text hardening: HTML escaping, emoji detection and secret redaction.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `escape_html_content` (function, line 49) `def escape_html_content(value)`
+  - `escape_powershell_single_quoted` (function, line 61) `def escape_powershell_single_quoted(value)`
+  - `_is_emoji_codepoint` (function, line 73) `def _is_emoji_codepoint(code)`
+  - `contains_emoji` (function, line 81) `def contains_emoji(text)`
+  - `iter_emoji_spans` (function, line 96) `def iter_emoji_spans(text)`
+  - `redact_text` (function, line 112) `def redact_text(text)`
+  - `_mask` (function, line 123) `def _mask(match)`
+- Imported by: [`cli/commands/phishing_wizard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/phishing_wizard.py), [`cli/dashboard_tui.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/dashboard_tui.py), [`cli/doctor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/doctor.py), [`cli/exploration_view.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/exploration_view.py), [`cli/lazy_monitor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/lazy_monitor.py), [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/lazy_orchestrator.py), [`cli/ops_commands.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/ops_commands.py), [`cli/orchestrator_assets_tabs.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/orchestrator_assets_tabs.py), [`cli/protips.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py), [`cli/purple_tui.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/purple_tui.py), [`cli/session_brief.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/session_brief.py), [`cli/splash.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/splash.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/style.py), [`cli/surface_tui.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/surface_tui.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/tips_engine.py), [`cli/toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/toast_bus.py), [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/wizard.py), [`contrib/legacy/lazyhoneypot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyhoneypot.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`modules/loop_progress.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_progress.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/phishing_orchestrator.py), [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/poc_tui/app.py), [`static/js/bootstrap-4.5.2.min.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/bootstrap-4.5.2.min.js), [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/html2pdf.bundle.min.js), [`static/js/jquery-3.5.1.slim.min.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/jquery-3.5.1.slim.min.js), [`static/js/select2-4.1.0.min.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/select2-4.1.0.min.js), [`tests/test_tui_themes.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_tui_themes.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 
 ## core/text_utils.py
 - Doc: Shared text helpers for terminal surfaces.
@@ -241,6 +271,16 @@ Previous: [KB_core.md](Agent-KB_core)
 - Symbols:
   - `truncate_text` (function, line 10) `def truncate_text(value, max_len, marker)`
 - Imported by: [`cli/autosuggest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/autosuggest.py), [`cli/graph_overlay.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_overlay.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/palette_command.py), [`cli/palette_overlay.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/palette_overlay.py), [`cli/tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/tips_engine.py), [`cli/toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/toast_bus.py)
+
+## core/tls.py
+- Doc: TLS context policies for the LazyOwn framework.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `tls_secure_context` (function, line 24) `def tls_secure_context(extra_ca)`
+  - `tls_lab_unverified_allowed` (function, line 46) `def tls_lab_unverified_allowed(host)`
+  - `tls_lab_fallback_context` (function, line 73) `def tls_lab_fallback_context()`
+- Imported by: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py)
 
 ## core/validators.py
 - Doc: Input validators for runtime configuration values.

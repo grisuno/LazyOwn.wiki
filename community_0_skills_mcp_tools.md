@@ -1,14 +1,14 @@
 # skills/mcp_tools
 
-*Community 0 | 251 files | cohesion 0.68*
+*Community 0 | 244 files | cohesion 0.66*
 
 ## Definition
 
-This community groups 251 file(s) rooted at `skills/mcp_tools` with dominant language py (cohesion 0.68). Central symbols: `ACIEngine`, `ACIGoal`, `ACIPlan`, `ACIPlanner`, `ACIReflector`, `AbstractReader`, `AbstractSelector`, `ActionCategory`. Core file: [`skills/mcp_generated_tools.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_generated_tools.py) (645 symbols). Documented purpose: Phase-scoped CommandSet modules.  Each submodule defines one or more ``cmd2.CommandSet`` subclasses grouping commands that share a kill-chain phase or attack do.
+This community groups 244 file(s) rooted at `skills/mcp_tools` with dominant language py (cohesion 0.66). Central symbols: `ACIEngine`, `ACIGoal`, `ACIPlan`, `ACIPlanner`, `ACIReflector`, `AbstractReader`, `AbstractSelector`, `ActionCategory`. Core file: [`generated/mcp_generated_tools.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/generated/mcp_generated_tools.py) (645 symbols). Documented purpose: Phase-scoped CommandSet modules.  Each submodule defines one or more ``cmd2.CommandSet`` subclasses grouping commands that share a kill-chain phase or attack do.
 
 ## Files
 
-### `skills/mcp_tools` (139 files)
+### `skills/mcp_tools` (136 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -16,23 +16,22 @@ This community groups 251 file(s) rooted at `skills/mcp_tools` with dominant lan
 | [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py) | py | utility | 1 | yes |
 | [`skills/mcp_tools/aci_plan.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/aci_plan.py) | py | utility | 1 | yes |
 
-### `tests` (37 files)
+### `tests` (36 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/integration_autonomous_flow.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/integration_autonomous_flow.py) | py | testing | 1 | no |
 | [`tests/test_aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_aci_planner.py) | py | testing | 95 | yes |
 | [`tests/test_autonomous_replay.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_autonomous_replay.py) | py | testing | 18 | yes |
+| [`tests/test_boyscout_contracts.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_boyscout_contracts.py) | py | testing | 15 | yes |
 
-### `modules` (36 files)
+### `modules` (33 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`modules/asset_graph.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/asset_graph.py) | py | utility | 1 | yes |
 | [`modules/atomic_enricher.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_enricher.py) | py | utility | 9 | yes |
-| [`modules/cve_matcher.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/cve_matcher.py) | py | utility | 12 | yes |
 
-### `skills` (25 files)
+### `skills` (24 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -66,6 +65,12 @@ This community groups 251 file(s) rooted at `skills/mcp_tools` with dominant lan
 |------|----------|-------|---------|-----|
 | [`cli/graph_advisor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py) | py | utility | 52 | yes |
 
+### `generated` (1 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`generated/mcp_generated_tools.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/generated/mcp_generated_tools.py) | py | utility | 645 | yes |
+
 ### `modules/selection` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
@@ -78,7 +83,7 @@ This community groups 251 file(s) rooted at `skills/mcp_tools` with dominant lan
 |------|----------|-------|---------|-----|
 | [`scripts/lazy_opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/lazy_opencode_config.py) | py | infrastructure | 6 | yes |
 
-*... and 231 more files in this community.*
+*... and 224 more files in this community.*
 
 
 ## Key Symbols
@@ -116,8 +121,8 @@ This community groups 251 file(s) rooted at `skills/mcp_tools` with dominant lan
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 774
-- Cross-boundary resolved imports (EXTRACTED): 254
+- Internal resolved imports (EXTRACTED): 721
+- Cross-boundary resolved imports (EXTRACTED): 286
 
 ## Connections
 
@@ -143,10 +148,10 @@ This community groups 251 file(s) rooted at `skills/mcp_tools` with dominant lan
 
 ## Open Questions
 
-- Why do 5 file(s) lack file-level docs (e.g. [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/daemon_selectors.py))? What purpose do they serve?
+- Why do 4 file(s) lack file-level docs (e.g. [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/daemon_selectors.py))? What purpose do they serve?
 - Can the cycle [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py) -> [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/payload_schema.py) -> [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_factory.py) -> [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_orchestrator.py) -> [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_engine.py) -> [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py) -> [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/__init__.py) -> [`modules/loop/engine_tasks.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/engine_tasks.py) -> [`modules/sinks/findings.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sinks/findings.py) -> [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/orchestrator_config.py) -> [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/auto_registry.py) -> [`modules/lazy_orchestrator_feedback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_orchestrator_feedback.py) -> [`modules/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_intel.py) -> [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mediation/__init__.py) -> [`modules/mediation/contracts.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mediation/contracts.py) -> [`modules/mediation/hub.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mediation/hub.py) -> [`modules/mediation/telemetry_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mediation/telemetry_mediator.py) -> [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_ai_bridge.py) -> [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/hive_mind.py) -> [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_groq_agents.py) -> [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_mcp.py) -> [`modules/timeline_narrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/timeline_narrator.py) -> [`modules/ai_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ai_fallback.py) be broken with an interface?
 - What would break if the most connected file in skills/mcp_tools changed?
-- Should skills/mcp_tools be split, given cohesion 0.68?
+- Should skills/mcp_tools be split, given cohesion 0.66?
 
 ## Sources
 
@@ -154,9 +159,9 @@ This community groups 251 file(s) rooted at `skills/mcp_tools` with dominant lan
 - [`cli/commands/exploitgym.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/exploitgym.py)
 - [`cli/commands/orchestration.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/orchestration.py)
 - [`cli/graph_advisor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py)
+- [`generated/mcp_generated_tools.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/generated/mcp_generated_tools.py)
 - [`modules/asset_graph.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/asset_graph.py)
 - [`modules/atomic_enricher.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_enricher.py)
-- [`modules/cve_matcher.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/cve_matcher.py)
 - [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/daemon_selectors.py)
 - [`modules/detection_feed.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/detection_feed.py)
 - [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/detection_oracle.py)
@@ -170,4 +175,4 @@ This community groups 251 file(s) rooted at `skills/mcp_tools` with dominant lan
 - [`modules/hive_invoke.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/hive_invoke.py)
 - [`modules/ia_code_analysis.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ia_code_analysis.py)
 - [`modules/ia_logs_analysis.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ia_logs_analysis.py)
-- *... and 231 more*
+- *... and 224 more*

@@ -175,6 +175,14 @@ Previous: [KB_tests_p26.md](Agent-KB_tests_p26)
   - `test_category_label_for_known_identifier` (function, line 89) `def test_category_label_for_known_identifier(tmp_path)`
 - Depends on: [`cli/sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/sessions_browser.py)
 
+## tests/test_shell_boot_smoke.py
+- Doc: Boot smoke gate: the real shell must start and dispatch commands.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_run_headless` (function, line 45) `def _run_headless(command)`
+  - `test_headless_dispatch` (function, line 66) `def test_headless_dispatch(kind, command)`
+
 ## tests/test_shell_params_seeding.py
 - Doc: Regression guard: the shell seeds ``self.params`` from the one config source.
 - Layer: testing

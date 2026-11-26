@@ -1,5 +1,5 @@
-# Subsystem: skills (page 1 of 5)
-Pages: [KB_skills.md](Agent-KB_skills), [KB_skills_p2.md](Agent-KB_skills_p2), [KB_skills_p3.md](Agent-KB_skills_p3), [KB_skills_p4.md](Agent-KB_skills_p4), [KB_skills_p5.md](Agent-KB_skills_p5)
+# Subsystem: skills (page 1 of 3)
+Pages: [KB_skills.md](Agent-KB_skills), [KB_skills_p2.md](Agent-KB_skills_p2), [KB_skills_p3.md](Agent-KB_skills_p3)
 
 ## skills/aci_planner.py
 - Doc: Autonomous Campaign Intelligence (ACI) Planner
@@ -48,7 +48,7 @@ Pages: [KB_skills.md](Agent-KB_skills), [KB_skills_p2.md](Agent-KB_skills_p2), [
   - `__init__` (method, line 799) `def __init__(self, lessons_file)`
   - `reflect` (method, line 802) `def reflect(self, plan)`
   - `_persist_lessons` (method, line 854) `def _persist_lessons(self, lessons)`
-- Depends on: [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/logging_config.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/world_model.py)
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/logging_config.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/world_model.py)
 - Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_mcp.py), [`skills/mcp_tools/aci_plan.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/aci_plan.py), [`skills/mcp_tools/aci_replan.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/aci_replan.py), [`skills/mcp_tools/aci_status.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/aci_status.py), [`tests/test_aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_aci_planner.py)
 
 ## skills/autonomous_daemon.py
@@ -442,7 +442,7 @@ Pages: [KB_skills.md](Agent-KB_skills), [KB_skills_p2.md](Agent-KB_skills_p2), [
   - `in_scope` (method, line 559) `def in_scope(self, ip)`
   - `summary` (method, line 566) `def summary(self)`
   - `_require` (method, line 610) `def _require(self)`
-- Depends on: [`modules/lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lesson_ingestor.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/logging_config.py)
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`modules/lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lesson_ingestor.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/logging_config.py)
 - Imported by: [`skills/mcp_tools/campaign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/campaign.py)
 
 ## skills/lazyown_claudemd.py

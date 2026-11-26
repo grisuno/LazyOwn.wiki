@@ -6,9 +6,9 @@ Pages: [SYMBOLS.md](Agent-SYMBOLS), [SYMBOLS_p2.md](Agent-SYMBOLS_p2), [SYMBOLS_
 | `get_commit_type` | function | [`DEPLOY.sh:203`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/DEPLOY.sh#L203) | `` |
 | `increment_version` | function | [`DEPLOY.sh:19`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/DEPLOY.sh#L19) | `` |
 | `update_section_html` | function | [`DEPLOY.sh:99`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/DEPLOY.sh#L99) | `` |
-| `image_to_bash` | function | [`banner.py:26`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/banner.py#L26) | `def image_to_bash(image_path, image_res)` |
-| `list_png_files` | function | [`banner.py:50`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/banner.py#L50) | `def list_png_files()` |
-| `main` | function | [`banner.py:60`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/banner.py#L60) | `def main()` |
+| `image_to_bash` | function | [`banner.py:30`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/banner.py#L30) | `def image_to_bash(image_path, image_res)` |
+| `list_png_files` | function | [`banner.py:54`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/banner.py#L54) | `def list_png_files()` |
+| `main` | function | [`banner.py:64`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/banner.py#L64) | `def main()` |
 | `ask` | function | [`bootstrap.sh:250`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/bootstrap.sh#L250) | `` |
 | `ask_existing_checkout_action` | function | [`bootstrap.sh:315`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/bootstrap.sh#L315) | `` |
 | `ask_existing_path_action` | function | [`bootstrap.sh:336`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/bootstrap.sh#L336) | `` |
@@ -72,22 +72,22 @@ Pages: [SYMBOLS.md](Agent-SYMBOLS), [SYMBOLS_p2.md](Agent-SYMBOLS_p2), [SYMBOLS_
 | `resolve_invocation` | function | [`cli/apt_chain_support.py:234`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/apt_chain_support.py#L234) | `def resolve_invocation(positionals, target_seed, preset_target, playbook_engine, playbook_seed, policy)` |
 | `select_step_ids` | function | [`cli/apt_chain_support.py:460`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/apt_chain_support.py#L460) | `def select_step_ids(chain, args)` |
 | `apply_assign` | function | [`cli/assign.py:42`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/assign.py#L42) | `def apply_assign(params, key, value)` |
-| `AutoCryptoConfig` | class | [`cli/auto_crypto.py:48`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L48) | `class AutoCryptoConfig` |
+| `AutoCryptoConfig` | class | [`cli/auto_crypto.py:51`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L51) | `class AutoCryptoConfig` |
 | `AutoCryptoEngine` | class | [`cli/auto_crypto.py:78`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L78) | `class AutoCryptoEngine` |
 | `__init__` | method | [`cli/auto_crypto.py:86`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L86) | `def __init__(self, config)` |
-| `_build_legacy_cipher` | method | [`cli/auto_crypto.py:244`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L244) | `def _build_legacy_cipher(self, salt)` |
-| `_decrypt_legacy` | method | [`cli/auto_crypto.py:267`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L267) | `def _decrypt_legacy(self, legacy_cipher, encrypted_data, path)` |
-| `_derive_key` | method | [`cli/auto_crypto.py:347`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L347) | `def _derive_key(password, salt)` |
-| `_get_password` | method | [`cli/auto_crypto.py:307`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L307) | `def _get_password(self)` |
-| `_load_or_create_salt` | method | [`cli/auto_crypto.py:316`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L316) | `def _load_or_create_salt(self)` |
-| `_provider` | function | [`cli/auto_crypto.py:372`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L372) | `def _provider()` |
-| `_provider` | function | [`cli/auto_crypto.py:391`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L391) | `def _provider()` |
-| `build_legacy_password_provider` | function | [`cli/auto_crypto.py:380`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L380) | `def build_legacy_password_provider()` |
-| `build_password_provider_from_cli_login` | function | [`cli/auto_crypto.py:353`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L353) | `def build_password_provider_from_cli_login(sessions_dir)` |
+| `_build_legacy_cipher` | method | [`cli/auto_crypto.py:246`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L246) | `def _build_legacy_cipher(self, salt)` |
+| `_decrypt_legacy` | method | [`cli/auto_crypto.py:269`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L269) | `def _decrypt_legacy(self, legacy_cipher, encrypted_data, path)` |
+| `_derive_key` | method | [`cli/auto_crypto.py:349`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L349) | `def _derive_key(password, salt)` |
+| `_get_password` | method | [`cli/auto_crypto.py:309`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L309) | `def _get_password(self)` |
+| `_load_or_create_salt` | method | [`cli/auto_crypto.py:318`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L318) | `def _load_or_create_salt(self)` |
+| `_provider` | function | [`cli/auto_crypto.py:374`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L374) | `def _provider()` |
+| `_provider` | function | [`cli/auto_crypto.py:393`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L393) | `def _provider()` |
+| `build_legacy_password_provider` | function | [`cli/auto_crypto.py:382`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L382) | `def build_legacy_password_provider()` |
+| `build_password_provider_from_cli_login` | function | [`cli/auto_crypto.py:355`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L355) | `def build_password_provider_from_cli_login(sessions_dir)` |
 | `decrypt_session` | method | [`cli/auto_crypto.py:175`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L175) | `def decrypt_session(self)` |
 | `enabled` | method | [`cli/auto_crypto.py:91`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L91) | `def enabled(self)` |
 | `encrypt_session` | method | [`cli/auto_crypto.py:125`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L125) | `def encrypt_session(self)` |
-| `has_password` | method | [`cli/auto_crypto.py:295`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L295) | `def has_password(self)` |
+| `has_password` | method | [`cli/auto_crypto.py:297`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L297) | `def has_password(self)` |
 | `is_encrypted` | method | [`cli/auto_crypto.py:96`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py#L96) | `def is_encrypted(self)` |
 | `AutoSuggestEngine` | class | [`cli/autosuggest.py:245`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/autosuggest.py#L245) | `class AutoSuggestEngine` |
 | `CompositeProvider` | class | [`cli/autosuggest.py:98`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/autosuggest.py#L98) | `class CompositeProvider` |

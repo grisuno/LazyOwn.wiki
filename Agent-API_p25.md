@@ -1,6 +1,42 @@
 # API (page 25 of 28)
 Previous: [API_p24.md](Agent-API_p24)
 
+## skills/mcp_tools/session_status.py
+Depends on: [`modules/session_reader.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/session_reader.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/session_status.py:43`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/session_status.py#L43) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_session_status MCP tool.
+
+## skills/mcp_tools/set_active_target.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/set_active_target.py:35`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/set_active_target.py#L35) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_set_active_target MCP tool.
+
+## skills/mcp_tools/set_config.py
+Depends on: [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/payload_schema.py), [`sdk/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/set_config.py:37`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/set_config.py#L37) `def handle(arguments, tool_name, ctx)` -- Coerce, validate and persist one payload key via the SDK facade.
+
+## skills/mcp_tools/soul.py
+Depends on: [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_objective.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/soul.py:42`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/soul.py#L42) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_soul MCP tool.
+
+## skills/mcp_tools/stealth.py
+Depends on: [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/autonomous_exploit_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/stealth.py:35`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/stealth.py#L35) `def handle(arguments, tool_name, ctx)` -- Set the stealth level on the exploit engine and persist it to config.
+
+## skills/mcp_tools/subagent_run.py
+Depends on: [`modules/mcp_agent_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mcp_agent_bridge.py), [`skills/lazyown_session.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_session.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/subagent_run.py:45`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/subagent_run.py#L45) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_subagent_run MCP tool.
+
+## skills/mcp_tools/swan_ensemble.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/swan_agent.py)
+- `handle` (function) [`skills/mcp_tools/swan_ensemble.py:48`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/swan_ensemble.py#L48) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_swan_ensemble MCP tool.
+
+## skills/mcp_tools/swan_route.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/swan_agent.py)
+- `handle` (function) [`skills/mcp_tools/swan_route.py:37`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/swan_route.py#L37) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_swan_route MCP tool.
+
+## skills/mcp_tools/swan_run.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/swan_agent.py)
+- `handle` (function) [`skills/mcp_tools/swan_run.py:45`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/swan_run.py#L45) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_swan_run MCP tool.
+
 ## skills/mcp_tools/swan_status.py
 Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/_context.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/swan_agent.py)
 - `handle` (function) [`skills/mcp_tools/swan_status.py:23`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/swan_status.py#L23) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_swan_status MCP tool.
@@ -160,9 +196,9 @@ Depends on: [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de9
 - `handle_message` (function) [`slack_c2_bot.py:116`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/slack_c2_bot.py#L116) `def handle_message(event, say, logger)`
 - `cmd_addcli` (function) [`slack_c2_bot.py:180`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/slack_c2_bot.py#L180) `def cmd_addcli(ack, respond, command)`
 - `cmd_clients` (function) [`slack_c2_bot.py:198`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/slack_c2_bot.py#L198) `def cmd_clients(ack, respond, command)`
-- `cmd_download` (function) [`slack_c2_bot.py:212`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/slack_c2_bot.py#L212) `def cmd_download(ack, respond, command)`
-- `handle_file` (function) [`slack_c2_bot.py:243`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/slack_c2_bot.py#L243) `def handle_file(event, say, logger)`
-- `mentioned` (function) [`slack_c2_bot.py:255`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/slack_c2_bot.py#L255) `def mentioned(ack, say, event)`
+- `cmd_download` (function) [`slack_c2_bot.py:214`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/slack_c2_bot.py#L214) `def cmd_download(ack, respond, command)`
+- `handle_file` (function) [`slack_c2_bot.py:245`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/slack_c2_bot.py#L245) `def handle_file(event, say, logger)`
+- `mentioned` (function) [`slack_c2_bot.py:257`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/slack_c2_bot.py#L257) `def mentioned(ack, say, event)`
 
 ## static/hexabot/hexabot-spinner.js
 Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/assign.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/prompt.py)
@@ -269,7 +305,7 @@ Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958
 - `r` (function) [`static/js/3d-force-graph-1.73.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/3d-force-graph-1.73.4.min.js#L5) -- <http://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef (WCAG Version 2) Analyze the 2 colors and returns...
 
 ## static/js/bootstrap-4.5.2.min.js
-Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/show.py)
+Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/show.py), [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/text.py)
 - `r` (function) [`static/js/bootstrap-4.5.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/bootstrap-4.5.2.min.js#L6) -- !
 - `i` (function) [`static/js/bootstrap-4.5.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/bootstrap-4.5.2.min.js#L6) -- !
 - `n` (function) [`static/js/bootstrap-4.5.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/bootstrap-4.5.2.min.js#L6) -- !

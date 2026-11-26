@@ -196,7 +196,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `d` (function, line 6)
   - `h` (function, line 6)
   - `i` (function, line 6)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/show.py)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/show.py), [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/text.py)
 
 ## static/js/bootstrap-5.3.0.bundle.min.js
 - Doc: W: !

@@ -2,7 +2,7 @@
 Previous: [API_p25.md](Agent-API_p25)
 
 ## static/js/html2pdf.bundle.min.js
-Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/assign.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazygui/services/factory.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown-docker/init.sh)
+Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/assign.py), [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/text.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazygui/services/factory.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown-docker/init.sh)
 - `commonjsRequire` (function) [`static/js/html2pdf.bundle.min.js:14`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/html2pdf.bundle.min.js#L14)
 - `unwrapExports` (function) [`static/js/html2pdf.bundle.min.js:18`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/html2pdf.bundle.min.js#L18)
 - `createCommonjsModule` (function) [`static/js/html2pdf.bundle.min.js:22`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/html2pdf.bundle.min.js#L22)

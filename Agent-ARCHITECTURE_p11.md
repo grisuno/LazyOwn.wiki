@@ -2,6 +2,17 @@
 Previous: [ARCHITECTURE_p10.md](Agent-ARCHITECTURE_p10)
 
 ## External Imports (continued)
+- [`skills/mcp_tools/manage_permissions.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/manage_permissions.py) -> __future__, json, mcp, typing
+- [`skills/mcp_tools/memory_recall.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/memory_recall.py) -> __future__, mcp, sys, typing
+- [`skills/mcp_tools/memory_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/memory_store.py) -> __future__, mcp, sys, typing, uuid
+- [`skills/mcp_tools/metrics_summary.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/metrics_summary.py) -> __future__, json, mcp, sys, typing
+- [`skills/mcp_tools/misp_export.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/misp_export.py) -> __future__, asyncio, integrations.misp_export, mcp, sys, typing
+- [`skills/mcp_tools/next_objective.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/next_objective.py) -> __future__, asyncio, json, mcp, typing
+- [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/opencode_config.py) -> __future__, json, mcp, sys, typing
+- [`skills/mcp_tools/palette.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/palette.py) -> __future__, json, mcp, typing
+- [`skills/mcp_tools/parquet_annotate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/parquet_annotate.py) -> __future__, asyncio, mcp, typing
+- [`skills/mcp_tools/parquet_query.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/parquet_query.py) -> __future__, asyncio, json, mcp, typing
+- [`skills/mcp_tools/phase_guide.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/phase_guide.py) -> __future__, json, mcp, sys, typing
 - [`skills/mcp_tools/pipeline_list.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/pipeline_list.py) -> __future__, mcp, sys, typing
 - [`skills/mcp_tools/pipeline_run.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/pipeline_run.py) -> __future__, mcp, sys, typing
 - [`skills/mcp_tools/pipeline_status.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/pipeline_status.py) -> __future__, mcp, sys, typing
@@ -63,13 +74,12 @@ Previous: [ARCHITECTURE_p10.md](Agent-ARCHITECTURE_p10)
 - [`static/js/tippy-6.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/tippy-6.js) -> @popperjs/core
 - [`telegram_c2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/telegram_c2.py) -> asyncio, csv, hmac, json, nest_asyncio, os, random, requests, sys, telegram.ext, time
 - [`telegram_hermes.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/telegram_hermes.py) -> asyncio, base64, fcntl, hmac, json, nest_asyncio, os, pathlib, pty, select, ssl, struct, subprocess, sys, telegram.ext, termios, time, urllib.error, urllib.request
-- `testmeneitor.py` -> ast, importlib.util, os, signal, subprocess, sys, unittest
 - [`tests/_c2_channel_fakes.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/_c2_channel_fakes.py) -> __future__, requests, typing
 - [`tests/conftest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/conftest.py) -> __future__, importlib, pathlib, pytest, sys, tempfile
 - [`tests/contract/test_suite_homologation.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/contract/test_suite_homologation.py) -> __future__, pathlib, pytest, re, sys
 - [`tests/integration_autonomous_flow.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/integration_autonomous_flow.py) -> pathlib, pytest, sys, world_model
 - [`tests/mutation_common.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/mutation_common.py) -> __future__, pathlib, subprocess, sys
-- [`tests/test_aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_aci_planner.py) -> __future__, json, pathlib, secrets, sys, typing, unittest.mock
+- [`tests/test_aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_aci_planner.py) -> __future__, json, pathlib, sys, typing, unittest.mock
 - [`tests/test_ad_lab_gym.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_ad_lab_gym.py) -> __future__, pathlib, tempfile, unittest, unittest.mock
 - [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_addon_creator.py) -> __future__, flask, flask_login, pathlib, pytest, re, yaml
 - [`tests/test_addon_updater.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_addon_updater.py) -> __future__, pathlib, subprocess, yaml
@@ -90,7 +100,7 @@ Previous: [ARCHITECTURE_p10.md](Agent-ARCHITECTURE_p10)
 - [`tests/test_attack_surface_addons.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_attack_surface_addons.py) -> __future__, pathlib, pytest, re, yaml
 - [`tests/test_audit_remediation.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_audit_remediation.py) -> __future__, json, pathlib, pytest
 - [`tests/test_auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_crypto.py) -> __future__, builtins, pathlib, pytest, tempfile, types
-- [`tests/test_auto_crypto_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_crypto_fallback.py) -> __future__, cryptography.fernet, os, pathlib, pytest, secrets, tempfile
+- [`tests/test_auto_crypto_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_crypto_fallback.py) -> __future__, cryptography.fernet, os, pathlib, pytest, tempfile
 - [`tests/test_auto_loop_memory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_loop_memory.py) -> __future__, pathlib, pytest
 - [`tests/test_auto_pwn_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_pwn_config.py) -> __future__, json, pathlib, sys, time
 - [`tests/test_auto_pwn_coverage.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_pwn_coverage.py) -> __future__, pathlib, sys, time
@@ -125,6 +135,7 @@ Previous: [ARCHITECTURE_p10.md](Agent-ARCHITECTURE_p10)
 - [`tests/test_c2_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_agent.py) -> __future__, ast, importlib, inspect, json, os, pathlib, re, stat, sys
 - [`tests/test_c2_agent_dual.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_agent_dual.py) -> __future__, pathlib, re, sys, tempfile, unittest, unittest.mock
 - [`tests/test_c2_autostart.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_autostart.py) -> __future__, pytest, subprocess
+- [`tests/test_c2_boot_parity.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_boot_parity.py) -> os, pathlib, pytest
 - [`tests/test_c2_channels.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_channels.py) -> __future__, pytest
 - [`tests/test_c2_credential_bootstrap.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_credential_bootstrap.py) -> __future__, os, pathlib
 - [`tests/test_c2_process_smoke.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_process_smoke.py) -> __future__, json, os, pathlib, pytest, requests, shutil, socket, subprocess, sys, time
@@ -133,6 +144,7 @@ Previous: [ARCHITECTURE_p10.md](Agent-ARCHITECTURE_p10)
 - [`tests/test_c2_shell_lazy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_shell_lazy.py) -> __future__, ast, pathlib
 - [`tests/test_c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_surfaces.py) -> __future__, flask, json, pathlib, requests, sys
 - [`tests/test_campaign_import_safety.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_campaign_import_safety.py) -> __future__, ast, pathlib, sqlite3, zipfile
+- [`tests/test_catalog_drift.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_catalog_drift.py) -> __future__, json, pathlib, re, subprocess, sys
 - [`tests/test_categories.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_categories.py) -> __future__, pytest
 - [`tests/test_chain_approval_c2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_chain_approval_c2.py) -> __future__, importlib.util, os, pathlib, sys, tempfile, threading, time, unittest
 - [`tests/test_chain_approval_cli_wiring.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_chain_approval_cli_wiring.py) -> __future__
@@ -156,6 +168,7 @@ Previous: [ARCHITECTURE_p10.md](Agent-ARCHITECTURE_p10)
 - [`tests/test_chain_synth.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_chain_synth.py) -> __future__, pathlib, yaml
 - [`tests/test_chain_token_hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_chain_token_hardening.py) -> __future__, pathlib, shlex, yaml
 - [`tests/test_chain_v24_core.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_chain_v24_core.py) -> __future__, os, time
+- [`tests/test_check_freeze.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_check_freeze.py) -> __future__, json, pathlib, subprocess, sys
 - [`tests/test_ci_strict.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_ci_strict.py) -> __future__, pathlib, re
 - [`tests/test_claudemd_consistency.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_claudemd_consistency.py) -> __future__, pathlib, pytest, re
 - [`tests/test_claudemd_size.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_claudemd_size.py) -> __future__, pathlib
@@ -184,7 +197,6 @@ Previous: [ARCHITECTURE_p10.md](Agent-ARCHITECTURE_p10)
 - [`tests/test_core_command_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_core_command_bridge.py) -> __future__, pathlib, pytest, sys, threading
 - [`tests/test_core_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_core_config.py) -> __future__, json, pathlib, pytest, sys
 - [`tests/test_core_defaults.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_core_defaults.py) -> __future__, ast, pathlib, pytest
-- `tests/test_core_executor.py` -> __future__, pathlib, pytest, subprocess, sys
 - [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_core_modules.py) -> ast, c2_profile, flask, flask_login, integrations.misp_export, integrations.searchsploit, json, memory_store, pathlib, reactive_engine, report_generator, sys, threat_model, world_model
 - [`tests/test_cors_behavior.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_cors_behavior.py) -> __future__, pytest
 - [`tests/test_cors_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_cors_policy.py) -> __future__, pytest
@@ -216,6 +228,7 @@ Previous: [ARCHITECTURE_p10.md](Agent-ARCHITECTURE_p10)
 - [`tests/test_detection_feed.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_detection_feed.py) -> __future__, json
 - [`tests/test_detection_synthesizer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_detection_synthesizer.py) -> __future__, pathlib, pytest, yaml
 - [`tests/test_dirtyinit_addon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_dirtyinit_addon.py) -> __future__, json, os, pathlib, pytest, re, subprocess, yaml
+- [`tests/test_dispatch_sweep.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_dispatch_sweep.py) -> __future__, json, pathlib, pytest, subprocess, sys
 - [`tests/test_docs_drift_contract.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_docs_drift_contract.py) -> __future__, pathlib, pytest, yaml
 - [`tests/test_doctor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_doctor.py) -> __future__, pathlib, sys
 - [`tests/test_emulation_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_emulation_runner.py) -> __future__, dataclasses, json, pathlib, pytest
@@ -483,18 +496,5 @@ Previous: [ARCHITECTURE_p10.md](Agent-ARCHITECTURE_p10)
 - [`tests/test_reasoning_stream.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_reasoning_stream.py) -> __future__, cli.reasoning_stream, json, pathlib, sys
 - [`tests/test_recommendation.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_recommendation.py) -> __future__, cli.recommendation, cli.recommendation_signals, pathlib, pytest
 - [`tests/test_recon_plan.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_recon_plan.py) -> __future__, cli.recon_plan, collections.abc, dataclasses, json, pathlib, tempfile, textwrap, typing, unittest
-- [`tests/test_repeat_shapes.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_repeat_shapes.py) -> __future__
-- [`tests/test_report_autogen.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_report_autogen.py) -> __future__, importlib, modules.report_autogen, pytest
-- [`tests/test_report_banners_endpoints.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_report_banners_endpoints.py) -> __future__, json, os, pathlib
-- [`tests/test_require_guards.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_require_guards.py) -> __future__
-- [`tests/test_resource_script.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_resource_script.py) -> __future__, modules.resource_script, pytest
-- [`tests/test_retry_session.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_retry_session.py) -> __future__, cli.retry_support, modules.retry_session, os, pathlib, pytest
-- [`tests/test_rl_trainer_singleton_contract.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_rl_trainer_singleton_contract.py) -> __future__, ast, os, pathlib
-- [`tests/test_safe_console.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_safe_console.py) -> __future__, io, pathlib, rich, sys
-- [`tests/test_safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_safe_subprocess.py) -> __future__, json, pathlib, pytest, sys
-- [`tests/test_safe_subprocess_behavior.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_safe_subprocess_behavior.py) -> __future__, json, pathlib, sys
-- [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_safety_gates.py) -> __future__, os, time
-- [`tests/test_scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_scan_brief.py) -> __future__, os, pytest, time
-- [`tests/test_scope_bound_auto_gate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_scope_bound_auto_gate.py) -> __future__, engagement_hooks, importlib, json, pathlib, pytest, sys, time
 
 Next: [ARCHITECTURE_p12.md](Agent-ARCHITECTURE_p12)

@@ -28,28 +28,6 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_post_defaults_rejects_bad_port` (method, line 132) `def test_post_defaults_rejects_bad_port(self, client)`
 - Depends on: [`core/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/__init__.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/payload_schema.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/api.py)
 
-## tests/test_core_executor.py
-- Doc: Tests for core.executor — safe_run and run_shell subprocess wrappers.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `TestSafeRun` (class, line 15) `class TestSafeRun`
-  - `TestRunShell` (class, line 84) `class TestRunShell`
-  - `test_echo_hello_returns_completed_process_with_stdout` (method, line 18) `def test_echo_hello_returns_completed_process_with_stdout(self)`
-  - `test_false_command_returns_nonzero` (method, line 27) `def test_false_command_returns_nonzero(self)`
-  - `test_empty_list_raises_value_error` (method, line 34) `def test_empty_list_raises_value_error(self)`
-  - `test_empty_string_raises_value_error` (method, line 41) `def test_empty_string_raises_value_error(self)`
-  - `test_timeout_raises_timeout_expired` (method, line 48) `def test_timeout_raises_timeout_expired(self)`
-  - `test_null_bytes_in_list_arg_raises_value_error` (method, line 55) `def test_null_bytes_in_list_arg_raises_value_error(self)`
-  - `test_null_bytes_in_string_raises_value_error` (method, line 62) `def test_null_bytes_in_string_raises_value_error(self)`
-  - `test_bad_type_raises_type_error` (method, line 69) `def test_bad_type_raises_type_error(self)`
-  - `test_timeout_below_minimum_raises_value_error` (method, line 76) `def test_timeout_below_minimum_raises_value_error(self)`
-  - `test_echo_hello_returns_stdout_string` (method, line 87) `def test_echo_hello_returns_stdout_string(self)`
-  - `test_nonzero_exit_raises_called_process_error` (method, line 95) `def test_nonzero_exit_raises_called_process_error(self)`
-  - `test_pipes_and_redirects_work` (method, line 102) `def test_pipes_and_redirects_work(self)`
-  - `test_stdout_is_stripped_of_whitespace` (method, line 109) `def test_stdout_is_stripped_of_whitespace(self)`
-- Depends on: `core/executor.py`
-
 ## tests/test_core_modules.py
 - Doc: tests/test_core_modules.py Integration test suite for LazyOwn core modules.
 - Layer: testing
@@ -472,6 +450,43 @@ Previous: [KB_tests_p8.md](Agent-KB_tests_p8)
   - `test_registry_registers_target` (function, line 93) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (function, line 100) `def test_no_command_collisions_with_source()`
 - Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_dormancy.py), [`cli/commands/daemon_ctl.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/daemon_ctl.py), [`cli/commands/misc.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/misc.py)
+
+## tests/test_daemon_loop.py
+- Doc: BDD tests for the integrated autonomous loop in the daemon.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_Phase` (class, line 25) `class _Phase`
+  - `_World` (class, line 31) `class _World`
+  - `_Parser` (class, line 51) `class _Parser`
+  - `_Strategy` (class, line 59) `class _Strategy`
+  - `_EmptyPlanner` (class, line 75) `class _EmptyPlanner`
+  - `_patch` (function, line 81) `def _patch(monkeypatch, tmp_path)`
+  - `_events` (function, line 103) `def _events(tmp_path)`
+  - `_run` (function, line 111) `def _run(monkeypatch, tmp_path, objective, commands, planner, world, max_steps)`
+  - `test_loop_ends_when_no_new_direction` (function, line 136) `def test_loop_ends_when_no_new_direction(monkeypatch, tmp_path)`
+  - `test_loop_skips_unapproved_gated_command` (function, line 144) `def test_loop_skips_unapproved_gated_command(monkeypatch, tmp_path)`
+  - `test_loop_stops_when_objective_proven` (function, line 174) `def test_loop_stops_when_objective_proven(monkeypatch, tmp_path)`
+  - `test_loop_skips_duplicate_success` (function, line 182) `def test_loop_skips_duplicate_success(monkeypatch, tmp_path)`
+  - `test_decompose_goal_splits_compound` (function, line 229) `def test_decompose_goal_splits_compound(tmp_path)`
+  - `test_marker_helpers_extract_real_output` (function, line 249) `def test_marker_helpers_extract_real_output()`
+  - `__init__` (method, line 26) `def __init__(self, value)`
+  - `__init__` (method, line 32) `def __init__(self, state)`
+  - `get_phase` (method, line 36) `def get_phase(self)`
+  - `snapshot` (method, line 40) `def snapshot(self)`
+  - `update_from_findings` (method, line 44) `def update_from_findings(self, _findings)`
+  - `update_host` (method, line 47) `def update_host(self, _target)`
+  - `parse` (method, line 52) `def parse(self, _output, host, tool)`
+  - `__init__` (method, line 60) `def __init__(self, commands)`
+  - `next_command` (method, line 65) `def next_command(self, target, phase, services, os_hint, goal)`
+  - `register_output` (method, line 71) `def register_output(self, _output, _command, platform, success)`
+  - `plan` (method, line 76) `def plan(self, _target, max_candidates)`
+  - `_fake_os` (function, line 89) `def _fake_os(_target, _loop)`
+  - `_fake_get_db` (function, line 97) `def _fake_get_db(db_path)`
+  - `_RepeatPlanner` (class, line 186) `class _RepeatPlanner`
+  - `__init__` (method, line 187) `def __init__(self)`
+  - `plan` (method, line 191) `def plan(self, target, max_candidates)`
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/db.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/obs_parser.py), [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/planner.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/autonomous_daemon.py), [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_objective.py)
 
 
 Next: [KB_tests_p10.md](Agent-KB_tests_p10)

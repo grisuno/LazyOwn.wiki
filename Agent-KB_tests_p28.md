@@ -302,6 +302,48 @@ Previous: [KB_tests_p27.md](Agent-KB_tests_p27)
   - `print` (method, line 77) `def print(self, message, style)`
 - Depends on: [`cli/toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/toast_bus.py)
 
+## tests/test_token_gate.py
+- Doc: Contract tests for the C2 session-token gate (estorides parity).
+- Layer: testing
+- Language: py
+- Symbols:
+  - `GateLifecycle` (class, line 23) `class GateLifecycle(TestCase)`
+  - `Extraction` (class, line 71) `class Extraction(TestCase)`
+  - `InstalledGate` (class, line 106) `class InstalledGate(TestCase)`
+  - `McpTokenCache` (class, line 165) `class McpTokenCache(TestCase)`
+  - `test_rotate_mints_hex_token` (method, line 26) `def test_rotate_mints_hex_token(self)`
+  - `test_check_constant_time_accepts_only_active` (method, line 35) `def test_check_constant_time_accepts_only_active(self)`
+  - `test_expiry_after_ttl` (method, line 44) `def test_expiry_after_ttl(self)`
+  - `test_expires_at_epoch_positive_window` (method, line 52) `def test_expires_at_epoch_positive_window(self)`
+  - `test_disabled_gate_never_authenticates` (method, line 57) `def test_disabled_gate_never_authenticates(self)`
+  - `test_cookie_kwargs_secure_and_ttl` (method, line 62) `def test_cookie_kwargs_secure_and_ttl(self)`
+  - `setUp` (method, line 74) `def setUp(self)`
+  - `_extract` (method, line 77) `def _extract(self, path)`
+  - `test_bearer_header_wins` (method, line 81) `def test_bearer_header_wins(self)`
+  - `test_alt_header` (method, line 88) `def test_alt_header(self)`
+  - `test_cookie` (method, line 92) `def test_cookie(self)`
+  - `test_query_param_get_only` (method, line 96) `def test_query_param_get_only(self)`
+  - `test_query_param_rejected_on_post` (method, line 99) `def test_query_param_rejected_on_post(self)`
+  - `test_missing_token_is_none` (method, line 102) `def test_missing_token_is_none(self)`
+  - `setUp` (method, line 109) `def setUp(self)`
+  - `_client` (method, line 130) `def _client(self)`
+  - `test_blocked_without_token` (method, line 133) `def test_blocked_without_token(self)`
+  - `test_allowed_with_bearer` (method, line 138) `def test_allowed_with_bearer(self)`
+  - `test_allowed_with_alt_header` (method, line 142) `def test_allowed_with_alt_header(self)`
+  - `test_allowed_with_cookie` (method, line 146) `def test_allowed_with_cookie(self)`
+  - `test_wrong_token_blocked` (method, line 152) `def test_wrong_token_blocked(self)`
+  - `test_exempt_endpoint_open` (method, line 156) `def test_exempt_endpoint_open(self)`
+  - `test_install_requires_enabled_gate` (method, line 160) `def test_install_requires_enabled_gate(self)`
+  - `setUp` (method, line 168) `def setUp(self)`
+  - `tearDown` (method, line 173) `def tearDown(self)`
+  - `test_store_and_load_roundtrip` (method, line 176) `def test_store_and_load_roundtrip(self)`
+  - `test_expired_token_ignored` (method, line 187) `def test_expired_token_ignored(self)`
+  - `test_env_token_wins` (method, line 196) `def test_env_token_wins(self)`
+  - `api_data` (function, line 116) `def api_data()`
+  - `login` (function, line 120) `def login()`
+  - `request_path_exempt` (function, line 125) `def request_path_exempt(_app)`
+- Depends on: [`lazyc2/security/token_gate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/token_gate.py), [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_mcp.py)
+
 ## tests/test_toolchain_pins.py
 - Doc: Contract: one ruff/mypy version across every tooling surface.
 - Layer: testing
@@ -443,44 +485,6 @@ Previous: [KB_tests_p27.md](Agent-KB_tests_p27)
   - `test_theme_order_covers_every_registered_theme` (method, line 106) `def test_theme_order_covers_every_registered_theme(self)`
   - `test_theme_order_has_no_duplicates` (method, line 109) `def test_theme_order_has_no_duplicates(self)`
 - Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/__init__.py), [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/themes.py)
-
-## tests/test_tui_themes.py
-- Doc: Tests for the four new themes added on top of the original four.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `NewThemeRegistrationTests` (class, line 39) `class NewThemeRegistrationTests(TestCase)`
-  - `NewThemeRenderTests` (class, line 86) `class NewThemeRenderTests(TestCase)`
-  - `ThemeOrderTests` (class, line 130) `class ThemeOrderTests(TestCase)`
-  - `test_every_new_theme_is_registered` (method, line 40) `def test_every_new_theme_is_registered(self)`
-  - `test_original_themes_remain_registered` (method, line 45) `def test_original_themes_remain_registered(self)`
-  - `test_get_theme_resolves_every_new_name` (method, line 50) `def test_get_theme_resolves_every_new_name(self)`
-  - `test_get_theme_uses_case_insensitive_lookup` (method, line 55) `def test_get_theme_uses_case_insensitive_lookup(self)`
-  - `test_unknown_name_falls_back_to_default` (method, line 59) `def test_unknown_name_falls_back_to_default(self)`
-  - `test_theme_from_payload_picks_each_new_theme` (method, line 64) `def test_theme_from_payload_picks_each_new_theme(self)`
-  - `test_new_themes_have_unique_color_palettes` (method, line 72) `def test_new_themes_have_unique_color_palettes(self)`
-  - `test_new_themes_have_non_empty_token_values` (method, line 76) `def test_new_themes_have_non_empty_token_values(self)`
-  - `test_every_token_renders_with_ansi_escapes` (method, line 95) `def test_every_token_renders_with_ansi_escapes(self)`
-  - `test_every_token_renders_with_ansi_escapes_in_256color` (method, line 112) `def test_every_token_renders_with_ansi_escapes_in_256color(self)`
-  - `test_order_covers_every_registered_theme_exactly_once` (method, line 131) `def test_order_covers_every_registered_theme_exactly_once(self)`
-  - `test_order_is_reexported_by_tui_theme_command` (method, line 135) `def test_order_is_reexported_by_tui_theme_command(self)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/__init__.py), [`cli/themes.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/themes.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/console.py)
-
-## tests/test_unified_bridge_delegate.py
-- Doc: Contract tests for UnifiedBridge.delegate agent polling.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `unified_bridge` (function, line 16) `def unified_bridge(monkeypatch)`
-  - `_patch_bridge_api` (function, line 25) `def _patch_bridge_api(monkeypatch, statuses, result)`
-  - `test_delegate_polls_until_completion` (function, line 40) `def test_delegate_polls_until_completion(monkeypatch, unified_bridge)`
-  - `test_delegate_times_out_when_agent_never_finishes` (function, line 55) `def test_delegate_times_out_when_agent_never_finishes(monkeypatch, unified_bridge)`
-  - `test_delegate_reports_agent_failure` (function, line 66) `def test_delegate_reports_agent_failure(monkeypatch, unified_bridge)`
-  - `test_delegate_surfaces_missing_agent` (function, line 77) `def test_delegate_surfaces_missing_agent(monkeypatch, unified_bridge)`
-  - `test_delegate_wraps_start_errors` (function, line 87) `def test_delegate_wraps_start_errors(monkeypatch, unified_bridge)`
-  - `fake_start` (function, line 30) `def fake_start(goal, backend, runner, max_iterations)`
-  - `boom` (function, line 90) `def boom()`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py)
 
 
 Next: [KB_tests_p29.md](Agent-KB_tests_p29)

@@ -58,7 +58,7 @@
   - `_tab_complete` (method, line 605) `def _tab_complete(self, inp)`
   - `_init_backend` (function, line 429) `def _init_backend()`
   - `_work` (function, line 510) `def _work()`
-- Depends on: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/containers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py)
+- Depends on: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/containers.py), [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/text.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py)
 - Imported by: [`poc_tui/__main__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/poc_tui/__main__.py), [`poc_tui/test_app.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/poc_tui/test_app.py)
 
 ## poc_tui/config.py

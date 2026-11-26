@@ -1,6 +1,36 @@
 # Subsystem: tests (page 6 of 29)
 Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
 
+## tests/test_chain_family.py
+- Doc: Isomorphism-transfer BDD contract: family signatures and chain reuse.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `test_signature_ignores_service_order_and_duplicates` (function, line 14) `def test_signature_ignores_service_order_and_duplicates()`
+  - `test_signature_collapses_known_service_aliases` (function, line 21) `def test_signature_collapses_known_service_aliases()`
+  - `test_signature_distinguishes_os_and_creds` (function, line 28) `def test_signature_distinguishes_os_and_creds()`
+  - `test_empty_services_is_the_empty_family` (function, line 35) `def test_empty_services_is_the_empty_family()`
+  - `test_registry_ranks_proven_chain_over_associated` (function, line 40) `def test_registry_ranks_proven_chain_over_associated(tmp_path)`
+  - `test_registry_empty_family_is_never_recorded` (function, line 54) `def test_registry_empty_family_is_never_recorded(tmp_path)`
+  - `test_transfer_note_surfaces_known_chain` (function, line 61) `def test_transfer_note_surfaces_known_chain(tmp_path)`
+  - `test_default_registry_uses_store_path` (function, line 72) `def test_default_registry_uses_store_path(tmp_path, monkeypatch)`
+- Depends on: [`modules/chain_family.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_family.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py)
+
+## tests/test_chain_finalizer.py
+- Doc: Chain finalization contract tests.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_chain` (function, line 21) `def _chain(steps)`
+  - `test_chain_with_captured_evidence_is_verified` (function, line 26) `def test_chain_with_captured_evidence_is_verified()`
+  - `test_chain_ok_without_evidence_is_downgraded` (function, line 39) `def test_chain_ok_without_evidence_is_downgraded()`
+  - `test_chain_with_open_steps_reports_pending_reason` (function, line 49) `def test_chain_with_open_steps_reports_pending_reason()`
+  - `test_dry_run_has_no_finalization` (function, line 71) `def test_dry_run_has_no_finalization()`
+  - `test_hunting_verdicts_count_as_confirmed` (function, line 80) `def test_hunting_verdicts_count_as_confirmed(tmp_path)`
+  - `executor` (function, line 53) `def executor(command)`
+  - `executor` (function, line 86) `def executor(command)`
+- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_runner.py), [`modules/lazy_finalizer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_finalizer.py)
+
 ## tests/test_chain_freshness_guard.py
 - Doc: Freshness guards for chain skips: stale artefacts do not skip work.
 - Layer: testing
@@ -376,6 +406,16 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
   - `replanner` (function, line 308) `def replanner(context)`
 - Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_runner.py), [`modules/chain_state.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_state.py)
 
+## tests/test_check_freeze.py
+- Doc: Freeze gate contract: the surface baseline only shrinks during a freeze.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `test_freeze_gate_passes_on_current_tree` (function, line 12) `def test_freeze_gate_passes_on_current_tree()`
+  - `test_freeze_gate_fails_when_surface_grows` (function, line 22) `def test_freeze_gate_fails_when_surface_grows(tmp_path, monkeypatch)`
+  - `test_freeze_gate_update_rewrites_baseline` (function, line 36) `def test_freeze_gate_update_rewrites_baseline(tmp_path, monkeypatch)`
+- Depends on: [`scripts/check_freeze.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/check_freeze.py)
+
 ## tests/test_ci_strict.py
 - Doc: Contract tests for the strict CI workflow.
 - Layer: testing
@@ -407,71 +447,6 @@ Previous: [KB_tests_p5.md](Agent-KB_tests_p5)
 - Language: py
 - Symbols:
   - `test_claude_md_under_size_budget` (function, line 22) `def test_claude_md_under_size_budget()`
-
-## tests/test_cli_assign.py
-- Doc: ``do_assign`` / ``do_show`` behaviour and shell wiring tests.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_add_repo_root_to_syspath` (function, line 29) `def _add_repo_root_to_syspath()`
-  - `TestApplyAssign` (class, line 34) `class TestApplyAssign`
-  - `TestAssignLineParsing` (class, line 101) `class TestAssignLineParsing`
-  - `TestFormatPayload` (class, line 139) `class TestFormatPayload`
-  - `TestLazyOwnAssignWiring` (class, line 197) `class TestLazyOwnAssignWiring`
-  - `TestCompleteAssignBehaviour` (class, line 264) `class TestCompleteAssignBehaviour`
-  - `test_returns_true_when_key_exists` (method, line 35) `def test_returns_true_when_key_exists(self)`
-  - `test_returns_false_when_key_missing` (method, line 42) `def test_returns_false_when_key_missing(self)`
-  - `test_does_not_invoke_save_on_failure` (method, line 49) `def test_does_not_invoke_save_on_failure(self)`
-  - `test_invokes_save_on_success` (method, line 57) `def test_invokes_save_on_success(self)`
-  - `test_save_receives_mutated_dict` (method, line 66) `def test_save_receives_mutated_dict(self)`
-  - `test_save_optional` (method, line 78) `def test_save_optional(self)`
-  - `test_allows_windows_path_backslashes` (method, line 85) `def test_allows_windows_path_backslashes(self)`
-  - `test_rejects_shell_operators_and_escapes` (method, line 92) `def test_rejects_shell_operators_and_escapes(self)`
-  - `test_posix_false_parses_preserve_backslashes` (method, line 102) `def test_posix_false_parses_preserve_backslashes(self)`
-  - `test_strip_shell_quotes_variants` (method, line 111) `def test_strip_shell_quotes_variants(self)`
-  - `test_persists_to_disk_via_save_payload` (method, line 119) `def test_persists_to_disk_via_save_payload(self, tmp_path)`
-  - `test_empty_payload_returns_empty_string` (method, line 140) `def test_empty_payload_returns_empty_string(self)`
-  - `test_renders_keys_sorted` (method, line 145) `def test_renders_keys_sorted(self)`
-  - `test_aligns_column_to_widest_key` (method, line 154) `def test_aligns_column_to_widest_key(self)`
-  - `test_none_values_render_as_empty` (method, line 164) `def test_none_values_render_as_empty(self)`
-  - `test_keys_whitelist_filters_output` (method, line 170) `def test_keys_whitelist_filters_output(self)`
-  - `test_missing_whitelist_keys_render_as_empty` (method, line 177) `def test_missing_whitelist_keys_render_as_empty(self)`
-  - `test_int_value_rendered_as_string` (method, line 184) `def test_int_value_rendered_as_string(self)`
-  - `test_no_ansi_codes` (method, line 190) `def test_no_ansi_codes(self)`
-  - `src` (method, line 199) `def src(self)`
-  - `migrated_src` (method, line 203) `def migrated_src(self)`
-  - `test_imports_apply_assign` (method, line 211) `def test_imports_apply_assign(self, migrated_src)`
-  - `test_imports_save_payload_from_core` (method, line 214) `def test_imports_save_payload_from_core(self, migrated_src)`
-  - `test_imports_format_payload` (method, line 217) `def test_imports_format_payload(self, migrated_src)`
-  - `test_do_assign_calls_apply_assign` (method, line 220) `def test_do_assign_calls_apply_assign(self, migrated_src)`
-  - `test_do_assign_refreshes_aliases` (method, line 225) `def test_do_assign_refreshes_aliases(self, migrated_src)`
-  - `test_do_assign_no_longer_directly_mutates_params` (method, line 230) `def test_do_assign_no_longer_directly_mutates_params(self, migrated_src)`
-  - `test_complete_assign_defined` (method, line 236) `def test_complete_assign_defined(self, src)`
-  - `test_complete_assign_reads_self_params` (method, line 239) `def test_complete_assign_reads_self_params(self, src)`
-  - `test_do_show_uses_format_payload` (method, line 243) `def test_do_show_uses_format_payload(self, migrated_src)`
-  - `test_do_payload_refreshes_aliases` (method, line 247) `def test_do_payload_refreshes_aliases(self, migrated_src)`
-  - `_extract_method_body` (method, line 253) `def _extract_method_body(src, name)`
-  - `test_returns_keys_starting_with_text` (method, line 267) `def test_returns_keys_starting_with_text(self)`
-  - `test_no_completion_for_value_position` (method, line 284) `def test_no_completion_for_value_position(self)`
-  - `test_refuses_null_on_required` (method, line 293) `def test_refuses_null_on_required(self)`
-  - `test_warn_saves_invalid_but_present` (method, line 302) `def test_warn_saves_invalid_but_present(self)`
-  - `test_auto_populate_refuses_shell_less_save` (method, line 310) `def test_auto_populate_refuses_shell_less_save(self)`
-  - `saver` (function, line 72) `def saver(p)`
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/assign.py), [`cli/commands/mcp_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/mcp_bridge.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/session_ops.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/show.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py)
-
-## tests/test_cli_auth_remember.py
-- Doc: Remember-me token comparison must be timing-safe.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `isolated_auth` (function, line 24) `def isolated_auth(tmp_path, monkeypatch)`
-  - `TestRememberMeComparison` (class, line 48) `class TestRememberMeComparison`
-  - `test_valid_token_logs_in` (method, line 49) `def test_valid_token_logs_in(self, isolated_auth)`
-  - `test_wrong_token_rejected` (method, line 63) `def test_wrong_token_rejected(self, isolated_auth)`
-  - `test_comparison_is_timing_safe` (method, line 76) `def test_comparison_is_timing_safe(self)`
-  - `test_save_delegates_to_canonical_writer` (method, line 87) `def test_save_delegates_to_canonical_writer(self)`
-  - `test_save_writes_valid_json_and_audits` (method, line 102) `def test_save_writes_valid_json_and_audits(self, isolated_auth)`
-- Depends on: [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/cli_auth.py)
 
 
 Next: [KB_tests_p7.md](Agent-KB_tests_p7)

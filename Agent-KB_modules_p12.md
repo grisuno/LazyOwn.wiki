@@ -1,39 +1,6 @@
 # Subsystem: modules (page 12 of 19)
 Previous: [KB_modules_p11.md](Agent-KB_modules_p11)
 
-## modules/lazy_sentinel.py
-- Doc: Internal-network sentinel for LazyOwn.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `ingest_spool` (function, line 41) `def ingest_spool(path)`
-  - `_parse_line` (function, line 69) `def _parse_line(line)`
-  - `_parse_grepable` (function, line 77) `def _parse_grepable(line)`
-  - `_parse_tsv` (function, line 104) `def _parse_tsv(line)`
-  - `validate_ranges` (function, line 122) `def validate_ranges(ranges)`
-  - `provision_blob` (function, line 151) `def provision_blob(ranges, spool_path, spool_dir)`
-  - `dispatch_line` (function, line 205) `def dispatch_line(client_id, blob)`
-  - `_split_product_version` (function, line 225) `def _split_product_version(block)`
-  - `_sightings` (function, line 239) `def _sightings(hosts)`
-  - `save_sightings` (function, line 256) `def save_sightings(sightings, path)`
-  - `load_sightings` (function, line 289) `def load_sightings(path)`
-  - `_atomic_json` (function, line 321) `def _atomic_json(path, data)`
-- Depends on: [`modules/lazy_feedmatch.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_feedmatch.py)
-
-## modules/lazy_skill_mirror.py
-- Doc: Mirror LazyOwn skills for Hermes discovery.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_split_frontmatter` (function, line 30) `def _split_frontmatter(text)`
-  - `_hermes_frontmatter` (function, line 45) `def _hermes_frontmatter(name, fields)`
-  - `available_skills` (function, line 67) `def available_skills()`
-  - `mirror_skill` (function, line 78) `def mirror_skill(name)`
-  - `mirror_all` (function, line 106) `def mirror_all()`
-  - `_hermes_config_path` (function, line 112) `def _hermes_config_path()`
-  - `register_external_dirs` (function, line 117) `def register_external_dirs()`
-- Imported by: [`cli/commands/lazyops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/lazyops.py)
-
 ## modules/lazy_skills.py
 - Doc: Skill context injection for planner/worker prompts.
 - Layer: utility
@@ -312,35 +279,35 @@ Previous: [KB_modules_p11.md](Agent-KB_modules_p11)
   - `ContainerResource` (class, line 20) `class ContainerResource`
   - `ContainerFinding` (class, line 30) `class ContainerFinding`
   - `DockerEnumerator` (class, line 41) `class DockerEnumerator`
-  - `K8sEnumerator` (class, line 264) `class K8sEnumerator`
-  - `ContainerEscapeTechniques` (class, line 624) `class ContainerEscapeTechniques`
-  - `ContainerRuntimeDetector` (class, line 759) `class ContainerRuntimeDetector`
+  - `K8sEnumerator` (class, line 267) `class K8sEnumerator`
+  - `ContainerEscapeTechniques` (class, line 642) `class ContainerEscapeTechniques`
+  - `ContainerRuntimeDetector` (class, line 777) `class ContainerRuntimeDetector`
   - `__init__` (method, line 44) `def __init__(self, socket_path)`
   - `is_socket_accessible` (method, line 47) `def is_socket_accessible(self)`
   - `_docker_api` (method, line 51) `def _docker_api(self, endpoint)`
   - `list_containers` (method, line 70) `def list_containers(self)`
   - `list_images` (method, line 94) `def list_images(self)`
   - `inspect_container` (method, line 118) `def inspect_container(self, container_id)`
-  - `check_privileged_containers` (method, line 137) `def check_privileged_containers(self)`
-  - `check_sensitive_mounts` (method, line 162) `def check_sensitive_mounts(self)`
-  - `check_docker_socket_mount` (method, line 196) `def check_docker_socket_mount(self)`
-  - `check_capabilities` (method, line 217) `def check_capabilities(self)`
-  - `full_check` (method, line 250) `def full_check(self)`
-  - `__init__` (method, line 267) `def __init__(self, kubeconfig, token, api_server)`
-  - `_load_kubeconfig` (method, line 274) `def _load_kubeconfig(self)`
-  - `_get_k8s_api` (method, line 285) `def _get_k8s_api(self, path)`
-  - `list_pods` (method, line 366) `def list_pods(self, namespace)`
-  - `list_namespaces` (method, line 390) `def list_namespaces(self)`
-  - `list_secrets` (method, line 410) `def list_secrets(self, namespace)`
-  - `list_service_accounts` (method, line 462) `def list_service_accounts(self, namespace)`
-  - `check_rbac` (method, line 498) `def check_rbac(self)`
-  - `check_pod_escape_vectors` (method, line 530) `def check_pod_escape_vectors(self)`
-  - `full_check` (method, line 582) `def full_check(self, sessions_dir)`
-  - `detect_current_environment` (method, line 684) `def detect_current_environment()`
-  - `detect_runtime` (method, line 803) `def detect_runtime()`
-  - `detect_mounts` (method, line 874) `def detect_mounts()`
-  - `detect_dangerous_capabilities` (method, line 921) `def detect_dangerous_capabilities()`
-  - `auto_detect_all` (method, line 992) `def auto_detect_all()`
+  - `check_privileged_containers` (method, line 140) `def check_privileged_containers(self)`
+  - `check_sensitive_mounts` (method, line 165) `def check_sensitive_mounts(self)`
+  - `check_docker_socket_mount` (method, line 199) `def check_docker_socket_mount(self)`
+  - `check_capabilities` (method, line 220) `def check_capabilities(self)`
+  - `full_check` (method, line 253) `def full_check(self)`
+  - `__init__` (method, line 270) `def __init__(self, kubeconfig, token, api_server)`
+  - `_load_kubeconfig` (method, line 277) `def _load_kubeconfig(self)`
+  - `_get_k8s_api` (method, line 288) `def _get_k8s_api(self, path)`
+  - `list_pods` (method, line 372) `def list_pods(self, namespace)`
+  - `list_namespaces` (method, line 399) `def list_namespaces(self)`
+  - `list_secrets` (method, line 422) `def list_secrets(self, namespace)`
+  - `list_service_accounts` (method, line 477) `def list_service_accounts(self, namespace)`
+  - `check_rbac` (method, line 516) `def check_rbac(self)`
+  - `check_pod_escape_vectors` (method, line 548) `def check_pod_escape_vectors(self)`
+  - `full_check` (method, line 600) `def full_check(self, sessions_dir)`
+  - `detect_current_environment` (method, line 702) `def detect_current_environment()`
+  - `detect_runtime` (method, line 821) `def detect_runtime()`
+  - `detect_mounts` (method, line 892) `def detect_mounts()`
+  - `detect_dangerous_capabilities` (method, line 939) `def detect_dangerous_capabilities()`
+  - `auto_detect_all` (method, line 1010) `def auto_detect_all()`
 - Imported by: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/containers.py)
 
 ## modules/lazyllmchat.py
@@ -451,6 +418,82 @@ Previous: [KB_modules_p11.md](Agent-KB_modules_p11)
   - `do_POST` (method, line 119) `def do_POST(self)`
   - `_handle_request` (method, line 122) `def _handle_request(self, method)`
 - Depends on: [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/backdoor/server.c), [`modules/browser_sync.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/browser_sync.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/security_sanitizers.py)
+
+## modules/lazyown_bridge.py
+- Doc: modules/lazyown_bridge.py
+- Layer: utility
+- Language: py
+- Symbols:
+  - `CatalogEntry` (class, line 48) `class CatalogEntry`
+  - `CommandCatalog` (class, line 115) `class CommandCatalog`
+  - `AbstractSelector` (class, line 3954) `class AbstractSelector(ABC)`
+  - `ServiceAwareSelector` (class, line 3972) `class ServiceAwareSelector(AbstractSelector)`
+  - `MitreAlignedSelector` (class, line 4012) `class MitreAlignedSelector(AbstractSelector)`
+  - `TagSelector` (class, line 4041) `class TagSelector(AbstractSelector)`
+  - `ContextEnricher` (class, line 4073) `class ContextEnricher`
+  - `PhaseMapper` (class, line 4123) `class PhaseMapper`
+  - `BridgeDispatcher` (class, line 4203) `class BridgeDispatcher`
+  - `get_dispatcher` (function, line 4379) `def get_dispatcher()`
+  - `build_command` (method, line 63) `def build_command(self, target, port, user, password, domain, url, wordlist, lhost, lport)`
+  - `matches_service` (method, line 94) `def matches_service(self, services)`
+  - `matches_os` (method, line 104) `def matches_os(self, os_hint)`
+  - `__init__` (method, line 118) `def __init__(self)`
+  - `_populate` (method, line 122) `def _populate(self)`
+  - `by_phase` (method, line 3916) `def by_phase(self, phase)`
+  - `by_mitre` (method, line 3922) `def by_mitre(self, technique_id)`
+  - `by_service` (method, line 3926) `def by_service(self, service_name)`
+  - `by_tag` (method, line 3930) `def by_tag(self, tag)`
+  - `by_os` (method, line 3933) `def by_os(self, os_hint)`
+  - `all_phases` (method, line 3936) `def all_phases(self)`
+  - `get` (method, line 3939) `def get(self, command)`
+  - `count` (method, line 3945) `def count(self)`
+  - `select` (method, line 3956) `def select(self, catalog, phase, services, has_creds, excluded, os_hint)`
+  - `select` (method, line 3975) `def select(self, catalog, phase, services, has_creds, excluded, os_hint)`
+  - `__init__` (method, line 4015) `def __init__(self, technique_id)`
+  - `select` (method, line 4019) `def select(self, catalog, phase, services, has_creds, excluded, os_hint)`
+  - `__init__` (method, line 4044) `def __init__(self, tag)`
+  - `select` (method, line 4048) `def select(self, catalog, phase, services, has_creds, excluded, os_hint)`
+  - `enrich` (method, line 4076) `def enrich(self, entry, target, world_snapshot)`
+  - `canonical_kill_chain_order` (method, line 4174) `def canonical_kill_chain_order()`
+  - `to_bridge_phase` (method, line 4180) `def to_bridge_phase(self, wm_phase)`
+  - `kill_chain_order` (method, line 4193) `def kill_chain_order(self)`
+  - `__init__` (method, line 4209) `def __init__(self, catalog, selector, enricher, phase_mapper)`
+  - `suggest` (method, line 4221) `def suggest(self, phase, target, services, has_creds, excluded, world_snapshot, mitre_hint, tag_hint, os_hint)`
+  - `suggest_sequence` (method, line 4266) `def suggest_sequence(self, phase, target, services, has_creds, excluded, world_snapshot, limit)`
+  - `suggest_for_wm_phase` (method, line 4295) `def suggest_for_wm_phase(self, wm_phase_value, target, services, has_creds, excluded, world_snapshot)`
+  - `list_phase` (method, line 4313) `def list_phase(self, phase)`
+  - `all_phases` (method, line 4317) `def all_phases(self)`
+  - `catalog_summary` (method, line 4320) `def catalog_summary(self)`
+  - `catalog_summary_filtered` (method, line 4328) `def catalog_summary_filtered(self, phase, os_hint)`
+  - `catalog_count` (method, line 4365) `def catalog_count(self)`
+  - `phase_kill_chain` (method, line 4368) `def phase_kill_chain(self)`
+- Depends on: [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/killchain.py)
+- Imported by: [`modules/mitre_mapper.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mitre_mapper.py), [`modules/selection/bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/selection/bridge.py), [`modules/unified_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/unified_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_groq_agents.py), [`skills/mcp_tools/bridge_suggest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/bridge_suggest.py), [`skills/mcp_tools/discover_commands.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/discover_commands.py), [`skills/mcp_tools/phase_guide.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/phase_guide.py), [`skills/mcp_tools/session_init.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/session_init.py), [`tests/test_bridge_catalog_filtered.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_bridge_catalog_filtered.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_core_modules.py), [`tests/test_exploitgym_gym.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_exploitgym_gym.py), [`tests/test_selection_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_selection_bridge.py), [`tests/test_selectors_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_selectors_base.py)
+
+## modules/lazyown_metaextract0r.py
+- Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
+- Layer: utility
+- Language: py
+- Symbols:
+  - `signal_handler` (function, line 42) `def signal_handler(sig, frame)`
+  - `extract_pdf_metadata` (function, line 51) `def extract_pdf_metadata(file_path)`
+  - `extract_docx_metadata` (function, line 62) `def extract_docx_metadata(file_path)`
+  - `extract_ole_metadata` (function, line 73) `def extract_ole_metadata(file_path)`
+  - `extract_image_metadata` (function, line 85) `def extract_image_metadata(file_path)`
+  - `extract_metadata` (function, line 96) `def extract_metadata(file_path)`
+  - `find_and_extract_metadata` (function, line 109) `def find_and_extract_metadata(directory, output_file)`
+  - `parse_arguments` (function, line 130) `def parse_arguments()`
+  - `main` (function, line 140) `def main()`
+
+## modules/lazyown_parquet_tool.py
+- Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
+- Layer: utility
+- Language: py
+- Symbols:
+  - `highlight_term` (function, line 34) `def highlight_term(text, term)`
+  - `search_in_parquet` (function, line 39) `def search_in_parquet(term, parquet_files)`
+  - `buscar_binarios` (function, line 53) `def buscar_binarios(args)`
+  - `ejecutar_opciones` (function, line 136) `def ejecutar_opciones()`
 
 
 Next: [KB_modules_p13.md](Agent-KB_modules_p13)

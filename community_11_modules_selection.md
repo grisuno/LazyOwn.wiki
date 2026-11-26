@@ -1,6 +1,6 @@
 # modules/selection
 
-*Community 10 | 42 files | cohesion 0.61*
+*Community 11 | 42 files | cohesion 0.61*
 
 ## Definition
 
@@ -92,11 +92,11 @@ This community groups 42 file(s) rooted at `modules/selection` with dominant lan
 ## Internal vs External Edges
 
 - Internal resolved imports (EXTRACTED): 83
-- Cross-boundary resolved imports (EXTRACTED): 68
+- Cross-boundary resolved imports (EXTRACTED): 69
 
 ## Connections
 
-- [EXTRACTED] depends_on community 6 <-> 10 (strength 0.9): Extracted import edge crosses communities: cli/apt_chain_support.py imports modules/chain_synth.py.
+- [EXTRACTED] depends_on community 7 <-> 11 (strength 0.9): Extracted import edge crosses communities: cli/apt_chain_support.py imports modules/chain_synth.py.
 
 ## Risks
 

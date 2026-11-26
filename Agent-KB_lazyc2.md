@@ -57,19 +57,26 @@
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `_load_payload_config` (function, line 37) `def _load_payload_config()`
-  - `_build_api_key_store` (function, line 46) `def _build_api_key_store(payload)`
-  - `_load_or_create_secret_key` (function, line 65) `def _load_or_create_secret_key(sessions_dir)`
-  - `_make_security_config` (function, line 79) `def _make_security_config(payload)`
-  - `create_app` (function, line 93) `def create_app()`
-  - `_factory_load_user` (function, line 140) `def _factory_load_user(user_id)`
-  - `_handle_404` (function, line 180) `def _handle_404(_error)`
-  - `_handle_405` (function, line 184) `def _handle_405(_error)`
-  - `_handle_exception` (function, line 188) `def _handle_exception(error)`
-  - `_add_security_headers` (function, line 195) `def _add_security_headers(response)`
-  - `_FactoryUser` (class, line 144) `class _FactoryUser(UserMixin)`
-  - `__init__` (method, line 145) `def __init__(self, data)`
-- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/api_authz.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/__init__.py), [`lazyc2/blueprints/gym.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/gym.py), [`lazyc2/blueprints/lazybox.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/lazybox.py), [`lazyc2/blueprints/loops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/loops.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/orchestrator.py), [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/extensions/__init__.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/services.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_rbac.py)
+  - `_load_payload_config` (function, line 42) `def _load_payload_config()`
+  - `_build_api_key_store` (function, line 51) `def _build_api_key_store(payload)`
+  - `_load_or_create_secret_key` (function, line 70) `def _load_or_create_secret_key(sessions_dir)`
+  - `_tls_deployed` (function, line 99) `def _tls_deployed(payload)`
+  - `_make_security_config` (function, line 104) `def _make_security_config(payload)`
+  - `_build_cors_policy` (function, line 119) `def _build_cors_policy(payload)`
+  - `_build_csrf_stack` (function, line 138) `def _build_csrf_stack(payload)`
+  - `create_app` (function, line 161) `def create_app()`
+  - `_enabled` (function, line 150) `def _enabled()`
+  - `_secure` (function, line 154) `def _secure()`
+  - `_factory_load_user` (function, line 216) `def _factory_load_user(user_id)`
+  - `_enforce_https_redirect` (function, line 247) `def _enforce_https_redirect()`
+  - `_handle_404` (function, line 252) `def _handle_404(_error)`
+  - `_handle_405` (function, line 256) `def _handle_405(_error)`
+  - `_handle_exception` (function, line 260) `def _handle_exception(error)`
+  - `_add_security_headers` (function, line 266) `def _add_security_headers(response)`
+  - `_FactoryUser` (class, line 220) `class _FactoryUser(UserMixin)`
+  - `__init__` (method, line 221) `def __init__(self, data)`
+- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/api_authz.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/__init__.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/orchestrator.py), [`lazyc2/extensions/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/extensions/__init__.py), [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/constants.py), [`lazyc2/security/cors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/cors.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/csrf.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/csrf_flow.py), [`lazyc2/security/https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/https_redirect.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/services.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_rbac.py)
+- Imported by: [`tests/test_c2_boot_parity.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_boot_parity.py)
 
 ## lazyc2/models.py
 - Doc: C2 data models extracted from lazyc2.py.

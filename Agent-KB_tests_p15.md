@@ -1,35 +1,6 @@
 # Subsystem: tests (page 15 of 29)
 Previous: [KB_tests_p14.md](Agent-KB_tests_p14)
 
-## tests/test_lazy_deviations.py
-- Doc: Deviation ledger contract tests: record, dedupe, cap, render.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `ledger` (function, line 17) `def ledger(tmp_path)`
-  - `test_default_path_points_into_sessions_lazy` (function, line 21) `def test_default_path_points_into_sessions_lazy()`
-  - `test_record_requires_reason_and_change` (function, line 26) `def test_record_requires_reason_and_change(ledger)`
-  - `test_record_collapses_repeats` (function, line 37) `def test_record_collapses_repeats(ledger)`
-  - `test_list_scopes_and_order` (function, line 44) `def test_list_scopes_and_order(ledger)`
-  - `test_texts_cleaned_and_bounded` (function, line 54) `def test_texts_cleaned_and_bounded(ledger)`
-  - `test_survives_broken_lines` (function, line 63) `def test_survives_broken_lines(ledger, tmp_path)`
-  - `test_trim_caps_file` (function, line 74) `def test_trim_caps_file(tmp_path)`
-  - `test_render_markdown_block` (function, line 86) `def test_render_markdown_block(ledger)`
-  - `test_render_markdown_empty` (function, line 94) `def test_render_markdown_empty(ledger)`
-  - `test_read_missing_file_is_empty` (function, line 98) `def test_read_missing_file_is_empty(tmp_path)`
-  - `test_worker_sanitize_records_deviation` (function, line 102) `def test_worker_sanitize_records_deviation(tmp_path, monkeypatch)`
-  - `test_chain_replanner_deviations_recorded` (function, line 136) `def test_chain_replanner_deviations_recorded(tmp_path, monkeypatch)`
-  - `test_handover_brief_includes_deviations` (function, line 159) `def test_handover_brief_includes_deviations(tmp_path, monkeypatch)`
-  - `FakeActivity` (class, line 107) `class FakeActivity`
-  - `FakeIntent` (class, line 114) `class FakeIntent`
-  - `FakeWorker` (class, line 117) `class FakeWorker`
-  - `FakeReplanner` (class, line 144) `class FakeReplanner`
-  - `__init__` (method, line 108) `def __init__(self)`
-  - `emit` (method, line 111) `def emit(self)`
-  - `_target_for` (method, line 123) `def _target_for(intent)`
-  - `__call__` (method, line 145) `def __call__(self, context)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_runner.py), [`modules/lazy_deviations.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_deviations.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py)
-
 ## tests/test_lazy_engine.py
 - Doc: Lazy engine (LAZY-faithful) regression tests with stub executor.
 - Layer: testing

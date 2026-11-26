@@ -3,6 +3,9 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `load` | method | [`cli/graph_advisor.py:184`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L184) | `def load(self, override)` |
+| `neighbors` | method | [`cli/graph_advisor.py:283`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L283) | `def neighbors(self, node_id)` |
+| `neighbors` | method | [`cli/graph_advisor.py:456`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L456) | `def neighbors(self, node_query, depth, limit)` |
 | `nodes` | method | [`cli/graph_advisor.py:277`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L277) | `def nodes(self)` |
 | `rank` | method | [`cli/graph_advisor.py:307`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L307) | `def rank(self, nodes, query)` |
 | `read_recent_commands` | method | [`cli/graph_advisor.py:566`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L566) | `def read_recent_commands(self, window)` |
@@ -493,8 +496,5 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `_last_cmd_is` | function | [`cli/protips.py:67`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L67) | `def _last_cmd_is(ctx)` |
 | `_os_linux` | function | [`cli/protips.py:43`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L43) | `def _os_linux(ctx)` |
 | `_os_windows` | function | [`cli/protips.py:47`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L47) | `def _os_windows(ctx)` |
-| `_phase_in` | function | [`cli/protips.py:63`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L63) | `def _phase_in(ctx)` |
-| `_safe_trigger` | function | [`cli/protips.py:381`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L381) | `def _safe_trigger(tip, ctx)` |
-| `get_session_tip` | function | [`cli/protips.py:313`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/protips.py#L313) | `def get_session_tip(ctx)` |
 
 Next: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)

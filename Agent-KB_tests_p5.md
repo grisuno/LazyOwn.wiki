@@ -66,6 +66,26 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `raising` (function, line 140) `def raising()`
 - Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py)
 
+## tests/test_c2_boot_parity.py
+- Doc: C2 boot-path parity contract tests.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `app` (function, line 42) `def app()`
+  - `test_all_blueprints_mounted` (function, line 64) `def test_all_blueprints_mounted(app)`
+  - `test_security_headers_parity` (function, line 70) `def test_security_headers_parity(app)`
+  - `test_csp_header_matches_shared_constant` (function, line 78) `def test_csp_header_matches_shared_constant(app)`
+  - `test_monolith_uses_shared_csp_constant` (function, line 84) `def test_monolith_uses_shared_csp_constant()`
+  - `test_secret_key_is_stable` (function, line 89) `def test_secret_key_is_stable(app)`
+  - `test_secret_key_fails_closed` (function, line 93) `def test_secret_key_fails_closed(tmp_path, monkeypatch)`
+  - `test_socketio_cors_is_never_a_wildcard` (function, line 102) `def test_socketio_cors_is_never_a_wildcard()`
+  - `test_csrf_flow_is_wired` (function, line 113) `def test_csrf_flow_is_wired(app)`
+  - `test_register_blueprints_fails_closed_on_broken_blueprint` (function, line 119) `def test_register_blueprints_fails_closed_on_broken_blueprint(monkeypatch)`
+  - `test_session_cookie_flags_follow_tls` (function, line 130) `def test_session_cookie_flags_follow_tls(app)`
+  - `_BrokenApp` (class, line 122) `class _BrokenApp`
+  - `register_blueprint` (method, line 123) `def register_blueprint(self, blueprint)`
+- Depends on: [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/app_factory.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/__init__.py), [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/constants.py), [`lazyc2/security/cors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/cors.py)
+
 ## tests/test_c2_channels.py
 - Doc: Contract tests for the C2 channel plugins.
 - Layer: testing
@@ -97,27 +117,32 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
 - Layer: testing
 - Language: py
 - Symbols:
-  - `_FakeUser` (class, line 20) `class _FakeUser`
-  - `_FakeStore` (class, line 27) `class _FakeStore`
-  - `test_credentials_file_written_owner_only` (function, line 52) `def test_credentials_file_written_owner_only(tmp_path)`
-  - `test_register_cli_user_updates_existing` (function, line 60) `def test_register_cli_user_updates_existing(tmp_path)`
-  - `test_register_cli_user_creates_when_new` (function, line 68) `def test_register_cli_user_creates_when_new(tmp_path)`
-  - `test_register_cli_user_skips_unreadable_store` (function, line 75) `def test_register_cli_user_skips_unreadable_store()`
-  - `test_register_cli_user_never_touches_other_accounts` (function, line 82) `def test_register_cli_user_never_touches_other_accounts(tmp_path)`
-  - `_resolve` (function, line 94) `def _resolve(user, password, rotate)`
-  - `test_resolve_rotates_insecure_credentials` (function, line 105) `def test_resolve_rotates_insecure_credentials()`
-  - `test_resolve_keeps_strong_credentials` (function, line 111) `def test_resolve_keeps_strong_credentials()`
-  - `test_resolve_on_boot_flag_wins_over_strong_creds` (function, line 117) `def test_resolve_on_boot_flag_wins_over_strong_creds()`
-  - `test_boot_block_applies_rotation_flag` (function, line 123) `def test_boot_block_applies_rotation_flag()`
-  - `test_revshell_listener_is_not_login_gated` (function, line 131) `def test_revshell_listener_is_not_login_gated()`
-  - `test_boot_block_writes_file_and_registers_cli_user` (function, line 136) `def test_boot_block_writes_file_and_registers_cli_user()`
-  - `test_boot_starts_revshell_listener_thread` (function, line 145) `def test_boot_starts_revshell_listener_thread()`
-  - `test_revshell_listener_accepts_multiple_sessions` (function, line 152) `def test_revshell_listener_accepts_multiple_sessions()`
-  - `__init__` (method, line 21) `def __init__(self, username, password_hash, role)`
-  - `__init__` (method, line 28) `def __init__(self, users, unreadable)`
-  - `find_by_username` (method, line 34) `def find_by_username(self, username)`
-  - `save` (method, line 42) `def save(self, user)`
-  - `create_user` (method, line 45) `def create_user(self, username, password_hash, role)`
+  - `_FakeUser` (class, line 21) `class _FakeUser`
+  - `_FakeStore` (class, line 29) `class _FakeStore`
+  - `test_credentials_file_written_owner_only` (function, line 66) `def test_credentials_file_written_owner_only(tmp_path)`
+  - `test_register_cli_user_updates_existing` (function, line 74) `def test_register_cli_user_updates_existing(tmp_path)`
+  - `test_register_cli_user_creates_when_new` (function, line 82) `def test_register_cli_user_creates_when_new(tmp_path)`
+  - `test_register_cli_user_skips_unreadable_store` (function, line 89) `def test_register_cli_user_skips_unreadable_store()`
+  - `test_register_cli_user_never_touches_other_accounts` (function, line 96) `def test_register_cli_user_never_touches_other_accounts(tmp_path)`
+  - `_resolve` (function, line 108) `def _resolve(user, password, rotate)`
+  - `test_resolve_rotates_insecure_credentials` (function, line 119) `def test_resolve_rotates_insecure_credentials()`
+  - `test_resolve_keeps_strong_credentials` (function, line 125) `def test_resolve_keeps_strong_credentials()`
+  - `test_resolve_on_boot_flag_wins_over_strong_creds` (function, line 131) `def test_resolve_on_boot_flag_wins_over_strong_creds()`
+  - `test_boot_block_applies_rotation_flag` (function, line 137) `def test_boot_block_applies_rotation_flag()`
+  - `test_revshell_listener_is_not_login_gated` (function, line 145) `def test_revshell_listener_is_not_login_gated()`
+  - `test_boot_block_writes_file_and_registers_cli_user` (function, line 150) `def test_boot_block_writes_file_and_registers_cli_user()`
+  - `test_prune_removes_stale_generated_operators` (function, line 160) `def test_prune_removes_stale_generated_operators()`
+  - `test_prune_never_touches_human_accounts` (function, line 172) `def test_prune_never_touches_human_accounts()`
+  - `test_prune_skips_unreadable_store` (function, line 183) `def test_prune_skips_unreadable_store()`
+  - `test_boot_starts_revshell_listener_thread` (function, line 188) `def test_boot_starts_revshell_listener_thread()`
+  - `test_revshell_listener_accepts_multiple_sessions` (function, line 195) `def test_revshell_listener_accepts_multiple_sessions()`
+  - `__init__` (method, line 22) `def __init__(self, username, password_hash, role)`
+  - `__init__` (method, line 30) `def __init__(self, users, unreadable)`
+  - `find_by_username` (method, line 36) `def find_by_username(self, username)`
+  - `save` (method, line 44) `def save(self, user)`
+  - `create_user` (method, line 47) `def create_user(self, username, password_hash, role)`
+  - `load_all` (method, line 53) `def load_all(self)`
+  - `delete_user` (method, line 58) `def delete_user(self, user_id)`
 - Depends on: [`lazyc2/security/cli_credentials.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/cli_credentials.py)
 
 ## tests/test_c2_process_smoke.py
@@ -273,6 +298,16 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `test_no_raw_extractall_on_import` (method, line 97) `def test_no_raw_extractall_on_import(self)`
   - `test_uses_safe_helpers` (method, line 106) `def test_uses_safe_helpers(self)`
 - Depends on: [`core/safe_import.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/safe_import.py)
+
+## tests/test_catalog_drift.py
+- Doc: Catalog drift gate: bridge suggestions must point at real commands.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_indexed_commands` (function, line 23) `def _indexed_commands()`
+  - `test_bridge_catalog_has_no_ghost_commands` (function, line 28) `def test_bridge_catalog_has_no_ghost_commands()`
+  - `test_bridge_catalog_has_no_same_phase_duplicates` (function, line 37) `def test_bridge_catalog_has_no_same_phase_duplicates()`
+  - `test_command_index_is_fresh` (function, line 45) `def test_command_index_is_fresh()`
 
 ## tests/test_categories.py
 - Doc: Tests for modules/categories.py — category constants and look-up tables.
@@ -452,36 +487,6 @@ Previous: [KB_tests_p4.md](Agent-KB_tests_p4)
   - `_execute` (method, line 192) `def _execute(self, command, timeout, expect_exits)`
   - `_execute` (method, line 210) `def _execute(self, command, timeout, expect_exits)`
 - Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_runner.py)
-
-## tests/test_chain_family.py
-- Doc: Isomorphism-transfer BDD contract: family signatures and chain reuse.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `test_signature_ignores_service_order_and_duplicates` (function, line 14) `def test_signature_ignores_service_order_and_duplicates()`
-  - `test_signature_collapses_known_service_aliases` (function, line 21) `def test_signature_collapses_known_service_aliases()`
-  - `test_signature_distinguishes_os_and_creds` (function, line 28) `def test_signature_distinguishes_os_and_creds()`
-  - `test_empty_services_is_the_empty_family` (function, line 35) `def test_empty_services_is_the_empty_family()`
-  - `test_registry_ranks_proven_chain_over_associated` (function, line 40) `def test_registry_ranks_proven_chain_over_associated(tmp_path)`
-  - `test_registry_empty_family_is_never_recorded` (function, line 54) `def test_registry_empty_family_is_never_recorded(tmp_path)`
-  - `test_transfer_note_surfaces_known_chain` (function, line 61) `def test_transfer_note_surfaces_known_chain(tmp_path)`
-  - `test_default_registry_uses_store_path` (function, line 72) `def test_default_registry_uses_store_path(tmp_path, monkeypatch)`
-- Depends on: [`modules/chain_family.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_family.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py)
-
-## tests/test_chain_finalizer.py
-- Doc: Chain finalization contract tests.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_chain` (function, line 21) `def _chain(steps)`
-  - `test_chain_with_captured_evidence_is_verified` (function, line 26) `def test_chain_with_captured_evidence_is_verified()`
-  - `test_chain_ok_without_evidence_is_downgraded` (function, line 39) `def test_chain_ok_without_evidence_is_downgraded()`
-  - `test_chain_with_open_steps_reports_pending_reason` (function, line 49) `def test_chain_with_open_steps_reports_pending_reason()`
-  - `test_dry_run_has_no_finalization` (function, line 71) `def test_dry_run_has_no_finalization()`
-  - `test_hunting_verdicts_count_as_confirmed` (function, line 80) `def test_hunting_verdicts_count_as_confirmed(tmp_path)`
-  - `executor` (function, line 53) `def executor(command)`
-  - `executor` (function, line 86) `def executor(command)`
-- Depends on: [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_registry.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_runner.py), [`modules/lazy_finalizer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_finalizer.py)
 
 
 Next: [KB_tests_p6.md](Agent-KB_tests_p6)

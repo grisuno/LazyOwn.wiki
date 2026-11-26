@@ -1,43 +1,6 @@
 # Subsystem: tests (page 10 of 29)
 Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
 
-## tests/test_daemon_loop.py
-- Doc: BDD tests for the integrated autonomous loop in the daemon.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_Phase` (class, line 25) `class _Phase`
-  - `_World` (class, line 31) `class _World`
-  - `_Parser` (class, line 51) `class _Parser`
-  - `_Strategy` (class, line 59) `class _Strategy`
-  - `_EmptyPlanner` (class, line 75) `class _EmptyPlanner`
-  - `_patch` (function, line 81) `def _patch(monkeypatch, tmp_path)`
-  - `_events` (function, line 103) `def _events(tmp_path)`
-  - `_run` (function, line 111) `def _run(monkeypatch, tmp_path, objective, commands, planner, world, max_steps)`
-  - `test_loop_ends_when_no_new_direction` (function, line 136) `def test_loop_ends_when_no_new_direction(monkeypatch, tmp_path)`
-  - `test_loop_skips_unapproved_gated_command` (function, line 144) `def test_loop_skips_unapproved_gated_command(monkeypatch, tmp_path)`
-  - `test_loop_stops_when_objective_proven` (function, line 174) `def test_loop_stops_when_objective_proven(monkeypatch, tmp_path)`
-  - `test_loop_skips_duplicate_success` (function, line 182) `def test_loop_skips_duplicate_success(monkeypatch, tmp_path)`
-  - `test_decompose_goal_splits_compound` (function, line 229) `def test_decompose_goal_splits_compound(tmp_path)`
-  - `test_marker_helpers_extract_real_output` (function, line 249) `def test_marker_helpers_extract_real_output()`
-  - `__init__` (method, line 26) `def __init__(self, value)`
-  - `__init__` (method, line 32) `def __init__(self, state)`
-  - `get_phase` (method, line 36) `def get_phase(self)`
-  - `snapshot` (method, line 40) `def snapshot(self)`
-  - `update_from_findings` (method, line 44) `def update_from_findings(self, _findings)`
-  - `update_host` (method, line 47) `def update_host(self, _target)`
-  - `parse` (method, line 52) `def parse(self, _output, host, tool)`
-  - `__init__` (method, line 60) `def __init__(self, commands)`
-  - `next_command` (method, line 65) `def next_command(self, target, phase, services, os_hint, goal)`
-  - `register_output` (method, line 71) `def register_output(self, _output, _command, platform, success)`
-  - `plan` (method, line 76) `def plan(self, _target, max_candidates)`
-  - `_fake_os` (function, line 89) `def _fake_os(_target, _loop)`
-  - `_fake_get_db` (function, line 97) `def _fake_get_db(db_path)`
-  - `_RepeatPlanner` (class, line 186) `class _RepeatPlanner`
-  - `__init__` (method, line 187) `def __init__(self)`
-  - `plan` (method, line 191) `def plan(self, target, max_candidates)`
-- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/db.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/obs_parser.py), [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/planner.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/autonomous_daemon.py), [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_objective.py)
-
 ## tests/test_daemon_reward_contract.py
 - Doc: Contract tests for the extracted daemon RL reward module.
 - Layer: testing
@@ -372,6 +335,15 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_driver_status_runs` (method, line 223) `def test_driver_status_runs(self)`
   - `test_driver_rejects_unknown_action` (method, line 233) `def test_driver_rejects_unknown_action(self)`
 
+## tests/test_dispatch_sweep.py
+- Doc: Segmented dispatch sweep: no command may crash the shell on dispatch.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_run_segment` (function, line 34) `def _run_segment(start)`
+  - `test_segment_no_new_crashes` (function, line 59) `def test_segment_no_new_crashes(start)`
+  - `test_baseline_covers_known_crashes` (function, line 67) `def test_baseline_covers_known_crashes()`
+
 ## tests/test_docs_drift_contract.py
 - Doc: Docs drift workflow contract tests.
 - Layer: testing
@@ -474,6 +446,41 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_registry_registers_target` (function, line 99) `def test_registry_registers_target()`
   - `test_no_command_collisions_with_source` (function, line 106) `def test_no_command_collisions_with_source()`
 - Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_dormancy.py), [`cli/commands/encoding.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/encoding.py), [`cli/commands/misc.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/misc.py)
+
+## tests/test_engage_gates.py
+- Doc: BDD tests for gates and transcripts in the live engage path.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_ScriptedRunner` (class, line 23) `class _ScriptedRunner`
+  - `_RecorderNarrator` (class, line 44) `class _RecorderNarrator`
+  - `_approved_gate` (function, line 56) `def _approved_gate()`
+  - `temp_sessions` (function, line 62) `def temp_sessions(tmp_path, monkeypatch)`
+  - `_orch` (function, line 73) `def _orch(target, scripted, plan, guard)`
+  - `test_denied_command_never_executes` (function, line 87) `def test_denied_command_never_executes(temp_sessions)`
+  - `test_duplicate_success_is_skipped` (function, line 109) `def test_duplicate_success_is_skipped(temp_sessions)`
+  - `test_scan_step_skipped_when_scan_held` (function, line 125) `def test_scan_step_skipped_when_scan_held(temp_sessions)`
+  - `test_executed_steps_leave_transcript_and_evidence` (function, line 142) `def test_executed_steps_leave_transcript_and_evidence(temp_sessions)`
+  - `test_notify_journal_written_for_findings` (function, line 158) `def test_notify_journal_written_for_findings(temp_sessions)`
+  - `test_no_new_direction_when_world_unchanged` (function, line 168) `def test_no_new_direction_when_world_unchanged(temp_sessions, monkeypatch)`
+  - `test_planner_intent_executes_mapped_verb` (function, line 178) `def test_planner_intent_executes_mapped_verb(temp_sessions, monkeypatch)`
+  - `test_planner_fallback_pushes_forward` (function, line 197) `def test_planner_fallback_pushes_forward(temp_sessions, monkeypatch)`
+  - `test_latest_hint_renders_newest_event` (function, line 222) `def test_latest_hint_renders_newest_event(tmp_path)`
+  - `test_engage_summary_counts_ran_and_skipped` (function, line 246) `def test_engage_summary_counts_ran_and_skipped(temp_sessions, monkeypatch)`
+  - `__init__` (method, line 26) `def __init__(self, scripted)`
+  - `run` (method, line 31) `def run(self, command, timeout)`
+  - `name` (method, line 39) `def name(self)`
+  - `__init__` (method, line 47) `def __init__(self)`
+  - `narrate` (method, line 51) `def narrate(self, kind)`
+  - `_Dispatcher` (class, line 184) `class _Dispatcher`
+  - `_EmptyPlanner` (class, line 205) `class _EmptyPlanner`
+  - `_Dispatcher` (class, line 210) `class _Dispatcher`
+  - `_Narrator` (class, line 252) `class _Narrator(_RecorderNarrator)`
+  - `suggest` (method, line 185) `def suggest(self)`
+  - `plan` (method, line 206) `def plan(self, target, max_candidates)`
+  - `suggest` (method, line 211) `def suggest(self)`
+  - `narrate` (method, line 253) `def narrate(self, kind, message)`
+- Depends on: [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/intercept.py), [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/planner.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/traffic_recorder.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/autonomous_daemon.py)
 
 
 Next: [KB_tests_p11.md](Agent-KB_tests_p11)

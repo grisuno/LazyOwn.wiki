@@ -103,44 +103,44 @@ Previous: [KB_modules_p4.md](Agent-KB_modules_p4)
 - Layer: utility
 - Language: py
 - Symbols:
-  - `LazyOwnDB` (class, line 147) `class LazyOwnDB`
-  - `get_db` (function, line 821) `def get_db(db_path)`
-  - `__init__` (method, line 159) `def __init__(self, db_path)`
-  - `_get_conn` (method, line 171) `def _get_conn(self)`
-  - `db_path` (method, line 182) `def db_path(self)`
-  - `_init_schema` (method, line 186) `def _init_schema(self)`
-  - `_current_version` (method, line 192) `def _current_version(self)`
-  - `_run_migrations` (method, line 197) `def _run_migrations(self)`
-  - `migration_status` (method, line 222) `def migration_status(self)`
-  - `_cursor` (method, line 235) `def _cursor(self)`
-  - `_maybe_encrypt` (method, line 251) `def _maybe_encrypt(self, value)`
-  - `_maybe_decrypt` (method, line 273) `def _maybe_decrypt(self, value)`
-  - `workspace_create` (method, line 292) `def workspace_create(self, name, description)`
-  - `workspace_list` (method, line 307) `def workspace_list(self)`
-  - `workspace_get` (method, line 313) `def workspace_get(self, name)`
-  - `default_workspace` (method, line 320) `def default_workspace(self, name)`
-  - `workspace_delete` (method, line 333) `def workspace_delete(self, name)`
-  - `host_add` (method, line 357) `def host_add(self, workspace_id, address, mac, hostname, os, state)`
-  - `host_delete` (method, line 390) `def host_delete(self, host_id)`
-  - `host_list` (method, line 401) `def host_list(self, workspace_id)`
-  - `host_find` (method, line 410) `def host_find(self, workspace_id, query)`
-  - `service_add` (method, line 427) `def service_add(self, host_id, port, protocol, state, name, product, version)`
-  - `service_list` (method, line 447) `def service_list(self, host_id)`
-  - `vuln_add` (method, line 460) `def vuln_add(self, host_id, name, severity, description, refs)`
-  - `vuln_get` (method, line 478) `def vuln_get(self, vuln_id)`
-  - `vuln_update` (method, line 490) `def vuln_update(self, vuln_id, refs, severity, description)`
-  - `vuln_list` (method, line 528) `def vuln_list(self, workspace_id, severity)`
-  - `cred_add` (method, line 557) `def cred_add(self, host_id, username, password, realm, cred_type, origin)`
-  - `cred_list` (method, line 577) `def cred_list(self, workspace_id)`
-  - `loot_add` (method, line 596) `def loot_add(self, workspace_id, name, loot_type, path, notes, host_id)`
-  - `loot_list` (method, line 615) `def loot_list(self, workspace_id)`
-  - `note_add` (method, line 631) `def note_add(self, workspace_id, data, note_type, host_id)`
-  - `note_list` (method, line 648) `def note_list(self, workspace_id)`
-  - `import_nmap_xml` (method, line 664) `def import_nmap_xml(self, workspace_id, xml_path)`
-  - `export_csv` (method, line 740) `def export_csv(self, table, workspace_id)`
-  - `status` (method, line 775) `def status(self, workspace_id)`
-  - `close` (method, line 804) `def close(self)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/crypto.py)
+  - `LazyOwnDB` (class, line 148) `class LazyOwnDB`
+  - `get_db` (function, line 822) `def get_db(db_path)`
+  - `__init__` (method, line 160) `def __init__(self, db_path)`
+  - `_get_conn` (method, line 172) `def _get_conn(self)`
+  - `db_path` (method, line 183) `def db_path(self)`
+  - `_init_schema` (method, line 187) `def _init_schema(self)`
+  - `_current_version` (method, line 193) `def _current_version(self)`
+  - `_run_migrations` (method, line 198) `def _run_migrations(self)`
+  - `migration_status` (method, line 223) `def migration_status(self)`
+  - `_cursor` (method, line 236) `def _cursor(self)`
+  - `_maybe_encrypt` (method, line 252) `def _maybe_encrypt(self, value)`
+  - `_maybe_decrypt` (method, line 274) `def _maybe_decrypt(self, value)`
+  - `workspace_create` (method, line 293) `def workspace_create(self, name, description)`
+  - `workspace_list` (method, line 308) `def workspace_list(self)`
+  - `workspace_get` (method, line 314) `def workspace_get(self, name)`
+  - `default_workspace` (method, line 321) `def default_workspace(self, name)`
+  - `workspace_delete` (method, line 334) `def workspace_delete(self, name)`
+  - `host_add` (method, line 358) `def host_add(self, workspace_id, address, mac, hostname, os, state)`
+  - `host_delete` (method, line 391) `def host_delete(self, host_id)`
+  - `host_list` (method, line 402) `def host_list(self, workspace_id)`
+  - `host_find` (method, line 411) `def host_find(self, workspace_id, query)`
+  - `service_add` (method, line 428) `def service_add(self, host_id, port, protocol, state, name, product, version)`
+  - `service_list` (method, line 448) `def service_list(self, host_id)`
+  - `vuln_add` (method, line 461) `def vuln_add(self, host_id, name, severity, description, refs)`
+  - `vuln_get` (method, line 479) `def vuln_get(self, vuln_id)`
+  - `vuln_update` (method, line 491) `def vuln_update(self, vuln_id, refs, severity, description)`
+  - `vuln_list` (method, line 529) `def vuln_list(self, workspace_id, severity)`
+  - `cred_add` (method, line 558) `def cred_add(self, host_id, username, password, realm, cred_type, origin)`
+  - `cred_list` (method, line 578) `def cred_list(self, workspace_id)`
+  - `loot_add` (method, line 597) `def loot_add(self, workspace_id, name, loot_type, path, notes, host_id)`
+  - `loot_list` (method, line 616) `def loot_list(self, workspace_id)`
+  - `note_add` (method, line 632) `def note_add(self, workspace_id, data, note_type, host_id)`
+  - `note_list` (method, line 649) `def note_list(self, workspace_id)`
+  - `import_nmap_xml` (method, line 665) `def import_nmap_xml(self, workspace_id, xml_path)`
+  - `export_csv` (method, line 741) `def export_csv(self, table, workspace_id)`
+  - `status` (method, line 776) `def status(self, workspace_id)`
+  - `close` (method, line 805) `def close(self)`
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/crypto.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py)
 - Imported by: [`cli/commands/campaign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/campaign.py), [`cli/commands/collaboration.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/collaboration.py), [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/database.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/api_v1.py), [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/autonomous_exploit_engine.py), [`modules/db_writer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/db_writer.py), [`modules/estorides_importer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/estorides_importer.py), [`modules/hash_cracker.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/hash_cracker.py), [`modules/integrations/nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/integrations/nuclei_parser.py), [`modules/lazy_search.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_search.py), [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/opsec_scorer.py), [`modules/sinks/campaign_db.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sinks/campaign_db.py), [`modules/sinks/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sinks/lazy_intel.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/state_manager.py), [`scripts/devtools/core_smoke.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/devtools/core_smoke.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/autonomous_daemon.py), [`skills/mcp_tools/db.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/db.py), [`tests/conftest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/conftest.py), [`tests/test_api_v1.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_api_v1.py), [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_autonomous_ops.py), [`tests/test_daemon_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_daemon_loop.py), [`tests/test_db.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_db.py), [`tests/test_db_writer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_db_writer.py), [`tests/test_lazy_search.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_search.py), [`tests/test_mutation_verification.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_mutation_verification.py), [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_outcome_bus.py), [`tests/test_security_hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_hardening.py), [`tests/test_sink_lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_sink_lazy_intel.py)
 
 ## modules/db_writer.py

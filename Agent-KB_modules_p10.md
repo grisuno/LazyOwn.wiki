@@ -6,478 +6,487 @@ Previous: [KB_modules_p9.md](Agent-KB_modules_p9)
 - Layer: utility
 - Language: py
 - Symbols:
-  - `_record_deviation` (function, line 70) `def _record_deviation(scope, planned, actual, reason, source)`
-  - `planner_temperature` (function, line 158) `def planner_temperature()`
-  - `wire_capture_enabled` (function, line 181) `def wire_capture_enabled()`
-  - `_auto_pwn_cover_all` (function, line 201) `def _auto_pwn_cover_all()`
-  - `_loop_exploit_first` (function, line 217) `def _loop_exploit_first()`
-  - `plausible_command` (function, line 424) `def plausible_command(command)`
-  - `looks_like_prose` (function, line 456) `def looks_like_prose(command)`
-  - `_is_host_like_target` (function, line 483) `def _is_host_like_target(value)`
-  - `_is_file_like_value` (function, line 495) `def _is_file_like_value(value)`
-  - `_netcat_idle_timeout` (function, line 544) `def _netcat_idle_timeout(command)`
-  - `_sudo_unavailable` (function, line 612) `def _sudo_unavailable(output)`
-  - `_is_ip_literal` (function, line 618) `def _is_ip_literal(value)`
-  - `_valid_nmap_port_spec` (function, line 632) `def _valid_nmap_port_spec(value)`
-  - `repair_worker_command` (function, line 647) `def repair_worker_command(command, target)`
-  - `_host_from_token` (function, line 729) `def _host_from_token(token)`
-  - `loop_exiting` (function, line 781) `def loop_exiting()`
-  - `_register_loop_executor` (function, line 786) `def _register_loop_executor(executor)`
-  - `_unregister_loop_executor` (function, line 792) `def _unregister_loop_executor(executor)`
-  - `arm_exit_watchdog` (function, line 798) `def arm_exit_watchdog(seconds)`
-  - `scrub_secrets` (function, line 821) `def scrub_secrets(text)`
-  - `mediation_resolve` (function, line 833) `def mediation_resolve(domain)`
-  - `mediation_intel` (function, line 854) `def mediation_intel()`
-  - `mediation_telemetry` (function, line 868) `def mediation_telemetry()`
-  - `mediation_feedback` (function, line 882) `def mediation_feedback()`
-  - `_restrict_file` (function, line 900) `def _restrict_file(path)`
-  - `_channel_encryption_key` (function, line 908) `def _channel_encryption_key()`
-  - `_encrypt_channel_secret` (function, line 924) `def _encrypt_channel_secret(plaintext)`
-  - `_decrypt_channel_secret` (function, line 962) `def _decrypt_channel_secret(stored)`
-  - `wake_task` (function, line 980) `def wake_task(task_id)`
-  - `_wake_event` (function, line 994) `def _wake_event(task_id)`
-  - `_drop_wake_event` (function, line 1004) `def _drop_wake_event(task_id)`
-  - `register_worker` (function, line 1014) `def register_worker(worker)`
-  - `unregister_worker` (function, line 1020) `def unregister_worker(worker)`
-  - `shutdown_loop_runtime` (function, line 1026) `def shutdown_loop_runtime(reason)`
-  - `_noa_enabled` (function, line 1115) `def _noa_enabled()`
-  - `_scan_reuse_sec` (function, line 1125) `def _scan_reuse_sec()`
-  - `_scan_aggressive` (function, line 1144) `def _scan_aggressive()`
-  - `_fresh_scan_path` (function, line 1162) `def _fresh_scan_path(target, max_age_sec)`
-  - `_now` (function, line 1230) `def _now()`
-  - `_store_path` (function, line 1235) `def _store_path(name)`
-  - `_lease_store` (function, line 1261) `def _lease_store()`
-  - `record_worker_traces` (function, line 1287) `def record_worker_traces(task_id, worker, intent_id, transcripts, state, path)`
-  - `_append_jsonl` (function, line 1351) `def _append_jsonl(path, rows)`
-  - `_read_jsonl` (function, line 1377) `def _read_jsonl(path, limit)`
-  - `_load_json` (function, line 1407) `def _load_json(path, default)`
-  - `_save_json` (function, line 1422) `def _save_json(path, payload)`
-  - `_slug` (function, line 1438) `def _slug(value)`
-  - `_traffic_template` (function, line 1443) `def _traffic_template(command)`
-  - `_llm_error_reply` (function, line 1453) `def _llm_error_reply(text)`
-  - `_llm_quota_reply` (function, line 1461) `def _llm_quota_reply(text)`
-  - `task_llm_chain` (function, line 1485) `def task_llm_chain(store, task_id)`
-  - `parse_judge_output` (function, line 1495) `def parse_judge_output(raw)`
-  - `judge_command` (function, line 1533) `def judge_command(command, background, fail_action)`
-  - `ExplorationNode` (class, line 1578) `class ExplorationNode`
-  - `ExplorationEdge` (class, line 1592) `class ExplorationEdge`
-  - `AssetNode` (class, line 1601) `class AssetNode`
-  - `LazyTask` (class, line 1615) `class LazyTask`
-  - `AssetGraph` (class, line 1626) `class AssetGraph`
-  - `ExplorationGraph` (class, line 1784) `class ExplorationGraph`
-  - `Frontier` (class, line 2216) `class Frontier`
-  - `ActivityLog` (class, line 2244) `class ActivityLog`
-  - `TrafficLog` (class, line 2366) `class TrafficLog`
-  - `Guard` (class, line 2773) `class Guard`
-  - `_scope_host` (function, line 2972) `def _scope_host(value)`
-  - `_scope_covers` (function, line 2982) `def _scope_covers(scope_kind, scope_value, asset)`
-  - `_target_as_asset` (function, line 3032) `def _target_as_asset(value)`
-  - `scope_allows_target` (function, line 3049) `def scope_allows_target(task_id, store, target)`
-  - `scope_allows_network` (function, line 3103) `def scope_allows_network(task_id, store, network)`
-  - `_asset_candidates` (function, line 3155) `def _asset_candidates(target)`
-  - `_match_gate_rule` (function, line 3176) `def _match_gate_rule(rule, target)`
-  - `AssetGate` (class, line 3211) `class AssetGate`
-  - `token_guard` (function, line 3309) `def token_guard(task_id, intent_id)`
-  - `citation_service_bound` (function, line 3326) `def citation_service_bound()`
-  - `Budget` (class, line 3340) `class Budget`
-  - `RuntimeTracker` (class, line 3433) `class RuntimeTracker`
-  - `InterceptQueue` (class, line 3501) `class InterceptQueue`
-  - `TodoStore` (class, line 3661) `class TodoStore`
-  - `TaskStore` (class, line 3703) `class TaskStore`
-  - `_payload_scope_items` (function, line 4011) `def _payload_scope_items()`
-  - `extract_scope_items` (function, line 4045) `def extract_scope_items(goal_text, description)`
-  - `extract_constraint_items` (function, line 4077) `def extract_constraint_items(goal_text, description)`
-  - `_initial_access_intent` (function, line 4131) `def _initial_access_intent(text)`
-  - `_foothold_dependent_intent` (function, line 4159) `def _foothold_dependent_intent(text)`
-  - `_loop_fact_gate` (function, line 4170) `def _loop_fact_gate()`
-  - `_technique_intent` (function, line 4189) `def _technique_intent(text)`
-  - `_technique_steps` (function, line 4211) `def _technique_steps(text)`
-  - `_technique_deterministic_enabled` (function, line 4231) `def _technique_deterministic_enabled()`
-  - `_row_epoch` (function, line 4277) `def _row_epoch(value)`
-  - `_ledger_side_hits` (function, line 4301) `def _ledger_side_hits(task_id, scoped_ips, primary, not_before)`
-  - `_target_foothold_proven` (function, line 4349) `def _target_foothold_proven(target, task_id)`
-  - `_lazy_policy` (function, line 4408) `def _lazy_policy()`
-  - `_policy_proposals` (function, line 4430) `def _policy_proposals(policy, target)`
-  - `load_intel_scores` (function, line 4458) `def load_intel_scores()`
-  - `resolve_target` (function, line 4487) `def resolve_target(task_id, store, graph)`
-  - `decompose_goals` (function, line 4510) `def decompose_goals(goal_text, description)`
-  - `enrich_asset` (function, line 4547) `def enrich_asset(value)`
-  - `Planner` (class, line 4570) `class Planner`
-  - `Worker` (class, line 5697) `class Worker(WorkerLazymodeMixin, WorkerAgenticMixin, WorkerExecutionMixin, WorkerGatingMixin, WorkerMemoryMixin)`
-  - `_is_scan_command` (function, line 7047) `def _is_scan_command(command)`
-  - `_host_like_target` (function, line 7056) `def _host_like_target(target)`
-  - `_is_exploit_command` (function, line 7084) `def _is_exploit_command(command)`
-  - `_exploit_target` (function, line 7099) `def _exploit_target(command, finding)`
-  - `Retester` (class, line 7121) `class Retester`
-  - `ColdCompactor` (class, line 7458) `class ColdCompactor`
-  - `constraint_block` (function, line 8027) `def constraint_block(constraints, scope)`
-  - `_strip_settlement_headers` (function, line 8079) `def _strip_settlement_headers(text)`
-  - `settlement_prompt` (function, line 8097) `def settlement_prompt(agent, reason)`
-  - `terminal_hint` (function, line 8156) `def terminal_hint(reason, state)`
-  - `build_prompt_context` (function, line 8186) `def build_prompt_context(task_id, graph, assets, store, budget, top)`
-  - `_boundary_enabled` (function, line 8289) `def _boundary_enabled()`
-  - `_mask_prompt_context` (function, line 8299) `def _mask_prompt_context(text)`
-  - `finding_severity` (function, line 8310) `def finding_severity(text, evidence)`
-  - `_derive_finding_class` (function, line 8342) `def _derive_finding_class(blob)`
-  - `FindingService` (class, line 8383) `class FindingService`
-  - `EvidenceStore` (class, line 8705) `class EvidenceStore`
-  - `Notifier` (class, line 8826) `class Notifier`
-  - `LlmPool` (class, line 8992) `class LlmPool`
-  - `ToolCatalog` (class, line 9470) `class ToolCatalog`
-  - `SideQuestions` (class, line 9514) `class SideQuestions`
-  - `CompanyScope` (class, line 9588) `class CompanyScope`
-  - `TaskArchive` (class, line 9618) `class TaskArchive`
-  - `TaskTemplate` (class, line 9737) `class TaskTemplate`
-  - `TaskCategory` (class, line 9780) `class TaskCategory`
-  - `TaskChat` (class, line 9807) `class TaskChat`
-  - `_ledger_confirmed_count` (function, line 9903) `def _ledger_confirmed_count(task_id)`
-  - `LazyLoopEngine` (class, line 9930) `class LazyLoopEngine(EngineTaskMixin, EngineGoalsMixin, EngineVerdictMixin, EngineReportingMixin, EngineProxyMixin)`
-  - `_kill` (function, line 808) `def _kill()`
-  - `__init__` (method, line 1629) `def __init__(self)`
-  - `_persist` (method, line 1643) `def _persist(self)`
-  - `dedupe_key` (method, line 1647) `def dedupe_key(self, kind, value, parent_id)`
-  - `insert` (method, line 1651) `def insert(self, kind, value, parent_id, meta, task_id)`
-  - `get` (method, line 1681) `def get(self, asset_id)`
-  - `list` (method, line 1685) `def list(self, kind)`
-  - `mark_tested` (method, line 1692) `def mark_tested(self, asset_id)`
-  - `coverage` (method, line 1702) `def coverage(self, scope)`
-  - `scoped` (method, line 1718) `def scoped(self, scope, kind)`
-  - `coverage_for` (method, line 1731) `def coverage_for(self, graph, scope)`
-  - `untested_for` (method, line 1759) `def untested_for(self, graph, scope, limit)`
-  - `__init__` (method, line 1787) `def __init__(self, task_id)`
-  - `_snapshot` (method, line 1810) `def _snapshot(self)`
-  - `_merge_from_disk` (method, line 1819) `def _merge_from_disk(self, raw)`
-  - `_commit` (method, line 1858) `def _commit(self, mutator)`
-  - `_persist` (method, line 1890) `def _persist(self)`
-  - `add_node` (method, line 1894) `def add_node(self, kind, text, state, priority, meta)`
-  - `remove_nodes` (method, line 1926) `def remove_nodes(self, ids)`
-  - `get` (method, line 1953) `def get(self, node_id)`
-  - `persist` (method, line 1957) `def persist(self)`
-  - `set_state` (method, line 1961) `def set_state(self, node_id, state)`
-  - `_sync_lease` (method, line 1973) `def _sync_lease(self, node, state)`
-  - `add_edge` (method, line 1985) `def add_edge(self, src, dst, kind)`
-  - `anchor` (method, line 1998) `def anchor(self, node_id, asset_id)`
-  - `anchors_for` (method, line 2009) `def anchors_for(self, node_id)`
-  - `anchored_nodes` (method, line 2013) `def anchored_nodes(self, asset_id)`
-  - `list` (method, line 2017) `def list(self, kind, state)`
-  - `children` (method, line 2026) `def children(self, node_id, kind)`
-  - `parents` (method, line 2033) `def parents(self, node_id, kind)`
-  - `overview` (method, line 2040) `def overview(self)`
-  - `reload` (method, line 2063) `def reload(self)`
-  - `compare_and_claim` (method, line 2087) `def compare_and_claim(self, node_id)`
-  - `_release_lease` (method, line 2138) `def _release_lease(self, node_id)`
-  - `finding_signature` (method, line 2146) `def finding_signature(self, text)`
-  - `has_finding` (method, line 2152) `def has_finding(self, text)`
-  - `node_detail` (method, line 2162) `def node_detail(self, node_id)`
-  - `list_facts` (method, line 2178) `def list_facts(self, query, limit, hot_full)`
-  - `record_fact` (method, line 2194) `def record_fact(self, text, evidence, confidence, intent_id, asset_ids)`
-  - `__init__` (method, line 2219) `def __init__(self, graph)`
-  - `pending` (method, line 2224) `def pending(self)`
-  - `claim_next` (method, line 2229) `def claim_next(self)`
-  - `__init__` (method, line 2247) `def __init__(self, task_id)`
-  - `emit` (method, line 2252) `def emit(self, worker, kind, text, intent_id, tool_use_id)`
-  - `read` (method, line 2276) `def read(self, limit)`
-  - `for_intent` (method, line 2280) `def for_intent(self, intent_id)`
-  - `trace` (method, line 2284) `def trace(self, intent_id, query, step_id, limit)`
-  - `search_all` (method, line 2322) `def search_all(self, query, limit)`
-  - `search` (method, line 2352) `def search(self, query, exclude_intent)`
-  - `digest_of` (method, line 2372) `def digest_of(command, output)`
-  - `__init__` (method, line 2389) `def __init__(self, task_id)`
-  - `_evidence_store` (method, line 2395) `def _evidence_store(self)`
-  - `record` (method, line 2409) `def record(self, kind, command, output, meta)`
-  - `_wire_store` (method, line 2432) `def _wire_store(self)`
-  - `_capture_wire` (method, line 2446) `def _capture_wire(self, digest, body)`
-  - `wire` (method, line 2467) `def wire(self, digest)`
-  - `read` (method, line 2499) `def read(self, limit)`
-  - `search` (method, line 2503) `def search(self, query, limit)`
-  - `search_host` (method, line 2514) `def search_host(self, host, port, limit)`
-  - `get` (method, line 2542) `def get(self, digest)`
-  - `recorder_body` (method, line 2563) `def recorder_body(self, digest)`
-  - `recorder_blob` (method, line 2592) `def recorder_blob(self, digest, part, offset, length)`
-  - `templates` (method, line 2623) `def templates(self, limit)`
-  - `by_template` (method, line 2632) `def by_template(self, template, limit)`
-  - `bind` (method, line 2637) `def bind(self, finding_id, digest, graph, role, note)`
-  - `_enrich_finding` (method, line 2669) `def _enrich_finding(self, finding_id, graph)`
-  - `_preserve_evidence` (method, line 2687) `def _preserve_evidence(self, digest)`
-  - `_normalize_refs` (method, line 2710) `def _normalize_refs(raw)`
-  - `evidence` (method, line 2727) `def evidence(self, finding_id, graph)`
-  - `reorder_evidence` (method, line 2736) `def reorder_evidence(self, finding_id, digests, graph)`
-  - `export` (method, line 2750) `def export(self, path, limit)`
-  - `archive` (method, line 2757) `def archive(self, label)`
-  - `clear` (method, line 2763) `def clear(self)`
-  - `__init__` (method, line 2776) `def __init__(self, task_id)`
-  - `_persist` (method, line 2795) `def _persist(self)`
-  - `add_rule` (method, line 2802) `def add_rule(self, pattern, action, reason, priority)`
-  - `remove_rule` (method, line 2813) `def remove_rule(self, pattern)`
-  - `set_judge` (method, line 2822) `def set_judge(self, enabled, fail_action)`
-  - `check` (method, line 2845) `def check(self, tool, command, tool_use_id, source, intent_id)`
-  - `audit` (method, line 2896) `def audit(self, limit, action, source, query)`
-  - `lookup` (method, line 2915) `def lookup(self, tool_use_id)`
-  - `stats` (method, line 2957) `def stats(self)`
-  - `__init__` (method, line 3220) `def __init__(self, task_id)`
-  - `_load_global` (method, line 3227) `def _load_global(self)`
-  - `_load_task` (method, line 3231) `def _load_task(self)`
-  - `_save_global` (method, line 3238) `def _save_global(self, block)`
-  - `_save_task` (method, line 3242) `def _save_task(self, payload)`
-  - `add` (method, line 3247) `def add(self, kind, pattern, note, action)`
-  - `remove` (method, line 3268) `def remove(self, rule_id, action)`
-  - `list` (method, line 3286) `def list(self)`
-  - `evaluate` (method, line 3290) `def evaluate(self, target)`
-  - `__init__` (method, line 3343) `def __init__(self, store)`
-  - `limits` (method, line 3347) `def limits(self, task_id)`
-  - `set_limits` (method, line 3358) `def set_limits(self, task_id)`
-  - `usage` (method, line 3371) `def usage(self, task_id)`
-  - `record_toolcall` (method, line 3381) `def record_toolcall(self, task_id, intent_id)`
-  - `record_round` (method, line 3399) `def record_round(self, task_id)`
-  - `check` (method, line 3417) `def check(self, task_id)`
-  - `__init__` (method, line 3436) `def __init__(self, store)`
-  - `heartbeat` (method, line 3440) `def heartbeat(self, task_id)`
-  - `beat` (method, line 3458) `def beat(self, task_id, workers)`
-  - `abort` (method, line 3473) `def abort(self, task_id, cause, detail)`
-  - `note_trigger` (method, line 3489) `def note_trigger(self, task_id, trigger_id)`
-  - `_event_for` (method, line 3508) `def _event_for(cls, path, item_id)`
-  - `_drop_event` (method, line 3525) `def _drop_event(cls, path, item_id)`
-  - `__init__` (method, line 3530) `def __init__(self, task_id)`
-  - `_load` (method, line 3536) `def _load(self)`
-  - `_save` (method, line 3540) `def _save(self, payload)`
-  - `request` (method, line 3544) `def request(self, tool, command, reason, tool_use_id)`
-  - `pending` (method, line 3562) `def pending(self)`
-  - `history` (method, line 3566) `def history(self, page, per_page, states, query)`
-  - `decide` (method, line 3618) `def decide(self, item_id, verdict)`
-  - `wait` (method, line 3632) `def wait(self, item_id, timeout_sec)`
-  - `__init__` (method, line 3664) `def __init__(self, task_id)`
-  - `_persist` (method, line 3671) `def _persist(self)`
-  - `add` (method, line 3675) `def add(self, text)`
-  - `complete` (method, line 3682) `def complete(self, item_id)`
-  - `next_pending` (method, line 3691) `def next_pending(self)`
-  - `as_list` (method, line 3698) `def as_list(self)`
-  - `__init__` (method, line 3706) `def __init__(self)`
-  - `_persist` (method, line 3711) `def _persist(self)`
-  - `create` (method, line 3715) `def create(self, goal, description)`
-  - `get` (method, line 3726) `def get(self, task_id)`
-  - `list` (method, line 3730) `def list(self)`
-  - `set_status` (method, line 3734) `def set_status(self, task_id, status)`
-  - `pause` (method, line 3753) `def pause(self, task_id)`
-  - `resume` (method, line 3762) `def resume(self, task_id)`
-  - `delete` (method, line 3771) `def delete(self, task_id)`
-  - `active_count` (method, line 3780) `def active_count(self, exclude)`
-  - `queue` (method, line 3784) `def queue(self)`
-  - `enqueue` (method, line 3789) `def enqueue(self, task_id)`
-  - `dequeue_next` (method, line 3802) `def dequeue_next(self, order)`
-  - `_refresh` (method, line 3834) `def _refresh(self)`
-  - `set_llm_chain` (method, line 3838) `def set_llm_chain(self, task_id, members, active)`
-  - `llm_state` (method, line 3866) `def llm_state(self, task_id)`
-  - `advance_llm` (method, line 3872) `def advance_llm(self, task_id)`
-  - `set_skills` (method, line 3896) `def set_skills(self, task_id, names, auto)`
-  - `set_deadline` (method, line 3921) `def set_deadline(self, task_id, timeout_sec)`
-  - `expired` (method, line 3931) `def expired(self, task_id)`
-  - `add_constraint` (method, line 3937) `def add_constraint(self, task_id, ctype, text, scope)`
-  - `add_scope` (method, line 3956) `def add_scope(self, task_id, kind, value, reason)`
-  - `steer` (method, line 3967) `def steer(self, task_id, intent_id, message)`
-  - `kill` (method, line 3976) `def kill(self, task_id, intent_id)`
-  - `steer_for` (method, line 3987) `def steer_for(self, task_id, intent_id)`
-  - `clear_steer` (method, line 3992) `def clear_steer(self, task_id, intent_id)`
-  - `killed` (method, line 4005) `def killed(self, task_id, intent_id)`
-  - `_is_foothold` (function, line 4379) `def _is_foothold(text, meta)`
-  - `__init__` (method, line 4573) `def __init__(self, task_id, assets, graph, activity, store)`
-  - `_constraints` (method, line 4584) `def _constraints(self)`
-  - `_denied` (method, line 4593) `def _denied(self, text)`
-  - `_fact_gate_candidates` (method, line 4601) `def _fact_gate_candidates(self, candidates)`
-  - `plan` (method, line 4644) `def plan(self, triggers)`
-  - `refine` (method, line 4737) `def refine(self)`
-  - `_origin_fact` (method, line 4825) `def _origin_fact(self)`
-  - `_ledger_fresh_summary` (method, line 4834) `def _ledger_fresh_summary(self, summary)`
-  - `_current_phase` (method, line 4857) `def _current_phase(self)`
-  - `_target_services` (method, line 4866) `def _target_services(self, target)`
-  - `_os_hint` (method, line 4886) `def _os_hint()`
-  - `_selector_candidates` (method, line 4898) `def _selector_candidates(self)`
-  - `_record_selector_decision` (method, line 4943) `def _record_selector_decision(self, ctx, decision, command)`
-  - `_continuation_candidates` (method, line 4985) `def _continuation_candidates(self)`
-  - `_objective_candidates` (method, line 5011) `def _objective_candidates(self)`
-  - `_has_creds` (method, line 5057) `def _has_creds()`
-  - `_pivot_prefix` (method, line 5069) `def _pivot_prefix(self)`
-  - `_lateral_candidates` (method, line 5099) `def _lateral_candidates(self)`
-  - `_initial_access_candidate` (method, line 5190) `def _initial_access_candidate(self, existing)`
-  - `_candidates` (method, line 5226) `def _candidates(self)`
-  - `_rl_rank` (method, line 5501) `def _rl_rank(self, out)`
-  - `finalize` (method, line 5563) `def finalize(self, reason)`
-  - `_delta_sink` (method, line 5579) `def _delta_sink(self)`
-  - `_llm_candidates` (method, line 5593) `def _llm_candidates(self, existing)`
-  - `_stall_intent` (method, line 5671) `def _stall_intent(self, existing)`
-  - `__init__` (method, line 5700) `def __init__(self, name, task_id, assets, graph, activity, traffic, guard, store, shell, ephemeral)`
-  - `rebind` (method, line 5749) `def rebind(self, assets, graph, activity, traffic, guard, store, shell)`
-  - `close` (method, line 5773) `def close(self)`
-  - `_prior_steps` (method, line 5784) `def _prior_steps(self, intent)`
-  - `execute` (method, line 5808) `def execute(self, intent, executor, timeout_sec)`
-  - `_finish` (method, line 6112) `def _finish(self, intent, outcome, transcripts, worker_tools, skipped_tools)`
-  - `_target_for` (method, line 6194) `def _target_for(self, intent)`
-  - `_guard_step` (method, line 6202) `def _guard_step(self, intent, command, executor, budget, intercept, retry_state)`
-  - `_audit_blocked` (method, line 6492) `def _audit_blocked(self, source, reason, command, intent)`
-  - `_run_chained` (method, line 6516) `def _run_chained(self, intent, command, executor, budget, intercept, retry_state)`
-  - `_publish_shell_proof` (method, line 6548) `def _publish_shell_proof(self, intent, target, command, output)`
-  - `_settle_partial` (method, line 6620) `def _settle_partial(self, intent, transcripts, reason)`
-  - `_delta_sink` (method, line 6661) `def _delta_sink(self, intent_id)`
-  - `_task_executed_commands` (method, line 6685) `def _task_executed_commands(self)`
-  - `_sanitize_step` (method, line 6708) `def _sanitize_step(self, intent, command)`
-  - `_auto_bind_body_hits` (method, line 6728) `def _auto_bind_body_hits(self, finding, seed)`
-  - `_steps_for` (method, line 6780) `def _steps_for(self, intent)`
-  - `_writeback` (method, line 6884) `def _writeback(self, intent, transcripts, allow_finding)`
-  - `__init__` (method, line 7124) `def __init__(self, graph, activity, traffic)`
-  - `retest` (method, line 7130) `def retest(self, finding_id, executor, note)`
-  - `_session_verdict` (method, line 7264) `def _session_verdict(self, finding, command)`
-  - `_citation_verdict` (method, line 7341) `def _citation_verdict(self, finding)`
-  - `_structured_verdict` (method, line 7391) `def _structured_verdict(self, finding)`
-  - `retest_context` (method, line 7444) `def retest_context(self, finding_id)`
-  - `__init__` (method, line 7466) `def __init__(self, graph, activity)`
-  - `_cold_path` (method, line 7471) `def _cold_path(self)`
-  - `_load_cold` (method, line 7475) `def _load_cold(self)`
-  - `_save_cold` (method, line 7479) `def _save_cold(self, payload)`
-  - `_bodies_path` (method, line 7483) `def _bodies_path(self)`
-  - `_load_bodies` (method, line 7487) `def _load_bodies(self)`
-  - `_save_bodies` (method, line 7491) `def _save_bodies(self, payload)`
-  - `_request_bodies` (method, line 7495) `def _request_bodies(self, blocks, cold)`
-  - `_noa_archive` (method, line 7544) `def _noa_archive(self, signature, members, anchors)`
-  - `noa_archives` (method, line 7576) `def noa_archives(self, limit)`
-  - `_apply_stored_bodies` (method, line 7601) `def _apply_stored_bodies(self, bodies)`
-  - `_is_live_intent` (method, line 7625) `def _is_live_intent(self, node)`
-  - `_foldable` (method, line 7629) `def _foldable(self, node)`
-  - `hot_set` (method, line 7635) `def hot_set(self)`
-  - `structural_cold` (method, line 7657) `def structural_cold(self, hot)`
-  - `_content_versions` (method, line 7661) `def _content_versions(self)`
-  - `_block_signature` (method, line 7669) `def _block_signature(self, members, anchors, versions)`
-  - `_group` (method, line 7678) `def _group(self, eligible)`
-  - `covered_members` (method, line 7742) `def covered_members(self)`
-  - `on_planner_round` (method, line 7754) `def on_planner_round(self)`
-  - `compact` (method, line 7795) `def compact(self, threshold, mode, debounce_sec)`
-  - `expand` (method, line 7922) `def expand(self, digest_id, role)`
-  - `cold_index` (method, line 7946) `def cold_index(self)`
-  - `unfolded` (method, line 7964) `def unfolded(self, limit)`
-  - `digest_overview` (method, line 7980) `def digest_overview(self)`
-  - `__init__` (method, line 8386) `def __init__(self, task_id, graph, activity, store)`
-  - `_technique_for` (method, line 8394) `def _technique_for(vulnclass, text)`
-  - `report` (method, line 8419) `def report(self, name, summary, poc, severity, vulnclass, intent_id, asset_ids, traffic_refs)`
-  - `_drafts_ready_path` (method, line 8529) `def _drafts_ready_path(self)`
-  - `_draft_report` (method, line 8533) `def _draft_report(self, node)`
-  - `_reporter_reply` (method, line 8588) `def _reporter_reply(self, pool, chain, entry)`
-  - `_write_draft` (method, line 8604) `def _write_draft(self, finding_id, report, evidence_version)`
-  - `apply_drafts` (method, line 8622) `def apply_drafts(self)`
-  - `set_status` (method, line 8659) `def set_status(self, finding_id, status)`
-  - `update_report` (method, line 8676) `def update_report(self, finding_id, report)`
-  - `ranked` (method, line 8698) `def ranked(self)`
-  - `__init__` (method, line 8708) `def __init__(self, task_id)`
-  - `_load` (method, line 8713) `def _load(self)`
-  - `add` (method, line 8717) `def add(self, finding_id, kind, body)`
-  - `verify` (method, line 8741) `def verify(self)`
-  - `gc` (method, line 8761) `def gc(self, valid_findings)`
-  - `for_finding` (method, line 8777) `def for_finding(self, finding_id)`
-  - `read` (method, line 8781) `def read(self, evidence_id, offset, length)`
-  - `export` (method, line 8818) `def export(self, path)`
-  - `__init__` (method, line 8829) `def __init__(self, store)`
-  - `channels` (method, line 8833) `def channels(self)`
-  - `add_channel` (method, line 8841) `def add_channel(self, kind, target, min_severity, extra)`
-  - `remove_channel` (method, line 8888) `def remove_channel(self, index)`
-  - `_send_email` (method, line 8901) `def _send_email(channel, line, event)`
-  - `emit` (method, line 8939) `def emit(self, task_id, event, data)`
-  - `__init__` (method, line 9009) `def __init__(self)`
-  - `_seed_defaults` (method, line 9020) `def _seed_defaults(self)`
-  - `members` (method, line 9044) `def members(self)`
-  - `add_member` (method, line 9049) `def add_member(self, name, model, priority)`
-  - `remove_member` (method, line 9058) `def remove_member(self, name)`
-  - `set_priority` (method, line 9068) `def set_priority(self, name, priority)`
-  - `usage` (method, line 9081) `def usage(self)`
-  - `_record` (method, line 9085) `def _record(self, member, ok, text)`
-  - `record_call` (method, line 9091) `def record_call(self, member, ok, text)`
-  - `_breaker_active` (method, line 9105) `def _breaker_active(self)`
-  - `_rotated_chain` (method, line 9114) `def _rotated_chain(self, chain)`
-  - `_reorder_with_ai` (method, line 9143) `def _reorder_with_ai(self, chain, live_log)`
-  - `_record_ai_outcome` (method, line 9182) `def _record_ai_outcome(self, member, ok, live_log)`
-  - `complete` (method, line 9196) `def complete(self, prompt, max_tokens, empty_retries, members, task_id, on_delta, temperature)`
-  - `health` (method, line 9372) `def health(self)`
-  - `context_budget` (method, line 9383) `def context_budget(self)`
-  - `record_raw` (method, line 9388) `def record_raw(self)`
-  - `set_record_raw` (method, line 9393) `def set_record_raw(self, enabled)`
-  - `raw_entries` (method, line 9400) `def raw_entries(self, limit)`
-  - `raw_entries_for_task` (method, line 9404) `def raw_entries_for_task(self, task_id, limit)`
-  - `_record_raw` (method, line 9429) `def _record_raw(self, member, prompt, reply, ok, task_id, model_spec)`
-  - `set_context_budget` (method, line 9455) `def set_context_budget(self, chars)`
-  - `__init__` (method, line 9473) `def __init__(self)`
-  - `_load` (method, line 9477) `def _load(self)`
-  - `bindings` (method, line 9490) `def bindings(self, agent)`
-  - `bind` (method, line 9495) `def bind(self, agent, tool)`
-  - `unbind` (method, line 9504) `def unbind(self, agent, tool)`
-  - `ask` (method, line 9524) `def ask(self, task_id, question, pool, session)`
-  - `history` (method, line 9570) `def history(self, task_id, session, limit)`
-  - `sessions` (method, line 9578) `def sessions(self, task_id)`
-  - `__init__` (method, line 9591) `def __init__(self)`
-  - `_load` (method, line 9595) `def _load(self)`
-  - `add` (method, line 9599) `def add(self, name, scope)`
-  - `list` (method, line 9608) `def list(self)`
-  - `match` (method, line 9612) `def match(self, value)`
-  - `save` (method, line 9621) `def save(self, task_id)`
-  - `list` (method, line 9642) `def list(self)`
-  - `restore` (method, line 9664) `def restore(self, path)`
-  - `stats` (method, line 9731) `def stats(self)`
-  - `__init__` (method, line 9740) `def __init__(self)`
-  - `_load` (method, line 9744) `def _load(self)`
-  - `list` (method, line 9748) `def list(self)`
-  - `add` (method, line 9752) `def add(self, name, goal)`
-  - `remove` (method, line 9762) `def remove(self, name)`
-  - `get` (method, line 9772) `def get(self, name)`
-  - `__init__` (method, line 9783) `def __init__(self, store)`
-  - `set` (method, line 9788) `def set(self, task_id, category)`
-  - `get` (method, line 9795) `def get(self, task_id)`
-  - `list` (method, line 9799) `def list(self, category)`
-  - `say` (method, line 9814) `def say(self, task_id, text, pool, session)`
-  - `log` (method, line 9857) `def log(self, task_id, limit, session)`
-  - `sessions` (method, line 9864) `def sessions(self, task_id)`
-  - `clear` (method, line 9873) `def clear(self, task_id, session)`
-  - `__init__` (method, line 9961) `def __init__(self, shell)`
-  - `apply_profile` (method, line 10020) `def apply_profile(self, name)`
-  - `_sleeper_round` (method, line 10083) `def _sleeper_round(self, activity)`
-  - `bind_shell` (method, line 10108) `def bind_shell(self, shell)`
-  - `_register_mediators` (method, line 10112) `def _register_mediators(self)`
-  - `_register_guardrails` (method, line 10123) `def _register_guardrails(self)`
-  - `_run_round_guarded` (method, line 10141) `def _run_round_guarded(self, task_id, round_index, workers, executor)`
-  - `_run_worker_guarded` (method, line 10171) `def _run_worker_guarded(self, worker, node, executor)`
-  - `ensure_target` (method, line 10192) `def ensure_target(self, task_id, target, reason)`
-  - `orchestrate` (method, line 10219) `def orchestrate(self, goal, task_id, target, max_rounds, workers, timeout_sec, executor)`
-  - `blindspot_review` (method, line 10242) `def blindspot_review(self, task_id)`
-  - `_sync_intel` (method, line 10302) `def _sync_intel(self, task_id, activity, force)`
-  - `_save_tokens_mode` (method, line 10377) `def _save_tokens_mode(self, task_id)`
-  - `_sweep_leases` (method, line 10385) `def _sweep_leases(self, task_id)`
-  - `_pre_round_gate` (method, line 10417) `def _pre_round_gate(self, task_id)`
-  - `run_round` (method, line 10443) `def run_round(self, task_id, workers, executor, pool)`
-  - `_maybe_blindspot` (method, line 10725) `def _maybe_blindspot(self, task_id, activity, stage_enabled, new_intents)`
-  - `_drain_triggers` (method, line 10766) `def _drain_triggers(self, task_id, graph)`
-  - `_auto_enrich` (method, line 10817) `def _auto_enrich(self, task_id, graph, activity, limit)`
-  - `_auto_retest` (method, line 10853) `def _auto_retest(self, task_id, graph, activity, traffic, executor, limit)`
-  - `_veto_blocked_from_audit` (method, line 10873) `def _veto_blocked_from_audit(self, task_id)`
-  - `_absorb_campaign_lessons` (method, line 10913) `def _absorb_campaign_lessons(self)`
-  - `_drain_drafts` (method, line 10932) `def _drain_drafts(self)`
-  - `_settle_objectives` (method, line 10950) `def _settle_objectives(self, task_id)`
-  - `_write_continuation` (method, line 10981) `def _write_continuation(self, task_id, status)`
-  - `_handover_deviations` (method, line 11027) `def _handover_deviations(task_id)`
-  - `_handover_credentials` (method, line 11051) `def _handover_credentials(settlement, findings)`
-  - `_wrapup_summary` (method, line 11082) `def _wrapup_summary(self, task_id, reason)`
-  - `run` (method, line 11117) `def run(self, task_id, max_rounds, workers, executor, timeout_sec)`
-  - `_maybe_import_inbox` (method, line 11428) `def _maybe_import_inbox(self)`
-  - `_maybe_selfupdate_check` (method, line 11448) `def _maybe_selfupdate_check(self)`
-  - `_do` (function, line 1910) `def _do()`
-  - `_do` (function, line 1944) `def _do()`
-  - `_signature` (function, line 4751) `def _signature(text)`
-  - `_insert_asset` (function, line 5148) `def _insert_asset(ip)`
-  - `sink` (function, line 5583) `def sink(text)`
-  - `sink` (function, line 6670) `def sink(text)`
-  - `_worker` (function, line 7516) `def _worker(work)`
-  - `_find` (function, line 7690) `def _find(value)`
-  - `_union` (function, line 7696) `def _union(left, right)`
-  - `_work` (function, line 8567) `def _work()`
-  - `_run_one` (function, line 10544) `def _run_one(index_node)`
-  - `_complete` (function, line 10275) `def _complete(prompt, max_tokens)`
-  - `stage_enabled` (function, line 10474) `def stage_enabled(_name)`
-  - `_stage_enabled` (function, line 11263) `def _stage_enabled(_name)`
-- Depends on: [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/scope_guard.py), [`core/atomic_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/atomic_store.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/crypto.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`core/host_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/host_policy.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_exploit_bridge.py), [`modules/auto_loop_memory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/auto_loop_memory.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/auto_registry.py), [`modules/chain_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_loop.py), [`modules/custom_tools.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/custom_tools.py), [`modules/defense_stages.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/defense_stages.py), [`modules/digest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/digest.py), [`modules/evidence_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/evidence_store.py), [`modules/fact_gated_todolist.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/fact_gated_todolist.py), [`modules/finding_enrich.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/finding_enrich.py), [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/finding_lifecycle.py), [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/guardrails/__init__.py), [`modules/harness.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/harness.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/intercept.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/killchain.py), [`modules/lazy_blindspot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_blindspot.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_bridge.py), [`modules/lazy_cli_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_cli_bridge.py), [`modules/lazy_deviations.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_deviations.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_engine.py), [`modules/lazy_exposure.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_exposure.py), [`modules/lazy_hebb.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_hebb.py), [`modules/lazy_hostscore.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_hostscore.py), [`modules/lazy_installer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_installer.py), [`modules/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_intel.py), [`modules/lazy_ledger.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_ledger.py), [`modules/lazy_orchestrator_feedback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_orchestrator_feedback.py), [`modules/lazy_reaper.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_reaper.py), [`modules/lazy_roles.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_roles.py), [`modules/lazy_skills.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_skills.py), [`modules/lazy_timeline.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_timeline.py), [`modules/lazy_world_diff.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_world_diff.py), [`modules/lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lesson_ingestor.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_factory.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_pool.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/__init__.py), [`modules/loop/boundary.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/boundary.py), [`modules/loop/event_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/event_store.py), [`modules/loop/evidence.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/evidence.py), [`modules/loop/finding_class.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/finding_class.py), [`modules/loop/lateral_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/lateral_planner.py), [`modules/loop/leases.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/leases.py), [`modules/loop/planner_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/planner_bridge.py), [`modules/loop/task_fsm.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/task_fsm.py), [`modules/loop/tokens.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/tokens.py), [`modules/loop/triage_scheduler.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/triage_scheduler.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_ai_bridge.py), [`modules/loop_audit.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_audit.py), [`modules/loop_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_guardrails.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_triggers.py), [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mediation/__init__.py), [`modules/module_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/module_registry.py), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/notify.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/orchestrator_config.py), [`modules/outcome_attribution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/outcome_attribution.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/outcome_bus.py), [`modules/scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/scan_brief.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/selection/base.py), [`modules/selfupdate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/selfupdate.py), [`modules/sinks/findings.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sinks/findings.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/traffic_recorder.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/trigger_policy.py), [`modules/wire_capture.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/wire_capture.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/world_model.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_policy.py)
+  - `_record_deviation` (function, line 97) `def _record_deviation(scope, planned, actual, reason, source)`
+  - `planner_temperature` (function, line 184) `def planner_temperature()`
+  - `wire_capture_enabled` (function, line 207) `def wire_capture_enabled()`
+  - `_auto_pwn_cover_all` (function, line 227) `def _auto_pwn_cover_all()`
+  - `_loop_exploit_first` (function, line 243) `def _loop_exploit_first()`
+  - `loop_exiting` (function, line 306) `def loop_exiting()`
+  - `_register_loop_executor` (function, line 311) `def _register_loop_executor(executor)`
+  - `_unregister_loop_executor` (function, line 317) `def _unregister_loop_executor(executor)`
+  - `arm_exit_watchdog` (function, line 323) `def arm_exit_watchdog(seconds)`
+  - `scrub_secrets` (function, line 346) `def scrub_secrets(text)`
+  - `mediation_resolve` (function, line 358) `def mediation_resolve(domain)`
+  - `mediation_intel` (function, line 379) `def mediation_intel()`
+  - `mediation_telemetry` (function, line 393) `def mediation_telemetry()`
+  - `mediation_feedback` (function, line 407) `def mediation_feedback()`
+  - `_restrict_file` (function, line 421) `def _restrict_file(path)`
+  - `wake_task` (function, line 429) `def wake_task(task_id)`
+  - `_wake_event` (function, line 443) `def _wake_event(task_id)`
+  - `_drop_wake_event` (function, line 453) `def _drop_wake_event(task_id)`
+  - `register_worker` (function, line 463) `def register_worker(worker)`
+  - `unregister_worker` (function, line 469) `def unregister_worker(worker)`
+  - `shutdown_loop_runtime` (function, line 475) `def shutdown_loop_runtime(reason)`
+  - `_noa_enabled` (function, line 564) `def _noa_enabled()`
+  - `_scan_reuse_sec` (function, line 574) `def _scan_reuse_sec()`
+  - `_scan_aggressive` (function, line 593) `def _scan_aggressive()`
+  - `_fresh_scan_path` (function, line 611) `def _fresh_scan_path(target, max_age_sec)`
+  - `_now` (function, line 679) `def _now()`
+  - `_store_path` (function, line 684) `def _store_path(name)`
+  - `_lease_store` (function, line 710) `def _lease_store()`
+  - `record_worker_traces` (function, line 736) `def record_worker_traces(task_id, worker, intent_id, transcripts, state, path)`
+  - `_append_jsonl` (function, line 800) `def _append_jsonl(path, rows)`
+  - `_read_jsonl` (function, line 816) `def _read_jsonl(path, limit)`
+  - `_load_json` (function, line 831) `def _load_json(path, default)`
+  - `_save_json` (function, line 840) `def _save_json(path, payload)`
+  - `_slug` (function, line 852) `def _slug(value)`
+  - `_traffic_template` (function, line 857) `def _traffic_template(command)`
+  - `_llm_error_reply` (function, line 867) `def _llm_error_reply(text)`
+  - `_llm_quota_reply` (function, line 875) `def _llm_quota_reply(text)`
+  - `task_llm_chain` (function, line 899) `def task_llm_chain(store, task_id)`
+  - `parse_judge_output` (function, line 909) `def parse_judge_output(raw)`
+  - `judge_command` (function, line 947) `def judge_command(command, background, fail_action)`
+  - `ExplorationNode` (class, line 992) `class ExplorationNode`
+  - `ExplorationEdge` (class, line 1006) `class ExplorationEdge`
+  - `AssetNode` (class, line 1015) `class AssetNode`
+  - `LazyTask` (class, line 1029) `class LazyTask`
+  - `AssetGraph` (class, line 1040) `class AssetGraph`
+  - `ExplorationGraph` (class, line 1198) `class ExplorationGraph`
+  - `Frontier` (class, line 1630) `class Frontier`
+  - `ActivityLog` (class, line 1658) `class ActivityLog`
+  - `TrafficLog` (class, line 1780) `class TrafficLog`
+  - `Guard` (class, line 2187) `class Guard`
+  - `_scope_host` (function, line 2386) `def _scope_host(value)`
+  - `_scope_covers` (function, line 2396) `def _scope_covers(scope_kind, scope_value, asset)`
+  - `_target_as_asset` (function, line 2446) `def _target_as_asset(value)`
+  - `scope_allows_target` (function, line 2463) `def scope_allows_target(task_id, store, target)`
+  - `scope_allows_network` (function, line 2517) `def scope_allows_network(task_id, store, network)`
+  - `_asset_candidates` (function, line 2569) `def _asset_candidates(target)`
+  - `_match_gate_rule` (function, line 2590) `def _match_gate_rule(rule, target)`
+  - `AssetGate` (class, line 2625) `class AssetGate`
+  - `token_guard` (function, line 2723) `def token_guard(task_id, intent_id)`
+  - `citation_service_bound` (function, line 2740) `def citation_service_bound()`
+  - `Budget` (class, line 2754) `class Budget`
+  - `RuntimeTracker` (class, line 2847) `class RuntimeTracker`
+  - `InterceptQueue` (class, line 2915) `class InterceptQueue`
+  - `TodoStore` (class, line 3075) `class TodoStore`
+  - `TaskStore` (class, line 3117) `class TaskStore`
+  - `_payload_scope_items` (function, line 3425) `def _payload_scope_items()`
+  - `extract_scope_items` (function, line 3459) `def extract_scope_items(goal_text, description)`
+  - `extract_constraint_items` (function, line 3491) `def extract_constraint_items(goal_text, description)`
+  - `_initial_access_intent` (function, line 3545) `def _initial_access_intent(text)`
+  - `_foothold_dependent_intent` (function, line 3573) `def _foothold_dependent_intent(text)`
+  - `_loop_fact_gate` (function, line 3584) `def _loop_fact_gate()`
+  - `_technique_intent` (function, line 3603) `def _technique_intent(text)`
+  - `_technique_steps` (function, line 3625) `def _technique_steps(text)`
+  - `_technique_deterministic_enabled` (function, line 3645) `def _technique_deterministic_enabled()`
+  - `_row_epoch` (function, line 3691) `def _row_epoch(value)`
+  - `_ledger_side_hits` (function, line 3715) `def _ledger_side_hits(task_id, scoped_ips, primary, not_before)`
+  - `_target_foothold_proven` (function, line 3763) `def _target_foothold_proven(target, task_id)`
+  - `_lazy_policy` (function, line 3822) `def _lazy_policy()`
+  - `_policy_proposals` (function, line 3844) `def _policy_proposals(policy, target)`
+  - `load_intel_scores` (function, line 3872) `def load_intel_scores()`
+  - `resolve_target` (function, line 3901) `def resolve_target(task_id, store, graph)`
+  - `decompose_goals` (function, line 3924) `def decompose_goals(goal_text, description)`
+  - `enrich_asset` (function, line 3961) `def enrich_asset(value)`
+  - `Planner` (class, line 3984) `class Planner`
+  - `Worker` (class, line 5111) `class Worker(WorkerLazymodeMixin, WorkerAgenticMixin, WorkerExecutionMixin, WorkerGatingMixin, WorkerMemoryMixin)`
+  - `_is_scan_command` (function, line 6461) `def _is_scan_command(command)`
+  - `_host_like_target` (function, line 6470) `def _host_like_target(target)`
+  - `_is_exploit_command` (function, line 6498) `def _is_exploit_command(command)`
+  - `_exploit_target` (function, line 6513) `def _exploit_target(command, finding)`
+  - `Retester` (class, line 6535) `class Retester`
+  - `ColdCompactor` (class, line 6872) `class ColdCompactor`
+  - `constraint_block` (function, line 7441) `def constraint_block(constraints, scope)`
+  - `_strip_settlement_headers` (function, line 7493) `def _strip_settlement_headers(text)`
+  - `settlement_prompt` (function, line 7511) `def settlement_prompt(agent, reason)`
+  - `terminal_hint` (function, line 7570) `def terminal_hint(reason, state)`
+  - `build_prompt_context` (function, line 7600) `def build_prompt_context(task_id, graph, assets, store, budget, top)`
+  - `_boundary_enabled` (function, line 7703) `def _boundary_enabled()`
+  - `_mask_prompt_context` (function, line 7713) `def _mask_prompt_context(text)`
+  - `finding_severity` (function, line 7724) `def finding_severity(text, evidence)`
+  - `_derive_finding_class` (function, line 7756) `def _derive_finding_class(blob)`
+  - `FindingService` (class, line 7797) `class FindingService`
+  - `EvidenceStore` (class, line 8119) `class EvidenceStore`
+  - `Notifier` (class, line 8240) `class Notifier`
+  - `LlmPool` (class, line 8406) `class LlmPool`
+  - `ToolCatalog` (class, line 8884) `class ToolCatalog`
+  - `SideQuestions` (class, line 8928) `class SideQuestions`
+  - `CompanyScope` (class, line 9002) `class CompanyScope`
+  - `TaskArchive` (class, line 9032) `class TaskArchive`
+  - `TaskTemplate` (class, line 9151) `class TaskTemplate`
+  - `TaskCategory` (class, line 9194) `class TaskCategory`
+  - `TaskChat` (class, line 9221) `class TaskChat`
+  - `_ledger_confirmed_count` (function, line 9317) `def _ledger_confirmed_count(task_id)`
+  - `LazyLoopEngine` (class, line 9344) `class LazyLoopEngine(EngineTaskMixin, EngineGoalsMixin, EngineVerdictMixin, EngineReportingMixin, EngineProxyMixin)`
+  - `_kill` (function, line 333) `def _kill()`
+  - `__init__` (method, line 1043) `def __init__(self)`
+  - `_persist` (method, line 1057) `def _persist(self)`
+  - `dedupe_key` (method, line 1061) `def dedupe_key(self, kind, value, parent_id)`
+  - `insert` (method, line 1065) `def insert(self, kind, value, parent_id, meta, task_id)`
+  - `get` (method, line 1095) `def get(self, asset_id)`
+  - `list` (method, line 1099) `def list(self, kind)`
+  - `mark_tested` (method, line 1106) `def mark_tested(self, asset_id)`
+  - `coverage` (method, line 1116) `def coverage(self, scope)`
+  - `scoped` (method, line 1132) `def scoped(self, scope, kind)`
+  - `coverage_for` (method, line 1145) `def coverage_for(self, graph, scope)`
+  - `untested_for` (method, line 1173) `def untested_for(self, graph, scope, limit)`
+  - `__init__` (method, line 1201) `def __init__(self, task_id)`
+  - `_snapshot` (method, line 1224) `def _snapshot(self)`
+  - `_merge_from_disk` (method, line 1233) `def _merge_from_disk(self, raw)`
+  - `_commit` (method, line 1272) `def _commit(self, mutator)`
+  - `_persist` (method, line 1304) `def _persist(self)`
+  - `add_node` (method, line 1308) `def add_node(self, kind, text, state, priority, meta)`
+  - `remove_nodes` (method, line 1340) `def remove_nodes(self, ids)`
+  - `get` (method, line 1367) `def get(self, node_id)`
+  - `persist` (method, line 1371) `def persist(self)`
+  - `set_state` (method, line 1375) `def set_state(self, node_id, state)`
+  - `_sync_lease` (method, line 1387) `def _sync_lease(self, node, state)`
+  - `add_edge` (method, line 1399) `def add_edge(self, src, dst, kind)`
+  - `anchor` (method, line 1412) `def anchor(self, node_id, asset_id)`
+  - `anchors_for` (method, line 1423) `def anchors_for(self, node_id)`
+  - `anchored_nodes` (method, line 1427) `def anchored_nodes(self, asset_id)`
+  - `list` (method, line 1431) `def list(self, kind, state)`
+  - `children` (method, line 1440) `def children(self, node_id, kind)`
+  - `parents` (method, line 1447) `def parents(self, node_id, kind)`
+  - `overview` (method, line 1454) `def overview(self)`
+  - `reload` (method, line 1477) `def reload(self)`
+  - `compare_and_claim` (method, line 1501) `def compare_and_claim(self, node_id)`
+  - `_release_lease` (method, line 1552) `def _release_lease(self, node_id)`
+  - `finding_signature` (method, line 1560) `def finding_signature(self, text)`
+  - `has_finding` (method, line 1566) `def has_finding(self, text)`
+  - `node_detail` (method, line 1576) `def node_detail(self, node_id)`
+  - `list_facts` (method, line 1592) `def list_facts(self, query, limit, hot_full)`
+  - `record_fact` (method, line 1608) `def record_fact(self, text, evidence, confidence, intent_id, asset_ids)`
+  - `__init__` (method, line 1633) `def __init__(self, graph)`
+  - `pending` (method, line 1638) `def pending(self)`
+  - `claim_next` (method, line 1643) `def claim_next(self)`
+  - `__init__` (method, line 1661) `def __init__(self, task_id)`
+  - `emit` (method, line 1666) `def emit(self, worker, kind, text, intent_id, tool_use_id)`
+  - `read` (method, line 1690) `def read(self, limit)`
+  - `for_intent` (method, line 1694) `def for_intent(self, intent_id)`
+  - `trace` (method, line 1698) `def trace(self, intent_id, query, step_id, limit)`
+  - `search_all` (method, line 1736) `def search_all(self, query, limit)`
+  - `search` (method, line 1766) `def search(self, query, exclude_intent)`
+  - `digest_of` (method, line 1786) `def digest_of(command, output)`
+  - `__init__` (method, line 1803) `def __init__(self, task_id)`
+  - `_evidence_store` (method, line 1809) `def _evidence_store(self)`
+  - `record` (method, line 1823) `def record(self, kind, command, output, meta)`
+  - `_wire_store` (method, line 1846) `def _wire_store(self)`
+  - `_capture_wire` (method, line 1860) `def _capture_wire(self, digest, body)`
+  - `wire` (method, line 1881) `def wire(self, digest)`
+  - `read` (method, line 1913) `def read(self, limit)`
+  - `search` (method, line 1917) `def search(self, query, limit)`
+  - `search_host` (method, line 1928) `def search_host(self, host, port, limit)`
+  - `get` (method, line 1956) `def get(self, digest)`
+  - `recorder_body` (method, line 1977) `def recorder_body(self, digest)`
+  - `recorder_blob` (method, line 2006) `def recorder_blob(self, digest, part, offset, length)`
+  - `templates` (method, line 2037) `def templates(self, limit)`
+  - `by_template` (method, line 2046) `def by_template(self, template, limit)`
+  - `bind` (method, line 2051) `def bind(self, finding_id, digest, graph, role, note)`
+  - `_enrich_finding` (method, line 2083) `def _enrich_finding(self, finding_id, graph)`
+  - `_preserve_evidence` (method, line 2101) `def _preserve_evidence(self, digest)`
+  - `_normalize_refs` (method, line 2124) `def _normalize_refs(raw)`
+  - `evidence` (method, line 2141) `def evidence(self, finding_id, graph)`
+  - `reorder_evidence` (method, line 2150) `def reorder_evidence(self, finding_id, digests, graph)`
+  - `export` (method, line 2164) `def export(self, path, limit)`
+  - `archive` (method, line 2171) `def archive(self, label)`
+  - `clear` (method, line 2177) `def clear(self)`
+  - `__init__` (method, line 2190) `def __init__(self, task_id)`
+  - `_persist` (method, line 2209) `def _persist(self)`
+  - `add_rule` (method, line 2216) `def add_rule(self, pattern, action, reason, priority)`
+  - `remove_rule` (method, line 2227) `def remove_rule(self, pattern)`
+  - `set_judge` (method, line 2236) `def set_judge(self, enabled, fail_action)`
+  - `check` (method, line 2259) `def check(self, tool, command, tool_use_id, source, intent_id)`
+  - `audit` (method, line 2310) `def audit(self, limit, action, source, query)`
+  - `lookup` (method, line 2329) `def lookup(self, tool_use_id)`
+  - `stats` (method, line 2371) `def stats(self)`
+  - `__init__` (method, line 2634) `def __init__(self, task_id)`
+  - `_load_global` (method, line 2641) `def _load_global(self)`
+  - `_load_task` (method, line 2645) `def _load_task(self)`
+  - `_save_global` (method, line 2652) `def _save_global(self, block)`
+  - `_save_task` (method, line 2656) `def _save_task(self, payload)`
+  - `add` (method, line 2661) `def add(self, kind, pattern, note, action)`
+  - `remove` (method, line 2682) `def remove(self, rule_id, action)`
+  - `list` (method, line 2700) `def list(self)`
+  - `evaluate` (method, line 2704) `def evaluate(self, target)`
+  - `__init__` (method, line 2757) `def __init__(self, store)`
+  - `limits` (method, line 2761) `def limits(self, task_id)`
+  - `set_limits` (method, line 2772) `def set_limits(self, task_id)`
+  - `usage` (method, line 2785) `def usage(self, task_id)`
+  - `record_toolcall` (method, line 2795) `def record_toolcall(self, task_id, intent_id)`
+  - `record_round` (method, line 2813) `def record_round(self, task_id)`
+  - `check` (method, line 2831) `def check(self, task_id)`
+  - `__init__` (method, line 2850) `def __init__(self, store)`
+  - `heartbeat` (method, line 2854) `def heartbeat(self, task_id)`
+  - `beat` (method, line 2872) `def beat(self, task_id, workers)`
+  - `abort` (method, line 2887) `def abort(self, task_id, cause, detail)`
+  - `note_trigger` (method, line 2903) `def note_trigger(self, task_id, trigger_id)`
+  - `_event_for` (method, line 2922) `def _event_for(cls, path, item_id)`
+  - `_drop_event` (method, line 2939) `def _drop_event(cls, path, item_id)`
+  - `__init__` (method, line 2944) `def __init__(self, task_id)`
+  - `_load` (method, line 2950) `def _load(self)`
+  - `_save` (method, line 2954) `def _save(self, payload)`
+  - `request` (method, line 2958) `def request(self, tool, command, reason, tool_use_id)`
+  - `pending` (method, line 2976) `def pending(self)`
+  - `history` (method, line 2980) `def history(self, page, per_page, states, query)`
+  - `decide` (method, line 3032) `def decide(self, item_id, verdict)`
+  - `wait` (method, line 3046) `def wait(self, item_id, timeout_sec)`
+  - `__init__` (method, line 3078) `def __init__(self, task_id)`
+  - `_persist` (method, line 3085) `def _persist(self)`
+  - `add` (method, line 3089) `def add(self, text)`
+  - `complete` (method, line 3096) `def complete(self, item_id)`
+  - `next_pending` (method, line 3105) `def next_pending(self)`
+  - `as_list` (method, line 3112) `def as_list(self)`
+  - `__init__` (method, line 3120) `def __init__(self)`
+  - `_persist` (method, line 3125) `def _persist(self)`
+  - `create` (method, line 3129) `def create(self, goal, description)`
+  - `get` (method, line 3140) `def get(self, task_id)`
+  - `list` (method, line 3144) `def list(self)`
+  - `set_status` (method, line 3148) `def set_status(self, task_id, status)`
+  - `pause` (method, line 3167) `def pause(self, task_id)`
+  - `resume` (method, line 3176) `def resume(self, task_id)`
+  - `delete` (method, line 3185) `def delete(self, task_id)`
+  - `active_count` (method, line 3194) `def active_count(self, exclude)`
+  - `queue` (method, line 3198) `def queue(self)`
+  - `enqueue` (method, line 3203) `def enqueue(self, task_id)`
+  - `dequeue_next` (method, line 3216) `def dequeue_next(self, order)`
+  - `_refresh` (method, line 3248) `def _refresh(self)`
+  - `set_llm_chain` (method, line 3252) `def set_llm_chain(self, task_id, members, active)`
+  - `llm_state` (method, line 3280) `def llm_state(self, task_id)`
+  - `advance_llm` (method, line 3286) `def advance_llm(self, task_id)`
+  - `set_skills` (method, line 3310) `def set_skills(self, task_id, names, auto)`
+  - `set_deadline` (method, line 3335) `def set_deadline(self, task_id, timeout_sec)`
+  - `expired` (method, line 3345) `def expired(self, task_id)`
+  - `add_constraint` (method, line 3351) `def add_constraint(self, task_id, ctype, text, scope)`
+  - `add_scope` (method, line 3370) `def add_scope(self, task_id, kind, value, reason)`
+  - `steer` (method, line 3381) `def steer(self, task_id, intent_id, message)`
+  - `kill` (method, line 3390) `def kill(self, task_id, intent_id)`
+  - `steer_for` (method, line 3401) `def steer_for(self, task_id, intent_id)`
+  - `clear_steer` (method, line 3406) `def clear_steer(self, task_id, intent_id)`
+  - `killed` (method, line 3419) `def killed(self, task_id, intent_id)`
+  - `_is_foothold` (function, line 3793) `def _is_foothold(text, meta)`
+  - `__init__` (method, line 3987) `def __init__(self, task_id, assets, graph, activity, store)`
+  - `_constraints` (method, line 3998) `def _constraints(self)`
+  - `_denied` (method, line 4007) `def _denied(self, text)`
+  - `_fact_gate_candidates` (method, line 4015) `def _fact_gate_candidates(self, candidates)`
+  - `plan` (method, line 4058) `def plan(self, triggers)`
+  - `refine` (method, line 4151) `def refine(self)`
+  - `_origin_fact` (method, line 4239) `def _origin_fact(self)`
+  - `_ledger_fresh_summary` (method, line 4248) `def _ledger_fresh_summary(self, summary)`
+  - `_current_phase` (method, line 4271) `def _current_phase(self)`
+  - `_target_services` (method, line 4280) `def _target_services(self, target)`
+  - `_os_hint` (method, line 4300) `def _os_hint()`
+  - `_selector_candidates` (method, line 4312) `def _selector_candidates(self)`
+  - `_record_selector_decision` (method, line 4357) `def _record_selector_decision(self, ctx, decision, command)`
+  - `_continuation_candidates` (method, line 4399) `def _continuation_candidates(self)`
+  - `_objective_candidates` (method, line 4425) `def _objective_candidates(self)`
+  - `_has_creds` (method, line 4471) `def _has_creds()`
+  - `_pivot_prefix` (method, line 4483) `def _pivot_prefix(self)`
+  - `_lateral_candidates` (method, line 4513) `def _lateral_candidates(self)`
+  - `_initial_access_candidate` (method, line 4604) `def _initial_access_candidate(self, existing)`
+  - `_candidates` (method, line 4640) `def _candidates(self)`
+  - `_rl_rank` (method, line 4915) `def _rl_rank(self, out)`
+  - `finalize` (method, line 4977) `def finalize(self, reason)`
+  - `_delta_sink` (method, line 4993) `def _delta_sink(self)`
+  - `_llm_candidates` (method, line 5007) `def _llm_candidates(self, existing)`
+  - `_stall_intent` (method, line 5085) `def _stall_intent(self, existing)`
+  - `__init__` (method, line 5114) `def __init__(self, name, task_id, assets, graph, activity, traffic, guard, store, shell, ephemeral)`
+  - `rebind` (method, line 5163) `def rebind(self, assets, graph, activity, traffic, guard, store, shell)`
+  - `close` (method, line 5187) `def close(self)`
+  - `_prior_steps` (method, line 5198) `def _prior_steps(self, intent)`
+  - `execute` (method, line 5222) `def execute(self, intent, executor, timeout_sec)`
+  - `_finish` (method, line 5526) `def _finish(self, intent, outcome, transcripts, worker_tools, skipped_tools)`
+  - `_target_for` (method, line 5608) `def _target_for(self, intent)`
+  - `_guard_step` (method, line 5616) `def _guard_step(self, intent, command, executor, budget, intercept, retry_state)`
+  - `_audit_blocked` (method, line 5906) `def _audit_blocked(self, source, reason, command, intent)`
+  - `_run_chained` (method, line 5930) `def _run_chained(self, intent, command, executor, budget, intercept, retry_state)`
+  - `_publish_shell_proof` (method, line 5962) `def _publish_shell_proof(self, intent, target, command, output)`
+  - `_settle_partial` (method, line 6034) `def _settle_partial(self, intent, transcripts, reason)`
+  - `_delta_sink` (method, line 6075) `def _delta_sink(self, intent_id)`
+  - `_task_executed_commands` (method, line 6099) `def _task_executed_commands(self)`
+  - `_sanitize_step` (method, line 6122) `def _sanitize_step(self, intent, command)`
+  - `_auto_bind_body_hits` (method, line 6142) `def _auto_bind_body_hits(self, finding, seed)`
+  - `_steps_for` (method, line 6194) `def _steps_for(self, intent)`
+  - `_writeback` (method, line 6298) `def _writeback(self, intent, transcripts, allow_finding)`
+  - `__init__` (method, line 6538) `def __init__(self, graph, activity, traffic)`
+  - `retest` (method, line 6544) `def retest(self, finding_id, executor, note)`
+  - `_session_verdict` (method, line 6678) `def _session_verdict(self, finding, command)`
+  - `_citation_verdict` (method, line 6755) `def _citation_verdict(self, finding)`
+  - `_structured_verdict` (method, line 6805) `def _structured_verdict(self, finding)`
+  - `retest_context` (method, line 6858) `def retest_context(self, finding_id)`
+  - `__init__` (method, line 6880) `def __init__(self, graph, activity)`
+  - `_cold_path` (method, line 6885) `def _cold_path(self)`
+  - `_load_cold` (method, line 6889) `def _load_cold(self)`
+  - `_save_cold` (method, line 6893) `def _save_cold(self, payload)`
+  - `_bodies_path` (method, line 6897) `def _bodies_path(self)`
+  - `_load_bodies` (method, line 6901) `def _load_bodies(self)`
+  - `_save_bodies` (method, line 6905) `def _save_bodies(self, payload)`
+  - `_request_bodies` (method, line 6909) `def _request_bodies(self, blocks, cold)`
+  - `_noa_archive` (method, line 6958) `def _noa_archive(self, signature, members, anchors)`
+  - `noa_archives` (method, line 6990) `def noa_archives(self, limit)`
+  - `_apply_stored_bodies` (method, line 7015) `def _apply_stored_bodies(self, bodies)`
+  - `_is_live_intent` (method, line 7039) `def _is_live_intent(self, node)`
+  - `_foldable` (method, line 7043) `def _foldable(self, node)`
+  - `hot_set` (method, line 7049) `def hot_set(self)`
+  - `structural_cold` (method, line 7071) `def structural_cold(self, hot)`
+  - `_content_versions` (method, line 7075) `def _content_versions(self)`
+  - `_block_signature` (method, line 7083) `def _block_signature(self, members, anchors, versions)`
+  - `_group` (method, line 7092) `def _group(self, eligible)`
+  - `covered_members` (method, line 7156) `def covered_members(self)`
+  - `on_planner_round` (method, line 7168) `def on_planner_round(self)`
+  - `compact` (method, line 7209) `def compact(self, threshold, mode, debounce_sec)`
+  - `expand` (method, line 7336) `def expand(self, digest_id, role)`
+  - `cold_index` (method, line 7360) `def cold_index(self)`
+  - `unfolded` (method, line 7378) `def unfolded(self, limit)`
+  - `digest_overview` (method, line 7394) `def digest_overview(self)`
+  - `__init__` (method, line 7800) `def __init__(self, task_id, graph, activity, store)`
+  - `_technique_for` (method, line 7808) `def _technique_for(vulnclass, text)`
+  - `report` (method, line 7833) `def report(self, name, summary, poc, severity, vulnclass, intent_id, asset_ids, traffic_refs)`
+  - `_drafts_ready_path` (method, line 7943) `def _drafts_ready_path(self)`
+  - `_draft_report` (method, line 7947) `def _draft_report(self, node)`
+  - `_reporter_reply` (method, line 8002) `def _reporter_reply(self, pool, chain, entry)`
+  - `_write_draft` (method, line 8018) `def _write_draft(self, finding_id, report, evidence_version)`
+  - `apply_drafts` (method, line 8036) `def apply_drafts(self)`
+  - `set_status` (method, line 8073) `def set_status(self, finding_id, status)`
+  - `update_report` (method, line 8090) `def update_report(self, finding_id, report)`
+  - `ranked` (method, line 8112) `def ranked(self)`
+  - `__init__` (method, line 8122) `def __init__(self, task_id)`
+  - `_load` (method, line 8127) `def _load(self)`
+  - `add` (method, line 8131) `def add(self, finding_id, kind, body)`
+  - `verify` (method, line 8155) `def verify(self)`
+  - `gc` (method, line 8175) `def gc(self, valid_findings)`
+  - `for_finding` (method, line 8191) `def for_finding(self, finding_id)`
+  - `read` (method, line 8195) `def read(self, evidence_id, offset, length)`
+  - `export` (method, line 8232) `def export(self, path)`
+  - `__init__` (method, line 8243) `def __init__(self, store)`
+  - `channels` (method, line 8247) `def channels(self)`
+  - `add_channel` (method, line 8255) `def add_channel(self, kind, target, min_severity, extra)`
+  - `remove_channel` (method, line 8302) `def remove_channel(self, index)`
+  - `_send_email` (method, line 8315) `def _send_email(channel, line, event)`
+  - `emit` (method, line 8353) `def emit(self, task_id, event, data)`
+  - `__init__` (method, line 8423) `def __init__(self)`
+  - `_seed_defaults` (method, line 8434) `def _seed_defaults(self)`
+  - `members` (method, line 8458) `def members(self)`
+  - `add_member` (method, line 8463) `def add_member(self, name, model, priority)`
+  - `remove_member` (method, line 8472) `def remove_member(self, name)`
+  - `set_priority` (method, line 8482) `def set_priority(self, name, priority)`
+  - `usage` (method, line 8495) `def usage(self)`
+  - `_record` (method, line 8499) `def _record(self, member, ok, text)`
+  - `record_call` (method, line 8505) `def record_call(self, member, ok, text)`
+  - `_breaker_active` (method, line 8519) `def _breaker_active(self)`
+  - `_rotated_chain` (method, line 8528) `def _rotated_chain(self, chain)`
+  - `_reorder_with_ai` (method, line 8557) `def _reorder_with_ai(self, chain, live_log)`
+  - `_record_ai_outcome` (method, line 8596) `def _record_ai_outcome(self, member, ok, live_log)`
+  - `complete` (method, line 8610) `def complete(self, prompt, max_tokens, empty_retries, members, task_id, on_delta, temperature)`
+  - `health` (method, line 8786) `def health(self)`
+  - `context_budget` (method, line 8797) `def context_budget(self)`
+  - `record_raw` (method, line 8802) `def record_raw(self)`
+  - `set_record_raw` (method, line 8807) `def set_record_raw(self, enabled)`
+  - `raw_entries` (method, line 8814) `def raw_entries(self, limit)`
+  - `raw_entries_for_task` (method, line 8818) `def raw_entries_for_task(self, task_id, limit)`
+  - `_record_raw` (method, line 8843) `def _record_raw(self, member, prompt, reply, ok, task_id, model_spec)`
+  - `set_context_budget` (method, line 8869) `def set_context_budget(self, chars)`
+  - `__init__` (method, line 8887) `def __init__(self)`
+  - `_load` (method, line 8891) `def _load(self)`
+  - `bindings` (method, line 8904) `def bindings(self, agent)`
+  - `bind` (method, line 8909) `def bind(self, agent, tool)`
+  - `unbind` (method, line 8918) `def unbind(self, agent, tool)`
+  - `ask` (method, line 8938) `def ask(self, task_id, question, pool, session)`
+  - `history` (method, line 8984) `def history(self, task_id, session, limit)`
+  - `sessions` (method, line 8992) `def sessions(self, task_id)`
+  - `__init__` (method, line 9005) `def __init__(self)`
+  - `_load` (method, line 9009) `def _load(self)`
+  - `add` (method, line 9013) `def add(self, name, scope)`
+  - `list` (method, line 9022) `def list(self)`
+  - `match` (method, line 9026) `def match(self, value)`
+  - `save` (method, line 9035) `def save(self, task_id)`
+  - `list` (method, line 9056) `def list(self)`
+  - `restore` (method, line 9078) `def restore(self, path)`
+  - `stats` (method, line 9145) `def stats(self)`
+  - `__init__` (method, line 9154) `def __init__(self)`
+  - `_load` (method, line 9158) `def _load(self)`
+  - `list` (method, line 9162) `def list(self)`
+  - `add` (method, line 9166) `def add(self, name, goal)`
+  - `remove` (method, line 9176) `def remove(self, name)`
+  - `get` (method, line 9186) `def get(self, name)`
+  - `__init__` (method, line 9197) `def __init__(self, store)`
+  - `set` (method, line 9202) `def set(self, task_id, category)`
+  - `get` (method, line 9209) `def get(self, task_id)`
+  - `list` (method, line 9213) `def list(self, category)`
+  - `say` (method, line 9228) `def say(self, task_id, text, pool, session)`
+  - `log` (method, line 9271) `def log(self, task_id, limit, session)`
+  - `sessions` (method, line 9278) `def sessions(self, task_id)`
+  - `clear` (method, line 9287) `def clear(self, task_id, session)`
+  - `__init__` (method, line 9375) `def __init__(self, shell)`
+  - `apply_profile` (method, line 9434) `def apply_profile(self, name)`
+  - `_sleeper_round` (method, line 9497) `def _sleeper_round(self, activity)`
+  - `bind_shell` (method, line 9522) `def bind_shell(self, shell)`
+  - `_register_mediators` (method, line 9526) `def _register_mediators(self)`
+  - `_register_guardrails` (method, line 9537) `def _register_guardrails(self)`
+  - `_run_round_guarded` (method, line 9555) `def _run_round_guarded(self, task_id, round_index, workers, executor)`
+  - `_run_worker_guarded` (method, line 9585) `def _run_worker_guarded(self, worker, node, executor)`
+  - `ensure_target` (method, line 9606) `def ensure_target(self, task_id, target, reason)`
+  - `orchestrate` (method, line 9633) `def orchestrate(self, goal, task_id, target, max_rounds, workers, timeout_sec, executor)`
+  - `blindspot_review` (method, line 9656) `def blindspot_review(self, task_id)`
+  - `_sync_intel` (method, line 9716) `def _sync_intel(self, task_id, activity, force)`
+  - `_save_tokens_mode` (method, line 9791) `def _save_tokens_mode(self, task_id)`
+  - `_sweep_leases` (method, line 9799) `def _sweep_leases(self, task_id)`
+  - `_pre_round_gate` (method, line 9831) `def _pre_round_gate(self, task_id)`
+  - `run_round` (method, line 9857) `def run_round(self, task_id, workers, executor, pool)`
+  - `_maybe_blindspot` (method, line 10139) `def _maybe_blindspot(self, task_id, activity, stage_enabled, new_intents)`
+  - `_drain_triggers` (method, line 10180) `def _drain_triggers(self, task_id, graph)`
+  - `_auto_enrich` (method, line 10231) `def _auto_enrich(self, task_id, graph, activity, limit)`
+  - `_auto_retest` (method, line 10267) `def _auto_retest(self, task_id, graph, activity, traffic, executor, limit)`
+  - `_veto_blocked_from_audit` (method, line 10287) `def _veto_blocked_from_audit(self, task_id)`
+  - `_absorb_campaign_lessons` (method, line 10327) `def _absorb_campaign_lessons(self)`
+  - `_drain_drafts` (method, line 10346) `def _drain_drafts(self)`
+  - `_settle_objectives` (method, line 10364) `def _settle_objectives(self, task_id)`
+  - `_write_continuation` (method, line 10395) `def _write_continuation(self, task_id, status)`
+  - `_handover_deviations` (method, line 10441) `def _handover_deviations(task_id)`
+  - `_handover_credentials` (method, line 10465) `def _handover_credentials(settlement, findings)`
+  - `_wrapup_summary` (method, line 10496) `def _wrapup_summary(self, task_id, reason)`
+  - `run` (method, line 10531) `def run(self, task_id, max_rounds, workers, executor, timeout_sec)`
+  - `_maybe_import_inbox` (method, line 10842) `def _maybe_import_inbox(self)`
+  - `_maybe_selfupdate_check` (method, line 10862) `def _maybe_selfupdate_check(self)`
+  - `_do` (function, line 1324) `def _do()`
+  - `_do` (function, line 1358) `def _do()`
+  - `_signature` (function, line 4165) `def _signature(text)`
+  - `_insert_asset` (function, line 4562) `def _insert_asset(ip)`
+  - `sink` (function, line 4997) `def sink(text)`
+  - `sink` (function, line 6084) `def sink(text)`
+  - `_worker` (function, line 6930) `def _worker(work)`
+  - `_find` (function, line 7104) `def _find(value)`
+  - `_union` (function, line 7110) `def _union(left, right)`
+  - `_work` (function, line 7981) `def _work()`
+  - `_run_one` (function, line 9958) `def _run_one(index_node)`
+  - `_complete` (function, line 9689) `def _complete(prompt, max_tokens)`
+  - `stage_enabled` (function, line 9888) `def stage_enabled(_name)`
+  - `_stage_enabled` (function, line 10677) `def _stage_enabled(_name)`
+- Depends on: [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/scope_guard.py), [`core/atomic_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/atomic_store.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`core/host_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/host_policy.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_exploit_bridge.py), [`modules/auto_loop_memory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/auto_loop_memory.py), [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/auto_registry.py), [`modules/chain_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_loop.py), [`modules/custom_tools.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/custom_tools.py), [`modules/defense_stages.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/defense_stages.py), [`modules/digest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/digest.py), [`modules/evidence_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/evidence_store.py), [`modules/fact_gated_todolist.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/fact_gated_todolist.py), [`modules/finding_enrich.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/finding_enrich.py), [`modules/finding_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/finding_lifecycle.py), [`modules/guardrails/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/guardrails/__init__.py), [`modules/harness.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/harness.py), [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/intercept.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/killchain.py), [`modules/lazy_blindspot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_blindspot.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_bridge.py), [`modules/lazy_cli_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_cli_bridge.py), [`modules/lazy_deviations.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_deviations.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_engine.py), [`modules/lazy_exposure.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_exposure.py), [`modules/lazy_hebb.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_hebb.py), [`modules/lazy_hostscore.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_hostscore.py), [`modules/lazy_installer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_installer.py), [`modules/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_intel.py), [`modules/lazy_ledger.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_ledger.py), [`modules/lazy_orchestrator_feedback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_orchestrator_feedback.py), [`modules/lazy_reaper.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_reaper.py), [`modules/lazy_roles.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_roles.py), [`modules/lazy_skills.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_skills.py), [`modules/lazy_timeline.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_timeline.py), [`modules/lazy_world_diff.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_world_diff.py), [`modules/lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lesson_ingestor.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_factory.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_pool.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/__init__.py), [`modules/loop/boundary.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/boundary.py), [`modules/loop/channel_secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/channel_secrets.py), [`modules/loop/command_sanitize.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/command_sanitize.py), [`modules/loop/event_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/event_store.py), [`modules/loop/evidence.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/evidence.py), [`modules/loop/finding_class.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/finding_class.py), [`modules/loop/lateral_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/lateral_planner.py), [`modules/loop/leases.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/leases.py), [`modules/loop/planner_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/planner_bridge.py), [`modules/loop/task_fsm.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/task_fsm.py), [`modules/loop/tokens.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/tokens.py), [`modules/loop/triage_scheduler.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/triage_scheduler.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_ai_bridge.py), [`modules/loop_audit.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_audit.py), [`modules/loop_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_guardrails.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_triggers.py), [`modules/mediation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mediation/__init__.py), [`modules/module_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/module_registry.py), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/notify.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/orchestrator_config.py), [`modules/outcome_attribution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/outcome_attribution.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/outcome_bus.py), [`modules/scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/scan_brief.py), [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/selection/base.py), [`modules/selfupdate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/selfupdate.py), [`modules/sinks/findings.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sinks/findings.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/traffic_recorder.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/trigger_policy.py), [`modules/wire_capture.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/wire_capture.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/world_model.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_policy.py)
 - Imported by: [`cli/commands/lazyops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/lazyops.py), [`cli/commands/misc.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/misc.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/session_ops.py), [`cli/lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/lazy_orchestrator.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py), [`modules/chain_family.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_family.py), [`modules/custom_tools.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/custom_tools.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_agent.py), [`modules/lazy_drafts.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_drafts.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_engine.py), [`modules/lazy_handoff.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_handoff.py), [`modules/lazy_ledger.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_ledger.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_mentions.py), [`modules/lazy_objective_queue.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_objective_queue.py), [`modules/lazy_osinfer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_osinfer.py), [`modules/lazy_reaper.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_reaper.py), [`modules/lazy_roles.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_roles.py), [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_runner.py), [`modules/loop/engine_goals.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/engine_goals.py), [`modules/loop/engine_proxy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/engine_proxy.py), [`modules/loop/engine_reporting.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/engine_reporting.py), [`modules/loop/engine_tasks.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/engine_tasks.py), [`modules/loop/engine_verdict.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/engine_verdict.py), [`modules/loop/task_fsm.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/task_fsm.py), [`modules/loop/worker_agentic.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/worker_agentic.py), [`modules/loop/worker_execution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/worker_execution.py), [`modules/loop/worker_gating.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/worker_gating.py), [`modules/loop/worker_lazymode.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/worker_lazymode.py), [`modules/loop/worker_memory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/worker_memory.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_triggers.py), [`modules/mediation/chain_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mediation/chain_mediator.py), [`modules/mediation/intel_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mediation/intel_mediator.py), [`modules/sinks/chain_feed.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sinks/chain_feed.py), [`modules/tools/loop_smoke.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/tools/loop_smoke.py), [`modules/tools/monitor_smoke.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/tools/monitor_smoke.py), [`skills/mcp_tools/lazy_compact.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/lazy_compact.py), [`skills/mcp_tools/lazy_delete.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/lazy_delete.py), [`tests/conftest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/conftest.py), [`tests/test_asset_gate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_asset_gate.py), [`tests/test_auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_crypto.py), [`tests/test_chain_family.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_chain_family.py), [`tests/test_engine_mediator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_engine_mediator.py), [`tests/test_evidence_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_evidence_store.py), [`tests/test_exploration_graph_concurrency.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_exploration_graph_concurrency.py), [`tests/test_fact_gated_todolist.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_fact_gated_todolist.py), [`tests/test_failure_memory_veto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_failure_memory_veto.py), [`tests/test_finding_enrich.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_finding_enrich.py), [`tests/test_finding_integrity.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_finding_integrity.py), [`tests/test_guardrails.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_guardrails.py), [`tests/test_harness_mode.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_harness_mode.py), [`tests/test_intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_intel_fusion.py), [`tests/test_lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_agent.py), [`tests/test_lazy_blindspot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_blindspot.py), [`tests/test_lazy_continuation.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_continuation.py), [`tests/test_lazy_deviations.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_deviations.py), [`tests/test_lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_engine.py), [`tests/test_lazy_evidence.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_evidence.py), [`tests/test_lazy_handoff.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_handoff.py), [`tests/test_lazy_ledger.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_ledger.py), [`tests/test_lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_loop.py), [`tests/test_lazy_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_orchestrator.py), [`tests/test_lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_proxy.py), [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_runner.py), [`tests/test_lazy_streaming.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_streaming.py), [`tests/test_lazy_worker_safety.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_worker_safety.py), [`tests/test_lazybox.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazybox.py), [`tests/test_llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_orchestrator.py), [`tests/test_loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_ai_bridge.py), [`tests/test_loop_auto_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_auto_orchestrator.py), [`tests/test_loop_broadcast.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_broadcast.py), [`tests/test_loop_citation_judge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_citation_judge.py), [`tests/test_loop_cli_catalog.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_cli_catalog.py), [`tests/test_loop_cold_overview.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_cold_overview.py), [`tests/test_loop_decision_log.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_decision_log.py), [`tests/test_loop_deterministic_first.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_deterministic_first.py), [`tests/test_loop_evidence_wiring.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_evidence_wiring.py), [`tests/test_loop_exit_gate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_exit_gate.py), [`tests/test_loop_fire_pending.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_fire_pending.py), [`tests/test_loop_force_graph.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_force_graph.py), [`tests/test_loop_guard_audit.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_guard_audit.py), [`tests/test_loop_handoff_autopwn.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_handoff_autopwn.py), [`tests/test_loop_idempotent_retest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_idempotent_retest.py), [`tests/test_loop_intel_projection.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_intel_projection.py), [`tests/test_loop_intent_delete.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_intent_delete.py), [`tests/test_loop_lazymode_first.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_lazymode_first.py), [`tests/test_loop_leases_integration.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_leases_integration.py), [`tests/test_loop_llm_resilience.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_llm_resilience.py), [`tests/test_loop_network_scope.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_network_scope.py), [`tests/test_loop_nmap_guard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_nmap_guard.py), [`tests/test_loop_objective_wiring.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_objective_wiring.py), [`tests/test_loop_post_signal.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_post_signal.py), [`tests/test_loop_scan_banner_guard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_scan_banner_guard.py), [`tests/test_loop_scope_traffic_evidence.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_scope_traffic_evidence.py), [`tests/test_loop_spawn_side.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_spawn_side.py), [`tests/test_loop_store_race.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_store_race.py), [`tests/test_loop_supervision.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_supervision.py), [`tests/test_loop_technique_deterministic.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_technique_deterministic.py), [`tests/test_loop_termination.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_termination.py), [`tests/test_loop_trigger_hints.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_trigger_hints.py), [`tests/test_loop_verb_capabilities.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_verb_capabilities.py), [`tests/test_loop_worker_traces.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_worker_traces.py), [`tests/test_mcp_auto_loop_wrapper.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_mcp_auto_loop_wrapper.py), [`tests/test_module_registry_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_module_registry_bridge.py), [`tests/test_orchestrator_api.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_orchestrator_api.py), [`tests/test_orchestrator_triggers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_orchestrator_triggers.py), [`tests/test_orchestrator_yaml.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_orchestrator_yaml.py), [`tests/test_pi_leg.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_pi_leg.py), [`tests/test_planner_initial_access.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_planner_initial_access.py), [`tests/test_policy_planner_signal.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_policy_planner_signal.py), [`tests/test_scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_scan_brief.py), [`tests/test_security_alerts_fix.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_alerts_fix.py), [`tests/test_security_codeql_batch.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_security_codeql_batch.py), [`tests/test_session_brief.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_session_brief.py), [`tests/test_sink_chain_feed.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_sink_chain_feed.py), [`tests/test_stall_dump.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_stall_dump.py), [`tests/test_t0027_regressions.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_t0027_regressions.py), [`tests/test_task_fsm.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_task_fsm.py), [`tests/test_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_trigger_policy.py), [`tests/test_wire_capture.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_wire_capture.py), [`tests/test_world_diff_retest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_world_diff_retest.py), [`tests/test_writeback_hygiene.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_writeback_hygiene.py)
+
+## modules/lazy_match_policy.py
+- Doc: Match policy doctrine: what may claim a match and what stays a lead.
+- Layer: business_logic
+- Language: py
+- Symbols:
+  - `strand_from_sighting` (function, line 37) `def strand_from_sighting(sighting)`
+  - `_version_in_range` (function, line 66) `def _version_in_range(version, ranges)`
+  - `is_os_sighting` (function, line 79) `def is_os_sighting(product, cpe)`
+  - `strand_rank` (function, line 102) `def strand_rank(strand)`
+  - `has_standing` (function, line 107) `def has_standing(match)`
+  - `MatchStore` (class, line 124) `class MatchStore`
+  - `__init__` (method, line 127) `def __init__(self, sessions_dir)`
+  - `upsert` (method, line 132) `def upsert(self, identity, sighting, now)`
+  - `_key` (method, line 173) `def _key(identity)`
+  - `rows` (method, line 179) `def rows(self)`
+  - `close` (method, line 183) `def close(self, identity, reason, now)`
+  - `closed_reason` (method, line 198) `def closed_reason(self, identity)`
+  - `_load` (method, line 205) `def _load(self)`
+  - `_save_frame` (method, line 216) `def _save_frame(self, store)`
+- Depends on: [`modules/lazy_heat.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_heat.py)
+- Imported by: [`tests/test_lazy_match_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_match_policy.py)
 
 
 Next: [KB_modules_p11.md](Agent-KB_modules_p11)

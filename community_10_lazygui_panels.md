@@ -1,6 +1,6 @@
 # lazygui/panels
 
-*Community 9 | 53 files | cohesion 0.97*
+*Community 10 | 53 files | cohesion 0.97*
 
 ## Definition
 

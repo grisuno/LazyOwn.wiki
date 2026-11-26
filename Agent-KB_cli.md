@@ -75,24 +75,24 @@ Pages: [KB_cli.md](Agent-KB_cli), [KB_cli_p2.md](Agent-KB_cli_p2), [KB_cli_p3.md
 - Layer: utility
 - Language: py
 - Symbols:
-  - `AutoCryptoConfig` (class, line 48) `class AutoCryptoConfig`
+  - `AutoCryptoConfig` (class, line 51) `class AutoCryptoConfig`
   - `AutoCryptoEngine` (class, line 78) `class AutoCryptoEngine`
-  - `build_password_provider_from_cli_login` (function, line 353) `def build_password_provider_from_cli_login(sessions_dir)`
-  - `build_legacy_password_provider` (function, line 380) `def build_legacy_password_provider()`
+  - `build_password_provider_from_cli_login` (function, line 355) `def build_password_provider_from_cli_login(sessions_dir)`
+  - `build_legacy_password_provider` (function, line 382) `def build_legacy_password_provider()`
   - `__init__` (method, line 86) `def __init__(self, config)`
   - `enabled` (method, line 91) `def enabled(self)`
   - `is_encrypted` (method, line 96) `def is_encrypted(self)`
   - `encrypt_session` (method, line 125) `def encrypt_session(self)`
   - `decrypt_session` (method, line 175) `def decrypt_session(self)`
-  - `_build_legacy_cipher` (method, line 244) `def _build_legacy_cipher(self, salt)`
-  - `_decrypt_legacy` (method, line 267) `def _decrypt_legacy(self, legacy_cipher, encrypted_data, path)`
-  - `has_password` (method, line 295) `def has_password(self)`
-  - `_get_password` (method, line 307) `def _get_password(self)`
-  - `_load_or_create_salt` (method, line 316) `def _load_or_create_salt(self)`
-  - `_derive_key` (method, line 347) `def _derive_key(password, salt)`
-  - `_provider` (function, line 372) `def _provider()`
-  - `_provider` (function, line 391) `def _provider()`
-- Depends on: [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/crypto.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/cli_auth.py)
+  - `_build_legacy_cipher` (method, line 246) `def _build_legacy_cipher(self, salt)`
+  - `_decrypt_legacy` (method, line 269) `def _decrypt_legacy(self, legacy_cipher, encrypted_data, path)`
+  - `has_password` (method, line 297) `def has_password(self)`
+  - `_get_password` (method, line 309) `def _get_password(self)`
+  - `_load_or_create_salt` (method, line 318) `def _load_or_create_salt(self)`
+  - `_derive_key` (method, line 349) `def _derive_key(password, salt)`
+  - `_provider` (function, line 374) `def _provider()`
+  - `_provider` (function, line 393) `def _provider()`
+- Depends on: [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/crypto.py), [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/cli_auth.py)
 - Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py), [`tests/test_auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_crypto.py), [`tests/test_auto_crypto_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_auto_crypto_fallback.py)
 
 ## cli/autosuggest.py

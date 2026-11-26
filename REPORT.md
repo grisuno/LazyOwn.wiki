@@ -1,6 +1,6 @@
 # Audit Report
 
-*Project: LazyOwn | 2026-11-25 | offline, deterministic*
+*Project: LazyOwn | 2026-11-26 | offline, deterministic*
 
 ## Confidence Trail
 
@@ -8,19 +8,19 @@ Every edge is tagged. Extracted means parsed from source; inferred means derived
 
 | Confidence | Count | Meaning |
 |------------|-------|---------|
-| EXTRACTED | 6574 | Resolved import edges parsed from source |
-| EXTRACTED | 15292 | Raw import statements (may include externals) |
+| EXTRACTED | 6691 | Resolved import edges parsed from source |
+| EXTRACTED | 15466 | Raw import statements (may include externals) |
 | INFERRED | 5 | Surprising cross-community bridges |
 | AMBIGUOUS | 0 | No uncertain edges are emitted by the static scanner |
 
 ## Coverage
 
-- Files: 1707, communities: 31
-- File doc coverage: 1568/1707
-- Orphans (no docs at any level): 100
+- Files: 1724, communities: 31
+- File doc coverage: 1584/1724
+- Orphans (no docs at any level): 101
 - Layers detected: 6
 - Security findings: 0
-- Large files (>256KB, maybe generated): 8 (lazyc2.py, lazy_loop.py, mcp_generated_tools.py, 3d-force-graph-1.73.4.min.js, html2pdf.bundle.min.js)
+- Large files (>256KB, maybe generated): 8 (mcp_generated_tools.py, lazyc2.py, lazy_loop.py, 3d-force-graph-1.73.4.min.js, html2pdf.bundle.min.js)
 
 ## Limits
 
@@ -31,7 +31,7 @@ Every edge is tagged. Extracted means parsed from source; inferred means derived
 
 ## Token Benchmark
 
-- Wiki index plus community pages estimate: ~1036707 tokens (chars/4).
+- Wiki index plus community pages estimate: ~1042009 tokens (chars/4).
 - Full re-read of every source file would cost strictly more on any non-trivial project; this wiki is the cheaper entry point.
 - Generation cost: $0, offline, no network calls.
 

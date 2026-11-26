@@ -50,7 +50,7 @@ Previous: [KB_modules_p2.md](Agent-KB_modules_p2)
   - `do_POST` (method, line 652) `def do_POST(self)`
   - `_drain` (method, line 684) `def _drain(self, length)`
   - `_reply` (method, line 696) `def _reply(self, code, payload)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/backdoor/server.c)
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/backdoor/server.c)
 - Imported by: [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_runner.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_proxy.py), [`modules/lazyown_bprfuzzer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazyown_bprfuzzer.py), [`tests/conftest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/conftest.py)
 
 ## modules/bsb_compat.py
@@ -60,13 +60,13 @@ Previous: [KB_modules_p2.md](Agent-KB_modules_p2)
 - Symbols:
   - `derive_bsb_keys` (function, line 64) `def derive_bsb_keys(master_key)`
   - `decrypt_bsb_report` (function, line 102) `def decrypt_bsb_report(encrypted_data, master_key, replay_window_seconds)`
-  - `encrypt_bsb_command` (function, line 151) `def encrypt_bsb_command(data, master_key)`
-  - `derive_bsb_stage_keys` (function, line 174) `def derive_bsb_stage_keys(token)`
-  - `encrypt_bsb_stage_blob` (function, line 220) `def encrypt_bsb_stage_blob(data, token)`
-  - `decrypt_bsb_stage_blob` (function, line 244) `def decrypt_bsb_stage_blob(encrypted_data, token)`
-  - `_bof_search_dirs` (function, line 273) `def _bof_search_dirs(repo_root)`
-  - `_safe_bof_candidate` (function, line 295) `def _safe_bof_candidate(base, relative)`
-  - `resolve_bof_object` (function, line 320) `def resolve_bof_object(name, relative_artifact, repo_root)`
+  - `encrypt_bsb_command` (function, line 156) `def encrypt_bsb_command(data, master_key)`
+  - `derive_bsb_stage_keys` (function, line 179) `def derive_bsb_stage_keys(token)`
+  - `encrypt_bsb_stage_blob` (function, line 225) `def encrypt_bsb_stage_blob(data, token)`
+  - `decrypt_bsb_stage_blob` (function, line 249) `def decrypt_bsb_stage_blob(encrypted_data, token)`
+  - `_bof_search_dirs` (function, line 278) `def _bof_search_dirs(repo_root)`
+  - `_safe_bof_candidate` (function, line 300) `def _safe_bof_candidate(base, relative)`
+  - `resolve_bof_object` (function, line 325) `def resolve_bof_object(name, relative_artifact, repo_root)`
 - Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`lazyc2/beacons/service.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/beacons/service.py), [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/bof_registry.py), [`tests/test_bsb_fileless_compat.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_bsb_fileless_compat.py)
 
 ## modules/c2_agent.py
@@ -94,7 +94,7 @@ Previous: [KB_modules_p2.md](Agent-KB_modules_p2)
   - `stop` (method, line 792) `def stop(self)`
   - `ensure_http_listener` (method, line 815) `def ensure_http_listener(self, http_port, auth)`
   - `_api` (function, line 823) `def _api(path, data)`
-- Depends on: [`core/session_secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/session_secrets.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/services.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_exploit_bridge.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/security_sanitizers.py)
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`core/session_secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/session_secrets.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/services.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_exploit_bridge.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/security_sanitizers.py)
 - Imported by: [`cli/commands/c2_session.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/c2_session.py)
 
 ## modules/c2_builder.py
@@ -308,6 +308,7 @@ Previous: [KB_modules_p2.md](Agent-KB_modules_p2)
   - `decide` (method, line 234) `def decide(self, request_id, allowed, decided_by, note, expired)`
   - `expire_stale` (method, line 287) `def expire_stale(self, now)`
   - `approve` (function, line 363) `def approve(step_id, command)`
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py)
 - Imported by: [`cli/apt_chain_support.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/apt_chain_support.py), [`cli/commands/command_and_control.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/command_and_control.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`tests/test_chain_approval_c2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_chain_approval_c2.py), [`tests/test_chain_approval_cli_wiring.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_chain_approval_cli_wiring.py)
 
 ## modules/chain_distill.py

@@ -225,15 +225,15 @@ Previous: [KB_commands.md](Agent-KB_commands)
   - `do_dploot` (method, line 1043) `def do_dploot(self, line)`
   - `_resolve_dploot_args` (method, line 1089) `def _resolve_dploot_args(self, action, domain)`
   - `download_file_from_c2` (method, line 1125) `def download_file_from_c2(self, file_name, clientid)`
-  - `do_download_c2` (method, line 1164) `def do_download_c2(self, line)`
-  - `do_exfil_s3` (method, line 1181) `def do_exfil_s3(self, line)`
-  - `do_exfil_telegram` (method, line 1226) `def do_exfil_telegram(self, line)`
-  - `do_exfil_discord` (method, line 1271) `def do_exfil_discord(self, line)`
-  - `do_exfil_gcs` (method, line 1314) `def do_exfil_gcs(self, line)`
-  - `do_exfil_dns` (method, line 1356) `def do_exfil_dns(self, line)`
-  - `do_exfil_http` (method, line 1415) `def do_exfil_http(self, line)`
-  - `do_exfil_auto` (method, line 1485) `def do_exfil_auto(self, line)`
-  - `do_stage` (method, line 1543) `def do_stage(self, line)`
+  - `do_download_c2` (method, line 1165) `def do_download_c2(self, line)`
+  - `do_exfil_s3` (method, line 1182) `def do_exfil_s3(self, line)`
+  - `do_exfil_telegram` (method, line 1227) `def do_exfil_telegram(self, line)`
+  - `do_exfil_discord` (method, line 1272) `def do_exfil_discord(self, line)`
+  - `do_exfil_gcs` (method, line 1315) `def do_exfil_gcs(self, line)`
+  - `do_exfil_dns` (method, line 1357) `def do_exfil_dns(self, line)`
+  - `do_exfil_http` (method, line 1416) `def do_exfil_http(self, line)`
+  - `do_exfil_auto` (method, line 1486) `def do_exfil_auto(self, line)`
+  - `do_stage` (method, line 1544) `def do_stage(self, line)`
 - Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`cli/commands/cloud.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/cloud.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/crypto.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 
 ## cli/commands/exploit.py

@@ -97,11 +97,11 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `add_to_knowledge_base` (function, line 179) `def add_to_knowledge_base(prompt, command, file_path)`
   - `get_relevant_knowledge` (function, line 185) `def get_relevant_knowledge(prompt)`
   - `transform_knowledge_base` (function, line 193) `def transform_knowledge_base(prompt_builder)`
-  - `_ollama_stream` (function, line 223) `def _ollama_stream(prompt_text, mode, timeout)`
-  - `process_prompt_local` (function, line 261) `def process_prompt_local(prompt, debug, mode)`
-  - `process_prompt_localreport` (function, line 269) `def process_prompt_localreport(prompt, debug, mode)`
-  - `parse_args` (function, line 277) `def parse_args()`
-  - `generate` (function, line 232) `def generate()`
+  - `_ollama_stream` (function, line 224) `def _ollama_stream(prompt_text, mode, timeout)`
+  - `process_prompt_local` (function, line 262) `def process_prompt_local(prompt, debug, mode)`
+  - `process_prompt_localreport` (function, line 270) `def process_prompt_localreport(prompt, debug, mode)`
+  - `parse_args` (function, line 278) `def parse_args()`
+  - `generate` (function, line 233) `def generate()`
 - Imported by: [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_adapter.py), [`tests/test_c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_c2_surfaces.py)
 
 ## contrib/legacy/lazydisassebler.py
@@ -219,6 +219,7 @@ Pages: [KB_legacy.md](Agent-KB_legacy), [KB_legacy_p2.md](Agent-KB_legacy_p2)
   - `check_channel_request` (method, line 64) `def check_channel_request(self, kind, chanid)`
   - `check_auth_password` (method, line 69) `def check_auth_password(self, username, password)`
   - `process_packet` (function, line 137) `def process_packet(packet)`
+- Depends on: [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/text.py)
 
 ## contrib/legacy/lazyhttpreverseshell.py
 - Layer: utility

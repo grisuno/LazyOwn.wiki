@@ -176,7 +176,7 @@ Pages: [KB_commands.md](Agent-KB_commands), [KB_commands_p2.md](Agent-KB_command
   - `_ensure_beacon_staged` (method, line 524) `def _ensure_beacon_staged(self)`
   - `_build_fileless_oneliner` (method, line 579) `def _build_fileless_oneliner(self, stage_token)`
   - `do_bsb_stage` (method, line 623) `def do_bsb_stage(self, line)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/bof_delivery.py), [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/bof_registry.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/bof_delivery.py), [`modules/bof_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/bof_registry.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 
 ## cli/commands/browser_sync.py
 - Doc: BrowserSync shell commands: operator browser identity into the proxy.
@@ -206,16 +206,19 @@ Pages: [KB_commands.md](Agent-KB_commands), [KB_commands_p2.md](Agent-KB_command
 - Symbols:
   - `_lab_auth` (function, line 25) `def _lab_auth()`
   - `_fresh_lab_creds` (function, line 55) `def _fresh_lab_creds()`
-  - `_server` (function, line 66) `def _server(user, password, port)`
-  - `_tls_verify` (function, line 84) `def _tls_verify()`
-  - `_issue` (function, line 102) `def _issue(client_id, command, auth, https_port)`
-  - `C2SessionCommandSet` (class, line 128) `class C2SessionCommandSet(LazyOwnCommandSet)`
-  - `do_c2_server` (method, line 135) `def do_c2_server(self, line)`
-  - `do_c2_reboot` (method, line 188) `def do_c2_reboot(self, line)`
-  - `do_c2_deploy` (method, line 269) `def do_c2_deploy(self, line)`
-  - `do_c2_exec` (method, line 319) `def do_c2_exec(self, line)`
-  - `do_c2_loot` (method, line 366) `def do_c2_loot(self, line)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`modules/c2_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/c2_agent.py), [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/c2_surfaces.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
+  - `_token_cache_path` (function, line 66) `def _token_cache_path()`
+  - `_exchange_c2_session_token` (function, line 75) `def _exchange_c2_session_token(user, password, port)`
+  - `_server` (function, line 112) `def _server(user, password, port)`
+  - `_tls_verify` (function, line 130) `def _tls_verify()`
+  - `_issue` (function, line 148) `def _issue(client_id, command, auth, https_port)`
+  - `C2SessionCommandSet` (class, line 174) `class C2SessionCommandSet(LazyOwnCommandSet)`
+  - `do_c2_server` (method, line 181) `def do_c2_server(self, line)`
+  - `do_c2_reboot` (method, line 234) `def do_c2_reboot(self, line)`
+  - `do_c2_deploy` (method, line 315) `def do_c2_deploy(self, line)`
+  - `do_c2_exec` (method, line 365) `def do_c2_exec(self, line)`
+  - `do_c2token` (method, line 412) `def do_c2token(self, line)`
+  - `do_c2_loot` (method, line 456) `def do_c2_loot(self, line)`
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`modules/c2_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/c2_agent.py), [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/c2_surfaces.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 
 ## cli/commands/caldera.py
 - Doc: Caldera-style command set — operation lifecycle, TTP coverage, and planner.
@@ -429,31 +432,31 @@ Pages: [KB_commands.md](Agent-KB_commands), [KB_commands_p2.md](Agent-KB_command
   - `do_searchhash` (method, line 323) `def do_searchhash(self, line)`
   - `do_smalldic` (method, line 359) `def do_smalldic(self, list)`
   - `do_dacledit` (method, line 397) `def do_dacledit(self, line)`
-  - `do_generatedic` (method, line 471) `def do_generatedic(self, line)`
-  - `do_createmail` (method, line 741) `def do_createmail(self, line)`
-  - `do_passwordspray` (method, line 789) `def do_passwordspray(self, line)`
-  - `do_addusers` (method, line 821) `def do_addusers(self, line)`
-  - `do_passtightvnc` (method, line 843) `def do_passtightvnc(self, line)`
-  - `do_transform` (method, line 890) `def do_transform(self, line)`
-  - `do_username_anarchy` (method, line 918) `def do_username_anarchy(self, line)`
-  - `do_john2keepas` (method, line 1024) `def do_john2keepas(self, line)`
-  - `do_keepass` (method, line 1073) `def do_keepass(self, line)`
-  - `do_crack_cisco_7_password` (method, line 1138) `def do_crack_cisco_7_password(self, line)`
-  - `do_cubespraying` (method, line 1160) `def do_cubespraying(self, line)`
-  - `do_john2zip` (method, line 1224) `def do_john2zip(self, line)`
-  - `do_createusers_and_hashs` (method, line 1285) `def do_createusers_and_hashs(self, line)`
-  - `do_refill_password` (method, line 1328) `def do_refill_password(self, line)`
-  - `do_rocky` (method, line 1364) `def do_rocky(self, line)`
-  - `do_adsso_spray` (method, line 1400) `def do_adsso_spray(self, line)`
-  - `single_combo` (function, line 496) `def single_combo(name, characters, file, total, flag)`
-  - `double_combo` (function, line 519) `def double_combo(name, characters, file, total, flag)`
-  - `triple_combo` (function, line 543) `def triple_combo(name, characters, file, total, flag)`
-  - `fourth_combo` (function, line 568) `def fourth_combo(name, characters, file, total, flag)`
-  - `fifth_combo` (function, line 594) `def fifth_combo(name, characters, file, total, flag)`
-  - `sixth_combo` (function, line 621) `def sixth_combo(name, characters, file, total, flag)`
-  - `intercalate_combo` (function, line 647) `def intercalate_combo(name, characters, file, total, flag)`
-  - `expand_regex` (function, line 679) `def expand_regex(regex)`
-  - `alternate_case` (function, line 663) `def alternate_case(s)`
+  - `do_generatedic` (method, line 474) `def do_generatedic(self, line)`
+  - `do_createmail` (method, line 744) `def do_createmail(self, line)`
+  - `do_passwordspray` (method, line 792) `def do_passwordspray(self, line)`
+  - `do_addusers` (method, line 824) `def do_addusers(self, line)`
+  - `do_passtightvnc` (method, line 846) `def do_passtightvnc(self, line)`
+  - `do_transform` (method, line 893) `def do_transform(self, line)`
+  - `do_username_anarchy` (method, line 921) `def do_username_anarchy(self, line)`
+  - `do_john2keepas` (method, line 1027) `def do_john2keepas(self, line)`
+  - `do_keepass` (method, line 1076) `def do_keepass(self, line)`
+  - `do_crack_cisco_7_password` (method, line 1141) `def do_crack_cisco_7_password(self, line)`
+  - `do_cubespraying` (method, line 1166) `def do_cubespraying(self, line)`
+  - `do_john2zip` (method, line 1230) `def do_john2zip(self, line)`
+  - `do_createusers_and_hashs` (method, line 1291) `def do_createusers_and_hashs(self, line)`
+  - `do_refill_password` (method, line 1337) `def do_refill_password(self, line)`
+  - `do_rocky` (method, line 1373) `def do_rocky(self, line)`
+  - `do_adsso_spray` (method, line 1409) `def do_adsso_spray(self, line)`
+  - `single_combo` (function, line 499) `def single_combo(name, characters, file, total, flag)`
+  - `double_combo` (function, line 522) `def double_combo(name, characters, file, total, flag)`
+  - `triple_combo` (function, line 546) `def triple_combo(name, characters, file, total, flag)`
+  - `fourth_combo` (function, line 571) `def fourth_combo(name, characters, file, total, flag)`
+  - `fifth_combo` (function, line 597) `def fifth_combo(name, characters, file, total, flag)`
+  - `sixth_combo` (function, line 624) `def sixth_combo(name, characters, file, total, flag)`
+  - `intercalate_combo` (function, line 650) `def intercalate_combo(name, characters, file, total, flag)`
+  - `expand_regex` (function, line 682) `def expand_regex(regex)`
+  - `alternate_case` (function, line 666) `def alternate_case(s)`
 - Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/defaults.py), [`modules/categories.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/categories.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 - Imported by: [`tests/test_credentials_rotation.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_credentials_rotation.py)
 

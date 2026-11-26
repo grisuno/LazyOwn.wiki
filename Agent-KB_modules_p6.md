@@ -191,21 +191,22 @@ Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
   - `_random_firefox_version` (method, line 142) `def _random_firefox_version(self)`
   - `_random_safari_version` (method, line 145) `def _random_safari_version(self)`
   - `_generate_ja4_hash` (method, line 148) `def _generate_ja4_hash(self)`
-  - `_generate_user_agent` (method, line 162) `def _generate_user_agent(self, os_family)`
-  - `_generate_headers` (method, line 180) `def _generate_headers(self, user_agent)`
-  - `_pick_uri_pool` (method, line 209) `def _pick_uri_pool(self)`
-  - `_generate_cert_fingerprint` (method, line 217) `def _generate_cert_fingerprint(self)`
-  - `_compute_jitter` (method, line 220) `def _compute_jitter(self)`
-  - `_compute_sleep` (method, line 224) `def _compute_sleep(self)`
-  - `_get_domain_front` (method, line 232) `def _get_domain_front(self)`
-  - `generate_profile` (method, line 244) `def generate_profile(self, os_family)`
-  - `rotate_profile` (method, line 264) `def rotate_profile(self, os_family)`
-  - `get_active_profile` (method, line 269) `def get_active_profile(self)`
-  - `get_beacon_config` (method, line 272) `def get_beacon_config(self)`
-  - `morph_traffic` (method, line 287) `def morph_traffic(self, config)`
-  - `_persist_profile` (method, line 311) `def _persist_profile(self, profile)`
-  - `get_history` (method, line 328) `def get_history(self)`
-  - `profile_to_json` (method, line 343) `def profile_to_json(self, profile)`
+  - `_generate_user_agent` (method, line 164) `def _generate_user_agent(self, os_family)`
+  - `_generate_headers` (method, line 182) `def _generate_headers(self, user_agent)`
+  - `_pick_uri_pool` (method, line 211) `def _pick_uri_pool(self)`
+  - `_generate_cert_fingerprint` (method, line 219) `def _generate_cert_fingerprint(self)`
+  - `_compute_jitter` (method, line 222) `def _compute_jitter(self)`
+  - `_compute_sleep` (method, line 226) `def _compute_sleep(self)`
+  - `_get_domain_front` (method, line 234) `def _get_domain_front(self)`
+  - `generate_profile` (method, line 246) `def generate_profile(self, os_family)`
+  - `rotate_profile` (method, line 266) `def rotate_profile(self, os_family)`
+  - `get_active_profile` (method, line 271) `def get_active_profile(self)`
+  - `get_beacon_config` (method, line 274) `def get_beacon_config(self)`
+  - `morph_traffic` (method, line 289) `def morph_traffic(self, config)`
+  - `_persist_profile` (method, line 313) `def _persist_profile(self, profile)`
+  - `get_history` (method, line 330) `def get_history(self)`
+  - `profile_to_json` (method, line 345) `def profile_to_json(self, profile)`
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py)
 - Imported by: [`cli/commands/evasive_payload.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/evasive_payload.py), [`skills/mcp_tools/evasion_generate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/evasion_generate.py), [`skills/mcp_tools/evasion_rotate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/evasion_rotate.py)
 
 ## modules/evasive_payloads.py

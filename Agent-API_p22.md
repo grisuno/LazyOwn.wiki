@@ -1,6 +1,50 @@
 # API (page 22 of 28)
 Previous: [API_p21.md](Agent-API_p21)
 
+## scripts/publish_wiki.sh
+- `log` (function) [`scripts/publish_wiki.sh:37`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/publish_wiki.sh#L37)
+- `fail` (function) [`scripts/publish_wiki.sh:38`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/publish_wiki.sh#L38)
+- `write_home` (function) [`scripts/publish_wiki.sh:58`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/publish_wiki.sh#L58)
+- `write_installation` (function) [`scripts/publish_wiki.sh:92`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/publish_wiki.sh#L92)
+- `write_c2_api` (function) [`scripts/publish_wiki.sh:150`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/publish_wiki.sh#L150)
+- `write_plugins` (function) [`scripts/publish_wiki.sh:174`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/publish_wiki.sh#L174)
+- `write_sidebar` (function) [`scripts/publish_wiki.sh:188`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/publish_wiki.sh#L188)
+- `write_footer` (function) [`scripts/publish_wiki.sh:207`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/publish_wiki.sh#L207)
+
+## scripts/smoke_onboarding.sh
+- `check` (function) [`scripts/smoke_onboarding.sh:8`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/smoke_onboarding.sh#L8)
+
+## scripts/sync_doc_stats.py
+- `canonical_command_count` (function) [`scripts/sync_doc_stats.py:93`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/sync_doc_stats.py#L93) `def canonical_command_count(root)` -- Read the canonical command count from the committed command index.
+- `project_version` (function) [`scripts/sync_doc_stats.py:106`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/sync_doc_stats.py#L106) `def project_version(root)` -- Read the package version from pyproject.toml, ``0.0.0`` when absent.
+- `measure_stats` (function) [`scripts/sync_doc_stats.py:115`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/sync_doc_stats.py#L115) `def measure_stats(root)` -- Measure every published count from the live tree.
+- `render` (function) [`scripts/sync_doc_stats.py:147`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/sync_doc_stats.py#L147) `def render(template, stats)` -- Format one replacement template with the measured stats.
+- `sync` (function) [`scripts/sync_doc_stats.py:152`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/sync_doc_stats.py#L152) `def sync(check, stats, root)` -- Apply or verify every replacement; return the list of stale spots.
+- `main` (function) [`scripts/sync_doc_stats.py:176`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/sync_doc_stats.py#L176) `def main()` -- CLI entry point.
+
+## scripts/top_tier_check.py
+- `fail` (function) [`scripts/top_tier_check.py:23`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/top_tier_check.py#L23) `def fail(message)`
+- `ok` (function) [`scripts/top_tier_check.py:28`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/top_tier_check.py#L28) `def ok(message)`
+- `count_cli_commands` (function) [`scripts/top_tier_check.py:32`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/top_tier_check.py#L32) `def count_cli_commands()`
+- `count_mcp_tools` (function) [`scripts/top_tier_check.py:43`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/top_tier_check.py#L43) `def count_mcp_tools()` -- Count the generated MCP tool catalogue (the execute_verb surface).
+- `count_addons` (function) [`scripts/top_tier_check.py:58`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/top_tier_check.py#L58) `def count_addons()`
+- `check_versions` (function) [`scripts/top_tier_check.py:62`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/top_tier_check.py#L62) `def check_versions()`
+- `check_doc_counts` (function) [`scripts/top_tier_check.py:80`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/top_tier_check.py#L80) `def check_doc_counts(commands, mcp, addons)`
+- `check_tracked_secrets` (function) [`scripts/top_tier_check.py:91`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/top_tier_check.py#L91) `def check_tracked_secrets()`
+- `check_release_inputs` (function) [`scripts/top_tier_check.py:118`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/top_tier_check.py#L118) `def check_release_inputs()`
+- `main` (function) [`scripts/top_tier_check.py:126`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/top_tier_check.py#L126) `def main()`
+
+## scripts/update_apt_atomic_ids.py
+- `build_technique_index` (function) [`scripts/update_apt_atomic_ids.py:22`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/update_apt_atomic_ids.py#L22) `def build_technique_index(atomics_path)` -- Map technique_id -> list of {atomic_id, name, description}.
+- `update_playbooks` (function) [`scripts/update_apt_atomic_ids.py:46`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/update_apt_atomic_ids.py#L46) `def update_playbooks(index, playbook_dir)`
+
+## scripts/validate_agent_contract.sh
+- `pass` (function) [`scripts/validate_agent_contract.sh:23`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/validate_agent_contract.sh#L23)
+- `fail` (function) [`scripts/validate_agent_contract.sh:27`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/validate_agent_contract.sh#L27)
+- `check` (function) [`scripts/validate_agent_contract.sh:32`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/validate_agent_contract.sh#L32)
+- `check_no_hardcoded_passwords` (function) [`scripts/validate_agent_contract.sh:59`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/validate_agent_contract.sh#L59) -- -- No hardcoded credentials outside payload.json --- Pentest help-text, doc placeholders (<...>), template vars ({{...
+- `check_no_hardcoded_wordlists` (function) [`scripts/validate_agent_contract.sh:74`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/validate_agent_contract.sh#L74) -- -- No hardcoded wordlist paths outside payload.json --- Help-text examples, docstrings and filesystem hints are...
+
 ## sdk/facade.py
 Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/payload_schema.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/process.py), [`modules/nmap_fingerprint.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/nmap_fingerprint.py), [`modules/scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/scan_brief.py), [`sdk/errors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/errors.py)
 Imported by: [`sdk/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/__init__.py), [`sdk/lazymode/_bootstrap.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/lazymode/_bootstrap.py), [`sdk/lazymode/index.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/lazymode/index.py)
@@ -31,7 +75,7 @@ Imported by: [`sdk/lazymode/__init__.py`](https://github.com/grisuno/LazyOwn/blo
 - `score` (function) [`sdk/lazymode/index.py:82`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/lazymode/index.py#L82) `def score(entry)`
 
 ## skills/aci_planner.py
-Depends on: [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/logging_config.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/world_model.py)
+Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/logging_config.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/world_model.py)
 Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_mcp.py), [`skills/mcp_tools/aci_plan.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/aci_plan.py), [`skills/mcp_tools/aci_replan.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/aci_replan.py), [`skills/mcp_tools/aci_status.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/aci_status.py), [`tests/test_aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_aci_planner.py)
 - `AttackPhase.to_dict` (method) [`skills/aci_planner.py:171`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/aci_planner.py#L171) `def to_dict(self)` -- Serialize to dict for JSON persistence.
 - `AttackPhase.from_dict` (method) [`skills/aci_planner.py:176`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/aci_planner.py#L176) `def from_dict(cls, d)` -- Deserialize from dict.
@@ -185,7 +229,7 @@ Imported by: [`skills/claude_md_orchestrator/__init__.py`](https://github.com/gr
 
 ## skills/claude_md_orchestrator/parser.py
 Depends on: [`skills/claude_md_orchestrator/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/claude_md_orchestrator/config.py), [`skills/claude_md_orchestrator/models.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/claude_md_orchestrator/models.py)
-Imported by: `pwntomate.py`, [`skills/claude_md_orchestrator/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/claude_md_orchestrator/orchestrator.py), [`static/js/xterm.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/xterm.js), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
+Imported by: [`scripts/pwntomate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/scripts/pwntomate.py), [`skills/claude_md_orchestrator/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/claude_md_orchestrator/orchestrator.py), [`static/js/xterm.js`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/static/js/xterm.js), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
 - `flush_body` (function) [`skills/claude_md_orchestrator/parser.py:97`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/claude_md_orchestrator/parser.py#L97) `def flush_body()`
 - `parse_claude_md` (function) [`skills/claude_md_orchestrator/parser.py:167`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/claude_md_orchestrator/parser.py#L167) `def parse_claude_md(path)` -- Parse a CLAUDE.md file and return the list of contracts.
 - `load_contracts` (function) [`skills/claude_md_orchestrator/parser.py:225`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/claude_md_orchestrator/parser.py#L225) `def load_contracts(config, seeds)` -- Return the contracts the orchestrator should process.
@@ -440,49 +484,6 @@ Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f
 - `AutoMapper.update_skills_md` (method) [`skills/lazyown_automapper.py:524`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_automapper.py#L524) `def update_skills_md(self, skills_md_path)` -- Append / replace the auto-discovered section in skills/lazyown.md.
 - `AutoMapper.stats` (method) [`skills/lazyown_automapper.py:571`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_automapper.py#L571) `def stats(self)`
 - `AutoMapper.list_specs` (method) [`skills/lazyown_automapper.py:581`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_automapper.py#L581) `def list_specs(self)` -- Return raw spec dicts (useful for debugging / reporting).
-
-## skills/lazyown_campaign.py
-Depends on: [`modules/lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lesson_ingestor.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/logging_config.py)
-Imported by: [`skills/mcp_tools/campaign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/campaign.py)
-- `is_ip_in_scope` (function) [`skills/lazyown_campaign.py:64`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L64) `def is_ip_in_scope(ip, scope)` -- Return True if *ip* belongs to any entry in *scope*.
-- `Campaign.is_active` (method) [`skills/lazyown_campaign.py:148`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L148) `def is_active(self)` -- Return True when the campaign has not been completed yet.
-- `Campaign.to_dict` (method) [`skills/lazyown_campaign.py:152`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L152) `def to_dict(self)` -- Serialise to a plain dict suitable for JSON persistence.
-- `Campaign.from_dict` (method) [`skills/lazyown_campaign.py:157`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L157) `def from_dict(cls, data)` -- Deserialise from a dict loaded out of JSON.
-- `LessonLearned.to_dict` (method) [`skills/lazyown_campaign.py:189`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L189) `def to_dict(self)`
-- `EpisodeReflectionEngine.__init__` (method) [`skills/lazyown_campaign.py:256`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L256) `def __init__(self, hive_memory)` -- Parameters hive_memory: Optional HiveMemory instance for semantic storage.
-- `EpisodeReflectionEngine.reflect` (method) [`skills/lazyown_campaign.py:268`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L268) `def reflect(self, campaign)` -- Extract lessons from *campaign* and persist them.
-- `CampaignStore.__init__` (method) [`skills/lazyown_campaign.py:382`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L382) `def __init__(self, campaign_file)`
-- `CampaignStore.load` (method) [`skills/lazyown_campaign.py:395`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L395) `def load(self)` -- Load the current campaign from disk.
-- `CampaignStore.create` (method) [`skills/lazyown_campaign.py:414`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L414) `def create(self, name, scope, notes)` -- Create and persist a brand-new campaign.
-- `CampaignStore.complete` (method) [`skills/lazyown_campaign.py:445`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L445) `def complete(self, notes, run_reflection, hive_memory)` -- Mark the active campaign as completed and optionally run reflection.
-- `CampaignStore.update_phase` (method) [`skills/lazyown_campaign.py:500`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L500) `def update_phase(self, host, phase)` -- Set (or update) the attack phase for *host*.
-- `CampaignStore.add_milestone` (method) [`skills/lazyown_campaign.py:516`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L516) `def add_milestone(self, host, milestone_type, notes)` -- Record a milestone achievement for *host*.
-- `CampaignStore.add_to_scope` (method) [`skills/lazyown_campaign.py:540`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L540) `def add_to_scope(self, ip_or_cidr)` -- Append *ip_or_cidr* to the campaign scope (idempotent).
-- `CampaignStore.in_scope` (method) [`skills/lazyown_campaign.py:559`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L559) `def in_scope(self, ip)` -- Return True if *ip* falls within the campaign scope.
-- `CampaignStore.summary` (method) [`skills/lazyown_campaign.py:566`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L566) `def summary(self)` -- Return a human-readable multi-line summary of the campaign.
-- `main` (function) [`skills/lazyown_campaign.py:667`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py#L667) `def main(argv)`
-
-## skills/lazyown_claudemd.py
-Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_mcp.py), [`skills/tests/test_harness_e2e.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/tests/test_harness_e2e.py)
-- `ClaudeMdLoader.__init__` (method) [`skills/lazyown_claudemd.py:32`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_claudemd.py#L32) `def __init__(self, cwd)`
-- `ClaudeMdLoader.load` (method) [`skills/lazyown_claudemd.py:35`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_claudemd.py#L35) `def load(self)` -- Return merged instructions string from all applicable levels.
-- `ClaudeMdLoader.list_files` (method) [`skills/lazyown_claudemd.py:90`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_claudemd.py#L90) `def list_files(self)` -- Return metadata for all CLAUDE.md files that exist.
-- `ClaudeMdLoader.create_user_file` (method) [`skills/lazyown_claudemd.py:115`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_claudemd.py#L115) `def create_user_file(self, content)` -- Create/overwrite ~/.lazyown/CLAUDE.md.
-- `ClaudeMdLoader.create_project_file` (method) [`skills/lazyown_claudemd.py:121`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_claudemd.py#L121) `def create_project_file(self, content, local)` -- Create CLAUDE.md (or CLAUDE.local.md) in cwd.
-- `ClaudeMdLoader.add_rule` (method) [`skills/lazyown_claudemd.py:127`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_claudemd.py#L127) `def add_rule(self, rule_name, content)` -- Add a named rule file to .lazyown/rules/.
-- `ClaudeMdLoader.status_text` (method) [`skills/lazyown_claudemd.py:135`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_claudemd.py#L135) `def status_text(self)`
-
-## skills/lazyown_context.py
-Imported by: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_mcp.py), [`skills/lazyown_session.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_session.py), [`skills/tests/test_harness_e2e.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/tests/test_harness_e2e.py)
-- `CompactionResult.summary` (method) [`skills/lazyown_context.py:57`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_context.py#L57) `def summary(self)`
-- `ContextCompactor.__init__` (method) [`skills/lazyown_context.py:72`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_context.py#L72) `def __init__(self, budget_override, snip_threshold, collapse_threshold)`
-- `ContextCompactor.apply_budget` (method) [`skills/lazyown_context.py:84`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_context.py#L84) `def apply_budget(self, content, tool_name)` -- Hard-cap output.
-- `ContextCompactor.snip` (method) [`skills/lazyown_context.py:99`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_context.py#L99) `def snip(self, content)` -- Remove duplicate consecutive lines (log noise).
-- `ContextCompactor.microcompact` (method) [`skills/lazyown_context.py:120`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_context.py#L120) `def microcompact(self, content)` -- Strip known low-signal patterns.
-- `ContextCompactor.collapse` (method) [`skills/lazyown_context.py:136`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_context.py#L136) `def collapse(self, content, tool_name)` -- Replace repetitive sections with a structural summary.
-- `ContextCompactor.auto_compact_session` (method) [`skills/lazyown_context.py:159`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_context.py#L159) `def auto_compact_session(entries)` -- Template-based session summary when full pipeline is insufficient. entries: list of {"type": str, "data": dict} from...
-- `ContextCompactor.compact` (method) [`skills/lazyown_context.py:203`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_context.py#L203) `def compact(self, content, tool_name)` -- Apply all applicable layers in order.
-- `compact_output` (function) [`skills/lazyown_context.py:237`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_context.py#L237) `def compact_output(content, tool_name)` -- Convenience wrapper: compact and return string.
 
 
 Next: [API_p23.md](Agent-API_p23)

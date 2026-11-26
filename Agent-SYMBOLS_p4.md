@@ -3,6 +3,9 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `do_purple_test` | method | [`cli/commands/purple_team.py:203`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/purple_team.py#L203) | `def do_purple_test(self, args)` |
+| `PwnCommandSet` | class | [`cli/commands/pwn.py:138`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/pwn.py#L138) | `class PwnCommandSet(LazyOwnCommandSet)` |
+| `_as_bool` | function | [`cli/commands/pwn.py:86`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/pwn.py#L86) | `def _as_bool(raw)` |
 | `do_auto_pwn` | method | [`cli/commands/pwn.py:145`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/pwn.py#L145) | `def do_auto_pwn(self, line)` |
 | `do_exploit_chain` | method | [`cli/commands/pwn.py:317`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/pwn.py#L317) | `def do_exploit_chain(self, line)` |
 | `do_lolbas_list` | method | [`cli/commands/pwn.py:404`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/pwn.py#L404) | `def do_lolbas_list(self, line)` |
@@ -493,8 +496,5 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 | `get` | method | [`cli/graph_advisor.py:280`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L280) | `def get(self, node_id)` |
 | `god_nodes` | method | [`cli/graph_advisor.py:505`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L505) | `def god_nodes(self, limit)` |
 | `is_available` | method | [`cli/graph_advisor.py:384`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L384) | `def is_available(self)` |
-| `load` | method | [`cli/graph_advisor.py:184`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L184) | `def load(self, override)` |
-| `neighbors` | method | [`cli/graph_advisor.py:283`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L283) | `def neighbors(self, node_id)` |
-| `neighbors` | method | [`cli/graph_advisor.py:456`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/graph_advisor.py#L456) | `def neighbors(self, node_query, depth, limit)` |
 
 Next: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)

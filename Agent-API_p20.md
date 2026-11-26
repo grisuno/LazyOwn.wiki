@@ -1,6 +1,36 @@
 # API (page 20 of 28)
 Previous: [API_p19.md](Agent-API_p19)
 
+## modules/session_state.py
+- `build_state` (function) [`modules/session_state.py:189`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/session_state.py#L189) `def build_state()` -- Assemble and return the current session state dict.
+- `refresh` (function) [`modules/session_state.py:240`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/session_state.py#L240) `def refresh()` -- Build state and persist to sessions/session_state.json.
+- `load` (function) [`modules/session_state.py:251`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/session_state.py#L251) `def load()` -- Return the last written state, or build it fresh if stale/missing.
+
+## modules/shell_session_store.py
+Depends on: [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_exploit_bridge.py)
+Imported by: [`cli/commands/command_and_control.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/command_and_control.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_exploit_bridge.py)
+- `session_id` (function) [`modules/shell_session_store.py:49`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/shell_session_store.py#L49) `def session_id(target, via, created_at)` -- Return the stable content hash identifying a session.
+- `register` (function) [`modules/shell_session_store.py:80`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/shell_session_store.py#L80) `def register(target, via, port, lhost, evidence)` -- Create or refresh the resumable descriptor for an obtained shell.
+- `get` (function) [`modules/shell_session_store.py:123`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/shell_session_store.py#L123) `def get(session)` -- Return one descriptor by id, or None when absent or unreadable.
+- `list_sessions` (function) [`modules/shell_session_store.py:134`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/shell_session_store.py#L134) `def list_sessions(target)` -- Return persisted descriptors, newest first, optionally for one target.
+- `mark_closed` (function) [`modules/shell_session_store.py:174`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/shell_session_store.py#L174) `def mark_closed(target, via)` -- Mark matching descriptors closed.
+- `resume` (function) [`modules/shell_session_store.py:214`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/shell_session_store.py#L214) `def resume(session)` -- Re-establish a persisted shell session through its recorded primitive.
+
+## modules/sidequest.py
+Depends on: [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_factory.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/__init__.py)
+- `checkpoint_id` (function) [`modules/sidequest.py:38`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sidequest.py#L38) `def checkpoint_id(row)` -- Return a stable, position-independent ordinal for one decision row.
+- `list_checkpoints` (function) [`modules/sidequest.py:58`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sidequest.py#L58) `def list_checkpoints(run_id, limit)` -- Return recent decision checkpoints, newest last, each with its ordinal.
+- `get_checkpoint` (function) [`modules/sidequest.py:96`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sidequest.py#L96) `def get_checkpoint(ordinal)` -- Return the full frozen decision row for a checkpoint ordinal.
+- `ask` (function) [`modules/sidequest.py:139`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sidequest.py#L139) `def ask(ordinal, question, temperature)` -- Answer a question about one frozen checkpoint, read-only.
+
+## modules/sidequestion.py
+Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/ai.py), [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_autonomous_ops.py)
+- `SideQuestionService.__init__` (method) [`modules/sidequestion.py:55`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sidequestion.py#L55) `def __init__(self, answer_fn, config)` -- Initialize registries with an optional answer function.
+- `SideQuestionService.capture` (method) [`modules/sidequestion.py:64`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sidequestion.py#L64) `def capture(self, task_id, text)` -- Freeze main-loop context into an immutable snapshot.
+- `SideQuestionService.ask` (method) [`modules/sidequestion.py:73`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sidequestion.py#L73) `def ask(self, snapshot_id, question)` -- Answer from a snapshot without touching main state.
+- `SideQuestionService.cancel` (method) [`modules/sidequestion.py:102`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sidequestion.py#L102) `def cancel(self, request_id)` -- Mark a pending request cancelled.
+- `SideQuestionService.history` (method) [`modules/sidequestion.py:111`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sidequestion.py#L111) `def history(self, limit, before)` -- Page request history newest first.
+
 ## modules/sinks/attack_graph.py
 Depends on: [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/attack_surface3d.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/outcome_bus.py)
 Imported by: [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_outcome_bus.py)
@@ -462,34 +492,6 @@ Imported by: [`modules/vuln_bot_cli.py`](https://github.com/grisuno/LazyOwn/blob
 - `VulnBotCLI.stream_response` (method) [`modules/vulnbot.py:297`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/vulnbot.py#L297) `def stream_response(self, prompt)`
 - `generate` (function) [`modules/vulnbot.py:298`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/vulnbot.py#L298) `def generate()`
 - `VulnBotCLI.add_to_knowledge_base` (method) [`modules/vulnbot.py:303`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/vulnbot.py#L303) `def add_to_knowledge_base(self, prompt, response)` -- Append a prompt/response record in the canonical list format.
-
-## modules/web_state.py
-Depends on: [`core/http.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/http.py), [`modules/exploit_engine/ports.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/exploit_engine/ports.py)
-Imported by: [`modules/exploit_engine/execution.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/exploit_engine/execution.py), [`tests/test_web_state.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_web_state.py)
-- `WebSession.get` (method) [`modules/web_state.py:56`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/web_state.py#L56) `def get(self, path)` -- Fetch one page and remember its text.
-- `WebSession.post` (method) [`modules/web_state.py:80`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/web_state.py#L80) `def post(self, path, data)` -- Submit one form and remember its text.
-- `WebSession.logged_in` (method) [`modules/web_state.py:105`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/web_state.py#L105) `def logged_in(self)` -- Report whether the current page shows an authenticated marker.
-- `WebSession.token` (method) [`modules/web_state.py:116`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/web_state.py#L116) `def token(self, pattern)` -- Extract a CSRF token from the current page.
-- `dvwa_login` (function) [`modules/web_state.py:163`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/web_state.py#L163) `def dvwa_login(host, port, credentials)` -- Establish an authenticated DVWA session at security=low.
-- `mutillidae_session` (function) [`modules/web_state.py:202`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/web_state.py#L202) `def mutillidae_session(host, port)` -- Establish a Mutillidae cookie session (no login required).
-- `phpmyadmin_login` (function) [`modules/web_state.py:217`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/web_state.py#L217) `def phpmyadmin_login(host, port)` -- Establish a phpMyAdmin session with the root/blank default cred.
-- `run_web_vector` (function) [`modules/web_state.py:301`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/web_state.py#L301) `def run_web_vector(candidate, profile, timeout)` -- Run an authenticated web-app vector end to end in Python.
-
-## modules/websocket_beacon.py
-Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py)
-- `WebSocketBeacon.__init__` (method) [`modules/websocket_beacon.py:62`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L62) `def __init__(self, server_url, beacon_id, encryption_key, sleep_seconds, jitter_percent, ssl_verify, proxy)`
-- `WebSocketBeacon.connect` (method) [`modules/websocket_beacon.py:122`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L122) `def connect(self)` -- Establish WebSocket connection to the C2 server.
-- `WebSocketBeacon.check_in` (method) [`modules/websocket_beacon.py:157`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L157) `def check_in(self)` -- Send heartbeat and retrieve pending tasks.
-- `WebSocketBeacon.send_result` (method) [`modules/websocket_beacon.py:191`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L191) `def send_result(self, task_id, output, exit_code)` -- Send command execution result back to C2.
-- `WebSocketBeacon.run` (method) [`modules/websocket_beacon.py:214`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L214) `def run(self, command_handler)` -- Main beacon loop with check-in and command execution.
-- `WebSocketBeacon.shutdown` (method) [`modules/websocket_beacon.py:263`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L263) `def shutdown(self)` -- Gracefully shutdown the beacon.
-- `WebSocketC2Handler.__init__` (method) [`modules/websocket_beacon.py:288`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L288) `def __init__(self, host, port, ssl_context, beacon_callback, task_callback, result_callback)`
-- `WebSocketC2Handler.start` (method) [`modules/websocket_beacon.py:382`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L382) `def start(self)` -- Start the WebSocket C2 server.
-- `WebSocketC2Handler.stop` (method) [`modules/websocket_beacon.py:392`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L392) `def stop(self)` -- Stop the WebSocket C2 server.
-- `WebSocketC2Handler.start_in_thread` (method) [`modules/websocket_beacon.py:399`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L399) `def start_in_thread(self)` -- Start the WebSocket C2 server in a background thread.
-- `WebSocketC2Handler.send_task` (method) [`modules/websocket_beacon.py:416`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L416) `def send_task(self, beacon_id, command)` -- Send a command task to a specific beacon.
-- `WebSocketC2Handler.list_beacons` (method) [`modules/websocket_beacon.py:447`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L447) `def list_beacons(self)` -- List all connected beacons.
-- `WebSocketC2Handler.remove_stale_beacons` (method) [`modules/websocket_beacon.py:464`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/websocket_beacon.py#L464) `def remove_stale_beacons(self, timeout)` -- Remove beacons that have not checked in within the timeout.
 
 
 Next: [API_p21.md](Agent-API_p21)
