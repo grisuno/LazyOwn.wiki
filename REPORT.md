@@ -8,15 +8,15 @@ Every edge is tagged. Extracted means parsed from source; inferred means derived
 
 | Confidence | Count | Meaning |
 |------------|-------|---------|
-| EXTRACTED | 6577 | Resolved import edges parsed from source |
-| EXTRACTED | 15317 | Raw import statements (may include externals) |
+| EXTRACTED | 6574 | Resolved import edges parsed from source |
+| EXTRACTED | 15292 | Raw import statements (may include externals) |
 | INFERRED | 5 | Surprising cross-community bridges |
 | AMBIGUOUS | 0 | No uncertain edges are emitted by the static scanner |
 
 ## Coverage
 
-- Files: 1706, communities: 32
-- File doc coverage: 1566/1706
+- Files: 1707, communities: 31
+- File doc coverage: 1568/1707
 - Orphans (no docs at any level): 100
 - Layers detected: 6
 - Security findings: 0
@@ -31,7 +31,7 @@ Every edge is tagged. Extracted means parsed from source; inferred means derived
 
 ## Token Benchmark
 
-- Wiki index plus community pages estimate: ~1036780 tokens (chars/4).
+- Wiki index plus community pages estimate: ~1036707 tokens (chars/4).
 - Full re-read of every source file would cost strictly more on any non-trivial project; this wiki is the cheaper entry point.
 - Generation cost: $0, offline, no network calls.
 

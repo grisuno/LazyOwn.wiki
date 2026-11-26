@@ -250,7 +250,7 @@ Previous: [KB_js_p2.md](Agent-KB_js_p2)
   - `findBoooksByAuthor` (method, line 8380)
   - `then` (method, line 8402)
   - `findAuthor` (method, line 8451)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/assign.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazygui/services/factory.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyown-docker/init.sh)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/assign.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazygui/services/factory.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown-docker/init.sh)
 
 ## static/js/jquery-3.5.1.slim.min.js
 - Doc: ! jQuery v3.5.1 -ajax,-ajax/jsonp,-ajax/load,-ajax/script,-ajax/var/location,-ajax/var/nonce,-aja...
@@ -263,7 +263,7 @@ Previous: [KB_js_p2.md](Agent-KB_js_p2)
   - `X` (function, line 2)
   - `ae` (function, line 2)
   - `i` (function, line 2)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/style.py), [`lazyc2/state.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyc2/state.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyown-docker/init.sh)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/style.py), [`lazyc2/state.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/state.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown-docker/init.sh)
 
 ## static/js/particles.js
 - Layer: utility
@@ -280,14 +280,14 @@ Previous: [KB_js_p2.md](Agent-KB_js_p2)
   - `interiorAngleDegrees` (function, line 1248)
   - `pJS` (function, line 10)
   - `setTimeout` (method, line 1148)
-- Depends on: [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyown-docker/init.sh)
+- Depends on: [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown-docker/init.sh)
 
 ## static/js/popper-2.5.4.min.js
 - Layer: utility
 - Language: js
 - Symbols:
   - `r` (function, line 5)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/assign.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/assign.py)
 
 ## static/js/purify-3.0.9.min.js
 - Doc: ! @license DOMPurify 3.0.9 | (c) Cure53 and other contributors | Released under the Apache...
@@ -426,7 +426,7 @@ Previous: [KB_js_p2.md](Agent-KB_js_p2)
   - `Ct` (class, line 2)
   - `extends` (class, line 2)
   - `extends` (class, line 2)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/show.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/core/prompt.py), [`gyms/docker/php2shell/src/info.php`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/gyms/docker/php2shell/src/info.php), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/lazyown-docker/init.sh)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/show.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/prompt.py), [`gyms/docker/php2shell/src/info.php`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/gyms/docker/php2shell/src/info.php), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown-docker/init.sh)
 
 ## static/js/select2-4.1.0.min.js
 - Doc: !
@@ -436,7 +436,7 @@ Previous: [KB_js_p2.md](Agent-KB_js_p2)
   - `e` (function, line 2)
   - `t` (function, line 2)
   - `d` (function, line 2)
-- Depends on: [`modules/selection/module.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/selection/module.py)
+- Depends on: [`modules/selection/module.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/selection/module.py)
 
 ## static/js/showdown-2.1.0.min.js
 - Doc: ! showdown v 2.1.0 - 21-04-2022
@@ -448,7 +448,7 @@ Previous: [KB_js_p2.md](Agent-KB_js_p2)
   - `must` (function, line 2)
   - `must` (function, line 2)
   - `a` (function, line 2)
-- Depends on: [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/cli/style.py), [`modules/search.py`](https://github.com/grisuno/LazyOwn/blob/b4939f5fc500f86622bac9109294d0edafd68330/modules/search.py)
+- Depends on: [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/style.py), [`modules/search.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/search.py)
 
 ## static/js/socket.io-4.0.0.min.js
 - Doc: as: !
