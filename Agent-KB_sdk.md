@@ -4,8 +4,8 @@
 - Doc: The LazyOwn programmatic SDK.
 - Layer: utility
 - Language: py
-- Depends on: [`sdk/errors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/errors.py), [`sdk/facade.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/facade.py)
-- Imported by: [`skills/mcp_tools/get_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/get_config.py), [`skills/mcp_tools/set_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/set_config.py), [`tests/test_sdk_facade.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_sdk_facade.py)
+- Depends on: [`sdk/errors.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/sdk/errors.py), [`sdk/facade.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/sdk/facade.py)
+- Imported by: [`skills/mcp_tools/get_config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/get_config.py), [`skills/mcp_tools/set_config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/set_config.py), [`tests/test_sdk_facade.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_sdk_facade.py)
 
 ## sdk/errors.py
 - Doc: Typed errors for the LazyOwn programmatic SDK.
@@ -16,7 +16,7 @@
   - `ScopeBlocked` (class, line 17) `class ScopeBlocked(PermissionError, SdkError)`
   - `ConfigValidationError` (class, line 27) `class ConfigValidationError(ValueError, SdkError)`
   - `SessionPathError` (class, line 31) `class SessionPathError(PermissionError, SdkError)`
-- Imported by: [`sdk/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/__init__.py), [`sdk/facade.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/facade.py), [`tests/test_lazymode_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazymode_runner.py)
+- Imported by: [`sdk/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/sdk/__init__.py), [`sdk/facade.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/sdk/facade.py), [`tests/test_lazymode_runner.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_lazymode_runner.py)
 
 ## sdk/facade.py
 - Doc: The LazyOwn programmatic facade (``Lazy``).
@@ -42,5 +42,5 @@
   - `__init__` (method, line 277) `def __init__(self, payload_path, sessions_dir, scope_check, command_runner)`
   - `sh` (method, line 302) `def sh(self, command, timeout)`
   - `search_exploits` (method, line 319) `def search_exploits(self, query, timeout)`
-- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/payload_schema.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/process.py), [`modules/nmap_fingerprint.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/nmap_fingerprint.py), [`modules/scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/scan_brief.py), [`sdk/errors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/errors.py)
-- Imported by: [`sdk/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/__init__.py), [`sdk/lazymode/_bootstrap.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/lazymode/_bootstrap.py), [`sdk/lazymode/index.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/sdk/lazymode/index.py)
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/config.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/payload_schema.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/process.py), [`modules/nmap_fingerprint.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/nmap_fingerprint.py), [`modules/scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/scan_brief.py), [`sdk/errors.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/sdk/errors.py)
+- Imported by: [`sdk/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/sdk/__init__.py), [`sdk/lazymode/_bootstrap.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/sdk/lazymode/_bootstrap.py), [`sdk/lazymode/index.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/sdk/lazymode/index.py)

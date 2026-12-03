@@ -1,5 +1,112 @@
-# Subsystem: tests (page 10 of 29)
+# Subsystem: tests (page 10 of 31)
 Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
+
+## tests/test_cve_pipeline.py
+- Doc: CVE pipeline tests: loop/apt_chain findings must reach the intel graph.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_graph_payload` (function, line 11) `def _graph_payload(nodes)`
+  - `test_extract_hosts_captures_services_versions_and_cves` (function, line 16) `def test_extract_hosts_captures_services_versions_and_cves()`
+  - `_StubWorld` (class, line 38) `class _StubWorld`
+  - `test_pull_to_world_model_writes_services_and_cves` (function, line 64) `def test_pull_to_world_model_writes_services_and_cves(tmp_path, monkeypatch)`
+  - `test_intel_graph_exposes_cve_nodes_with_heat` (function, line 97) `def test_intel_graph_exposes_cve_nodes_with_heat()`
+  - `__init__` (method, line 41) `def __init__(self)`
+  - `add_host` (method, line 44) `def add_host(self, ip)`
+  - `set_os_hint` (method, line 47) `def set_os_hint(self, ip, hint)`
+  - `add_service` (method, line 51) `def add_service(self, ip, port, name, version, protocol)`
+  - `add_vulnerability` (method, line 55) `def add_vulnerability(self, description, host, cve, severity)`
+  - `snapshot` (method, line 60) `def snapshot(self)`
+- Depends on: [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/intel_fusion.py), [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/lazy_bridge.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/world_model.py)
+
+## tests/test_daemon_control.py
+- Doc: Unit tests for skills.daemon_control.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `sessions_dir` (function, line 46) `def sessions_dir(tmp_path)`
+  - `test_default_state_roundtrip` (function, line 52) `def test_default_state_roundtrip(sessions_dir)`
+  - `test_set_mode_persists_and_normalises_invalid` (function, line 63) `def test_set_mode_persists_and_normalises_invalid(sessions_dir)`
+  - `test_state_from_dict_sanitises_unknown_mode` (function, line 74) `def test_state_from_dict_sanitises_unknown_mode()`
+  - `test_state_from_dict_preserves_pending` (function, line 80) `def test_state_from_dict_preserves_pending()`
+  - `test_pause_resume_round_trip` (function, line 102) `def test_pause_resume_round_trip(sessions_dir)`
+  - `test_add_remove_clear_veto` (function, line 112) `def test_add_remove_clear_veto(sessions_dir)`
+  - `test_add_veto_rejects_empty_token` (function, line 128) `def test_add_veto_rejects_empty_token(sessions_dir)`
+  - `test_is_vetoed_uses_first_token` (function, line 135) `def test_is_vetoed_uses_first_token(sessions_dir)`
+  - `test_set_focus_replaces_list` (function, line 143) `def test_set_focus_replaces_list(sessions_dir)`
+  - `test_target_in_focus_defaults_to_true_when_no_focus` (function, line 153) `def test_target_in_focus_defaults_to_true_when_no_focus(sessions_dir)`
+  - `test_propose_decide_consume_cycle` (function, line 163) `def test_propose_decide_consume_cycle(sessions_dir)`
+  - `test_decide_rejects_invalid_decision` (function, line 183) `def test_decide_rejects_invalid_decision(sessions_dir)`
+  - `test_decide_with_unknown_id_returns_none` (function, line 191) `def test_decide_with_unknown_id_returns_none(sessions_dir)`
+  - `test_consume_expires_overdue_pending` (function, line 198) `def test_consume_expires_overdue_pending(sessions_dir)`
+  - `test_pending_action_is_expired_only_when_still_pending` (function, line 209) `def test_pending_action_is_expired_only_when_still_pending()`
+  - `test_wait_for_decision_returns_approved` (function, line 221) `def test_wait_for_decision_returns_approved(sessions_dir)`
+  - `test_wait_for_decision_expires_after_ttl` (function, line 237) `def test_wait_for_decision_expires_after_ttl(sessions_dir)`
+  - `test_wait_for_decision_polls_until_decided` (function, line 252) `def test_wait_for_decision_polls_until_decided(sessions_dir)`
+  - `test_wait_until_unpaused_returns_true_when_already_running` (function, line 274) `def test_wait_until_unpaused_returns_true_when_already_running(sessions_dir)`
+  - `test_wait_until_unpaused_returns_false_after_max_wait` (function, line 288) `def test_wait_until_unpaused_returns_false_after_max_wait(sessions_dir)`
+  - `test_wait_until_unpaused_returns_true_after_resume` (function, line 310) `def test_wait_until_unpaused_returns_true_after_resume(sessions_dir)`
+  - `test_save_writes_atomic_file_with_restricted_mode` (function, line 331) `def test_save_writes_atomic_file_with_restricted_mode(sessions_dir)`
+  - `test_load_returns_defaults_on_invalid_json` (function, line 342) `def test_load_returns_defaults_on_invalid_json(sessions_dir)`
+  - `test_concurrent_save_serialised_by_lock` (function, line 352) `def test_concurrent_save_serialised_by_lock(sessions_dir)`
+  - `_sleep` (function, line 257) `def _sleep(_seconds)`
+  - `_now` (function, line 293) `def _now()`
+  - `_sleep` (function, line 296) `def _sleep(_seconds)`
+  - `_sleep` (function, line 315) `def _sleep(_seconds)`
+- Depends on: [`skills/daemon_control.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/daemon_control.py)
+
+## tests/test_daemon_ctl_command_set.py
+- Doc: Daemon command set extraction tests.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_add_repo_root_to_syspath` (function, line 28) `def _add_repo_root_to_syspath()`
+  - `DaemonSuiteConfig` (class, line 34) `class DaemonSuiteConfig`
+  - `_methods_of` (function, line 53) `def _methods_of(path, class_name)`
+  - `test_target_is_active_command_set` (function, line 65) `def test_target_is_active_command_set()`
+  - `test_target_exposes_full_daemon_cluster` (function, line 74) `def test_target_exposes_full_daemon_cluster()`
+  - `test_target_phase_metadata` (function, line 81) `def test_target_phase_metadata()`
+  - `test_source_no_longer_defines_cluster` (function, line 87) `def test_source_no_longer_defines_cluster()`
+  - `test_registry_registers_target` (function, line 93) `def test_registry_registers_target()`
+  - `test_no_command_collisions_with_source` (function, line 100) `def test_no_command_collisions_with_source()`
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/_dormancy.py), [`cli/commands/daemon_ctl.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/daemon_ctl.py), [`cli/commands/misc.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/misc.py)
+
+## tests/test_daemon_loop.py
+- Doc: BDD tests for the integrated autonomous loop in the daemon.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_Phase` (class, line 25) `class _Phase`
+  - `_World` (class, line 31) `class _World`
+  - `_Parser` (class, line 51) `class _Parser`
+  - `_Strategy` (class, line 59) `class _Strategy`
+  - `_EmptyPlanner` (class, line 75) `class _EmptyPlanner`
+  - `_patch` (function, line 81) `def _patch(monkeypatch, tmp_path)`
+  - `_events` (function, line 103) `def _events(tmp_path)`
+  - `_run` (function, line 111) `def _run(monkeypatch, tmp_path, objective, commands, planner, world, max_steps)`
+  - `test_loop_ends_when_no_new_direction` (function, line 136) `def test_loop_ends_when_no_new_direction(monkeypatch, tmp_path)`
+  - `test_loop_skips_unapproved_gated_command` (function, line 144) `def test_loop_skips_unapproved_gated_command(monkeypatch, tmp_path)`
+  - `test_loop_stops_when_objective_proven` (function, line 174) `def test_loop_stops_when_objective_proven(monkeypatch, tmp_path)`
+  - `test_loop_skips_duplicate_success` (function, line 182) `def test_loop_skips_duplicate_success(monkeypatch, tmp_path)`
+  - `test_decompose_goal_splits_compound` (function, line 229) `def test_decompose_goal_splits_compound(tmp_path)`
+  - `test_marker_helpers_extract_real_output` (function, line 249) `def test_marker_helpers_extract_real_output()`
+  - `__init__` (method, line 26) `def __init__(self, value)`
+  - `__init__` (method, line 32) `def __init__(self, state)`
+  - `get_phase` (method, line 36) `def get_phase(self)`
+  - `snapshot` (method, line 40) `def snapshot(self)`
+  - `update_from_findings` (method, line 44) `def update_from_findings(self, _findings)`
+  - `update_host` (method, line 47) `def update_host(self, _target)`
+  - `parse` (method, line 52) `def parse(self, _output, host, tool)`
+  - `__init__` (method, line 60) `def __init__(self, commands)`
+  - `next_command` (method, line 65) `def next_command(self, target, phase, services, os_hint, goal)`
+  - `register_output` (method, line 71) `def register_output(self, _output, _command, platform, success)`
+  - `plan` (method, line 76) `def plan(self, _target, max_candidates)`
+  - `_fake_os` (function, line 89) `def _fake_os(_target, _loop)`
+  - `_fake_get_db` (function, line 97) `def _fake_get_db(db_path)`
+  - `_RepeatPlanner` (class, line 186) `class _RepeatPlanner`
+  - `__init__` (method, line 187) `def __init__(self)`
+  - `plan` (method, line 191) `def plan(self, target, max_candidates)`
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/db.py), [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/obs_parser.py), [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/planner.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/autonomous_daemon.py), [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_objective.py)
 
 ## tests/test_daemon_reward_contract.py
 - Doc: Contract tests for the extracted daemon RL reward module.
@@ -16,7 +123,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `encode_state` (method, line 34) `def encode_state(self, task_type, engagement_phase, recent_reward_ema)`
   - `update` (method, line 38) `def update(self, state, action, reward, next_state, candidates, detection_prob)`
   - `save` (method, line 50) `def save(self)`
-- Depends on: [`modules/loop/daemon_reward.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop/daemon_reward.py)
+- Depends on: [`modules/loop/daemon_reward.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/loop/daemon_reward.py)
 
 ## tests/test_daemon_shell_detector.py
 - Doc: Contract: the daemon shell detector agrees with the canonical detector.
@@ -31,7 +138,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_narrates_on_positive_only` (function, line 75) `def test_narrates_on_positive_only()`
   - `__init__` (method, line 28) `def __init__(self)`
   - `narrate` (method, line 31) `def narrate(self)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/autonomous_daemon.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/__init__.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/autonomous_daemon.py)
 
 ## tests/test_daemon_step_reward.py
 - Doc: Contract: the daemon step reward grants the shell tier via the canonical detector.
@@ -43,7 +150,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_msf_session_banner_reaches_shell_tier` (function, line 34) `def test_msf_session_banner_reaches_shell_tier()`
   - `test_benign_banner_below_shell_tier` (function, line 39) `def test_benign_banner_below_shell_tier()`
   - `test_failed_step_is_penalized` (function, line 44) `def test_failed_step_is_penalized()`
-- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/autonomous_daemon.py)
+- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/autonomous_daemon.py)
 
 ## tests/test_dashboard_routes.py
 - Doc: Integration tests for dashboard_bp loot and timeline routes.
@@ -79,7 +186,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_timeline_handles_malformed_jsonl` (method, line 375) `def test_timeline_handles_malformed_jsonl(self, client)`
   - `test_dashboard_index_returns_200` (method, line 394) `def test_dashboard_index_returns_200(self, client)`
   - `test_dashboard_api_data_returns_json` (method, line 401) `def test_dashboard_api_data_returns_json(self, client)`
-- Depends on: [`modules/dashboard_bp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/dashboard_bp.py)
+- Depends on: [`modules/dashboard_bp.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/dashboard_bp.py)
 
 ## tests/test_dashboard_tui.py
 - Doc: Tests for cli/dashboard_tui.py.
@@ -109,7 +216,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_returns_list_when_advisor_unavailable` (method, line 132) `def test_returns_list_when_advisor_unavailable(self)`
   - `test_returns_list_on_exception` (method, line 137) `def test_returns_list_on_exception(self)`
   - `test_returns_labels_from_advisor` (method, line 142) `def test_returns_labels_from_advisor(self)`
-- Depends on: [`cli/dashboard_tui.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/dashboard_tui.py)
+- Depends on: [`cli/dashboard_tui.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/dashboard_tui.py)
 
 ## tests/test_db.py
 - Doc: Tests for modules.db — LazyOwnDB SQLite layer.
@@ -129,7 +236,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_nmap_xml_import` (method, line 114) `def test_nmap_xml_import(self, fresh_db, tmp_path)`
   - `test_workspace_delete` (method, line 144) `def test_workspace_delete(self, fresh_db)`
   - `test_loot_and_notes` (method, line 151) `def test_loot_and_notes(self, fresh_db)`
-- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/db.py)
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/db.py)
 
 ## tests/test_db_writer.py
 - Doc: Tests for the single-writer asynchronous database queue.
@@ -146,7 +253,61 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `_boom` (function, line 65) `def _boom(_db)`
   - `_ok` (function, line 70) `def _ok(db)`
   - `_write` (function, line 23) `def _write(db, host)`
-- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/db.py), [`modules/db_writer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/db_writer.py)
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/db.py), [`modules/db_writer.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/db_writer.py)
+
+## tests/test_deception_layers.py
+- Doc: Tests for the deception alert backbone, honeytokens, decoy API and maze.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `DeceptionAlertsSpec` (class, line 25) `class DeceptionAlertsSpec(TestCase)`
+  - `HoneytokensSpec` (class, line 98) `class HoneytokensSpec(TestCase)`
+  - `DecoyApiSpec` (class, line 224) `class DecoyApiSpec(TestCase)`
+  - `TarpitMazeSpec` (class, line 286) `class TarpitMazeSpec(TestCase)`
+  - `FlaskDecoyMazeSpec` (class, line 347) `class FlaskDecoyMazeSpec(TestCase)`
+  - `setUp` (method, line 26) `def setUp(self)`
+  - `tearDown` (method, line 35) `def tearDown(self)`
+  - `test_emit_writes_ledger_row_and_returns_true` (method, line 39) `def test_emit_writes_ledger_row_and_returns_true(self)`
+  - `test_cooldown_collapses_bursts` (method, line 47) `def test_cooldown_collapses_bursts(self)`
+  - `test_different_peer_not_collapsed` (method, line 55) `def test_different_peer_not_collapsed(self)`
+  - `test_disabled_config_suppresses` (method, line 59) `def test_disabled_config_suppresses(self)`
+  - `test_channel_failure_is_swallowed` (method, line 66) `def test_channel_failure_is_swallowed(self)`
+  - `test_board_sink_receives_alert` (method, line 73) `def test_board_sink_receives_alert(self)`
+  - `setUp` (method, line 99) `def setUp(self)`
+  - `tearDown` (method, line 123) `def tearDown(self)`
+  - `_cleanup` (method, line 128) `def _cleanup(self, root)`
+  - `test_content_is_deterministic_and_realistic` (method, line 133) `def test_content_is_deterministic_and_realistic(self)`
+  - `test_plan_falls_back_and_skips_when_all_occupied` (method, line 142) `def test_plan_falls_back_and_skips_when_all_occupied(self)`
+  - `test_plant_and_remove_roundtrip` (method, line 158) `def test_plant_and_remove_roundtrip(self)`
+  - `test_modified_token_is_kept_and_reported` (method, line 171) `def test_modified_token_is_kept_and_reported(self)`
+  - `test_token_id_stable` (method, line 180) `def test_token_id_stable(self)`
+  - `test_ssh_key_is_structurally_valid` (method, line 184) `def test_ssh_key_is_structurally_valid(self)`
+  - `test_kubeconfig_never_leaks_lhost` (method, line 193) `def test_kubeconfig_never_leaks_lhost(self)`
+  - `test_seed_per_installation_changes_tokens` (method, line 203) `def test_seed_per_installation_changes_tokens(self)`
+  - `test_known_routes` (method, line 225) `def test_known_routes(self)`
+  - `test_get_users_returns_plausible_json` (method, line 230) `def test_get_users_returns_plausible_json(self)`
+  - `test_post_answers_202` (method, line 240) `def test_post_answers_202(self)`
+  - `test_unknown_path_returns_none` (method, line 244) `def test_unknown_path_returns_none(self)`
+  - `test_stable_payloads` (method, line 248) `def test_stable_payloads(self)`
+  - `test_latency_hint_bounds` (method, line 253) `def test_latency_hint_bounds(self)`
+  - `test_timestamps_are_valid_iso` (method, line 257) `def test_timestamps_are_valid_iso(self)`
+  - `test_head_request_has_no_body_but_keeps_length` (method, line 267) `def test_head_request_has_no_body_but_keeps_length(self)`
+  - `test_prefix_gating` (method, line 287) `def test_prefix_gating(self)`
+  - `test_pages_deterministic_and_infinite` (method, line 294) `def test_pages_deterministic_and_infinite(self)`
+  - `test_every_child_stays_in_maze` (method, line 303) `def test_every_child_stays_in_maze(self)`
+  - `test_maze_response_renders_html` (method, line 307) `def test_maze_response_renders_html(self)`
+  - `test_non_http_or_outside_path_returns_none` (method, line 318) `def test_non_http_or_outside_path_returns_none(self)`
+  - `test_maze_config_bounds` (method, line 323) `def test_maze_config_bounds(self)`
+  - `test_injection_paths_rejected` (method, line 328) `def test_injection_paths_rejected(self)`
+  - `test_links_unique_beyond_hex_chunk_limit` (method, line 333) `def test_links_unique_beyond_hex_chunk_limit(self)`
+  - `test_head_maze_has_no_body` (method, line 339) `def test_head_maze_has_no_body(self)`
+  - `test_maze_mode_serves_endless_pages_and_alerts` (method, line 348) `def test_maze_mode_serves_endless_pages_and_alerts(self)`
+  - `test_crawler_burst_collapses_into_one_alert` (method, line 395) `def test_crawler_burst_collapses_into_one_alert(self)`
+  - `FakeStore` (class, line 76) `class FakeStore`
+  - `post_message` (method, line 77) `def post_message(self, task_id, worker, kind, body)`
+  - `_anything` (function, line 369) `def _anything()`
+  - `_anything` (function, line 416) `def _anything()`
+- Depends on: [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/config.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/extensions/decoy.py), [`modules/deception_alerts.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/deception_alerts.py), [`modules/decoy_api.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/decoy_api.py), [`modules/honeytokens.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/honeytokens.py), [`modules/tarpit_maze.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/tarpit_maze.py)
 
 ## tests/test_defense_eval.py
 - Doc: Defense rule replay: target/control datasets, verdicts and metric counts.
@@ -163,7 +324,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_json_array_datasets` (function, line 99) `def test_json_array_datasets()`
   - `test_malformed_logs_raise` (function, line 107) `def test_malformed_logs_raise()`
   - `test_oversized_rule_rejected` (function, line 113) `def test_oversized_rule_rejected()`
-- Depends on: [`modules/defense_eval.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/defense_eval.py)
+- Depends on: [`modules/defense_eval.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/defense_eval.py)
 
 ## tests/test_defense_stages.py
 - Doc: Defense stages: orchestrator-managed runners and YAML stage visibility.
@@ -178,7 +339,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_closedloop_tune_writes_comparison` (function, line 83) `def test_closedloop_tune_writes_comparison(tmp_path, monkeypatch)`
   - `test_hunt_verify_writes_verification` (function, line 114) `def test_hunt_verify_writes_verification(tmp_path, monkeypatch)`
   - `test_hunt_verify_skips_without_files` (function, line 144) `def test_hunt_verify_skips_without_files(monkeypatch)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`modules/defense_eval.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/defense_eval.py), [`modules/defense_stages.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/defense_stages.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/__init__.py), [`modules/defense_eval.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/defense_eval.py), [`modules/defense_stages.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/defense_stages.py)
 
 ## tests/test_dependencies.py
 - Doc: Tests for ``core.dependencies`` graceful optional-import handling.
@@ -220,7 +381,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_main_returns_exit_code` (method, line 250) `def test_main_returns_exit_code(self)`
   - `test_symbol_is_exported` (method, line 259) `def test_symbol_is_exported(self, name)`
   - `test_is_binary_present_uses_path_lookup` (method, line 265) `def test_is_binary_present_uses_path_lookup(self)`
-- Depends on: [`core/dependencies.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/dependencies.py)
+- Depends on: [`core/dependencies.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/dependencies.py)
 
 ## tests/test_detection_dampening.py
 - Doc: Detection-oracle dampening contract: benign alternatives quiet the score.
@@ -232,7 +393,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_dampened_probability_keeps_sigma_evidence` (function, line 32) `def test_dampened_probability_keeps_sigma_evidence()`
   - `test_probability_kwargs_route_through_assess` (function, line 47) `def test_probability_kwargs_route_through_assess()`
   - `test_abs_signature_stays_compatible` (function, line 60) `def test_abs_signature_stays_compatible()`
-- Depends on: [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/detection_oracle.py)
+- Depends on: [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/detection_oracle.py)
 
 ## tests/test_detection_feed.py
 - Doc: Tests for modules/detection_feed.py.
@@ -258,7 +419,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_adjust_from_feedback` (method, line 102) `def test_adjust_from_feedback(self, tmp_path)`
   - `test_category_mappings` (method, line 120) `def test_category_mappings(self)`
   - `test_default_probability` (method, line 127) `def test_default_probability(self)`
-- Depends on: [`modules/detection_feed.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/detection_feed.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/detection_oracle.py)
+- Depends on: [`modules/detection_feed.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/detection_feed.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/detection_oracle.py)
 
 ## tests/test_detection_synthesizer.py
 - Doc: Detection synthesizer tests: sigma/yara generation, determinism, save.
@@ -279,7 +440,7 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_rule_name_is_identifier` (method, line 68) `def test_rule_name_is_identifier(self)`
   - `test_writes_sigma_and_yara` (method, line 75) `def test_writes_sigma_and_yara(self, tmp_path, monkeypatch)`
   - `test_install_copies_to_kit` (method, line 84) `def test_install_copies_to_kit(self, tmp_path, monkeypatch)`
-- Depends on: [`modules/detection_synthesizer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/detection_synthesizer.py)
+- Depends on: [`modules/detection_synthesizer.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/detection_synthesizer.py)
 
 ## tests/test_dirtyinit_addon.py
 - Doc: tests/test_dirtyinit_addon.py  Validation suite for the dirtyinit lazyaddon and its phone-side...
@@ -334,153 +495,6 @@ Previous: [KB_tests_p9.md](Agent-KB_tests_p9)
   - `test_driver_help_runs` (method, line 213) `def test_driver_help_runs(self)`
   - `test_driver_status_runs` (method, line 223) `def test_driver_status_runs(self)`
   - `test_driver_rejects_unknown_action` (method, line 233) `def test_driver_rejects_unknown_action(self)`
-
-## tests/test_dispatch_sweep.py
-- Doc: Segmented dispatch sweep: no command may crash the shell on dispatch.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_run_segment` (function, line 34) `def _run_segment(start)`
-  - `test_segment_no_new_crashes` (function, line 59) `def test_segment_no_new_crashes(start)`
-  - `test_baseline_covers_known_crashes` (function, line 67) `def test_baseline_covers_known_crashes()`
-
-## tests/test_docs_drift_contract.py
-- Doc: Docs drift workflow contract tests.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `workflow_text` (function, line 22) `def workflow_text()`
-  - `workflow_steps` (function, line 27) `def workflow_steps(workflow_text)`
-  - `_runs_command` (function, line 38) `def _runs_command(step, command)`
-  - `test_workflow_exists` (function, line 43) `def test_workflow_exists()`
-  - `test_regenerates_command_index` (function, line 47) `def test_regenerates_command_index(workflow_steps)`
-  - `test_regenerates_commands_reference` (function, line 53) `def test_regenerates_commands_reference(workflow_steps)`
-  - `test_regenerates_utils_reference` (function, line 59) `def test_regenerates_utils_reference(workflow_steps)`
-  - `test_diffs_command_index` (function, line 65) `def test_diffs_command_index(workflow_steps)`
-  - `test_diffs_commands_reference` (function, line 71) `def test_diffs_commands_reference(workflow_steps)`
-  - `test_diffs_utils_reference` (function, line 77) `def test_diffs_utils_reference(workflow_steps)`
-  - `test_trigger_watches_generator_inputs` (function, line 81) `def test_trigger_watches_generator_inputs(workflow_text)`
-
-## tests/test_doctor.py
-- Doc: tests/test_doctor.py  Tests for the preflight environment health check in ``cli.doctor``.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `TestPythonVersion` (class, line 32) `class TestPythonVersion`
-  - `TestVirtualEnv` (class, line 51) `class TestVirtualEnv`
-  - `TestPackages` (class, line 72) `class TestPackages`
-  - `TestFileChecks` (class, line 107) `class TestFileChecks`
-  - `TestSecListsAndTools` (class, line 129) `class TestSecListsAndTools`
-  - `TestReportAggregation` (class, line 155) `class TestReportAggregation`
-  - `TestGatherAndRun` (class, line 184) `class TestGatherAndRun`
-  - `test_supported_version_is_ok` (method, line 33) `def test_supported_version_is_ok(self)`
-  - `test_exact_minimum_is_ok` (method, line 37) `def test_exact_minimum_is_ok(self)`
-  - `test_old_version_fails` (method, line 41) `def test_old_version_fails(self)`
-  - `test_uses_live_interpreter_by_default` (method, line 46) `def test_uses_live_interpreter_by_default(self)`
-  - `test_active_venv_is_ok` (method, line 52) `def test_active_venv_is_ok(self, tmp_path)`
-  - `test_inactive_with_env_dir_warns_to_activate` (method, line 56) `def test_inactive_with_env_dir_warns_to_activate(self, tmp_path)`
-  - `test_no_venv_anywhere_warns_to_install` (method, line 62) `def test_no_venv_anywhere_warns_to_install(self, tmp_path)`
-  - `test_none_base_prefix_collapses_to_prefix` (method, line 67) `def test_none_base_prefix_collapses_to_prefix(self, tmp_path)`
-  - `test_present_required_package_is_ok` (method, line 73) `def test_present_required_package_is_ok(self)`
-  - `test_missing_required_package_fails` (method, line 78) `def test_missing_required_package_fails(self)`
-  - `test_missing_optional_package_warns` (method, line 84) `def test_missing_optional_package_warns(self)`
-  - `test_finder_exception_treated_as_missing` (method, line 89) `def test_finder_exception_treated_as_missing(self)`
-  - `test_default_registry_has_core_packages` (method, line 97) `def test_default_registry_has_core_packages(self)`
-  - `test_import_name_differs_from_pip_name_where_expected` (method, line 101) `def test_import_name_differs_from_pip_name_where_expected(self)`
-  - `test_payload_present_is_ok` (method, line 108) `def test_payload_present_is_ok(self, tmp_path)`
-  - `test_payload_missing_fails` (method, line 112) `def test_payload_missing_fails(self, tmp_path)`
-  - `test_certificates_present_is_ok` (method, line 117) `def test_certificates_present_is_ok(self, tmp_path)`
-  - `test_certificates_partial_warns` (method, line 122) `def test_certificates_partial_warns(self, tmp_path)`
-  - `test_seclists_found_is_ok` (method, line 130) `def test_seclists_found_is_ok(self)`
-  - `test_seclists_missing_warns` (method, line 135) `def test_seclists_missing_warns(self)`
-  - `test_external_tools_present_and_missing` (method, line 139) `def test_external_tools_present_and_missing(self)`
-  - `test_overall_status_ok_when_all_ok` (method, line 156) `def test_overall_status_ok_when_all_ok(self)`
-  - `test_overall_status_warn_with_warnings_only` (method, line 161) `def test_overall_status_warn_with_warnings_only(self)`
-  - `test_overall_status_fail_trips_healthy` (method, line 171) `def test_overall_status_fail_trips_healthy(self)`
-  - `test_gather_report_populates_all_sections` (method, line 185) `def test_gather_report_populates_all_sections(self, tmp_path)`
-  - `test_run_returns_report_without_raising` (method, line 194) `def test_run_returns_report_without_raising(self, tmp_path)`
-  - `boom` (function, line 90) `def boom(name)`
-- Depends on: [`cli/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/__init__.py), [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/wizard.py)
-
-## tests/test_emulation_runner.py
-- Doc: Emulation runner BDD contract: resolve, execute, normalize, publish.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `FakeTest` (class, line 19) `class FakeTest`
-  - `FakeResolver` (class, line 30) `class FakeResolver`
-  - `test_runner_executes_normalizes_and_publishes` (function, line 40) `def test_runner_executes_normalizes_and_publishes(tmp_path)`
-  - `test_runner_dry_run_never_calls_executor` (function, line 64) `def test_runner_dry_run_never_calls_executor(tmp_path)`
-  - `test_runner_skips_manual_tests_by_default` (function, line 81) `def test_runner_skips_manual_tests_by_default(tmp_path)`
-  - `test_runner_resolves_playbook_techniques` (function, line 96) `def test_runner_resolves_playbook_techniques(tmp_path)`
-  - `test_runner_requires_techniques` (function, line 114) `def test_runner_requires_techniques(tmp_path)`
-  - `test_run_steps_handles_dry_run_and_failures` (function, line 121) `def test_run_steps_handles_dry_run_and_failures()`
-  - `test_bridge_emulate_delegates_to_runner` (function, line 140) `def test_bridge_emulate_delegates_to_runner(monkeypatch, tmp_path)`
-  - `test_engine_prefers_yaml_command_chain` (function, line 162) `def test_engine_prefers_yaml_command_chain(monkeypatch)`
-  - `test_run_steps_dry_run_never_publishes` (function, line 187) `def test_run_steps_dry_run_never_publishes()`
-  - `test_outcome_metadata_uses_scan_dir` (function, line 197) `def test_outcome_metadata_uses_scan_dir(tmp_path)`
-  - `test_resolver_errors_are_reported_not_hidden` (function, line 210) `def test_resolver_errors_are_reported_not_hidden(tmp_path)`
-  - `__init__` (method, line 33) `def __init__(self, tests)`
-  - `list_for_technique` (method, line 36) `def list_for_technique(self, technique, platform)`
-  - `executor` (function, line 45) `def executor(command)`
-  - `executor` (function, line 130) `def executor(command)`
-  - `_Runner` (class, line 146) `class _Runner`
-  - `Broken` (class, line 213) `class Broken(FakeResolver)`
-  - `__init__` (method, line 147) `def __init__(self)`
-  - `run` (method, line 150) `def run(self, target)`
-  - `list_for_technique` (method, line 214) `def list_for_technique(self, technique, platform)`
-- Depends on: [`modules/apt_playbooks.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/apt_playbooks.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/atomic_exploit_bridge.py), [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/autonomous_exploit_engine.py), [`modules/emulation_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/emulation_runner.py)
-
-## tests/test_encoding_command_set.py
-- Doc: Encoding command set extraction tests.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_add_repo_root_to_syspath` (function, line 28) `def _add_repo_root_to_syspath()`
-  - `EncodingSuiteConfig` (class, line 34) `class EncodingSuiteConfig`
-  - `_methods_of` (function, line 59) `def _methods_of(path, class_name)`
-  - `test_target_is_active_command_set` (function, line 71) `def test_target_is_active_command_set()`
-  - `test_target_exposes_full_encoding_cluster` (function, line 80) `def test_target_exposes_full_encoding_cluster()`
-  - `test_target_phase_metadata` (function, line 87) `def test_target_phase_metadata()`
-  - `test_source_no_longer_defines_cluster` (function, line 93) `def test_source_no_longer_defines_cluster()`
-  - `test_registry_registers_target` (function, line 99) `def test_registry_registers_target()`
-  - `test_no_command_collisions_with_source` (function, line 106) `def test_no_command_collisions_with_source()`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`cli/commands/_dormancy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_dormancy.py), [`cli/commands/encoding.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/encoding.py), [`cli/commands/misc.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/misc.py)
-
-## tests/test_engage_gates.py
-- Doc: BDD tests for gates and transcripts in the live engage path.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_ScriptedRunner` (class, line 23) `class _ScriptedRunner`
-  - `_RecorderNarrator` (class, line 44) `class _RecorderNarrator`
-  - `_approved_gate` (function, line 56) `def _approved_gate()`
-  - `temp_sessions` (function, line 62) `def temp_sessions(tmp_path, monkeypatch)`
-  - `_orch` (function, line 73) `def _orch(target, scripted, plan, guard)`
-  - `test_denied_command_never_executes` (function, line 87) `def test_denied_command_never_executes(temp_sessions)`
-  - `test_duplicate_success_is_skipped` (function, line 109) `def test_duplicate_success_is_skipped(temp_sessions)`
-  - `test_scan_step_skipped_when_scan_held` (function, line 125) `def test_scan_step_skipped_when_scan_held(temp_sessions)`
-  - `test_executed_steps_leave_transcript_and_evidence` (function, line 142) `def test_executed_steps_leave_transcript_and_evidence(temp_sessions)`
-  - `test_notify_journal_written_for_findings` (function, line 158) `def test_notify_journal_written_for_findings(temp_sessions)`
-  - `test_no_new_direction_when_world_unchanged` (function, line 168) `def test_no_new_direction_when_world_unchanged(temp_sessions, monkeypatch)`
-  - `test_planner_intent_executes_mapped_verb` (function, line 178) `def test_planner_intent_executes_mapped_verb(temp_sessions, monkeypatch)`
-  - `test_planner_fallback_pushes_forward` (function, line 197) `def test_planner_fallback_pushes_forward(temp_sessions, monkeypatch)`
-  - `test_latest_hint_renders_newest_event` (function, line 222) `def test_latest_hint_renders_newest_event(tmp_path)`
-  - `test_engage_summary_counts_ran_and_skipped` (function, line 246) `def test_engage_summary_counts_ran_and_skipped(temp_sessions, monkeypatch)`
-  - `__init__` (method, line 26) `def __init__(self, scripted)`
-  - `run` (method, line 31) `def run(self, command, timeout)`
-  - `name` (method, line 39) `def name(self)`
-  - `__init__` (method, line 47) `def __init__(self)`
-  - `narrate` (method, line 51) `def narrate(self, kind)`
-  - `_Dispatcher` (class, line 184) `class _Dispatcher`
-  - `_EmptyPlanner` (class, line 205) `class _EmptyPlanner`
-  - `_Dispatcher` (class, line 210) `class _Dispatcher`
-  - `_Narrator` (class, line 252) `class _Narrator(_RecorderNarrator)`
-  - `suggest` (method, line 185) `def suggest(self)`
-  - `plan` (method, line 206) `def plan(self, target, max_candidates)`
-  - `suggest` (method, line 211) `def suggest(self)`
-  - `narrate` (method, line 253) `def narrate(self, kind, message)`
-- Depends on: [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/intercept.py), [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/planner.py), [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/traffic_recorder.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/autonomous_daemon.py)
 
 
 Next: [KB_tests_p11.md](Agent-KB_tests_p11)

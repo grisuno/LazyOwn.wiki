@@ -100,7 +100,7 @@
   - `list_phase` (method, line 266) `def list_phase(self, phase)`
   - `select` (method, line 293) `def select(self, target, phase, context)`
   - `select` (method, line 333) `def select(self, target, phase, context)`
-- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/autonomous_daemon.py)
+- Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/autonomous_daemon.py)
 
 ## skills/tests/test_facts.py
 - Doc: Tests for lazyown_facts.py — parsers and FactStore.
@@ -144,7 +144,7 @@
   - `test_ingest_xml` (method, line 390) `def test_ingest_xml(self, tmp_path)`
   - `test_ingest_text_crackmapexec` (method, line 416) `def test_ingest_text_crackmapexec(self, tmp_path)`
   - `test_dedup_creds` (method, line 429) `def test_dedup_creds(self, tmp_path)`
-- Depends on: [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_facts.py)
+- Depends on: [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_facts.py)
 
 ## skills/tests/test_harness_e2e.py
 - Doc: End-to-end test for the Claude Code-style harness layer.
@@ -161,7 +161,7 @@
   - `test_metrics` (function, line 300) `def test_metrics(tmp)`
   - `test_integration` (function, line 332) `def test_integration(tmp)`
   - `main` (function, line 391) `def main()`
-- Depends on: [`skills/lazyown_claudemd.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_claudemd.py), [`skills/lazyown_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_context.py), [`skills/lazyown_hooks.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_hooks.py), [`skills/lazyown_permissions.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_permissions.py), [`skills/lazyown_session.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_session.py)
+- Depends on: [`skills/lazyown_claudemd.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_claudemd.py), [`skills/lazyown_context.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_context.py), [`skills/lazyown_hooks.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_hooks.py), [`skills/lazyown_permissions.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_permissions.py), [`skills/lazyown_session.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_session.py)
 
 ## skills/tests/test_hive_mind.py
 - Doc: skills/tests/test_hive_mind.py — Tests for hive_mind.py (SOLID refactoring)  All file I/O uses...
@@ -172,13 +172,13 @@
   - `_make_hive_memory` (function, line 39) `def _make_hive_memory(tmp_path)`
   - `TestEpisodicStore` (class, line 59) `class TestEpisodicStore`
   - `TestHiveMemory` (class, line 140) `class TestHiveMemory`
-  - `TestHiveBus` (class, line 209) `class TestHiveBus`
-  - `TestDronePool` (class, line 262) `class TestDronePool`
-  - `TestQueenBrain` (class, line 344) `class TestQueenBrain`
-  - `TestHiveMind` (class, line 425) `class TestHiveMind`
-  - `TestMCPHandlers` (class, line 491) `class TestMCPHandlers`
-  - `TestDroneStateStore` (class, line 589) `class TestDroneStateStore`
-  - `TestDronePoolWithPersistence` (class, line 686) `class TestDronePoolWithPersistence`
+  - `TestHiveBus` (class, line 208) `class TestHiveBus`
+  - `TestDronePool` (class, line 261) `class TestDronePool`
+  - `TestQueenBrain` (class, line 343) `class TestQueenBrain`
+  - `TestHiveMind` (class, line 424) `class TestHiveMind`
+  - `TestMCPHandlers` (class, line 490) `class TestMCPHandlers`
+  - `TestDroneStateStore` (class, line 588) `class TestDroneStateStore`
+  - `TestDronePoolWithPersistence` (class, line 685) `class TestDronePoolWithPersistence`
   - `setup_method` (method, line 62) `def setup_method(self)`
   - `teardown_method` (method, line 66) `def teardown_method(self)`
   - `test_store_returns_nonempty_id` (method, line 69) `def test_store_returns_nonempty_id(self)`
@@ -192,69 +192,69 @@
   - `teardown_method` (method, line 147) `def teardown_method(self)`
   - `test_store_and_recall` (method, line 150) `def test_store_and_recall(self)`
   - `test_recall_deduplication` (method, line 158) `def test_recall_deduplication(self)`
-  - `test_stats_contains_expected_keys` (method, line 185) `def test_stats_contains_expected_keys(self)`
-  - `test_forget_delegates_to_episodic` (method, line 193) `def test_forget_delegates_to_episodic(self)`
-  - `setup_method` (method, line 212) `def setup_method(self)`
-  - `test_publish_and_receive` (method, line 217) `def test_publish_and_receive(self)`
-  - `test_broadcast_received_by_everyone` (method, line 228) `def test_broadcast_received_by_everyone(self)`
-  - `test_pending_count_after_publish` (method, line 237) `def test_pending_count_after_publish(self)`
-  - `test_receive_drains_direct_mailbox` (method, line 245) `def test_receive_drains_direct_mailbox(self)`
-  - `setup_method` (method, line 265) `def setup_method(self)`
-  - `teardown_method` (method, line 269) `def teardown_method(self)`
-  - `_make_pool` (method, line 272) `def _make_pool(self)`
-  - `test_spawn_returns_drone_id` (method, line 281) `def test_spawn_returns_drone_id(self)`
-  - `test_get_state_returns_drone_state` (method, line 290) `def test_get_state_returns_drone_state(self)`
-  - `test_get_state_unknown_id_returns_none` (method, line 302) `def test_get_state_unknown_id_returns_none(self)`
-  - `test_list_all_includes_spawned_drone` (method, line 308) `def test_list_all_includes_spawned_drone(self)`
-  - `test_active_count_decrements_when_done` (method, line 317) `def test_active_count_decrements_when_done(self)`
-  - `setup_method` (method, line 347) `def setup_method(self)`
-  - `teardown_method` (method, line 351) `def teardown_method(self)`
-  - `_make_queen` (method, line 354) `def _make_queen(self)`
-  - `test_plan_enum_returns_multiple_tasks` (method, line 362) `def test_plan_enum_returns_multiple_tasks(self)`
-  - `test_plan_exploit_goal` (method, line 370) `def test_plan_exploit_goal(self)`
-  - `test_plan_ad_goal` (method, line 377) `def test_plan_ad_goal(self)`
-  - `test_plan_generic_goal` (method, line 384) `def test_plan_generic_goal(self)`
-  - `test_plan_n_drones_pads_to_requested` (method, line 390) `def test_plan_n_drones_pads_to_requested(self)`
-  - `test_dispatch_returns_drone_ids` (method, line 396) `def test_dispatch_returns_drone_ids(self)`
-  - `test_synthesize_structure` (method, line 405) `def test_synthesize_structure(self)`
-  - `setup_method` (method, line 428) `def setup_method(self)`
-  - `teardown_method` (method, line 432) `def teardown_method(self)`
-  - `_make_hive` (method, line 435) `def _make_hive(self)`
-  - `test_spawn_single_drone` (method, line 450) `def test_spawn_single_drone(self)`
-  - `test_recall_from_memory_after_store` (method, line 458) `def test_recall_from_memory_after_store(self)`
-  - `test_status_contains_expected_fields` (method, line 465) `def test_status_contains_expected_fields(self)`
-  - `test_drone_result_unknown_id` (method, line 473) `def test_drone_result_unknown_id(self)`
-  - `test_forget_returns_int` (method, line 479) `def test_forget_returns_int(self)`
-  - `setup_method` (method, line 494) `def setup_method(self)`
-  - `teardown_method` (method, line 500) `def teardown_method(self)`
-  - `_build_hive_and_patch` (method, line 504) `def _build_hive_and_patch(self)`
-  - `test_mcp_hive_plan_returns_parseable_string` (method, line 526) `def test_mcp_hive_plan_returns_parseable_string(self)`
-  - `test_mcp_hive_status_contains_fields` (method, line 535) `def test_mcp_hive_status_contains_fields(self)`
-  - `test_mcp_hive_recall_no_results` (method, line 545) `def test_mcp_hive_recall_no_results(self)`
-  - `test_mcp_hive_forget_returns_pruned_count` (method, line 552) `def test_mcp_hive_forget_returns_pruned_count(self)`
-  - `test_mcp_hive_spawn_single` (method, line 559) `def test_mcp_hive_spawn_single(self)`
-  - `test_mcp_hive_result_unknown_drone` (method, line 568) `def test_mcp_hive_result_unknown_drone(self)`
-  - `test_mcp_hive_collect_no_ids` (method, line 576) `def test_mcp_hive_collect_no_ids(self)`
-  - `setup_method` (method, line 592) `def setup_method(self)`
-  - `teardown_method` (method, line 596) `def teardown_method(self)`
-  - `_make_store` (method, line 599) `def _make_store(self)`
-  - `_make_state` (method, line 604) `def _make_state(self, status)`
-  - `test_upsert_and_load_all` (method, line 616) `def test_upsert_and_load_all(self)`
-  - `test_upsert_updates_existing` (method, line 625) `def test_upsert_updates_existing(self)`
-  - `test_mark_interrupted_targets_queued_and_running` (method, line 638) `def test_mark_interrupted_targets_queued_and_running(self)`
-  - `test_load_interrupted_returns_only_interrupted` (method, line 653) `def test_load_interrupted_returns_only_interrupted(self)`
-  - `test_delete_older_than_removes_stale` (method, line 666) `def test_delete_older_than_removes_stale(self)`
-  - `test_load_all_empty_db` (method, line 675) `def test_load_all_empty_db(self)`
-  - `setup_method` (method, line 689) `def setup_method(self)`
-  - `teardown_method` (method, line 693) `def teardown_method(self)`
-  - `_make_pool_with_store` (method, line 696) `def _make_pool_with_store(self)`
-  - `test_spawn_persists_initial_state` (method, line 705) `def test_spawn_persists_initial_state(self)`
-  - `test_recover_from_store_marks_interrupted` (method, line 714) `def test_recover_from_store_marks_interrupted(self)`
-  - `test_requeue_interrupted_respawns_drones` (method, line 741) `def test_requeue_interrupted_respawns_drones(self)`
-  - `test_list_all_includes_history` (method, line 760) `def test_list_all_includes_history(self)`
-  - `test_mcp_hive_recover_no_interrupted` (method, line 778) `def test_mcp_hive_recover_no_interrupted(self)`
-  - `_instant_run` (function, line 321) `def _instant_run(self_inner)`
-- Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/hive_mind.py)
+  - `test_stats_contains_expected_keys` (method, line 184) `def test_stats_contains_expected_keys(self)`
+  - `test_forget_delegates_to_episodic` (method, line 192) `def test_forget_delegates_to_episodic(self)`
+  - `setup_method` (method, line 211) `def setup_method(self)`
+  - `test_publish_and_receive` (method, line 216) `def test_publish_and_receive(self)`
+  - `test_broadcast_received_by_everyone` (method, line 227) `def test_broadcast_received_by_everyone(self)`
+  - `test_pending_count_after_publish` (method, line 236) `def test_pending_count_after_publish(self)`
+  - `test_receive_drains_direct_mailbox` (method, line 244) `def test_receive_drains_direct_mailbox(self)`
+  - `setup_method` (method, line 264) `def setup_method(self)`
+  - `teardown_method` (method, line 268) `def teardown_method(self)`
+  - `_make_pool` (method, line 271) `def _make_pool(self)`
+  - `test_spawn_returns_drone_id` (method, line 280) `def test_spawn_returns_drone_id(self)`
+  - `test_get_state_returns_drone_state` (method, line 289) `def test_get_state_returns_drone_state(self)`
+  - `test_get_state_unknown_id_returns_none` (method, line 301) `def test_get_state_unknown_id_returns_none(self)`
+  - `test_list_all_includes_spawned_drone` (method, line 307) `def test_list_all_includes_spawned_drone(self)`
+  - `test_active_count_decrements_when_done` (method, line 316) `def test_active_count_decrements_when_done(self)`
+  - `setup_method` (method, line 346) `def setup_method(self)`
+  - `teardown_method` (method, line 350) `def teardown_method(self)`
+  - `_make_queen` (method, line 353) `def _make_queen(self)`
+  - `test_plan_enum_returns_multiple_tasks` (method, line 361) `def test_plan_enum_returns_multiple_tasks(self)`
+  - `test_plan_exploit_goal` (method, line 369) `def test_plan_exploit_goal(self)`
+  - `test_plan_ad_goal` (method, line 376) `def test_plan_ad_goal(self)`
+  - `test_plan_generic_goal` (method, line 383) `def test_plan_generic_goal(self)`
+  - `test_plan_n_drones_pads_to_requested` (method, line 389) `def test_plan_n_drones_pads_to_requested(self)`
+  - `test_dispatch_returns_drone_ids` (method, line 395) `def test_dispatch_returns_drone_ids(self)`
+  - `test_synthesize_structure` (method, line 404) `def test_synthesize_structure(self)`
+  - `setup_method` (method, line 427) `def setup_method(self)`
+  - `teardown_method` (method, line 431) `def teardown_method(self)`
+  - `_make_hive` (method, line 434) `def _make_hive(self)`
+  - `test_spawn_single_drone` (method, line 449) `def test_spawn_single_drone(self)`
+  - `test_recall_from_memory_after_store` (method, line 457) `def test_recall_from_memory_after_store(self)`
+  - `test_status_contains_expected_fields` (method, line 464) `def test_status_contains_expected_fields(self)`
+  - `test_drone_result_unknown_id` (method, line 472) `def test_drone_result_unknown_id(self)`
+  - `test_forget_returns_int` (method, line 478) `def test_forget_returns_int(self)`
+  - `setup_method` (method, line 493) `def setup_method(self)`
+  - `teardown_method` (method, line 499) `def teardown_method(self)`
+  - `_build_hive_and_patch` (method, line 503) `def _build_hive_and_patch(self)`
+  - `test_mcp_hive_plan_returns_parseable_string` (method, line 525) `def test_mcp_hive_plan_returns_parseable_string(self)`
+  - `test_mcp_hive_status_contains_fields` (method, line 534) `def test_mcp_hive_status_contains_fields(self)`
+  - `test_mcp_hive_recall_no_results` (method, line 544) `def test_mcp_hive_recall_no_results(self)`
+  - `test_mcp_hive_forget_returns_pruned_count` (method, line 551) `def test_mcp_hive_forget_returns_pruned_count(self)`
+  - `test_mcp_hive_spawn_single` (method, line 558) `def test_mcp_hive_spawn_single(self)`
+  - `test_mcp_hive_result_unknown_drone` (method, line 567) `def test_mcp_hive_result_unknown_drone(self)`
+  - `test_mcp_hive_collect_no_ids` (method, line 575) `def test_mcp_hive_collect_no_ids(self)`
+  - `setup_method` (method, line 591) `def setup_method(self)`
+  - `teardown_method` (method, line 595) `def teardown_method(self)`
+  - `_make_store` (method, line 598) `def _make_store(self)`
+  - `_make_state` (method, line 603) `def _make_state(self, status)`
+  - `test_upsert_and_load_all` (method, line 615) `def test_upsert_and_load_all(self)`
+  - `test_upsert_updates_existing` (method, line 624) `def test_upsert_updates_existing(self)`
+  - `test_mark_interrupted_targets_queued_and_running` (method, line 637) `def test_mark_interrupted_targets_queued_and_running(self)`
+  - `test_load_interrupted_returns_only_interrupted` (method, line 652) `def test_load_interrupted_returns_only_interrupted(self)`
+  - `test_delete_older_than_removes_stale` (method, line 665) `def test_delete_older_than_removes_stale(self)`
+  - `test_load_all_empty_db` (method, line 674) `def test_load_all_empty_db(self)`
+  - `setup_method` (method, line 688) `def setup_method(self)`
+  - `teardown_method` (method, line 692) `def teardown_method(self)`
+  - `_make_pool_with_store` (method, line 695) `def _make_pool_with_store(self)`
+  - `test_spawn_persists_initial_state` (method, line 704) `def test_spawn_persists_initial_state(self)`
+  - `test_recover_from_store_marks_interrupted` (method, line 713) `def test_recover_from_store_marks_interrupted(self)`
+  - `test_requeue_interrupted_respawns_drones` (method, line 740) `def test_requeue_interrupted_respawns_drones(self)`
+  - `test_list_all_includes_history` (method, line 759) `def test_list_all_includes_history(self)`
+  - `test_mcp_hive_recover_no_interrupted` (method, line 777) `def test_mcp_hive_recover_no_interrupted(self)`
+  - `_instant_run` (function, line 320) `def _instant_run(self_inner)`
+- Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/hive_mind.py)
 
 ## skills/tests/test_mcp_smoke.py
 - Doc: Smoke test for the MCP server: verify all 131 tools are registered.
@@ -266,7 +266,7 @@
   - `test_mcp_wellknown_symbols` (function, line 47) `def test_mcp_wellknown_symbols(mcp)`
   - `test_list_tools_returns_tools` (function, line 61) `def test_list_tools_returns_tools(mcp)`
   - `main` (function, line 96) `def main()`
-- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_mcp.py)
+- Depends on: [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_mcp.py)
 
 ## skills/tests/test_objectives.py
 - Doc: Tests for lazyown_objective.py — ObjectiveStore and SoulUpdater.
@@ -301,7 +301,7 @@
   - `test_soul_updater_patch_replaces_existing` (method, line 274) `def test_soul_updater_patch_replaces_existing(self, tmp_path)`
   - `test_soul_updater_empty_creds_noop` (method, line 285) `def test_soul_updater_empty_creds_noop(self, tmp_path)`
   - `test_soul_updater_appends_new_section` (method, line 293) `def test_soul_updater_appends_new_section(self, tmp_path)`
-- Depends on: [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_objective.py)
+- Depends on: [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_objective.py)
 
 ## skills/tests/test_parquet_db.py
 - Doc: Tests for lazyown_parquet_db.py — ParquetDB.
@@ -341,4 +341,4 @@
   - `test_stable_id_deterministic` (method, line 402) `def test_stable_id_deterministic(self)`
   - `test_stable_id_different_inputs` (method, line 408) `def test_stable_id_different_inputs(self)`
   - `test_stable_id_length` (method, line 414) `def test_stable_id_length(self)`
-- Depends on: [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_parquet_db.py)
+- Depends on: [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_parquet_db.py)

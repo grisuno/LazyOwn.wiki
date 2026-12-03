@@ -1,6 +1,22 @@
 # Subsystem: commands (page 5 of 5)
 Previous: [KB_commands_p4.md](Agent-KB_commands_p4)
 
+## cli/commands/ux.py
+- Doc: Usability commands: hud, undo, config_diff, cheat, suggest.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `UxCommandSet` (class, line 39) `class UxCommandSet(LazyOwnCommandSet)`
+  - `do_hud` (method, line 46) `def do_hud(self, line)`
+  - `do_undo` (method, line 85) `def do_undo(self, line)`
+  - `do_config_diff` (method, line 115) `def do_config_diff(self, line)`
+  - `do_cheat` (method, line 140) `def do_cheat(self, line)`
+  - `do_toast` (method, line 167) `def do_toast(self, line)`
+  - `do_suggest` (method, line 261) `def do_suggest(self, line)`
+  - `_candidate_commands` (method, line 281) `def _candidate_commands(self)`
+  - `_find_cheat_section` (method, line 298) `def _find_cheat_section(query)`
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/_base.py), [`cli/config_history.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/config_history.py), [`cli/fuzzy_match.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/fuzzy_match.py), [`cli/output_mode.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/output_mode.py), [`cli/session_hud.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/session_hud.py), [`cli/toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/toast_bus.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/config.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/console.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/utils.py)
+
 ## cli/commands/verb_admin.py
 - Doc: Operator administration of the autonomous-loop verb catalog.
 - Layer: utility
@@ -10,7 +26,16 @@ Previous: [KB_commands_p4.md](Agent-KB_commands_p4)
   - `_row_text` (function, line 35) `def _row_text(entry)`
   - `VerbCommandSet` (class, line 45) `class VerbCommandSet(LazyOwnCommandSet)`
   - `do_verb` (method, line 52) `def do_verb(self, line)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/verb_catalog.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/_base.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/verb_catalog.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/utils.py)
+
+## cli/commands/voidbox_gym.py
+- Doc: VoidBox gym CLI command set — Windows-sandbox behavioural triage.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `VoidBoxGymCommandSet` (class, line 17) `class VoidBoxGymCommandSet(LazyOwnCommandSet)`
+  - `do_voidbox` (method, line 24) `def do_voidbox(self, line)`
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/_base.py), [`modules/voidbox_gym.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/voidbox_gym.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/utils.py)
 
 ## cli/commands/winbox_gym.py
 - Doc: WinBox lab CommandSet — VM lifecycle, guest execution and gym matrix.
@@ -39,5 +64,5 @@ Previous: [KB_commands_p4.md](Agent-KB_commands_p4)
   - `_gym_matrix` (method, line 419) `def _gym_matrix(self, action, rest)`
   - `_confirmed` (method, line 502) `def _confirmed(self, rest)`
   - `_lab_notify` (function, line 215) `def _lab_notify(message)`
-- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/_base.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_registry.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
+- Depends on: [`cli/commands/_base.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/_base.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/__init__.py), [`modules/chain_registry.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/chain_registry.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/utils.py)
 

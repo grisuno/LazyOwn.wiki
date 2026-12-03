@@ -18,7 +18,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `image_to_bash` (function, line 30) `def image_to_bash(image_path, image_res)`
   - `list_png_files` (function, line 54) `def list_png_files()`
   - `main` (function, line 64) `def main()`
-- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
+- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/utils.py)
 
 ## bootstrap.sh
 - Doc: LazyOwn bootstrap installer (one-liner entry point).
@@ -67,7 +67,7 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
   - `validate_session` (method, line 70) `def validate_session(self, user_id)`
   - `__init__` (method, line 87) `def __init__(self, config_dict)`
   - `__getitem__` (method, line 92) `def __getitem__(self, key)`
-- Depends on: [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/parsers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py), [`modules/c2_channels/discord.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/c2_channels/discord.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_adapter.py)
+- Depends on: [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/parsers.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyown.py), [`modules/c2_channels/discord.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/c2_channels/discord.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/llm_adapter.py)
 
 ## fast_run_as_r00t.sh
 - Doc: — LazyOwn full-stack orchestrator  Speed-run launcher: brings up every core service in a tmux...
@@ -120,294 +120,295 @@ Pages: [KB_root.md](Agent-KB_root), [KB_root_p2.md](Agent-KB_root_p2)
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `_env_tag` (function, line 217) `def _env_tag()`
-  - `is_insecure_credential` (function, line 229) `def is_insecure_credential(user, pwd)`
-  - `_listen_address` (function, line 277) `def _listen_address()`
-  - `_is_unspecified_bind_literal` (function, line 304) `def _is_unspecified_bind_literal(address)`
-  - `_select_specific_bind_address` (function, line 323) `def _select_specific_bind_address(candidate)`
-  - `_probe_bind` (function, line 356) `def _probe_bind(address, port, sock_type)`
-  - `_resolve_bind_address` (function, line 401) `def _resolve_bind_address(preferred, port, sock_type)`
-  - `_JsonLogFormatter` (class, line 464) `class _JsonLogFormatter(Formatter)`
-  - `ensure_sessions_dir` (function, line 494) `def ensure_sessions_dir()`
-  - `load_routes` (function, line 505) `def load_routes()`
-  - `save_routes` (function, line 515) `def save_routes(routes)`
-  - `validate_route_path` (function, line 529) `def validate_route_path(route_path)`
-  - `validate_template_name` (function, line 542) `def validate_template_name(template_name)`
-  - `is_safe_template_path` (function, line 552) `def is_safe_template_path(template_path, template_name)`
-  - `_sanitize_command_output` (function, line 582) `def _sanitize_command_output(value)`
-  - `is_binary` (function, line 592) `def is_binary(safe_filename)`
-  - `clean_expired_tokens` (function, line 633) `def clean_expired_tokens()`
-  - `clean_json` (function, line 641) `def clean_json(text)`
-  - `_resolve_within` (function, line 652) `def _resolve_within(allowed_base, name)`
-  - `load_yaml_safely` (function, line 667) `def load_yaml_safely(file_path)`
-  - `Handler` (class, line 749) `class Handler(FileSystemEventHandler)`
-  - `get_karma_name` (function, line 776) `def get_karma_name(elo)`
-  - `fromjson` (function, line 793) `def fromjson(value)`
-  - `_safe_listdir` (function, line 797) `def _safe_listdir(path)`
-  - `_atomic_directories` (function, line 812) `def _atomic_directories()`
-  - `run_shell` (function, line 824) `def run_shell()`
-  - `load_banners` (function, line 836) `def load_banners()`
-  - `load_mitre_data` (function, line 856) `def load_mitre_data()`
-  - `load_event_config` (function, line 862) `def load_event_config()`
-  - `load_notifications` (function, line 870) `def load_notifications()`
-  - `implants_check` (function, line 888) `def implants_check()`
-  - `extract_attack_vectors` (function, line 904) `def extract_attack_vectors(nodes, edges)`
-  - `process_bloodhound_zip` (function, line 991) `def process_bloodhound_zip(zip_filepath)`
-  - `start_watching` (function, line 1089) `def start_watching()`
-  - `load_tasks` (function, line 1105) `def load_tasks()`
-  - `create_cves` (function, line 1113) `def create_cves()`
-  - `load_cves` (function, line 1119) `def load_cves()`
-  - `save_cves` (function, line 1127) `def save_cves(cves)`
-  - `create_report` (function, line 1132) `def create_report()`
-  - `save_tasks` (function, line 1138) `def save_tasks(tasks)`
-  - `load_note` (function, line 1143) `def load_note()`
-  - `aumentar_elo` (function, line 1161) `def aumentar_elo(user_id, cantidad)`
-  - `save_note` (function, line 1191) `def save_note(content)`
-  - `escape_js` (function, line 1197) `def escape_js(s)`
-  - `_sanitize_html` (function, line 1222) `def _sanitize_html(raw_html)`
-  - `markdown_to_html` (function, line 1234) `def markdown_to_html(text)`
-  - `to_serializable` (function, line 1242) `def to_serializable(obj)`
-  - `make_serializable` (function, line 1249) `def make_serializable(data)`
-  - `_sanitize_csv_field` (function, line 1259) `def _sanitize_csv_field(value, maxlen)`
-  - `datetime_now_iso` (function, line 1267) `def datetime_now_iso()`
-  - `_beacon_store` (function, line 1272) `def _beacon_store()`
-  - `_beacon_runtime` (function, line 1283) `def _beacon_runtime()`
-  - `_beacon_service` (function, line 1314) `def _beacon_service()`
-  - `_secure_command_queue_path` (function, line 1326) `def _secure_command_queue_path(client_id)`
-  - `_malleable_recon_state_dir` (function, line 1342) `def _malleable_recon_state_dir(client_id)`
-  - `_load_malleable_recon_state` (function, line 1359) `def _load_malleable_recon_state(client_id)`
-  - `_save_malleable_recon_state` (function, line 1371) `def _save_malleable_recon_state(client_id, state)`
-  - `_enqueue_malleable_command` (function, line 1384) `def _enqueue_malleable_command(client_id, command)`
-  - `_append_beacon_record` (function, line 1397) `def _append_beacon_record(record)`
-  - `_read_beacon_records` (function, line 1409) `def _read_beacon_records(client_id)`
-  - `escape_js_string` (function, line 1421) `def escape_js_string(value)`
-  - `_csrf_enabled` (function, line 1433) `def _csrf_enabled()`
-  - `_csrf_cookie_secure` (function, line 1442) `def _csrf_cookie_secure()`
-  - `_basic_authenticated` (function, line 1453) `def _basic_authenticated()`
-  - `aicmd_deepseek` (function, line 1469) `def aicmd_deepseek(cmd)`
-  - `aicmd` (function, line 1585) `def aicmd(cmd)`
-  - `search_database` (function, line 1690) `def search_database(term, data_path)`
-  - `execute_command` (function, line 1745) `def execute_command(command)`
-  - `CustomDNSResolver` (class, line 1774) `class CustomDNSResolver(BaseResolver)`
-  - `_log_dns_bind_failure` (function, line 1840) `def _log_dns_bind_failure(address, error_number)`
-  - `start_dns_server` (function, line 1879) `def start_dns_server()`
-  - `tcp_bridge` (function, line 1919) `def tcp_bridge(local_port, remote_host, remote_port)`
-  - `handle_client` (function, line 1943) `def handle_client(client_socket, remote_host, remote_port)`
-  - `decoy` (function, line 1962) `def decoy()`
-  - `_current_aes_key` (function, line 2011) `def _current_aes_key()`
-  - `encrypt_data` (function, line 2030) `def encrypt_data(data)`
-  - `decrypt_data` (function, line 2039) `def decrypt_data(encrypted_data, is_file)`
-  - `get_discovered_hosts` (function, line 2052) `def get_discovered_hosts()`
-  - `get_local_ip_addresses` (function, line 2102) `def get_local_ip_addresses()`
-  - `sanitize_json` (function, line 2127) `def sanitize_json(data)`
-  - `add_dynamic_data` (function, line 2157) `def add_dynamic_data(data)`
-  - `get_client_ip` (function, line 2179) `def get_client_ip()`
-  - `get_request_details` (function, line 2188) `def get_request_details()`
-  - `save_to_log` (function, line 2223) `def save_to_log(data)`
-  - `is_valid_url` (function, line 2245) `def is_valid_url(url)`
-  - `_token_gate_exempt` (function, line 2397) `def _token_gate_exempt()`
-  - `_set_session_token_cookie` (function, line 2430) `def _set_session_token_cookie(response)`
-  - `issue_session_token` (function, line 2446) `def issue_session_token()`
-  - `_metrics_before_request` (function, line 2477) `def _metrics_before_request()`
-  - `_enforce_https_redirect` (function, line 2483) `def _enforce_https_redirect()`
-  - `_enforce_password_rotation` (function, line 2503) `def _enforce_password_rotation()`
-  - `_mfa_exempt_endpoint` (function, line 2534) `def _mfa_exempt_endpoint(endpoint)`
-  - `_mfa_challenge_pending` (function, line 2541) `def _mfa_challenge_pending()`
-  - `_enforce_mfa_verified` (function, line 2559) `def _enforce_mfa_verified()`
-  - `require_mfa_socket` (function, line 2571) `def require_mfa_socket(f)`
-  - `_add_security_headers` (function, line 2593) `def _add_security_headers(response)`
-  - `_load_or_create_secret_key` (function, line 2605) `def _load_or_create_secret_key()`
-  - `_handle_404` (function, line 2656) `def _handle_404(_error)`
-  - `_handle_405` (function, line 2661) `def _handle_405(_error)`
-  - `_handle_exception` (function, line 2666) `def _handle_exception(error)`
-  - `_init_shell` (function, line 2699) `def _init_shell()`
-  - `__getattr__` (function, line 2726) `def __getattr__(name)`
-  - `_LazyShellProxy` (class, line 2746) `class _LazyShellProxy`
-  - `_persist_bootstrap_password` (function, line 2806) `def _persist_bootstrap_password(prefix, password)`
-  - `_bootstrap_initial_admin` (function, line 2826) `def _bootstrap_initial_admin()`
-  - `_warn_admins_without_mfa` (function, line 2916) `def _warn_admins_without_mfa()`
-  - `User` (class, line 3108) `class User(UserMixin)`
-  - `_get_rbac_user_obj` (function, line 3121) `def _get_rbac_user_obj(flask_user)`
-  - `load_users` (function, line 3131) `def load_users()`
-  - `save_users` (function, line 3141) `def save_users(users)`
-  - `load_data` (function, line 3152) `def load_data()`
-  - `load_user` (function, line 3169) `def load_user(user_id)`
-  - `tojson_filter` (function, line 3184) `def tojson_filter(value)`
-  - `index` (function, line 3191) `def index()`
-  - `_encrypt_command_for` (function, line 3345) `def _encrypt_command_for(client_id, command)`
-  - `send_command` (function, line 3365) `def send_command(client_id)`
-  - `_beacon_signature_guard` (function, line 3381) `def _beacon_signature_guard()`
-  - `receive_result` (function, line 3433) `def receive_result(client_id)`
-  - `send_command_bsb` (function, line 3451) `def send_command_bsb(client_id)`
-  - `receive_result_bsb` (function, line 3472) `def receive_result_bsb(client_id)`
-  - `receive_report_bsb` (function, line 3488) `def receive_report_bsb()`
-  - `_stage_token` (function, line 3524) `def _stage_token()`
-  - `_stage_token_ok` (function, line 3541) `def _stage_token_ok(token)`
-  - `_staged_beacon_candidates` (function, line 3556) `def _staged_beacon_candidates()`
-  - `_build_stage_config_document` (function, line 3578) `def _build_stage_config_document()`
-  - `stage_beacon_fileless` (function, line 3604) `def stage_beacon_fileless()`
-  - `stage_config_fileless` (function, line 3644) `def stage_config_fileless()`
-  - `serve_bof_object` (function, line 3677) `def serve_bof_object(name)`
-  - `issue_command` (function, line 3730) `def issue_command()`
-  - `upload` (function, line 3744) `def upload()`
-  - `download_file` (function, line 3781) `def download_file()`
-  - `serve_file` (function, line 3810) `def serve_file(file_path)`
-  - `_resolve_secure_template_path` (function, line 3845) `def _resolve_secure_template_path(template_name)`
-  - `create_route` (function, line 3912) `def create_route()`
-  - `dynamic_route` (function, line 3981) `def dynamic_route(route_path, data)`
-  - `log` (function, line 4077) `def log(data)`
-  - `favicon` (function, line 4095) `def favicon()`
-  - `palette_view` (function, line 4108) `def palette_view()`
-  - `palette_api` (function, line 4136) `def palette_api()`
-  - `api_data` (function, line 4157) `def api_data()`
-  - `_api_data_inner` (function, line 4180) `def _api_data_inner()`
-  - `create_short_url` (function, line 4325) `def create_short_url()`
-  - `track_interaction` (function, line 4353) `def track_interaction(short_url)`
-  - `update_short_url` (function, line 4378) `def update_short_url(short_url)`
-  - `redirect_to_file` (function, line 4405) `def redirect_to_file(short_url)`
-  - `webserver_report` (function, line 4433) `def webserver_report(filename)`
-  - `download_files` (function, line 4453) `def download_files(filename)`
-  - `view_yaml` (function, line 4505) `def view_yaml()`
-  - `run_command` (function, line 4599) `def run_command()`
-  - `get_output` (function, line 4668) `def get_output()`
-  - `run_shellcode` (function, line 4695) `def run_shellcode()`
-  - `get_results` (function, line 4704) `def get_results()`
-  - `_seal_reverse_shell_password` (function, line 4711) `def _seal_reverse_shell_password(plaintext)`
-  - `_load_reverse_shell_password` (function, line 4725) `def _load_reverse_shell_password(secret_path)`
-  - `_resolve_reverse_shell_password` (function, line 4739) `def _resolve_reverse_shell_password()`
-  - `send_lcommand` (function, line 4802) `def send_lcommand(ip, port)`
-  - `chatbot` (function, line 4835) `def chatbot()`
-  - `vuln` (function, line 4851) `def vuln()`
-  - `taskbot` (function, line 4890) `def taskbot()`
-  - `search` (function, line 4906) `def search()`
-  - `script` (function, line 4922) `def script()`
-  - `redop` (function, line 4938) `def redop()`
-  - `adversary` (function, line 4957) `def adversary()`
-  - `generalbot` (function, line 4973) `def generalbot()`
-  - `csv_to_html` (function, line 4989) `def csv_to_html()`
-  - `search_results` (function, line 5040) `def search_results()`
-  - `graph` (function, line 5088) `def graph()`
-  - `task` (function, line 5097) `def task(task_id)`
-  - `get_tasks` (function, line 5112) `def get_tasks()`
-  - `tasks` (function, line 5122) `def tasks()`
-  - `_normalize_task_title` (function, line 5131) `def _normalize_task_title(title)`
-  - `_group_tasks_for_display` (function, line 5138) `def _group_tasks_for_display(tasks)`
-  - `edit_task` (function, line 5151) `def edit_task(task_id)`
-  - `cves` (function, line 5185) `def cves()`
-  - `cve` (function, line 5211) `def cve(cve_id)`
-  - `edit_cve` (function, line 5226) `def edit_cve(cve_id)`
-  - `edit_notes` (function, line 5260) `def edit_notes()`
-  - `get_notes` (function, line 5278) `def get_notes()`
-  - `view_note` (function, line 5288) `def view_note()`
-  - `push_notification` (function, line 5298) `def push_notification()`
-  - `edit_event` (function, line 5325) `def edit_event(event_name)`
-  - `get_event_config` (function, line 5360) `def get_event_config()`
-  - `get_event_config_view` (function, line 5367) `def get_event_config_view()`
-  - `aicmd_view` (function, line 5402) `def aicmd_view()`
-  - `get_events` (function, line 5427) `def get_events()`
-  - `list_tools` (function, line 5459) `def list_tools()`
-  - `create_tool` (function, line 5469) `def create_tool()`
-  - `view_tool` (function, line 5496) `def view_tool(toolname)`
-  - `update_tool` (function, line 5527) `def update_tool(toolname)`
-  - `delete_tool` (function, line 5575) `def delete_tool(toolname)`
-  - `register` (function, line 5610) `def register()`
-  - `login` (function, line 5669) `def login()`
-  - `mfa_setup` (function, line 5721) `def mfa_setup()`
-  - `mfa_qr` (function, line 5795) `def mfa_qr(username)`
-  - `mfa_verify` (function, line 5817) `def mfa_verify()`
-  - `admin_users` (function, line 5870) `def admin_users()`
-  - `admin_set_role` (function, line 5885) `def admin_set_role(user_id)`
-  - `admin_reset_mfa` (function, line 5907) `def admin_reset_mfa(user_id)`
-  - `admin_delete_user` (function, line 5919) `def admin_delete_user(user_id)`
-  - `admin_tenants` (function, line 5937) `def admin_tenants()`
-  - `admin_create_tenant` (function, line 5958) `def admin_create_tenant()`
-  - `admin_switch_tenant` (function, line 5978) `def admin_switch_tenant(tenant_id)`
-  - `profile` (function, line 5993) `def profile()`
-  - `logout` (function, line 6017) `def logout()`
-  - `change_password` (function, line 6037) `def change_password()`
-  - `aumentar_elo_route` (function, line 6103) `def aumentar_elo_route(user_id)`
-  - `banners` (function, line 6119) `def banners()`
-  - `mitre` (function, line 6155) `def mitre()`
-  - `get_connected_clients` (function, line 6200) `def get_connected_clients()`
-  - `lazybot` (function, line 6211) `def lazybot()`
-  - `compliance_dashboard` (function, line 6228) `def compliance_dashboard()`
-  - `compliance_report` (function, line 6250) `def compliance_report()`
-  - `compliance_add_evidence` (function, line 6280) `def compliance_add_evidence()`
-  - `compliance_verify_evidence` (function, line 6316) `def compliance_verify_evidence()`
-  - `compliance_export` (function, line 6330) `def compliance_export(format)`
-  - `lazyreport` (function, line 6360) `def lazyreport()`
-  - `teamserver` (function, line 6379) `def teamserver()`
-  - `report` (function, line 6408) `def report()`
-  - `lazyreport_view` (function, line 6415) `def lazyreport_view()`
-  - `killchain_view` (function, line 6421) `def killchain_view()`
-  - `api_killchain` (function, line 6451) `def api_killchain()`
-  - `api_beacon_results` (function, line 6482) `def api_beacon_results(client_id)`
-  - `_detect_beacon_type` (function, line 6501) `def _detect_beacon_type(safe_id, platform)`
-  - `_beacon_capabilities` (function, line 6518) `def _beacon_capabilities(beacon_type)`
-  - `_beacon_menu_bofs` (function, line 6534) `def _beacon_menu_bofs(capabilities)`
-  - `_beacon_menu_playbooks` (function, line 6550) `def _beacon_menu_playbooks()`
-  - `api_beacon_menu` (function, line 6566) `def api_beacon_menu(client_id)`
-  - `_render_enhanced_report` (function, line 6603) `def _render_enhanced_report()`
-  - `_load_surface_intel` (function, line 6623) `def _load_surface_intel()`
-  - `_render_legacy_report` (function, line 6709) `def _render_legacy_report()`
-  - `connect` (function, line 6784) `def connect()`
-  - `listener` (function, line 6790) `def listener()`
-  - `start_reverse_shell` (function, line 6808) `def start_reverse_shell()`
-  - `_run_reverse_shell_listener` (function, line 6813) `def _run_reverse_shell_listener()`
-  - `start_bridge` (function, line 6862) `def start_bridge()`
-  - `page_not_found` (function, line 6879) `def page_not_found(e)`
-  - `internal_server_error` (function, line 6887) `def internal_server_error(e)`
-  - `get_config` (function, line 6896) `def get_config()`
-  - `capture_image` (function, line 6915) `def capture_image()`
-  - `capture_audio` (function, line 6941) `def capture_audio()`
-  - `surface` (function, line 6959) `def surface()`
-  - `surface_live` (function, line 6965) `def surface_live()`
-  - `api_surface_live` (function, line 6980) `def api_surface_live()`
-  - `intel_view` (function, line 7002) `def intel_view()`
-  - `intel_bundle_view` (function, line 7021) `def intel_bundle_view()`
-  - `attack3d_view` (function, line 7036) `def attack3d_view()`
-  - `attack_bundle_view` (function, line 7055) `def attack_bundle_view()`
-  - `api_intel_graph` (function, line 7070) `def api_intel_graph()`
-  - `broadcast_view` (function, line 7126) `def broadcast_view()`
-  - `api_loop_broadcast_stream` (function, line 7140) `def api_loop_broadcast_stream()`
-  - `api_loop_broadcast` (function, line 7198) `def api_loop_broadcast()`
-  - `api_guard_audit` (function, line 7241) `def api_guard_audit()`
-  - `api_chain_approvals` (function, line 7287) `def api_chain_approvals()`
-  - `api_chain_approvals_decide` (function, line 7315) `def api_chain_approvals_decide(request_id)`
-  - `api_loop_graph` (function, line 7356) `def api_loop_graph()`
-  - `api_lazy_mentions` (function, line 7387) `def api_lazy_mentions()`
-  - `api_intel_bundle` (function, line 7423) `def api_intel_bundle()`
-  - `api_attack_graph` (function, line 7456) `def api_attack_graph()`
-  - `api_attack_bundle` (function, line 7508) `def api_attack_bundle()`
-  - `get_data` (function, line 7538) `def get_data()`
-  - `upload_zip_file` (function, line 7549) `def upload_zip_file()`
-  - `lazyphishingai` (function, line 7607) `def lazyphishingai()`
-  - `_is_local_request` (function, line 7622) `def _is_local_request()`
-  - `health_check` (function, line 7632) `def health_check()`
-  - `metrics_exposition` (function, line 7675) `def metrics_exposition()`
-  - `api_dashboard` (function, line 7697) `def api_dashboard()`
-  - `run_operator_shell` (function, line 7896) `def run_operator_shell()`
-  - `format` (method, line 467) `def format(self, record)`
-  - `on_any_event` (method, line 751) `def on_any_event(event)`
-  - `resolve` (method, line 1775) `def resolve(self, request, handler)`
-  - `get_safe_file_path` (function, line 2253) `def get_safe_file_path(user_path)`
-  - `decorated` (function, line 2579) `def decorated()`
-  - `_target` (method, line 2754) `def _target(self)`
-  - `__getattr__` (method, line 2758) `def __getattr__(self, name)`
-  - `__setattr__` (method, line 2762) `def __setattr__(self, name, value)`
-  - `_generate_strong_credentials` (function, line 3032) `def _generate_strong_credentials()`
-  - `__init__` (method, line 3109) `def __init__(self, user_data)`
-  - `sanitize_input` (function, line 3988) `def sanitize_input(input_str)`
-  - `is_valid_route_path` (function, line 3998) `def is_valid_route_path(route_path)`
-  - `is_valid_data` (function, line 4005) `def is_valid_data(data)`
-  - `is_valid_template_name` (function, line 4015) `def is_valid_template_name(template_name)`
-  - `_complete_mfa_login` (function, line 5836) `def _complete_mfa_login()`
-  - `_events` (function, line 7173) `def _events()`
-  - `_probe_database` (function, line 7645) `def _probe_database()`
-  - `_probe_daemon` (function, line 7653) `def _probe_daemon()`
-  - `_loops_guard` (function, line 7769) `def _loops_guard(view, needs_csrf)`
-  - `_on_terminate` (function, line 7884) `def _on_terminate(signum, _frame)`
-- Depends on: [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/auto_crypto.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/palette_command.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/config.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/console.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/hardening.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/parsers.py), [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/secrets.py), [`core/session_secrets.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/session_secrets.py), [`lazyc2/beacons/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/beacons/__init__.py), [`lazyc2/beacons/service.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/beacons/service.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/__init__.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/extensions/users.py), [`lazyc2/phishing/campaigns.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/phishing/campaigns.py), [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/phishing/paths.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/phishing/short_urls_store.py), [`lazyc2/security/auth.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/auth.py), [`lazyc2/security/cli_credentials.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/cli_credentials.py), [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/command_allowlist.py), [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/constants.py), [`lazyc2/security/cors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/cors.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/csrf.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/csrf_flow.py), [`lazyc2/security/health.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/health.py), [`lazyc2/security/html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/html_sanitizer.py), [`lazyc2/security/https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/https_redirect.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/services.py), [`lazyc2/security/token_gate.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/token_gate.py), [`lazyc2/security/trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/trusted_proxy.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/security/validators.py), [`lazyc2/terminal/glue.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/terminal/glue.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/attack_surface3d.py), [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/backdoor/server.c), [`modules/beacon_kinds.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/beacon_kinds.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/bof_delivery.py), [`modules/bsb_compat.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/bsb_compat.py), [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/c2_surfaces.py), [`modules/chain_approval.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_approval.py), [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/collab_bp.py), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/colors.py), [`modules/compliance.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/compliance.py), [`modules/dashboard_bp.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/dashboard_bp.py), [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/event_bus.py), [`modules/event_consumers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/event_consumers.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/intel_fusion.py), [`modules/kill_chain_viz.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/kill_chain_viz.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/killchain.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_mentions.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_rbac.py), [`modules/listener_manager.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/listener_manager.py), [`modules/live_surface.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/live_surface.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_adapter.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/logging_config.py), [`modules/loop_manager.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/loop_manager.py), [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/metrics.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/orchestrator_config.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/security_sanitizers.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/world_model.py), [`skills/daemon_health.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/daemon_health.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
+  - `_env_tag` (function, line 218) `def _env_tag()`
+  - `is_insecure_credential` (function, line 230) `def is_insecure_credential(user, pwd)`
+  - `_listen_address` (function, line 278) `def _listen_address()`
+  - `_is_unspecified_bind_literal` (function, line 305) `def _is_unspecified_bind_literal(address)`
+  - `_select_specific_bind_address` (function, line 324) `def _select_specific_bind_address(candidate)`
+  - `_probe_bind` (function, line 357) `def _probe_bind(address, port, sock_type)`
+  - `_resolve_bind_address` (function, line 402) `def _resolve_bind_address(preferred, port, sock_type)`
+  - `_JsonLogFormatter` (class, line 465) `class _JsonLogFormatter(Formatter)`
+  - `ensure_sessions_dir` (function, line 495) `def ensure_sessions_dir()`
+  - `load_routes` (function, line 506) `def load_routes()`
+  - `save_routes` (function, line 516) `def save_routes(routes)`
+  - `validate_route_path` (function, line 530) `def validate_route_path(route_path)`
+  - `validate_template_name` (function, line 543) `def validate_template_name(template_name)`
+  - `is_safe_template_path` (function, line 553) `def is_safe_template_path(template_path, template_name)`
+  - `_sanitize_command_output` (function, line 583) `def _sanitize_command_output(value)`
+  - `is_binary` (function, line 593) `def is_binary(safe_filename)`
+  - `clean_expired_tokens` (function, line 634) `def clean_expired_tokens()`
+  - `clean_json` (function, line 642) `def clean_json(text)`
+  - `_resolve_within` (function, line 653) `def _resolve_within(allowed_base, name)`
+  - `load_yaml_safely` (function, line 668) `def load_yaml_safely(file_path)`
+  - `Handler` (class, line 750) `class Handler(FileSystemEventHandler)`
+  - `get_karma_name` (function, line 777) `def get_karma_name(elo)`
+  - `fromjson` (function, line 794) `def fromjson(value)`
+  - `_safe_listdir` (function, line 798) `def _safe_listdir(path)`
+  - `_atomic_directories` (function, line 813) `def _atomic_directories()`
+  - `run_shell` (function, line 825) `def run_shell()`
+  - `load_banners` (function, line 837) `def load_banners()`
+  - `load_mitre_data` (function, line 857) `def load_mitre_data()`
+  - `load_event_config` (function, line 863) `def load_event_config()`
+  - `load_notifications` (function, line 871) `def load_notifications()`
+  - `implants_check` (function, line 889) `def implants_check()`
+  - `extract_attack_vectors` (function, line 905) `def extract_attack_vectors(nodes, edges)`
+  - `process_bloodhound_zip` (function, line 910) `def process_bloodhound_zip(zip_filepath)`
+  - `start_watching` (function, line 915) `def start_watching()`
+  - `load_tasks` (function, line 931) `def load_tasks()`
+  - `create_cves` (function, line 939) `def create_cves()`
+  - `load_cves` (function, line 945) `def load_cves()`
+  - `save_cves` (function, line 953) `def save_cves(cves)`
+  - `create_report` (function, line 958) `def create_report()`
+  - `save_tasks` (function, line 964) `def save_tasks(tasks)`
+  - `load_note` (function, line 969) `def load_note()`
+  - `aumentar_elo` (function, line 987) `def aumentar_elo(user_id, cantidad)`
+  - `save_note` (function, line 1017) `def save_note(content)`
+  - `escape_js` (function, line 1023) `def escape_js(s)`
+  - `_sanitize_html` (function, line 1048) `def _sanitize_html(raw_html)`
+  - `markdown_to_html` (function, line 1060) `def markdown_to_html(text)`
+  - `to_serializable` (function, line 1068) `def to_serializable(obj)`
+  - `make_serializable` (function, line 1075) `def make_serializable(data)`
+  - `_sanitize_csv_field` (function, line 1085) `def _sanitize_csv_field(value, maxlen)`
+  - `datetime_now_iso` (function, line 1093) `def datetime_now_iso()`
+  - `_beacon_store` (function, line 1098) `def _beacon_store()`
+  - `_beacon_runtime` (function, line 1109) `def _beacon_runtime()`
+  - `_beacon_service` (function, line 1140) `def _beacon_service()`
+  - `_secure_command_queue_path` (function, line 1152) `def _secure_command_queue_path(client_id)`
+  - `_malleable_recon_state_dir` (function, line 1168) `def _malleable_recon_state_dir(client_id)`
+  - `_load_malleable_recon_state` (function, line 1185) `def _load_malleable_recon_state(client_id)`
+  - `_save_malleable_recon_state` (function, line 1197) `def _save_malleable_recon_state(client_id, state)`
+  - `_enqueue_malleable_command` (function, line 1210) `def _enqueue_malleable_command(client_id, command)`
+  - `_append_beacon_record` (function, line 1223) `def _append_beacon_record(record)`
+  - `_read_beacon_records` (function, line 1235) `def _read_beacon_records(client_id)`
+  - `escape_js_string` (function, line 1247) `def escape_js_string(value)`
+  - `_csrf_enabled` (function, line 1259) `def _csrf_enabled()`
+  - `_csrf_cookie_secure` (function, line 1268) `def _csrf_cookie_secure()`
+  - `_basic_authenticated` (function, line 1279) `def _basic_authenticated()`
+  - `aicmd_deepseek` (function, line 1295) `def aicmd_deepseek(cmd)`
+  - `aicmd` (function, line 1411) `def aicmd(cmd)`
+  - `search_database` (function, line 1516) `def search_database(term, data_path)`
+  - `execute_command` (function, line 1571) `def execute_command(command)`
+  - `CustomDNSResolver` (class, line 1600) `class CustomDNSResolver(BaseResolver)`
+  - `_log_dns_bind_failure` (function, line 1666) `def _log_dns_bind_failure(address, error_number)`
+  - `start_dns_server` (function, line 1705) `def start_dns_server()`
+  - `tcp_bridge` (function, line 1745) `def tcp_bridge(local_port, remote_host, remote_port)`
+  - `handle_client` (function, line 1769) `def handle_client(client_socket, remote_host, remote_port)`
+  - `decoy` (function, line 1788) `def decoy()`
+  - `_current_aes_key` (function, line 1803) `def _current_aes_key()`
+  - `encrypt_data` (function, line 1822) `def encrypt_data(data)`
+  - `decrypt_data` (function, line 1831) `def decrypt_data(encrypted_data, is_file)`
+  - `get_discovered_hosts` (function, line 1844) `def get_discovered_hosts()`
+  - `get_local_ip_addresses` (function, line 1891) `def get_local_ip_addresses()`
+  - `sanitize_json` (function, line 1916) `def sanitize_json(data)`
+  - `add_dynamic_data` (function, line 1946) `def add_dynamic_data(data)`
+  - `get_client_ip` (function, line 1968) `def get_client_ip()`
+  - `get_request_details` (function, line 1977) `def get_request_details()`
+  - `save_to_log` (function, line 2012) `def save_to_log(data)`
+  - `is_valid_url` (function, line 2034) `def is_valid_url(url)`
+  - `_token_gate_exempt` (function, line 2186) `def _token_gate_exempt()`
+  - `_set_session_token_cookie` (function, line 2215) `def _set_session_token_cookie(response)`
+  - `issue_session_token` (function, line 2231) `def issue_session_token()`
+  - `_metrics_before_request` (function, line 2262) `def _metrics_before_request()`
+  - `_enforce_https_redirect` (function, line 2268) `def _enforce_https_redirect()`
+  - `_enforce_password_rotation` (function, line 2288) `def _enforce_password_rotation()`
+  - `_mfa_exempt_endpoint` (function, line 2319) `def _mfa_exempt_endpoint(endpoint)`
+  - `_mfa_challenge_pending` (function, line 2326) `def _mfa_challenge_pending()`
+  - `_enforce_mfa_verified` (function, line 2344) `def _enforce_mfa_verified()`
+  - `require_mfa_socket` (function, line 2356) `def require_mfa_socket(f)`
+  - `_add_security_headers` (function, line 2378) `def _add_security_headers(response)`
+  - `_load_or_create_secret_key` (function, line 2390) `def _load_or_create_secret_key()`
+  - `_handle_404` (function, line 2447) `def _handle_404(_error)`
+  - `_handle_405` (function, line 2452) `def _handle_405(_error)`
+  - `_handle_exception` (function, line 2457) `def _handle_exception(error)`
+  - `_init_shell` (function, line 2490) `def _init_shell()`
+  - `__getattr__` (function, line 2517) `def __getattr__(name)`
+  - `_LazyShellProxy` (class, line 2537) `class _LazyShellProxy`
+  - `_listener_masquerade_options` (function, line 2591) `def _listener_masquerade_options(wants_tls)`
+  - `_persist_bootstrap_password` (function, line 2611) `def _persist_bootstrap_password(prefix, password)`
+  - `_bootstrap_initial_admin` (function, line 2631) `def _bootstrap_initial_admin()`
+  - `_warn_admins_without_mfa` (function, line 2721) `def _warn_admins_without_mfa()`
+  - `User` (class, line 2923) `class User(UserMixin)`
+  - `_get_rbac_user_obj` (function, line 2936) `def _get_rbac_user_obj(flask_user)`
+  - `load_users` (function, line 2946) `def load_users()`
+  - `save_users` (function, line 2956) `def save_users(users)`
+  - `load_data` (function, line 2967) `def load_data()`
+  - `load_user` (function, line 2984) `def load_user(user_id)`
+  - `tojson_filter` (function, line 2999) `def tojson_filter(value)`
+  - `index` (function, line 3006) `def index()`
+  - `_encrypt_command_for` (function, line 3160) `def _encrypt_command_for(client_id, command)`
+  - `send_command` (function, line 3180) `def send_command(client_id)`
+  - `_beacon_signature_guard` (function, line 3196) `def _beacon_signature_guard()`
+  - `_current_rat_key` (function, line 3237) `def _current_rat_key()`
+  - `_sign_beacon_response` (function, line 3262) `def _sign_beacon_response(response)`
+  - `_operator_gate` (function, line 3296) `def _operator_gate()`
+  - `receive_result` (function, line 3327) `def receive_result(client_id)`
+  - `send_command_bsb` (function, line 3345) `def send_command_bsb(client_id)`
+  - `receive_result_bsb` (function, line 3366) `def receive_result_bsb(client_id)`
+  - `receive_report_bsb` (function, line 3382) `def receive_report_bsb()`
+  - `_stage_token` (function, line 3418) `def _stage_token()`
+  - `_stage_token_ok` (function, line 3435) `def _stage_token_ok(token)`
+  - `_staged_beacon_candidates` (function, line 3450) `def _staged_beacon_candidates()`
+  - `_build_stage_config_document` (function, line 3472) `def _build_stage_config_document()`
+  - `stage_beacon_fileless` (function, line 3498) `def stage_beacon_fileless()`
+  - `stage_config_fileless` (function, line 3538) `def stage_config_fileless()`
+  - `serve_bof_object` (function, line 3571) `def serve_bof_object(name)`
+  - `issue_command` (function, line 3624) `def issue_command()`
+  - `upload` (function, line 3638) `def upload()`
+  - `download_file` (function, line 3685) `def download_file()`
+  - `serve_file` (function, line 3723) `def serve_file(file_path)`
+  - `_resolve_secure_template_path` (function, line 3758) `def _resolve_secure_template_path(template_name)`
+  - `create_route` (function, line 3825) `def create_route()`
+  - `dynamic_route` (function, line 3894) `def dynamic_route(route_path, data)`
+  - `log` (function, line 3990) `def log(data)`
+  - `favicon` (function, line 4008) `def favicon()`
+  - `palette_view` (function, line 4021) `def palette_view()`
+  - `palette_api` (function, line 4049) `def palette_api()`
+  - `api_data` (function, line 4070) `def api_data()`
+  - `_api_data_inner` (function, line 4093) `def _api_data_inner()`
+  - `create_short_url` (function, line 4238) `def create_short_url()`
+  - `track_interaction` (function, line 4266) `def track_interaction(short_url)`
+  - `update_short_url` (function, line 4291) `def update_short_url(short_url)`
+  - `redirect_to_file` (function, line 4318) `def redirect_to_file(short_url)`
+  - `webserver_report` (function, line 4346) `def webserver_report(filename)`
+  - `download_files` (function, line 4366) `def download_files(filename)`
+  - `view_yaml` (function, line 4418) `def view_yaml()`
+  - `run_command` (function, line 4512) `def run_command()`
+  - `get_output` (function, line 4581) `def get_output()`
+  - `run_shellcode` (function, line 4608) `def run_shellcode()`
+  - `get_results` (function, line 4617) `def get_results()`
+  - `_seal_reverse_shell_password` (function, line 4624) `def _seal_reverse_shell_password(plaintext)`
+  - `_load_reverse_shell_password` (function, line 4638) `def _load_reverse_shell_password(secret_path)`
+  - `_resolve_reverse_shell_password` (function, line 4652) `def _resolve_reverse_shell_password()`
+  - `send_lcommand` (function, line 4715) `def send_lcommand(ip, port)`
+  - `chatbot` (function, line 4748) `def chatbot()`
+  - `vuln` (function, line 4764) `def vuln()`
+  - `taskbot` (function, line 4803) `def taskbot()`
+  - `search` (function, line 4819) `def search()`
+  - `script` (function, line 4835) `def script()`
+  - `redop` (function, line 4851) `def redop()`
+  - `adversary` (function, line 4870) `def adversary()`
+  - `generalbot` (function, line 4886) `def generalbot()`
+  - `csv_to_html` (function, line 4902) `def csv_to_html()`
+  - `search_results` (function, line 4953) `def search_results()`
+  - `graph` (function, line 5001) `def graph()`
+  - `task` (function, line 5010) `def task(task_id)`
+  - `get_tasks` (function, line 5025) `def get_tasks()`
+  - `tasks` (function, line 5035) `def tasks()`
+  - `_normalize_task_title` (function, line 5044) `def _normalize_task_title(title)`
+  - `_group_tasks_for_display` (function, line 5051) `def _group_tasks_for_display(tasks)`
+  - `edit_task` (function, line 5064) `def edit_task(task_id)`
+  - `cves` (function, line 5098) `def cves()`
+  - `cve` (function, line 5124) `def cve(cve_id)`
+  - `edit_cve` (function, line 5139) `def edit_cve(cve_id)`
+  - `edit_notes` (function, line 5173) `def edit_notes()`
+  - `get_notes` (function, line 5191) `def get_notes()`
+  - `view_note` (function, line 5201) `def view_note()`
+  - `push_notification` (function, line 5211) `def push_notification()`
+  - `edit_event` (function, line 5238) `def edit_event(event_name)`
+  - `get_event_config` (function, line 5273) `def get_event_config()`
+  - `get_event_config_view` (function, line 5280) `def get_event_config_view()`
+  - `aicmd_view` (function, line 5315) `def aicmd_view()`
+  - `get_events` (function, line 5340) `def get_events()`
+  - `list_tools` (function, line 5372) `def list_tools()`
+  - `create_tool` (function, line 5382) `def create_tool()`
+  - `view_tool` (function, line 5409) `def view_tool(toolname)`
+  - `update_tool` (function, line 5440) `def update_tool(toolname)`
+  - `delete_tool` (function, line 5488) `def delete_tool(toolname)`
+  - `register` (function, line 5523) `def register()`
+  - `login` (function, line 5582) `def login()`
+  - `mfa_setup` (function, line 5634) `def mfa_setup()`
+  - `mfa_qr` (function, line 5708) `def mfa_qr(username)`
+  - `mfa_verify` (function, line 5730) `def mfa_verify()`
+  - `admin_users` (function, line 5783) `def admin_users()`
+  - `admin_set_role` (function, line 5798) `def admin_set_role(user_id)`
+  - `admin_reset_mfa` (function, line 5820) `def admin_reset_mfa(user_id)`
+  - `admin_delete_user` (function, line 5832) `def admin_delete_user(user_id)`
+  - `admin_tenants` (function, line 5850) `def admin_tenants()`
+  - `admin_create_tenant` (function, line 5871) `def admin_create_tenant()`
+  - `admin_switch_tenant` (function, line 5891) `def admin_switch_tenant(tenant_id)`
+  - `profile` (function, line 5906) `def profile()`
+  - `logout` (function, line 5930) `def logout()`
+  - `change_password` (function, line 5950) `def change_password()`
+  - `aumentar_elo_route` (function, line 6016) `def aumentar_elo_route(user_id)`
+  - `banners` (function, line 6032) `def banners()`
+  - `mitre` (function, line 6068) `def mitre()`
+  - `get_connected_clients` (function, line 6113) `def get_connected_clients()`
+  - `lazybot` (function, line 6124) `def lazybot()`
+  - `lazyreport` (function, line 6140) `def lazyreport()`
+  - `teamserver` (function, line 6159) `def teamserver()`
+  - `report` (function, line 6188) `def report()`
+  - `lazyreport_view` (function, line 6195) `def lazyreport_view()`
+  - `killchain_view` (function, line 6201) `def killchain_view()`
+  - `api_killchain` (function, line 6231) `def api_killchain()`
+  - `api_beacon_results` (function, line 6262) `def api_beacon_results(client_id)`
+  - `_detect_beacon_type` (function, line 6281) `def _detect_beacon_type(safe_id, platform)`
+  - `_beacon_capabilities` (function, line 6298) `def _beacon_capabilities(beacon_type)`
+  - `_beacon_menu_bofs` (function, line 6314) `def _beacon_menu_bofs(capabilities)`
+  - `_beacon_menu_playbooks` (function, line 6330) `def _beacon_menu_playbooks()`
+  - `api_beacon_menu` (function, line 6346) `def api_beacon_menu(client_id)`
+  - `_render_enhanced_report` (function, line 6383) `def _render_enhanced_report()`
+  - `_load_surface_intel` (function, line 6403) `def _load_surface_intel()`
+  - `_render_legacy_report` (function, line 6489) `def _render_legacy_report()`
+  - `connect` (function, line 6564) `def connect()`
+  - `listener` (function, line 6570) `def listener()`
+  - `start_reverse_shell` (function, line 6588) `def start_reverse_shell()`
+  - `_run_reverse_shell_listener` (function, line 6593) `def _run_reverse_shell_listener()`
+  - `start_bridge` (function, line 6642) `def start_bridge()`
+  - `page_not_found` (function, line 6659) `def page_not_found(e)`
+  - `internal_server_error` (function, line 6667) `def internal_server_error(e)`
+  - `get_config` (function, line 6676) `def get_config()`
+  - `capture_image` (function, line 6695) `def capture_image()`
+  - `capture_audio` (function, line 6721) `def capture_audio()`
+  - `surface` (function, line 6739) `def surface()`
+  - `surface_live` (function, line 6745) `def surface_live()`
+  - `api_surface_live` (function, line 6760) `def api_surface_live()`
+  - `intel_view` (function, line 6782) `def intel_view()`
+  - `intel_bundle_view` (function, line 6801) `def intel_bundle_view()`
+  - `attack3d_view` (function, line 6816) `def attack3d_view()`
+  - `attack_bundle_view` (function, line 6835) `def attack_bundle_view()`
+  - `api_intel_graph` (function, line 6850) `def api_intel_graph()`
+  - `broadcast_view` (function, line 6906) `def broadcast_view()`
+  - `api_loop_broadcast_stream` (function, line 6920) `def api_loop_broadcast_stream()`
+  - `api_loop_broadcast` (function, line 6978) `def api_loop_broadcast()`
+  - `api_guard_audit` (function, line 7021) `def api_guard_audit()`
+  - `api_chain_approvals` (function, line 7067) `def api_chain_approvals()`
+  - `api_chain_approvals_decide` (function, line 7095) `def api_chain_approvals_decide(request_id)`
+  - `api_loop_graph` (function, line 7136) `def api_loop_graph()`
+  - `api_lazy_mentions` (function, line 7167) `def api_lazy_mentions()`
+  - `api_intel_bundle` (function, line 7203) `def api_intel_bundle()`
+  - `api_attack_graph` (function, line 7236) `def api_attack_graph()`
+  - `api_attack_bundle` (function, line 7288) `def api_attack_bundle()`
+  - `world3d_view` (function, line 7318) `def world3d_view()`
+  - `api_world_graph` (function, line 7337) `def api_world_graph()`
+  - `get_data` (function, line 7382) `def get_data()`
+  - `upload_zip_file` (function, line 7393) `def upload_zip_file()`
+  - `lazyphishingai` (function, line 7461) `def lazyphishingai()`
+  - `_is_local_request` (function, line 7476) `def _is_local_request()`
+  - `health_check` (function, line 7486) `def health_check()`
+  - `metrics_exposition` (function, line 7529) `def metrics_exposition()`
+  - `api_dashboard` (function, line 7551) `def api_dashboard()`
+  - `run_operator_shell` (function, line 7750) `def run_operator_shell()`
+  - `format` (method, line 468) `def format(self, record)`
+  - `on_any_event` (method, line 752) `def on_any_event(event)`
+  - `resolve` (method, line 1601) `def resolve(self, request, handler)`
+  - `get_safe_file_path` (function, line 2042) `def get_safe_file_path(user_path)`
+  - `decorated` (function, line 2364) `def decorated()`
+  - `_target` (method, line 2545) `def _target(self)`
+  - `__getattr__` (method, line 2549) `def __getattr__(self, name)`
+  - `__setattr__` (method, line 2553) `def __setattr__(self, name, value)`
+  - `_generate_strong_credentials` (function, line 2847) `def _generate_strong_credentials()`
+  - `__init__` (method, line 2924) `def __init__(self, user_data)`
+  - `sanitize_input` (function, line 3901) `def sanitize_input(input_str)`
+  - `is_valid_route_path` (function, line 3911) `def is_valid_route_path(route_path)`
+  - `is_valid_data` (function, line 3918) `def is_valid_data(data)`
+  - `is_valid_template_name` (function, line 3928) `def is_valid_template_name(template_name)`
+  - `_complete_mfa_login` (function, line 5749) `def _complete_mfa_login()`
+  - `_events` (function, line 6953) `def _events()`
+  - `_probe_database` (function, line 7499) `def _probe_database()`
+  - `_probe_daemon` (function, line 7507) `def _probe_daemon()`
+  - `_loops_guard` (function, line 7623) `def _loops_guard(view, needs_csrf)`
+  - `_on_terminate` (function, line 7738) `def _on_terminate(signum, _frame)`
+- Depends on: [`cli/auto_crypto.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/auto_crypto.py), [`cli/palette.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/palette.py), [`cli/palette_command.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/palette_command.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/config.py), [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/console.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/hardening.py), [`core/parsers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/parsers.py), [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/secrets.py), [`core/session_secrets.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/session_secrets.py), [`lazyc2/beacons/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/beacons/__init__.py), [`lazyc2/beacons/service.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/beacons/service.py), [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/__init__.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/extensions/decoy.py), [`lazyc2/extensions/masquerade.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/extensions/masquerade.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/extensions/users.py), [`lazyc2/phishing/campaigns.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/phishing/campaigns.py), [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/phishing/paths.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/phishing/short_urls_store.py), [`lazyc2/security/auth.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/auth.py), [`lazyc2/security/cli_credentials.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/cli_credentials.py), [`lazyc2/security/command_allowlist.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/command_allowlist.py), [`lazyc2/security/constants.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/constants.py), [`lazyc2/security/cors.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/cors.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/csrf.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/csrf_flow.py), [`lazyc2/security/health.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/health.py), [`lazyc2/security/html_sanitizer.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/html_sanitizer.py), [`lazyc2/security/https_redirect.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/https_redirect.py), [`lazyc2/security/services.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/services.py), [`lazyc2/security/token_gate.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/token_gate.py), [`lazyc2/security/trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/trusted_proxy.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/validators.py), [`lazyc2/terminal/glue.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/terminal/glue.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyown.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/__init__.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/attack_surface3d.py), [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/backdoor/server.c), [`modules/beacon_kinds.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/beacon_kinds.py), [`modules/bloodhound_ingest.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/bloodhound_ingest.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/bof_delivery.py), [`modules/bsb_compat.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/bsb_compat.py), [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/c2_surfaces.py), [`modules/chain_approval.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/chain_approval.py), [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/collab_bp.py), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/colors.py), [`modules/dashboard_bp.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/dashboard_bp.py), [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/event_bus.py), [`modules/event_consumers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/event_consumers.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/intel_fusion.py), [`modules/kill_chain_viz.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/kill_chain_viz.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/killchain.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/lazy_loop.py), [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/lazy_mentions.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/lazy_rbac.py), [`modules/listener_manager.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/listener_manager.py), [`modules/live_surface.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/live_surface.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/llm_adapter.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/logging_config.py), [`modules/loop_manager.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/loop_manager.py), [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/metrics.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/security_sanitizers.py), [`modules/world_graph.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/world_graph.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/world_model.py), [`skills/daemon_health.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/daemon_health.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/utils.py)
 
 
 Next: [KB_root_p2.md](Agent-KB_root_p2)

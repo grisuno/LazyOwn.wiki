@@ -4,7 +4,7 @@
 - Doc: Entry point: python3 -m poc_tui
 - Layer: utility
 - Language: py
-- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/poc_tui/app.py)
+- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/poc_tui/app.py)
 
 ## poc_tui/app.py
 - Doc: LazyOwn TUI Shell — Proof of Concept.  cmd2 as backend, Textual as frontend.
@@ -58,8 +58,8 @@
   - `_tab_complete` (method, line 605) `def _tab_complete(self, inp)`
   - `_init_backend` (function, line 429) `def _init_backend()`
   - `_work` (function, line 510) `def _work()`
-- Depends on: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/containers.py), [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/text.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py)
-- Imported by: [`poc_tui/__main__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/poc_tui/__main__.py), [`poc_tui/test_app.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/poc_tui/test_app.py)
+- Depends on: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/containers.py), [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/text.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyown.py)
+- Imported by: [`poc_tui/__main__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/poc_tui/__main__.py), [`poc_tui/test_app.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/poc_tui/test_app.py)
 
 ## poc_tui/config.py
 - Doc: Payload.json configuration manager for the TUI shell.
@@ -77,36 +77,35 @@
   - `__getitem__` (method, line 47) `def __getitem__(self, key)`
   - `__setitem__` (method, line 50) `def __setitem__(self, key, value)`
   - `__contains__` (method, line 53) `def __contains__(self, key)`
-- Imported by: [`poc_tui/plugin_loader.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/poc_tui/plugin_loader.py)
+- Imported by: [`poc_tui/plugin_loader.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/poc_tui/plugin_loader.py)
 
 ## poc_tui/plugin_loader.py
 - Doc: Unified plugin loader — YAML addons, Lua plugins, and .tool files.
 - Layer: infrastructure
 - Language: py
 - Symbols:
-  - `PluginSpec` (class, line 29) `class PluginSpec`
-  - `_replace_placeholders` (function, line 41) `def _replace_placeholders(command, params)`
-  - `_validate_clone_url` (function, line 62) `def _validate_clone_url(url)`
-  - `PluginLoader` (class, line 84) `class PluginLoader`
-  - `_LuaAppProxy` (class, line 291) `class _LuaAppProxy`
-  - `_subst` (function, line 52) `def _subst(match)`
-  - `__init__` (method, line 91) `def __init__(self, config, base_dir)`
-  - `_setup_lua` (method, line 105) `def _setup_lua(self)`
-  - `_lua_register` (method, line 114) `def _lua_register(self, name, func)`
-  - `_list_files` (method, line 131) `def _list_files(self, directory)`
-  - `load_all` (method, line 139) `def load_all(self)`
-  - `_load_yaml_addons` (method, line 148) `def _load_yaml_addons(self)`
-  - `_register_yaml_addon` (method, line 161) `def _register_yaml_addon(self, data)`
-  - `_load_lua_plugins` (method, line 223) `def _load_lua_plugins(self)`
-  - `_load_tool_files` (method, line 248) `def _load_tool_files(self)`
-  - `_register_tool` (method, line 261) `def _register_tool(self, data)`
-  - `__init__` (method, line 294) `def __init__(self, config)`
-  - `params` (method, line 298) `def params(self)`
-  - `one_cmd` (method, line 301) `def one_cmd(self, cmd)`
-  - `wrapper` (function, line 117) `def wrapper(arg)`
-  - `wrapper` (function, line 172) `def wrapper(arg)`
-  - `wrapper` (function, line 269) `def wrapper(arg)`
-- Depends on: [`poc_tui/config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/poc_tui/config.py)
+  - `PluginSpec` (class, line 28) `class PluginSpec`
+  - `_replace_placeholders` (function, line 40) `def _replace_placeholders(command, params)`
+  - `_validate_clone_url` (function, line 56) `def _validate_clone_url(url)`
+  - `PluginLoader` (class, line 78) `class PluginLoader`
+  - `_LuaAppProxy` (class, line 285) `class _LuaAppProxy`
+  - `__init__` (method, line 85) `def __init__(self, config, base_dir)`
+  - `_setup_lua` (method, line 99) `def _setup_lua(self)`
+  - `_lua_register` (method, line 108) `def _lua_register(self, name, func)`
+  - `_list_files` (method, line 125) `def _list_files(self, directory)`
+  - `load_all` (method, line 133) `def load_all(self)`
+  - `_load_yaml_addons` (method, line 142) `def _load_yaml_addons(self)`
+  - `_register_yaml_addon` (method, line 155) `def _register_yaml_addon(self, data)`
+  - `_load_lua_plugins` (method, line 217) `def _load_lua_plugins(self)`
+  - `_load_tool_files` (method, line 242) `def _load_tool_files(self)`
+  - `_register_tool` (method, line 255) `def _register_tool(self, data)`
+  - `__init__` (method, line 288) `def __init__(self, config)`
+  - `params` (method, line 292) `def params(self)`
+  - `one_cmd` (method, line 295) `def one_cmd(self, cmd)`
+  - `wrapper` (function, line 111) `def wrapper(arg)`
+  - `wrapper` (function, line 166) `def wrapper(arg)`
+  - `wrapper` (function, line 263) `def wrapper(arg)`
+- Depends on: [`core/addon_args.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/addon_args.py), [`poc_tui/config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/poc_tui/config.py)
 
 ## poc_tui/test_app.py
 - Doc: Pytest tests for LazyOwn TUI Shell POC.
@@ -169,4 +168,4 @@
   - `_t` (function, line 374) `def _t()`
   - `_t` (function, line 399) `def _t()`
   - `_t` (function, line 414) `def _t()`
-- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/poc_tui/app.py)
+- Depends on: [`poc_tui/app.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/poc_tui/app.py)

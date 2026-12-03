@@ -65,16 +65,37 @@
   - `main` (function, line 229) `def main(argv)`
   - `__post_init__` (method, line 53) `def __post_init__(self)`
   - `_resolve` (method, line 58) `def _resolve(self, path)`
-- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_contract_manifest.py)
+- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_contract_manifest.py)
+
+## scripts/check_dead_code.py
+- Doc: AST dead-code detector for the LazyOwn repo.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `Candidate` (class, line 89) `class Candidate`
+  - `_excluded` (function, line 96) `def _excluded(path)`
+  - `iter_py_files` (function, line 100) `def iter_py_files()`
+  - `iter_surface_files` (function, line 104) `def iter_surface_files()`
+  - `is_registered` (function, line 111) `def is_registered(node)`
+  - `is_dynamic` (function, line 129) `def is_dynamic(name)`
+  - `collect_candidates` (function, line 133) `def collect_candidates(tree, rel)`
+  - `collect_identifiers` (function, line 151) `def collect_identifiers(tree)`
+  - `main` (function, line 161) `def main()`
+  - `visit_body` (function, line 136) `def visit_body(body, class_name)`
 
 ## scripts/check_freeze.py
 - Doc: Freeze gate: fail when the framework surface grows during a freeze.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `_live_counts` (function, line 34) `def _live_counts()`
-  - `main` (function, line 49) `def main()`
-- Imported by: [`tests/test_check_freeze.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_check_freeze.py)
+  - `_live_counts` (function, line 35) `def _live_counts()`
+  - `main` (function, line 52) `def main()`
+- Imported by: [`tests/test_check_freeze.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_check_freeze.py)
+
+## scripts/ci_docker.sh
+- Doc: run one CI command inside the LazyOwn sandbox image.
+- Layer: utility
+- Language: sh
 
 ## scripts/dirtyinit_drive.sh
 - Doc: operator-side driver for the DirtyInit Android root chain.
@@ -115,37 +136,41 @@
 - Layer: utility
 - Language: py
 - Symbols:
-  - `_FakeResult` (class, line 37) `class _FakeResult`
-  - `_StubExecutor` (class, line 65) `class _StubExecutor`
-  - `_stub_environment` (function, line 100) `def _stub_environment()`
-  - `sweep` (function, line 204) `def sweep(start, limit, stride)`
-  - `main` (function, line 293) `def main()`
-  - `__init__` (method, line 38) `def __init__(self)`
-  - `communicate` (method, line 46) `def communicate(input, timeout)`
-  - `__enter__` (method, line 49) `def __enter__(self)`
-  - `__exit__` (method, line 52) `def __exit__(self)`
-  - `poll` (method, line 55) `def poll(self)`
-  - `wait` (method, line 58) `def wait(self, timeout)`
-  - `kill` (method, line 61) `def kill(self)`
-  - `__init__` (method, line 66) `def __init__(self)`
-  - `run` (method, line 69) `def run(self, command, env)`
-  - `run_passthrough` (method, line 73) `def run_passthrough(self, command, env)`
-  - `run_tee` (method, line 77) `def run_tee(self, command, env)`
-  - `set_thread_timeout` (method, line 81) `def set_thread_timeout(self)`
-  - `clear_thread_timeout` (method, line 84) `def clear_thread_timeout(self)`
-  - `set_thread_stdin_devnull` (method, line 87) `def set_thread_stdin_devnull(self)`
-  - `clear_thread_stdin_devnull` (method, line 90) `def clear_thread_stdin_devnull(self)`
-  - `shutdown` (method, line 93) `def shutdown(self)`
-  - `last_exit_code` (method, line 96) `def last_exit_code(self)`
-  - `_eof_input` (function, line 107) `def _eof_input()`
-  - `_fake_run` (function, line 118) `def _fake_run()`
-  - `_no_exit` (function, line 131) `def _no_exit(code)`
-  - `_dispatch` (function, line 234) `def _dispatch(command_name, results)`
-  - `_FakeResponse` (class, line 183) `class _FakeResponse`
-  - `json` (method, line 189) `def json()`
-  - `iter_content` (method, line 192) `def iter_content(self)`
-  - `raise_for_status` (method, line 196) `def raise_for_status()`
-- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py), [`modules/command_executor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/command_executor.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
+  - `_FakeResult` (class, line 50) `class _FakeResult`
+  - `_StubExecutor` (class, line 78) `class _StubExecutor`
+  - `_stub_environment` (function, line 113) `def _stub_environment()`
+  - `_classify` (function, line 217) `def _classify(combined)`
+  - `_dispatch_single` (function, line 238) `def _dispatch_single(command_name)`
+  - `_sweep_isolated` (function, line 270) `def _sweep_isolated(names)`
+  - `_sweep_names` (function, line 316) `def _sweep_names(start, limit, stride)`
+  - `sweep` (function, line 348) `def sweep(start, limit, stride, isolated)`
+  - `main` (function, line 435) `def main()`
+  - `__init__` (method, line 51) `def __init__(self)`
+  - `communicate` (method, line 59) `def communicate(input, timeout)`
+  - `__enter__` (method, line 62) `def __enter__(self)`
+  - `__exit__` (method, line 65) `def __exit__(self)`
+  - `poll` (method, line 68) `def poll(self)`
+  - `wait` (method, line 71) `def wait(self, timeout)`
+  - `kill` (method, line 74) `def kill(self)`
+  - `__init__` (method, line 79) `def __init__(self)`
+  - `run` (method, line 82) `def run(self, command, env)`
+  - `run_passthrough` (method, line 86) `def run_passthrough(self, command, env)`
+  - `run_tee` (method, line 90) `def run_tee(self, command, env)`
+  - `set_thread_timeout` (method, line 94) `def set_thread_timeout(self)`
+  - `clear_thread_timeout` (method, line 97) `def clear_thread_timeout(self)`
+  - `set_thread_stdin_devnull` (method, line 100) `def set_thread_stdin_devnull(self)`
+  - `clear_thread_stdin_devnull` (method, line 103) `def clear_thread_stdin_devnull(self)`
+  - `shutdown` (method, line 106) `def shutdown(self)`
+  - `last_exit_code` (method, line 109) `def last_exit_code(self)`
+  - `_eof_input` (function, line 120) `def _eof_input()`
+  - `_fake_run` (function, line 131) `def _fake_run()`
+  - `_no_exit` (function, line 144) `def _no_exit(code)`
+  - `_dispatch` (function, line 380) `def _dispatch(command_name, results)`
+  - `_FakeResponse` (class, line 196) `class _FakeResponse`
+  - `json` (method, line 202) `def json()`
+  - `iter_content` (method, line 205) `def iter_content(self)`
+  - `raise_for_status` (method, line 209) `def raise_for_status()`
+- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyown.py), [`modules/command_executor.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/command_executor.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/utils.py)
 
 ## scripts/docker_escape.sh
 - Doc: docker.sock escape: privileged container with host root bind mount.
@@ -182,14 +207,14 @@
   - `category_id` (method, line 192) `def category_id(self)`
   - `post` (method, line 206) `def post(self, title, body)`
   - `entries` (method, line 223) `def entries(self, limit)`
-- Imported by: [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_journal.py)
+- Imported by: [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_journal.py)
 
 ## scripts/key.py
 - Layer: utility
 - Language: py
 - Symbols:
   - `main` (function, line 10) `def main()`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/console.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/prompt.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/console.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/prompt.py)
 
 ## scripts/lazy_hermes_ask.sh
 - Doc: — detached Hermes task runner for LazyOwn.
@@ -226,7 +251,7 @@
   - `patch_opencode` (function, line 46) `def patch_opencode(set_default, host)`
   - `patch_hermes` (function, line 93) `def patch_hermes(host)`
   - `main` (function, line 150) `def main(argv)`
-- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/opencode_config.py)
+- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/opencode_config.py)
 
 ## scripts/mcp_call.py
 - Doc: Call one LazyOwn MCP tool over stdio and print its text content.
@@ -293,7 +318,7 @@
   - `_build_substitutions` (function, line 113) `def _build_substitutions(host_addr, port, toolname_value, basedir_value, tunnel)`
   - `_fix_sessions_owner` (function, line 143) `def _fix_sessions_owner()`
   - `_run_tool` (function, line 203) `def _run_tool(cmd)`
-- Depends on: [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/security_sanitizers.py), [`skills/claude_md_orchestrator/parser.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/claude_md_orchestrator/parser.py)
+- Depends on: [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/security_sanitizers.py)
 
 ## scripts/setup_hermes_mcp.sh
 - Doc: — register LazyOwn MCP server in Hermes Agent config Usage: bash scripts/setup_hermes_mcp.sh...
@@ -306,6 +331,11 @@
 - Language: sh
 - Symbols:
   - `check` (function, line 8)
+
+## scripts/stage_probofs_bofs.sh
+- Doc: Stage the probofs BOF objects into the LazyOwn delivery layout.
+- Layer: utility
+- Language: sh
 
 ## scripts/sync_doc_stats.py
 - Doc: Sync documentation numbers with the live codebase — single source of truth.
@@ -369,5 +399,5 @@
   - `pass` (function, line 23)
   - `fail` (function, line 27)
   - `check` (function, line 32)
-  - `check_no_hardcoded_passwords` (function, line 59)
-  - `check_no_hardcoded_wordlists` (function, line 74)
+  - `check_no_hardcoded_passwords` (function, line 61)
+  - `check_no_hardcoded_wordlists` (function, line 76)

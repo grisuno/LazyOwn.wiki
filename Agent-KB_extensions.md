@@ -4,15 +4,40 @@
 - Doc: Shared C2 extension modules.
 - Layer: infrastructure
 - Language: py
-- Imported by: [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/app_factory.py)
+- Imported by: [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/app_factory.py), [`tests/test_masquerade_profiles.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_masquerade_profiles.py)
 
 ## lazyc2/extensions/decoy.py
 - Doc: Decoy / honeypot page for unauthenticated visitors.
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `decoy_response` (function, line 12) `def decoy_response()`
-- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/auth.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/operations.py)
+  - `decoy_response` (function, line 19) `def decoy_response()`
+  - `_alert_trigger` (function, line 77) `def _alert_trigger(mode, path, client_ip)`
+  - `_maze_response` (function, line 103) `def _maze_response()`
+- Depends on: [`modules/deception_alerts.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/deception_alerts.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/orchestrator_config.py), [`modules/tarpit_maze.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/tarpit_maze.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2.py), [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/auth.py), [`lazyc2/blueprints/compliance.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/compliance.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/operations.py), [`tests/test_deception_layers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_deception_layers.py)
+
+## lazyc2/extensions/masquerade.py
+- Doc: Masquerade wiring for the C2 HTTP surface.
+- Layer: infrastructure
+- Language: py
+- Symbols:
+  - `_is_werkzeug_default_page` (function, line 49) `def _is_werkzeug_default_page(body)`
+  - `resolved_config` (function, line 63) `def resolved_config()`
+  - `current_profile` (function, line 92) `def current_profile()`
+  - `apply_masquerade` (function, line 100) `def apply_masquerade(app)`
+  - `MasqueradeRequestHandler` (class, line 136) `class MasqueradeRequestHandler(WSGIRequestHandler)`
+  - `request_handler_class` (function, line 194) `def request_handler_class(profile)`
+  - `masquerade_ssl_context` (function, line 212) `def masquerade_ssl_context(certfile, keyfile, profile)`
+  - `listener_options` (function, line 243) `def listener_options(wants_tls)`
+  - `_shape_masquerade_headers` (function, line 114) `def _shape_masquerade_headers(response)`
+  - `version_string` (method, line 146) `def version_string(self)`
+  - `date_string` (method, line 150) `def date_string(self)`
+  - `_profile_headers` (method, line 154) `def _profile_headers(self)`
+  - `send_response` (method, line 167) `def send_response(self, code, message)`
+  - `send_error` (method, line 173) `def send_error(self, code, message, explain)`
+- Depends on: [`core/masquerade_profiles.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/masquerade_profiles.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/orchestrator_config.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2.py), [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/app_factory.py), [`tests/test_masquerade_profiles.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_masquerade_profiles.py)
 
 ## lazyc2/extensions/short_urls.py
 - Doc: Short URL management shim for the C2 phishing module.
@@ -22,8 +47,8 @@
   - `configure` (function, line 32) `def configure(sessions_phishing_dir)`
   - `_get_safe_file_path` (function, line 46) `def _get_safe_file_path(user_path)`
   - `is_valid_url` (function, line 76) `def is_valid_url(url)`
-- Depends on: [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/phishing/paths.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/phishing/short_urls_store.py)
-- Imported by: [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/phishing.py)
+- Depends on: [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/phishing/paths.py), [`lazyc2/phishing/short_urls_store.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/phishing/short_urls_store.py)
+- Imported by: [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/phishing.py)
 
 ## lazyc2/extensions/storage.py
 - Doc: JSON-file storage helpers for the C2 web interface.
@@ -42,7 +67,7 @@
   - `load_banners` (function, line 154) `def load_banners()`
   - `load_routes` (function, line 179) `def load_routes()`
   - `save_routes` (function, line 194) `def save_routes(routes)`
-- Imported by: [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/operations.py)
+- Imported by: [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/operations.py)
 
 ## lazyc2/extensions/users.py
 - Doc: User management utilities for the C2 auth module.
@@ -52,5 +77,5 @@
   - `configure` (function, line 16) `def configure(users_path)`
   - `load_users` (function, line 26) `def load_users()`
   - `save_users` (function, line 48) `def save_users(users)`
-- Depends on: [`lazyc2/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/__init__.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_rbac.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/blueprints/auth.py)
+- Depends on: [`lazyc2/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/__init__.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/lazy_rbac.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/auth.py)

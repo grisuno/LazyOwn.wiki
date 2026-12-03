@@ -1,5 +1,446 @@
-# Subsystem: modules (page 13 of 19)
+# Subsystem: modules (page 13 of 20)
 Previous: [KB_modules_p12.md](Agent-KB_modules_p12)
+
+## modules/lazy_triage.py
+- Doc: Triage doctrine: evidence floors, verdict algebra and signature dedup.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `rank` (function, line 42) `def rank(verdict)`
+  - `hard_evidence` (function, line 47) `def hard_evidence(kind, facts)`
+  - `apply_rules` (function, line 80) `def apply_rules(verdict, kind, facts)`
+  - `signature_for` (function, line 108) `def signature_for(kind, fields)`
+  - `SignatureStore` (class, line 135) `class SignatureStore`
+  - `__init__` (method, line 138) `def __init__(self, sessions_dir, ttl)`
+  - `fresh_signature` (method, line 144) `def fresh_signature(self, signature, now)`
+  - `reset` (method, line 162) `def reset(self)`
+  - `_load` (method, line 166) `def _load(self)`
+  - `_save` (method, line 176) `def _save(self, store)`
+- Imported by: [`tests/test_lazy_triage.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_lazy_triage.py)
+
+## modules/lazy_verify.py
+- Doc: Structured read-only verification of loop findings.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_cap` (function, line 50) `def _cap(text, cap)`
+  - `_host_port` (function, line 55) `def _host_port(finding_text, poc)`
+  - `plan_checks` (function, line 82) `def plan_checks(finding_text, poc)`
+  - `_nmap_available` (function, line 135) `def _nmap_available()`
+  - `run_check` (function, line 145) `def run_check(check, executor)`
+  - `verdict_from_checks` (function, line 221) `def verdict_from_checks(checks_results)`
+  - `verify_finding` (function, line 239) `def verify_finding(finding_text, poc, executor)`
+  - `_add` (function, line 102) `def _add(kind, command, check_port)`
+- Depends on: [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/process.py)
+
+## modules/lazy_world_diff.py
+- Doc: World-surface diff: host snapshots, change detection, ghost liveness.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `SurfaceChange` (class, line 65) `class SurfaceChange`
+  - `host_snapshot` (function, line 78) `def host_snapshot(world, ip)`
+  - `snapshot_fingerprint` (function, line 119) `def snapshot_fingerprint(state)`
+  - `_port_number` (function, line 124) `def _port_number(key)`
+  - `diff_snapshots` (function, line 131) `def diff_snapshots(before, after)`
+  - `_changes_path` (function, line 172) `def _changes_path(sessions_dir)`
+  - `_load_changes` (function, line 176) `def _load_changes(sessions_dir)`
+  - `_as_change` (function, line 192) `def _as_change(change)`
+  - `record_changes` (function, line 200) `def record_changes(changes, sessions_dir, now)`
+  - `recent_changes` (function, line 260) `def recent_changes(sessions_dir, days, host)`
+  - `prune_changes` (function, line 270) `def prune_changes(sessions_dir, keep_days)`
+  - `load_host_snapshots` (function, line 290) `def load_host_snapshots(sessions_dir)`
+  - `save_host_snapshots` (function, line 301) `def save_host_snapshots(snapshots, sessions_dir)`
+  - `campaign_snapshots` (function, line 312) `def campaign_snapshots(sessions_dir)`
+  - `ghost_endpoints` (function, line 366) `def ghost_endpoints(snapshot, limit)`
+  - `name_resolves` (function, line 395) `def name_resolves(host, resolver)`
+  - `_default_resolve` (function, line 406) `def _default_resolve(host)`
+  - `_default_probe` (function, line 415) `def _default_probe(ip, port, scheme, host)`
+  - `load_ghosts` (function, line 435) `def load_ghosts(sessions_dir)`
+  - `ghost_state_apply` (function, line 447) `def ghost_state_apply(host, answers, sessions_dir, now)`
+  - `find_ghost_hosts` (function, line 489) `def find_ghost_hosts(candidates, snapshots, checker, resolver, cap)`
+  - `snapshot_engagement` (function, line 528) `def snapshot_engagement(sessions_dir, now, world)`
+- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/world_model.py)
+- Imported by: [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/intel_fusion.py), [`modules/lazy_hostscore.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/lazy_hostscore.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/lazy_loop.py), [`modules/sinks/world_diff.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/sinks/world_diff.py), [`tests/test_lazy_world_diff.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_lazy_world_diff.py), [`tests/test_mediation.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_mediation.py), [`tests/test_world_diff_retest.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_world_diff_retest.py)
+
+## modules/lazyatack.sh
+- Doc: Nombre del script: lazyatack.sh Autor: Gris Iscomeback Correo electrónico...
+- Layer: utility
+- Language: sh
+- Symbols:
+  - `mostrar_ayuda` (function, line 21)
+  - `validar_ip` (function, line 33)
+  - `validar_url` (function, line 49)
+  - `descargar_seclists` (function, line 107)
+  - `escanear_puertos` (function, line 115)
+  - `escanear_puertos_especificos` (function, line 121)
+  - `enumerar_http` (function, line 127)
+  - `iniciar_servidor_http` (function, line 133)
+  - `configurar_netcat` (function, line 139)
+  - `enviar_archivo_netcat` (function, line 145)
+  - `verificar_conectividad` (function, line 151)
+  - `verificar_curl` (function, line 158)
+  - `configurar_shell_reversa` (function, line 165)
+  - `escuchar_shell` (function, line 171)
+  - `monitorear_procesos` (function, line 177)
+  - `ejecutar_wfuzz` (function, line 188)
+  - `comprobar_sudo` (function, line 194)
+  - `explotar_lfi` (function, line 200)
+  - `configurar_tty` (function, line 206)
+  - `eliminar_archivos` (function, line 217)
+  - `obtener_root_shell` (function, line 223)
+  - `enumerar_suid` (function, line 230)
+  - `listar_timers` (function, line 236)
+  - `comprobar_rutas` (function, line 242)
+  - `abusar_tar` (function, line 248)
+  - `enumerar_puertos` (function, line 254)
+  - `eliminar_contenedores_docker` (function, line 260)
+  - `escanear_red` (function, line 266)
+  - `menu_servidor` (function, line 272)
+  - `menu_cliente` (function, line 307)
+
+## modules/lazybox.py
+- Doc: LazyBox — gym catalogue, launch surface and gamification intelligence.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_challenge_rows` (function, line 29) `def _challenge_rows()`
+  - `_scenario_rows` (function, line 60) `def _scenario_rows()`
+  - `_winbox_lab_row` (function, line 93) `def _winbox_lab_row()`
+  - `_external_lab_row` (function, line 132) `def _external_lab_row()`
+  - `_vm_lab_rows` (function, line 169) `def _vm_lab_rows()`
+  - `_operator_state` (function, line 187) `def _operator_state()`
+  - `scoreboard` (function, line 197) `def scoreboard()`
+  - `challenge_intel` (function, line 215) `def challenge_intel(challenge_id)`
+  - `_killchain_snapshot` (function, line 253) `def _killchain_snapshot()`
+  - `_attempt_history` (function, line 263) `def _attempt_history(challenge_id)`
+  - `catalogue` (function, line 275) `def catalogue()`
+  - `start_challenge` (function, line 299) `def start_challenge(challenge_id, target, spin_lab, notify)`
+  - `submit_challenge` (function, line 312) `def submit_challenge(techniques_used, success, run_id)`
+  - `stop_challenges` (function, line 324) `def stop_challenges(selector)`
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/__init__.py), [`modules/engagement_state.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/engagement_state.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/killchain.py), [`modules/lab_runtime.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/lab_runtime.py), [`modules/voidbox_gym.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/voidbox_gym.py)
+- Imported by: [`lazyc2/blueprints/gym.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/gym.py), [`lazyc2/blueprints/lazybox.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/lazybox.py), [`tests/test_lazybox.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_lazybox.py)
+
+## modules/lazybrutesshuserenum.sh
+- Doc: Función para manejar el interruptor de señal Ctrl+C
+- Layer: utility
+- Language: sh
+
+## modules/lazyclonewars.sh
+- Doc: Lista de repositorios (nombre y URL)
+- Layer: utility
+- Language: sh
+
+## modules/lazycloud.py
+- Doc: Cloud-native attack module for AWS, Azure, and GCP.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `CloudResource` (class, line 87) `class CloudResource`
+  - `CloudFinding` (class, line 98) `class CloudFinding`
+  - `CloudMetadataHarvester` (class, line 108) `class CloudMetadataHarvester`
+  - `CloudBucketEnumerator` (class, line 248) `class CloudBucketEnumerator`
+  - `CloudIAMEnumerator` (class, line 342) `class CloudIAMEnumerator`
+  - `CloudScanner` (class, line 390) `class CloudScanner`
+  - `__init__` (method, line 111) `def __init__(self, timeout)`
+  - `session` (method, line 116) `def session(self)`
+  - `_get` (method, line 122) `def _get(self, url, headers)`
+  - `harvest_aws` (method, line 139) `def harvest_aws(self)`
+  - `harvest_azure` (method, line 184) `def harvest_azure(self)`
+  - `harvest_gcp` (method, line 208) `def harvest_gcp(self)`
+  - `harvest_all` (method, line 231) `def harvest_all(self)`
+  - `__init__` (method, line 251) `def __init__(self, timeout)`
+  - `session` (method, line 256) `def session(self)`
+  - `_check_url` (method, line 262) `def _check_url(self, url)`
+  - `enumerate_s3` (method, line 278) `def enumerate_s3(self, prefix, buckets)`
+  - `enumerate_azure_storage` (method, line 303) `def enumerate_azure_storage(self, prefix, accounts)`
+  - `enumerate_gcp_storage` (method, line 321) `def enumerate_gcp_storage(self, prefix, buckets)`
+  - `enumerate_aws_iam` (method, line 345) `def enumerate_aws_iam(self, access_key, secret_key, session_token)`
+  - `__init__` (method, line 393) `def __init__(self, target_domain, timeout)`
+  - `full_scan` (method, line 400) `def full_scan(self, target_prefix, sessions_dir)`
+  - `quick_metadata` (method, line 456) `def quick_metadata(self)`
+  - `quick_buckets` (method, line 460) `def quick_buckets(self, prefix)`
+  - `_aws_sig` (function, line 361) `def _aws_sig(key, msg)`
+  - `_sign` (function, line 364) `def _sign(key, msg)`
+- Imported by: [`cli/commands/cloud.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/cloud.py)
+
+## modules/lazycurl.sh
+- Doc: Nombre del script: lazycurl.sh Autor: Gris Iscomeback Correo electrónico...
+- Layer: utility
+- Language: sh
+- Symbols:
+  - `ctrl_c` (function, line 23)
+  - `show_help` (function, line 29)
+  - `execute_curl` (function, line 52)
+
+## modules/lazydorks.py
+- Doc: LazyDorks: target-aware Google and GitHub dork generator for LazyOwn.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `categories` (function, line 96) `def categories()`
+  - `queries` (function, line 101) `def queries(category, domain, org)`
+  - `all_queries` (function, line 123) `def all_queries(domain, org)`
+  - `write_report` (function, line 137) `def write_report(path, domain, org)`
+
+## modules/lazyencoder_decoder.py
+- Layer: utility
+- Language: py
+- Symbols:
+  - `base64_encode` (function, line 4) `def base64_encode(data)`
+  - `base64_decode` (function, line 8) `def base64_decode(data)`
+  - `caesar_cipher` (function, line 13) `def caesar_cipher(text, shift)`
+  - `caesar_decipher` (function, line 27) `def caesar_decipher(text, shift)`
+  - `key_substitution` (function, line 31) `def key_substitution(text, key)`
+  - `key_substitution_reverse` (function, line 47) `def key_substitution_reverse(text, key)`
+  - `encode` (function, line 63) `def encode(data, shift, key)`
+  - `encode_string` (function, line 75) `def encode_string(data, shift, key)`
+  - `decode` (function, line 82) `def decode(data, shift, key)`
+  - `decode_string` (function, line 94) `def decode_string(data, shift, key)`
+- Imported by: [`contrib/legacy/lazycreate_webshell.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/contrib/legacy/lazycreate_webshell.py), [`contrib/legacy/lazylogpoisoning.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/contrib/legacy/lazylogpoisoning.py), [`contrib/legacy/lazyreversentlmv2.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/contrib/legacy/lazyreversentlmv2.py), [`modules/test_lazyencoder_decoder.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/test_lazyencoder_decoder.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/utils.py)
+
+## modules/lazyevilwimrm.sh
+- Doc: execute_evil_winrm: Función para ejecutar evil-winrm y verificar la salida
+- Layer: utility
+- Language: sh
+- Symbols:
+  - `execute_evil_winrm` (function, line 14)
+
+## modules/lazygat.sh
+- Doc: Nombre del script: lazygath.sh Autor: Gris Iscomeback Correo electrónico...
+- Layer: utility
+- Language: sh
+
+## modules/lazyk8s.py
+- Doc: Container and Kubernetes attack module.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `ContainerResource` (class, line 20) `class ContainerResource`
+  - `ContainerFinding` (class, line 30) `class ContainerFinding`
+  - `DockerEnumerator` (class, line 41) `class DockerEnumerator`
+  - `K8sEnumerator` (class, line 267) `class K8sEnumerator`
+  - `ContainerEscapeTechniques` (class, line 642) `class ContainerEscapeTechniques`
+  - `ContainerRuntimeDetector` (class, line 777) `class ContainerRuntimeDetector`
+  - `__init__` (method, line 44) `def __init__(self, socket_path)`
+  - `is_socket_accessible` (method, line 47) `def is_socket_accessible(self)`
+  - `_docker_api` (method, line 51) `def _docker_api(self, endpoint)`
+  - `list_containers` (method, line 70) `def list_containers(self)`
+  - `list_images` (method, line 94) `def list_images(self)`
+  - `inspect_container` (method, line 118) `def inspect_container(self, container_id)`
+  - `check_privileged_containers` (method, line 140) `def check_privileged_containers(self)`
+  - `check_sensitive_mounts` (method, line 165) `def check_sensitive_mounts(self)`
+  - `check_docker_socket_mount` (method, line 199) `def check_docker_socket_mount(self)`
+  - `check_capabilities` (method, line 220) `def check_capabilities(self)`
+  - `full_check` (method, line 253) `def full_check(self)`
+  - `__init__` (method, line 270) `def __init__(self, kubeconfig, token, api_server)`
+  - `_load_kubeconfig` (method, line 277) `def _load_kubeconfig(self)`
+  - `_get_k8s_api` (method, line 288) `def _get_k8s_api(self, path)`
+  - `list_pods` (method, line 372) `def list_pods(self, namespace)`
+  - `list_namespaces` (method, line 399) `def list_namespaces(self)`
+  - `list_secrets` (method, line 422) `def list_secrets(self, namespace)`
+  - `list_service_accounts` (method, line 477) `def list_service_accounts(self, namespace)`
+  - `check_rbac` (method, line 516) `def check_rbac(self)`
+  - `check_pod_escape_vectors` (method, line 548) `def check_pod_escape_vectors(self)`
+  - `full_check` (method, line 600) `def full_check(self, sessions_dir)`
+  - `detect_current_environment` (method, line 702) `def detect_current_environment()`
+  - `detect_runtime` (method, line 821) `def detect_runtime()`
+  - `detect_mounts` (method, line 892) `def detect_mounts()`
+  - `detect_dangerous_capabilities` (method, line 939) `def detect_dangerous_capabilities()`
+  - `auto_detect_all` (method, line 1010) `def auto_detect_all()`
+- Imported by: [`cli/commands/containers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/containers.py)
+
+## modules/lazyllmchat.py
+- Doc: Interactive LLM chat assistant for the LazyOwn shell.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `LazyOwnShellBridge` (class, line 44) `class LazyOwnShellBridge`
+  - `SessionContextProvider` (class, line 146) `class SessionContextProvider`
+  - `PromptBuilder` (class, line 181) `class PromptBuilder`
+  - `LLMEngine` (class, line 241) `class LLMEngine`
+  - `LazyOwnPromptRenderer` (class, line 306) `class LazyOwnPromptRenderer`
+  - `LazyOwnLLMChat` (class, line 355) `class LazyOwnLLMChat`
+  - `main` (function, line 472) `def main()`
+  - `__init__` (method, line 52) `def __init__(self, script_path)`
+  - `_load_shell` (method, line 63) `def _load_shell(self)`
+  - `execute` (method, line 99) `def execute(self, command)`
+  - `__init__` (method, line 149) `def __init__(self, session_path)`
+  - `get_last_lines` (method, line 157) `def get_last_lines(self, count)`
+  - `for_command_analysis` (method, line 193) `def for_command_analysis(command, output, context, history)`
+  - `for_direct_query` (method, line 220) `def for_direct_query(query, context, history)`
+  - `__init__` (method, line 250) `def __init__(self)`
+  - `_load_model` (method, line 257) `def _load_model(self)`
+  - `is_ready` (method, line 265) `def is_ready(self)`
+  - `ask` (method, line 273) `def ask(self, prompt)`
+  - `get_history_text` (method, line 297) `def get_history_text(self)`
+  - `render` (method, line 319) `def render(self)`
+  - `banner` (method, line 339) `def banner(self)`
+  - `__init__` (method, line 358) `def __init__(self)`
+  - `_get_context` (method, line 366) `def _get_context(self)`
+  - `_run_shell_command` (method, line 370) `def _run_shell_command(self, command)`
+  - `_run_system_command` (method, line 384) `def _run_system_command(self, command)`
+  - `_analyze` (method, line 410) `def _analyze(self, command, output)`
+  - `_direct_query` (method, line 426) `def _direct_query(self, query)`
+  - `run` (method, line 438) `def run(self, initial_query)`
+  - `target` (function, line 112) `def target()`
+  - `no_history_init` (function, line 72) `def no_history_init(self_)`
+- Depends on: [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/llm_factory.py)
+
+## modules/lazylynis.sh
+- Doc: Verificar si se proporcionó un argumento para el host remoto
+- Layer: utility
+- Language: sh
+- Symbols:
+  - `check_sudo` (function, line 32)
+
+## modules/lazymasscan.sh
+- Doc: Nombre del script: lazymasscan.sh Autor: Gris Iscomeback Correo electrónico...
+- Layer: utility
+- Language: sh
+- Symbols:
+  - `extract_ports_info` (function, line 74)
+  - `run_masscan_script` (function, line 94)
+  - `print_row` (function, line 117)
+  - `ctrl_c` (function, line 20)
+
+## modules/lazymobilerevshell.sh
+- Doc: Verificar si se pasaron los argumentos de IP y puerto
+- Layer: utility
+- Language: sh
+
+## modules/lazymode_playbook.py
+- Doc: Run and list lazymode-powered exploit playbooks.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_iter_steps` (function, line 33) `def _iter_steps(data)`
+  - `is_vector_playbook` (function, line 55) `def is_vector_playbook(data)`
+  - `list_vector_playbooks` (function, line 67) `def list_vector_playbooks(directory)`
+  - `_resolve` (function, line 102) `def _resolve(name, root)`
+  - `_prepare_script` (function, line 131) `def _prepare_script(source, target)`
+  - `run_playbook` (function, line 152) `def run_playbook(name, target, directory, timeout)`
+- Depends on: [`modules/playbook_admin.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/playbook_admin.py), [`sdk/lazymode/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/sdk/lazymode/__init__.py)
+- Imported by: [`cli/commands/lazymode.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/lazymode.py), [`skills/mcp_tools/lazymode_playbook.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/lazymode_playbook.py), [`tests/test_lazymode_playbook.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_lazymode_playbook.py)
+
+## modules/lazynmap.sh
+- Doc: Nombre del script: lazynmap.sh Autor: Gris Iscomeback Correo electrónico...
+- Layer: utility
+- Language: sh
+- Symbols:
+  - `cleanup` (function, line 29)
+  - `fix_sessions_owner` (function, line 93)
+  - `nmaptest` (function, line 148)
+  - `discover_network` (function, line 168)
+  - `extract_ports_info` (function, line 837)
+  - `run_nmap_script` (function, line 863)
+  - `print_row` (function, line 896)
+  - `ctrl_c` (function, line 38)
+
+## modules/lazyown_bprfuzzer.py
+- Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_load_security_config` (function, line 47) `def _load_security_config()`
+  - `load_headers_from_file` (function, line 116) `def load_headers_from_file(file_path)`
+  - `load_data_from_file` (function, line 122) `def load_data_from_file(file_path)`
+  - `_normalise_proxy_host` (function, line 128) `def _normalise_proxy_host(value)`
+  - `_payload_proxy_hosts` (function, line 141) `def _payload_proxy_hosts()`
+  - `configure_proxy_allowlist` (function, line 156) `def configure_proxy_allowlist(hosts)`
+  - `_is_loopback_host` (function, line 171) `def _is_loopback_host(host)`
+  - `_allowed_proxy_host` (function, line 175) `def _allowed_proxy_host(host)`
+  - `_validated_proxy_target` (function, line 187) `def _validated_proxy_target(url)`
+  - `signal_handler` (function, line 220) `def signal_handler(sig, frame)`
+  - `ProxyHandler` (class, line 229) `class ProxyHandler(BaseHTTPRequestHandler)`
+  - `run_proxy` (function, line 290) `def run_proxy(port, allowed_hosts)`
+  - `edit_file_with_nano` (function, line 306) `def edit_file_with_nano(content)`
+  - `send_request` (function, line 316) `def send_request(url, method, headers, params, data, json_data, proxies, hide_code)`
+  - `repeater` (function, line 352) `def repeater(url, method, headers, params, data, json_data, proxies, hide_code)`
+  - `lazyfuzz` (function, line 382) `def lazyfuzz(url, method, headers, params, data, json_data, proxies, wordlist_path, hide_code)`
+  - `parse_arguments` (function, line 427) `def parse_arguments()`
+  - `main` (function, line 451) `def main()`
+  - `do_GET` (method, line 230) `def do_GET(self)`
+  - `do_POST` (method, line 233) `def do_POST(self)`
+  - `_request_url` (method, line 236) `def _request_url(self)`
+  - `_handle_request` (method, line 242) `def _handle_request(self, method)`
+- Depends on: [`modules/backdoor/server.c`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/backdoor/server.c), [`modules/browser_sync.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/browser_sync.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/security_sanitizers.py)
+
+## modules/lazyown_bridge.py
+- Doc: modules/lazyown_bridge.py
+- Layer: utility
+- Language: py
+- Symbols:
+  - `CatalogEntry` (class, line 49) `class CatalogEntry`
+  - `CommandCatalog` (class, line 116) `class CommandCatalog`
+  - `AbstractSelector` (class, line 195) `class AbstractSelector(ABC)`
+  - `ServiceAwareSelector` (class, line 213) `class ServiceAwareSelector(AbstractSelector)`
+  - `MitreAlignedSelector` (class, line 253) `class MitreAlignedSelector(AbstractSelector)`
+  - `TagSelector` (class, line 282) `class TagSelector(AbstractSelector)`
+  - `ContextEnricher` (class, line 314) `class ContextEnricher`
+  - `PhaseMapper` (class, line 364) `class PhaseMapper`
+  - `BridgeDispatcher` (class, line 444) `class BridgeDispatcher`
+  - `get_dispatcher` (function, line 620) `def get_dispatcher()`
+  - `build_command` (method, line 64) `def build_command(self, target, port, user, password, domain, url, wordlist, lhost, lport)`
+  - `matches_service` (method, line 95) `def matches_service(self, services)`
+  - `matches_os` (method, line 105) `def matches_os(self, os_hint)`
+  - `__init__` (method, line 119) `def __init__(self)`
+  - `_populate` (method, line 123) `def _populate(self)`
+  - `by_phase` (method, line 157) `def by_phase(self, phase)`
+  - `by_mitre` (method, line 163) `def by_mitre(self, technique_id)`
+  - `by_service` (method, line 167) `def by_service(self, service_name)`
+  - `by_tag` (method, line 171) `def by_tag(self, tag)`
+  - `by_os` (method, line 174) `def by_os(self, os_hint)`
+  - `all_phases` (method, line 177) `def all_phases(self)`
+  - `get` (method, line 180) `def get(self, command)`
+  - `count` (method, line 186) `def count(self)`
+  - `select` (method, line 197) `def select(self, catalog, phase, services, has_creds, excluded, os_hint)`
+  - `select` (method, line 216) `def select(self, catalog, phase, services, has_creds, excluded, os_hint)`
+  - `__init__` (method, line 256) `def __init__(self, technique_id)`
+  - `select` (method, line 260) `def select(self, catalog, phase, services, has_creds, excluded, os_hint)`
+  - `__init__` (method, line 285) `def __init__(self, tag)`
+  - `select` (method, line 289) `def select(self, catalog, phase, services, has_creds, excluded, os_hint)`
+  - `enrich` (method, line 317) `def enrich(self, entry, target, world_snapshot)`
+  - `canonical_kill_chain_order` (method, line 415) `def canonical_kill_chain_order()`
+  - `to_bridge_phase` (method, line 421) `def to_bridge_phase(self, wm_phase)`
+  - `kill_chain_order` (method, line 434) `def kill_chain_order(self)`
+  - `__init__` (method, line 450) `def __init__(self, catalog, selector, enricher, phase_mapper)`
+  - `suggest` (method, line 462) `def suggest(self, phase, target, services, has_creds, excluded, world_snapshot, mitre_hint, tag_hint, os_hint)`
+  - `suggest_sequence` (method, line 507) `def suggest_sequence(self, phase, target, services, has_creds, excluded, world_snapshot, limit)`
+  - `suggest_for_wm_phase` (method, line 536) `def suggest_for_wm_phase(self, wm_phase_value, target, services, has_creds, excluded, world_snapshot)`
+  - `list_phase` (method, line 554) `def list_phase(self, phase)`
+  - `all_phases` (method, line 558) `def all_phases(self)`
+  - `catalog_summary` (method, line 561) `def catalog_summary(self)`
+  - `catalog_summary_filtered` (method, line 569) `def catalog_summary_filtered(self, phase, os_hint)`
+  - `catalog_count` (method, line 606) `def catalog_count(self)`
+  - `phase_kill_chain` (method, line 609) `def phase_kill_chain(self)`
+- Depends on: [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/killchain.py)
+- Imported by: [`modules/mitre_mapper.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/mitre_mapper.py), [`modules/selection/bridge.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/selection/bridge.py), [`modules/unified_bridge.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/unified_bridge.py), [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/lazyown_groq_agents.py), [`skills/mcp_tools/bridge_suggest.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/bridge_suggest.py), [`skills/mcp_tools/discover_commands.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/discover_commands.py), [`skills/mcp_tools/phase_guide.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/phase_guide.py), [`skills/mcp_tools/session_init.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/session_init.py), [`tests/test_bridge_catalog_filtered.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_bridge_catalog_filtered.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_core_modules.py), [`tests/test_exploitgym_gym.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_exploitgym_gym.py), [`tests/test_selection_bridge.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_selection_bridge.py), [`tests/test_selectors_base.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_selectors_base.py)
+
+## modules/lazyown_metaextract0r.py
+- Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
+- Layer: utility
+- Language: py
+- Symbols:
+  - `signal_handler` (function, line 42) `def signal_handler(sig, frame)`
+  - `extract_pdf_metadata` (function, line 51) `def extract_pdf_metadata(file_path)`
+  - `extract_docx_metadata` (function, line 62) `def extract_docx_metadata(file_path)`
+  - `extract_ole_metadata` (function, line 73) `def extract_ole_metadata(file_path)`
+  - `extract_image_metadata` (function, line 85) `def extract_image_metadata(file_path)`
+  - `extract_metadata` (function, line 96) `def extract_metadata(file_path)`
+  - `find_and_extract_metadata` (function, line 109) `def find_and_extract_metadata(directory, output_file)`
+  - `parse_arguments` (function, line 130) `def parse_arguments()`
+  - `main` (function, line 140) `def main()`
+
+## modules/lazyown_parquet_tool.py
+- Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
+- Layer: utility
+- Language: py
+- Symbols:
+  - `highlight_term` (function, line 34) `def highlight_term(text, term)`
+  - `search_in_parquet` (function, line 39) `def search_in_parquet(term, parquet_files)`
+  - `buscar_binarios` (function, line 53) `def buscar_binarios(args)`
+  - `ejecutar_opciones` (function, line 136) `def ejecutar_opciones()`
 
 ## modules/lazyownerweb.py
 - Layer: utility
@@ -8,7 +449,7 @@ Previous: [KB_modules_p12.md](Agent-KB_modules_p12)
   - `send_request` (function, line 36) `def send_request(url, params, method)`
   - `test_injection` (function, line 49) `def test_injection(url, payloads, param_name, detection_strings, method)`
   - `main` (function, line 59) `def main()`
-- Depends on: [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/logging_config.py)
+- Depends on: [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/logging_config.py)
 
 ## modules/lazypassgen.py
 - Doc: LazyPassGen: target-aware weak-password generator for LazyOwn.
@@ -20,7 +461,7 @@ Previous: [KB_modules_p12.md](Agent-KB_modules_p12)
   - `_mutations` (function, line 77) `def _mutations(words)`
   - `generate` (function, line 115) `def generate(target)`
   - `export` (function, line 135) `def export(target, path)`
-- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/__init__.py)
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/__init__.py)
 
 ## modules/lazypoophish.py
 - Doc: LazyPoophish: phishing fallback delivery for the LazyOwn autonomous loop.
@@ -30,7 +471,7 @@ Previous: [KB_modules_p12.md](Agent-KB_modules_p12)
   - `fresh_access_token` (function, line 34) `def fresh_access_token(target)`
   - `fallback_ready` (function, line 52) `def fallback_ready(target)`
   - `run_fallback` (function, line 71) `def run_fallback(target, params, template, mode, targets_file, provider, shorten)`
-- Depends on: [`modules/chain_tokens.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/chain_tokens.py), [`modules/lazyshortener.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazyshortener.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/phishing_orchestrator.py)
+- Depends on: [`modules/chain_tokens.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/chain_tokens.py), [`modules/lazyshortener.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/lazyshortener.py), [`modules/phishing_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/phishing_orchestrator.py)
 
 ## modules/lazypsexec.sh
 - Doc: execute_psexec: Función para ejecutar psexec y verificar la salida
@@ -50,424 +491,6 @@ Previous: [KB_modules_p12.md](Agent-KB_modules_p12)
 ## modules/lazyrtpflood.sh
 - Layer: utility
 - Language: sh
-
-## modules/lazyshortener.py
-- Doc: LazyShortener: URL shortener bridge for LazyOwn phishing delivery.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `providers` (function, line 30) `def providers()`
-  - `shorten` (function, line 35) `def shorten(url, provider, timeout)`
-- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/safe_exec.py)
-- Imported by: [`modules/lazypoophish.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazypoophish.py)
-
-## modules/lazyvpnshield.sh
-- Doc: Author: Nisrin Ahmed aka Wh1teDrvg0n Modify: grisun0
-- Layer: utility
-- Language: sh
-- Symbols:
-  - `save_current_rules` (function, line 29)
-  - `show_current_rules` (function, line 37)
-  - `apply_vpn_rules` (function, line 45)
-  - `undo_and_restore_rules` (function, line 86)
-  - `main` (function, line 113)
-  - `ctrl_c` (function, line 11)
-  - `check_sudo` (function, line 16)
-
-## modules/lazywps.sh
-- Layer: utility
-- Language: sh
-- Symbols:
-  - `ctrl_c` (function, line 9)
-
-## modules/lesson_ingestor.py
-- Doc: Lesson ingestion bridge between EpisodeReflectionEngine and MoERouter.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `LessonLearned` (class, line 56) `class LessonLearned`
-  - `LessonIngestor` (class, line 78) `class LessonIngestor`
-  - `ingest_campaign_lessons` (function, line 285) `def ingest_campaign_lessons(lessons_file)`
-  - `ingest_new_campaign_lessons` (function, line 300) `def ingest_new_campaign_lessons(lessons_file)`
-  - `from_dict` (method, line 67) `def from_dict(cls, d)`
-  - `__init__` (method, line 87) `def __init__(self, lessons_file, router, trainer, boost_reward, seen_file)`
-  - `_get_router` (method, line 101) `def _get_router(self)`
-  - `_get_trainer` (method, line 113) `def _get_trainer(self)`
-  - `_expert_for_topic` (method, line 125) `def _expert_for_topic(self, topic)`
-  - `ingest` (method, line 128) `def ingest(self, lesson)`
-  - `ingest_all` (method, line 188) `def ingest_all(self, lessons)`
-  - `_fingerprint` (method, line 206) `def _fingerprint(lesson)`
-  - `_load_seen` (method, line 213) `def _load_seen(self)`
-  - `_save_seen` (method, line 224) `def _save_seen(self, seen)`
-  - `ingest_new` (method, line 236) `def ingest_new(self)`
-  - `_load_from_file` (method, line 265) `def _load_from_file(self)`
-- Depends on: [`modules/moe_router.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/moe_router.py)
-- Imported by: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/autonomous_daemon.py), [`skills/lazyown_campaign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py), [`tests/test_lesson_ingestor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lesson_ingestor.py), [`tests/test_lesson_ingestor_startup.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lesson_ingestor_startup.py)
-
-## modules/lilsplunky.py
-- Doc: Author: Your Name Email: youremail@example.com Creation Date: 14/04/2025 License: AGPL v3...
-- Layer: utility
-- Language: py
-- Symbols:
-  - `simple_parse_log_line` (function, line 69) `def simple_parse_log_line(line, file_path)`
-  - `store_event` (function, line 108) `def store_event(event_data)`
-  - `analyze_with_deepseek` (function, line 123) `def analyze_with_deepseek(log_entry_data)`
-  - `LogFileHandler` (class, line 217) `class LogFileHandler(FileSystemEventHandler)`
-  - `display_record` (function, line 346) `def display_record(record)`
-  - `search_logs` (function, line 382) `def search_logs(query, file_path)`
-  - `start_monitoring` (function, line 413) `def start_monitoring(log_dir, mode)`
-  - `parse_args` (function, line 446) `def parse_args()`
-  - `__init__` (method, line 223) `def __init__(self, log_dir, mode)`
-  - `initialize_file_positions` (method, line 229) `def initialize_file_positions(self)`
-  - `is_monitored` (method, line 245) `def is_monitored(self, file_path)`
-  - `process_file` (method, line 257) `def process_file(self, file_path)`
-  - `on_modified` (method, line 331) `def on_modified(self, event)`
-  - `on_created` (method, line 336) `def on_created(self, event)`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/console.py), [`modules/logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/logging_config.py)
-
-## modules/linux_advanced_payloads.py
-- Doc: Advanced Linux payloads — LD_PRELOAD rootkits, eBPF, PAM backdoors, kernel implants.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `LinuxAdvancedConfig` (class, line 64) `class LinuxAdvancedConfig`
-  - `LinuxAdvancedPayloadFactory` (class, line 92) `class LinuxAdvancedPayloadFactory`
-  - `__init__` (method, line 105) `def __init__(self, config, output_dir)`
-  - `generate_ld_preload_rootkit` (method, line 110) `def generate_ld_preload_rootkit(self)`
-  - `generate_ebpf_payload` (method, line 235) `def generate_ebpf_payload(self)`
-  - `_ip_to_hex` (method, line 305) `def _ip_to_hex(ip_str)`
-  - `generate_pam_backdoor` (method, line 311) `def generate_pam_backdoor(self)`
-  - `generate_systemd_persistence` (method, line 398) `def generate_systemd_persistence(self)`
-  - `generate_ssh_persistence` (method, line 458) `def generate_ssh_persistence(self)`
-  - `generate_kernel_module` (method, line 519) `def generate_kernel_module(self)`
-  - `generate_process_masquerade` (method, line 632) `def generate_process_masquerade(self)`
-  - `generate_udev_persistence` (method, line 676) `def generate_udev_persistence(self)`
-  - `generate_motd_backdoor` (method, line 689) `def generate_motd_backdoor(self)`
-  - `compile_c_source` (method, line 707) `def compile_c_source(self, source, output_name, shared)`
-  - `generate_all` (method, line 749) `def generate_all(self)`
-  - `list_hook_functions` (method, line 793) `def list_hook_functions()`
-  - `list_persistence_methods` (method, line 797) `def list_persistence_methods()`
-- Imported by: [`cli/commands/payload_arsenal.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/payload_arsenal.py)
-
-## modules/listener_manager.py
-- Doc: Multi-listener manager for LazyOwn C2.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_collect_listener_bind_candidates` (function, line 35) `def _collect_listener_bind_candidates(payload)`
-  - `_probe_listener_bind` (function, line 72) `def _probe_listener_bind(address, port)`
-  - `_resolve_listener_bind_address` (function, line 110) `def _resolve_listener_bind_address(payload, port)`
-  - `Listener` (class, line 141) `class Listener`
-  - `ListenerManager` (class, line 172) `class ListenerManager`
-  - `to_dict` (method, line 152) `def to_dict(self)`
-  - `from_dict` (method, line 162) `def from_dict(cls, data)`
-  - `__init__` (method, line 179) `def __init__(self, app, sessions_dir, payload)`
-  - `set_payload` (method, line 187) `def set_payload(self, payload)`
-  - `_bind_address` (method, line 191) `def _bind_address(self, port)`
-  - `_listeners_path` (method, line 201) `def _listeners_path(self)`
-  - `_load` (method, line 204) `def _load(self)`
-  - `_save` (method, line 217) `def _save(self)`
-  - `add` (method, line 229) `def add(self, port, ssl, listener_id)`
-  - `remove` (method, line 242) `def remove(self, listener_id)`
-  - `start` (method, line 255) `def start(self, listener_id)`
-  - `stop` (method, line 335) `def stop(self, listener_id)`
-  - `_stop` (method, line 343) `def _stop(self, listener)`
-  - `start_all` (method, line 356) `def start_all(self)`
-  - `stop_all` (method, line 362) `def stop_all(self)`
-  - `status` (method, line 367) `def status(self)`
-  - `get_default_port` (method, line 379) `def get_default_port(self, fallback)`
-- Depends on: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
-- Imported by: [`cli/commands/command_and_control.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/command_and_control.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py)
-
-## modules/live_surface.py
-- Doc: Live attack-surface graph derived from the world model.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_is_compromised` (function, line 45) `def _is_compromised(state)`
-  - `_node_value` (function, line 50) `def _node_value(centrality)`
-  - `_group_for` (function, line 55) `def _group_for(node_id)`
-  - `_label_for` (function, line 64) `def _label_for(node_id)`
-  - `build_live_graph` (function, line 72) `def build_live_graph(world)`
-  - `_emit_node` (function, line 106) `def _emit_node(node_id, state, title)`
-  - `_emit_edge` (function, line 126) `def _emit_edge(source, target, relation, weight)`
-- Depends on: [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/world_model.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`modules/unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/unified_dashboard.py), [`tests/test_live_surface.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_live_surface.py)
-
-## modules/llm_adapter.py
-- Doc: LLM adapter facade — single import point for all LLM backends used by lazyc2.
-- Layer: infrastructure
-- Language: py
-- Symbols:
-  - `safe_groq_client` (function, line 55) `def safe_groq_client(api_key)`
-  - `_configure_logging` (function, line 72) `def _configure_logging(debug)`
-  - `_read_prompt_file` (function, line 77) `def _read_prompt_file(prompt)`
-  - `_read_error` (function, line 85) `def _read_error(prompt)`
-  - `_complete` (function, line 89) `def _complete(client, full_prompt, model)`
-  - `_process` (function, line 103) `def _process(client, prompt, debug, template, config)`
-  - `_orchestrated` (function, line 124) `def _orchestrated(full_prompt, prompt, store, primary_error)`
-  - `process_prompt` (function, line 155) `def process_prompt(client, prompt, debug)`
-  - `process_prompt_script` (function, line 169) `def process_prompt_script(client, prompt, debug)`
-  - `process_prompt_adversary` (function, line 183) `def process_prompt_adversary(client, prompt, debug)`
-  - `process_prompt_general` (function, line 197) `def process_prompt_general(client, prompt, debug)`
-  - `process_prompt_search` (function, line 211) `def process_prompt_search(client, prompt, debug)`
-  - `process_prompt_task` (function, line 225) `def process_prompt_task(client, prompt, debug)`
-  - `process_prompt_vuln` (function, line 242) `def process_prompt_vuln(client, prompt, debug, event)`
-  - `process_prompt_redop` (function, line 273) `def process_prompt_redop(client, prompt, debug)`
-  - `ask_general` (function, line 290) `def ask_general(prompt, debug)`
-- Depends on: [`contrib/legacy/lazydeepseekcli.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazydeepseekcli.py), [`contrib/legacy/lazyphishingai.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyphishingai.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_factory.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_orchestrator.py), [`modules/llm_prompts.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_prompts.py)
-- Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/ai.py), [`discord_c2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/discord_c2.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`slack_c2_bot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/slack_c2_bot.py), [`telegram_c2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/telegram_c2.py), [`tests/test_llm_adapter_parity.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_adapter_parity.py), [`tests/test_llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_orchestrator.py)
-
-## modules/llm_client.py
-- Doc: LazyOwn Unified LLM Client
-- Layer: infrastructure
-- Language: py
-- Symbols:
-  - `LLMClient` (class, line 45) `class LLMClient`
-  - `get_client` (function, line 268) `def get_client(api_key)`
-  - `ask` (function, line 276) `def ask(prompt)`
-  - `classify` (function, line 288) `def classify(output)`
-  - `summarize` (function, line 293) `def summarize(text)`
-  - `__init__` (method, line 63) `def __init__(self, api_key, groq_model, ollama_model, timeout, max_tokens)`
-  - `ask` (method, line 79) `def ask(self, prompt)`
-  - `classify` (method, line 130) `def classify(self, output)`
-  - `summarize` (method, line 159) `def summarize(self, text)`
-  - `_ask_groq` (method, line 179) `def _ask_groq(self, prompt, model, system, temperature)`
-  - `_ask_ollama` (method, line 220) `def _ask_ollama(self, prompt, model)`
-  - `_ask_llamacpp` (method, line 242) `def _ask_llamacpp(self, prompt, model, system)`
-- Depends on: [`modules/ai_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ai_model.py)
-- Imported by: [`contrib/legacy/lazyaddon_creator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyaddon_creator.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_factory.py), [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/planner.py), [`modules/playbook_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/playbook_engine.py)
-
-## modules/llm_evaluator.py
-- Doc: — Records LLM decisions and their outcomes, computes quality metrics, and exports fine-tuning...
-- Layer: utility
-- Language: py
-- Symbols:
-  - `DecisionRecord` (class, line 21) `class DecisionRecord`
-  - `_new_id` (function, line 35) `def _new_id()`
-  - `_record_from_dict` (function, line 39) `def _record_from_dict(d)`
-  - `OutcomeRecorder` (class, line 55) `class OutcomeRecorder(ABC)`
-  - `JSONLRecorder` (class, line 75) `class JSONLRecorder(OutcomeRecorder)`
-  - `QualityMetrics` (class, line 140) `class QualityMetrics`
-  - `_safe_mean` (function, line 150) `def _safe_mean(values)`
-  - `_tactic_success_rates` (function, line 154) `def _tactic_success_rates(records)`
-  - `LLMEvaluator` (class, line 161) `class LLMEvaluator`
-  - `get_evaluator` (function, line 293) `def get_evaluator()`
-  - `record_decision` (function, line 302) `def record_decision(session_id, thought, action, mitre_tactic, expected_outcome, confidence)`
-  - `record_outcome` (function, line 313) `def record_outcome(decision_id, actual_outcome, findings_count, success)`
-  - `_cli` (function, line 322) `def _cli()`
-  - `record` (method, line 57) `def record(self, decision)`
-  - `update_outcome` (method, line 60) `def update_outcome(self, decision_id, actual, findings_count, success)`
-  - `load_all` (method, line 69) `def load_all(self)`
-  - `load_by_session` (method, line 72) `def load_by_session(self, session_id)`
-  - `__init__` (method, line 76) `def __init__(self, path)`
-  - `record` (method, line 81) `def record(self, decision)`
-  - `update_outcome` (method, line 86) `def update_outcome(self, decision_id, actual, findings_count, success)`
-  - `load_all` (method, line 120) `def load_all(self)`
-  - `load_by_session` (method, line 135) `def load_by_session(self, session_id)`
-  - `__init__` (method, line 162) `def __init__(self, recorder)`
-  - `record_decision` (method, line 165) `def record_decision(self, session_id, thought, action, mitre_tactic, expected_outcome, confidence)`
-  - `record_outcome` (method, line 191) `def record_outcome(self, decision_id, actual_outcome, findings_count, success)`
-  - `compute_metrics` (method, line 200) `def compute_metrics(self, session_id)`
-  - `quality_report` (method, line 241) `def quality_report(self, session_id)`
-  - `export_finetuning_dataset` (method, line 256) `def export_finetuning_dataset(self, path)`
-- Imported by: [`skills/mcp_tools/eval_quality.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/mcp_tools/eval_quality.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_core_modules.py)
-
-## modules/llm_factory.py
-- Doc: LLM backend factory and selection utilities.
-- Layer: infrastructure
-- Language: py
-- Symbols:
-  - `is_model_missing_error` (function, line 137) `def is_model_missing_error(message)`
-  - `groq_model_chain` (function, line 157) `def groq_model_chain(config)`
-  - `LLMBackendUnavailableError` (class, line 209) `class LLMBackendUnavailableError(RuntimeError)`
-  - `LLMBackendNotSupportedError` (class, line 213) `class LLMBackendNotSupportedError(ValueError)`
-  - `default_model_for` (function, line 246) `def default_model_for(backend)`
-  - `model_config_key` (function, line 267) `def model_config_key(backend)`
-  - `api_key_config_key` (function, line 288) `def api_key_config_key(backend)`
-  - `backend_requires_api_key` (function, line 313) `def backend_requires_api_key(backend)`
-  - `load_payload` (function, line 331) `def load_payload(payload_path)`
-  - `_is_placeholder_key` (function, line 355) `def _is_placeholder_key(value)`
-  - `_resolve_api_key` (function, line 375) `def _resolve_api_key(config)`
-  - `_pooled_key` (function, line 398) `def _pooled_key(backend, config, fallback)`
-  - `_resolve_api_key_for_backend` (function, line 421) `def _resolve_api_key_for_backend(backend, config)`
-  - `_normalize_backend` (function, line 453) `def _normalize_backend(backend)`
-  - `_require_cloud_allowed` (function, line 487) `def _require_cloud_allowed(normalized)`
-  - `_build_groq` (function, line 519) `def _build_groq(config)`
-  - `_build_ollama` (function, line 541) `def _build_ollama(config)`
-  - `_build_llamacpp` (function, line 555) `def _build_llamacpp(config)`
-  - `_build_openai` (function, line 569) `def _build_openai(config)`
-  - `_build_anthropic` (function, line 591) `def _build_anthropic(config)`
-  - `_build_deepseek` (function, line 613) `def _build_deepseek(config)`
-  - `_build_opencode` (function, line 635) `def _build_opencode(config)`
-  - `_resolve_model_identifier` (function, line 662) `def _resolve_model_identifier(backend_identifier, config)`
-  - `_wrap_with_budget` (function, line 691) `def _wrap_with_budget(backend, config, backend_identifier)`
-  - `get_llm_backend` (function, line 729) `def get_llm_backend(config, backend)`
-  - `_build_backend` (function, line 781) `def _build_backend(normalized, resolved_config)`
-  - `get_llm_backend_raw` (function, line 828) `def get_llm_backend_raw(config, backend)`
-  - `try_get_llm_backend` (function, line 850) `def try_get_llm_backend(config, backend)`
-  - `_pi_timeout` (function, line 874) `def _pi_timeout()`
-  - `_pi_complete` (function, line 886) `def _pi_complete(model, prompt, max_tokens)`
-  - `stream_complete` (function, line 932) `def stream_complete(model, prompt, max_tokens, on_delta)`
-  - `complete` (function, line 1003) `def complete(model, prompt, max_tokens, temperature)`
-- Depends on: [`core/llm_budget.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/llm_budget.py), [`core/llm_key_pool.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/llm_key_pool.py), [`modules/ai_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ai_model.py), [`modules/harness.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/harness.py), [`modules/llm_client.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_client.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_orchestrator.py), [`modules/toposwarm_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/toposwarm_bridge.py)
-- Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/ai.py), [`cli/wizard.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/wizard.py), [`contrib/legacy/lazyllmchat.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/contrib/legacy/lazyllmchat.py), [`core/payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/payload_schema.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py), [`modules/agent_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/agent_runner.py), [`modules/ai_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ai_fallback.py), [`modules/ai_model.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ai_model.py), [`modules/beacon_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/beacon_loop.py), [`modules/lazy_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_agent.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`modules/lazyllmchat.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazyllmchat.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_adapter.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_orchestrator.py), [`modules/mcp_agent_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/mcp_agent_bridge.py), [`modules/privesc_predictor.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/privesc_predictor.py), [`modules/professional_report.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/professional_report.py), [`modules/sidequest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/sidequest.py), [`modules/ss_cve_context.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ss_cve_context.py), [`modules/vulnbot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/vulnbot.py), [`modules/yaml_generator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/yaml_generator.py), [`skills/claude_md_orchestrator/sdd_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/claude_md_orchestrator/sdd_agent.py), [`tests/conftest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/conftest.py), [`tests/test_ai_commands_llm.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_ai_commands_llm.py), [`tests/test_intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_intel_fusion.py), [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_runner.py), [`tests/test_lazy_streaming.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_streaming.py), [`tests/test_llm_adapter_parity.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_adapter_parity.py), [`tests/test_llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_orchestrator.py), [`tests/test_loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_ai_bridge.py), [`tests/test_loop_llm_resilience.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_llm_resilience.py), [`tests/test_payload_schema.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_payload_schema.py), [`tests/test_vulnbot_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_vulnbot_fallback.py), [`tests/test_wizard_llm.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_wizard_llm.py)
-
-## modules/llm_orchestrator.py
-- Doc: Orchestrator-governed LLM failover chain for every AI module.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_blank_error` (function, line 87) `def _blank_error(message)`
-  - `OrchestratorResult` (class, line 92) `class OrchestratorResult`
-  - `sort_members` (function, line 130) `def sort_members(members)`
-  - `pool_chain` (function, line 149) `def pool_chain()`
-  - `backend_kind` (function, line 176) `def backend_kind(model_spec)`
-  - `is_error_reply` (function, line 193) `def is_error_reply(text)`
-  - `is_placeholder_key` (function, line 212) `def is_placeholder_key(value)`
-  - `_dedupe` (function, line 230) `def _dedupe(chain)`
-  - `_ensure_groq_env_key` (function, line 243) `def _ensure_groq_env_key(api_key)`
-  - `_default_health` (function, line 279) `def _default_health()`
-  - `_breaker_active` (function, line 289) `def _breaker_active()`
-  - `_ledger_record` (function, line 299) `def _ledger_record(name, ok, text)`
-  - `_factory_executor` (function, line 309) `def _factory_executor(model_spec, prompt, max_tokens)`
-  - `_notice_fallback` (function, line 331) `def _notice_fallback(primary, attempts, served)`
-  - `complete_with_fallback` (function, line 350) `def complete_with_fallback(prompt, system, max_tokens, api_key, members, executor, health, record)`
-  - `_bare_model_name` (function, line 424) `def _bare_model_name(model_spec)`
-  - `_walk_chain` (function, line 432) `def _walk_chain(chain, walk, health, attempts, specs, max_tokens, system, prompt, record, healthy_only, skipped)`
-  - `_exhausted_result` (function, line 513) `def _exhausted_result(attempts, specs, record)`
-  - `ok` (method, line 118) `def ok(self)`
-  - `display_text` (method, line 123) `def display_text(self)`
-  - `_weight` (function, line 140) `def _weight(member)`
-- Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_engine.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_factory.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_pool.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/orchestrator_config.py)
-- Imported by: [`lazyc2/phishing/campaigns.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2/phishing/campaigns.py), [`modules/ai_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ai_fallback.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_adapter.py), [`modules/llm_factory.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_factory.py), [`modules/vulnbot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/vulnbot.py), [`tests/test_llm_adapter_parity.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_adapter_parity.py), [`tests/test_llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_orchestrator.py), [`tests/test_vulnbot_fallback.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_vulnbot_fallback.py)
-
-## modules/llm_pool.py
-- Doc: Ordered LLM failover pool with health-aware skipping.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_health_path` (function, line 20) `def _health_path()`
-  - `PoolConfig` (class, line 40) `class PoolConfig`
-  - `register_usage_sink` (function, line 57) `def register_usage_sink(sink)`
-  - `usage_sinks` (function, line 68) `def usage_sinks()`
-  - `_publish_usage` (function, line 74) `def _publish_usage(member_name, prompt, completion)`
-  - `PoolExhausted` (class, line 83) `class PoolExhausted(RuntimeError)`
-  - `shared_registry` (function, line 91) `def shared_registry(config)`
-  - `PoolMember` (class, line 105) `class PoolMember`
-  - `HealthRegistry` (class, line 116) `class HealthRegistry`
-  - `LLMPool` (class, line 250) `class LLMPool`
-  - `__init__` (method, line 127) `def __init__(self, config)`
-  - `_load` (method, line 137) `def _load(self)`
-  - `_persist_locked` (method, line 166) `def _persist_locked(self)`
-  - `report_success` (method, line 186) `def report_success(self, member_id)`
-  - `report_failure` (method, line 195) `def report_failure(self, member_id, error)`
-  - `_backoff_for` (method, line 219) `def _backoff_for(self, failures)`
-  - `healthy` (method, line 227) `def healthy(self, member_id)`
-  - `__init__` (method, line 253) `def __init__(self, members, health, config)`
-  - `members` (method, line 266) `def members(self)`
-  - `session_key` (method, line 270) `def session_key(self, conversation_id, role, index)`
-  - `_ordered` (method, line 275) `def _ordered(self)`
-  - `_truncate` (method, line 291) `def _truncate(self, text, overflow_dir)`
-  - `complete` (method, line 311) `def complete(self, prompt, max_tokens, session_key, overflow_dir)`
-- Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/ai.py), [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/daemon_selectors.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazy_loop.py), [`modules/llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_orchestrator.py), [`tests/conftest.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/conftest.py), [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_autonomous_ops.py), [`tests/test_finding_integrity.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_finding_integrity.py), [`tests/test_lazy_parity.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_parity.py), [`tests/test_lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_lazy_runner.py), [`tests/test_llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_orchestrator.py), [`tests/test_loop_tokens.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_loop_tokens.py)
-
-## modules/llm_prompts.py
-- Doc: Canonical prompt-template and knowledge-base contract for LLM consumers.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `default_project_root` (function, line 67) `def default_project_root()`
-  - `resolve_model` (function, line 76) `def resolve_model(model)`
-  - `truncate_message` (function, line 95) `def truncate_message(message, max_chars)`
-  - `LlmPromptConfig` (class, line 111) `class LlmPromptConfig`
-  - `render_kb_tail` (function, line 271) `def render_kb_tail(lines)`
-  - `KnowledgeStore` (class, line 286) `class KnowledgeStore`
-  - `_payload_block` (function, line 354) `def _payload_block(config)`
-  - `_prompt_oneliner` (function, line 362) `def _prompt_oneliner(base_prompt, kb_text, config)`
-  - `_prompt_script` (function, line 378) `def _prompt_script(base_prompt, kb_text, config)`
-  - `_prompt_adversary` (function, line 393) `def _prompt_adversary(base_prompt, kb_text, config)`
-  - `_prompt_general` (function, line 409) `def _prompt_general(base_prompt, kb_text, config)`
-  - `_prompt_search` (function, line 422) `def _prompt_search(base_prompt, kb_text, config)`
-  - `_prompt_vuln` (function, line 436) `def _prompt_vuln(base_prompt, kb_text, config)`
-  - `_prompt_task` (function, line 450) `def _prompt_task(base_prompt, kb_text, config)`
-  - `_prompt_redop` (function, line 462) `def _prompt_redop(base_prompt, kb_text, config)`
-  - `from_defaults` (method, line 130) `def from_defaults(cls, project_root)`
-  - `knowledge_base_path` (method, line 150) `def knowledge_base_path(self, domain)`
-  - `load_payload_context` (method, line 161) `def load_payload_context(self)`
-  - `load_event_tool_output` (method, line 176) `def load_event_tool_output(self, event_name)`
-  - `load_plan_history` (method, line 203) `def load_plan_history(self)`
-  - `load_report_context` (method, line 218) `def load_report_context(self)`
-  - `knowledge_store` (method, line 238) `def knowledge_store(self, domain)`
-  - `render` (method, line 249) `def render(self, template, base_prompt)`
-  - `__init__` (method, line 289) `def __init__(self, path)`
-  - `load` (method, line 297) `def load(self)`
-  - `save` (method, line 312) `def save(self, records)`
-  - `add` (method, line 324) `def add(self, prompt, response)`
-  - `relevant` (method, line 335) `def relevant(self, prompt, limit)`
-- Depends on: [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/colors.py)
-- Imported by: [`cli/commands/ai.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/ai.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/llm_adapter.py), [`tests/test_llm_adapter_parity.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_adapter_parity.py), [`tests/test_llm_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_orchestrator.py), [`tests/test_llm_prompts.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_llm_prompts.py)
-
-## modules/llm_yaml_repair.py
-- Doc: LLM response to playbook pipeline.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `query_ollama` (function, line 21) `def query_ollama(prompt, model)`
-  - `preprocess_llm_response` (function, line 36) `def preprocess_llm_response(response)`
-  - `manual_yaml_extraction` (function, line 71) `def manual_yaml_extraction(content)`
-  - `create_synthetic_yaml` (function, line 137) `def create_synthetic_yaml(nmap_services)`
-  - `parse_yaml_response` (function, line 209) `def parse_yaml_response(content)`
-  - `fix_common_yaml_issues` (function, line 244) `def fix_common_yaml_issues(yaml_content)`
-  - `aggressive_yaml_fix` (function, line 284) `def aggressive_yaml_fix(yaml_content)`
-  - `save_playbook` (function, line 315) `def save_playbook(playbook_data, playbook_name)`
-  - `load_knowledge_base` (function, line 327) `def load_knowledge_base(knowledge_file)`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/core/console.py)
-- Imported by: [`utils.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/utils.py)
-
-## modules/log_tamper.py
-- Doc: Log tampering — Windows Event Log, Linux journald/auditd, macOS unified log.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `LogTamperConfig` (class, line 71) `class LogTamperConfig`
-  - `LogTamper` (class, line 95) `class LogTamper`
-  - `__init__` (method, line 105) `def __init__(self, config)`
-  - `windows_clear_commands` (method, line 108) `def windows_clear_commands(self)`
-  - `linux_clear_commands` (method, line 176) `def linux_clear_commands(self)`
-  - `macos_clear_commands` (method, line 243) `def macos_clear_commands(self)`
-  - `generate_all` (method, line 295) `def generate_all(self)`
-  - `auditd_disable_commands` (method, line 307) `def auditd_disable_commands(self)`
-  - `sysmon_disable_commands` (method, line 341) `def sysmon_disable_commands(self)`
-- Imported by: [`cli/commands/opsec_cleanup.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/commands/opsec_cleanup.py)
-
-## modules/logging_config.py
-- Doc: Centralized logging configuration for the LazyOwn framework.
-- Layer: infrastructure
-- Language: py
-- Symbols:
-  - `ColoredFormatter` (class, line 36) `class ColoredFormatter(Formatter)`
-  - `JsonFormatter` (class, line 53) `class JsonFormatter(Formatter)`
-  - `CorrelationFilter` (class, line 91) `class CorrelationFilter(Filter)`
-  - `ResilientRotatingFileHandler` (class, line 103) `class ResilientRotatingFileHandler(RotatingFileHandler)`
-  - `set_correlation_id` (function, line 134) `def set_correlation_id(cid)`
-  - `get_correlation_id` (function, line 139) `def get_correlation_id()`
-  - `clear_correlation_id` (function, line 144) `def clear_correlation_id()`
-  - `_ensure_log_dir_writable` (function, line 156) `def _ensure_log_dir_writable(log_dir)`
-  - `_use_json_format` (function, line 235) `def _use_json_format()`
-  - `configure` (function, line 244) `def configure(level, log_dir, console, file, format_console, format_file, max_bytes, backup_count, module_levels)`
-  - `get_logger` (function, line 328) `def get_logger(name, level)`
-  - `set_level` (function, line 357) `def set_level(name, level)`
-  - `set_quiet` (function, line 367) `def set_quiet()`
-  - `set_verbose` (function, line 373) `def set_verbose()`
-  - `silence_module` (function, line 379) `def silence_module(name)`
-  - `reset` (function, line 388) `def reset()`
-  - `format` (method, line 39) `def format(self, record)`
-  - `format` (method, line 72) `def format(self, record)`
-  - `filter` (method, line 94) `def filter(self, record)`
-  - `emit` (method, line 116) `def emit(self, record)`
-  - `handleError` (method, line 122) `def handleError(self, record)`
-- Imported by: [`cli/ux_logging.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/cli/ux_logging.py), [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyc2.py), [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/lazyown.py), [`modules/agent_runner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/agent_runner.py), [`modules/ia_code_analysis.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ia_code_analysis.py), [`modules/ia_logs_analysis.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ia_logs_analysis.py), [`modules/ia_network_analysis.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/ia_network_analysis.py), [`modules/lazyownerweb.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lazyownerweb.py), [`modules/lilsplunky.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/lilsplunky.py), [`modules/vulnbot.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/modules/vulnbot.py), [`skills/aci_planner.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/aci_planner.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/autonomous_daemon.py), [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/hive_mind.py), [`skills/lazyown_campaign.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_campaign.py), [`skills/lazyown_daemon.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_daemon.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_facts.py), [`skills/lazyown_llm.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_llm.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/lazyown_policy.py), [`skills/sessions_watcher.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/sessions_watcher.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/swan_agent.py), [`skills/toposwarm_autonomous.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/toposwarm_autonomous.py), [`skills/update_knowledge.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/skills/update_knowledge.py), [`tests/test_logging_config.py`](https://github.com/grisuno/LazyOwn/blob/f4e54de958740c421071ac20c98eff1bd6ab7957/tests/test_logging_config.py)
 
 
 Next: [KB_modules_p14.md](Agent-KB_modules_p14)
