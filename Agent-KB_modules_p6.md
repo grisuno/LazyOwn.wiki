@@ -1,5 +1,307 @@
-# Subsystem: modules (page 6 of 20)
+# Subsystem: modules (page 6 of 21)
 Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
+
+## modules/dashboard_engine.py
+- Doc: Live Network Map Dashboard for LazyOwn.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_parse_nmap_xml_services` (function, line 39) `def _parse_nmap_xml_services(sessions_dir)`
+  - `DashboardNode` (class, line 99) `class DashboardNode`
+  - `DashboardEdge` (class, line 111) `class DashboardEdge`
+  - `DashboardEngine` (class, line 118) `class DashboardEngine`
+  - `__init__` (method, line 139) `def __init__(self, world_model)`
+  - `set_world_model` (method, line 148) `def set_world_model(self, model)`
+  - `set_exploit_recommender` (method, line 151) `def set_exploit_recommender(self, recommender)`
+  - `set_auto_pivot` (method, line 154) `def set_auto_pivot(self, pivot)`
+  - `set_evasion_engine` (method, line 157) `def set_evasion_engine(self, evasion)`
+  - `build_snapshot` (method, line 160) `def build_snapshot(self)`
+  - `render_text_map` (method, line 276) `def render_text_map(self, snapshot)`
+  - `render_ascii_topology` (method, line 358) `def render_ascii_topology(self, snapshot)`
+  - `_phase_icon` (method, line 398) `def _phase_icon(phase)`
+  - `export_json` (method, line 408) `def export_json(self, snapshot)`
+  - `persist_snapshot` (method, line 421) `def persist_snapshot(self, snapshot)`
+  - `format_for_cli` (method, line 438) `def format_for_cli(self, snapshot)`
+- Imported by: [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/pwn.py), [`modules/unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/unified_dashboard.py), [`skills/mcp_tools/dashboard_snapshot.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/mcp_tools/dashboard_snapshot.py)
+
+## modules/db.py
+- Doc: SQLite database layer for LazyOwn -- hosts, services, vulns, loot, creds, notes.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `LazyOwnDB` (class, line 148) `class LazyOwnDB`
+  - `get_db` (function, line 829) `def get_db(db_path)`
+  - `__init__` (method, line 160) `def __init__(self, db_path)`
+  - `_get_conn` (method, line 172) `def _get_conn(self)`
+  - `db_path` (method, line 183) `def db_path(self)`
+  - `_init_schema` (method, line 187) `def _init_schema(self)`
+  - `_current_version` (method, line 193) `def _current_version(self)`
+  - `_run_migrations` (method, line 198) `def _run_migrations(self)`
+  - `migration_status` (method, line 223) `def migration_status(self)`
+  - `_cursor` (method, line 236) `def _cursor(self)`
+  - `_maybe_encrypt` (method, line 252) `def _maybe_encrypt(self, value)`
+  - `_maybe_decrypt` (method, line 274) `def _maybe_decrypt(self, value)`
+  - `workspace_create` (method, line 300) `def workspace_create(self, name, description)`
+  - `workspace_list` (method, line 315) `def workspace_list(self)`
+  - `workspace_get` (method, line 321) `def workspace_get(self, name)`
+  - `default_workspace` (method, line 328) `def default_workspace(self, name)`
+  - `workspace_delete` (method, line 341) `def workspace_delete(self, name)`
+  - `host_add` (method, line 365) `def host_add(self, workspace_id, address, mac, hostname, os, state)`
+  - `host_delete` (method, line 398) `def host_delete(self, host_id)`
+  - `host_list` (method, line 409) `def host_list(self, workspace_id)`
+  - `host_find` (method, line 418) `def host_find(self, workspace_id, query)`
+  - `service_add` (method, line 435) `def service_add(self, host_id, port, protocol, state, name, product, version)`
+  - `service_list` (method, line 455) `def service_list(self, host_id)`
+  - `vuln_add` (method, line 468) `def vuln_add(self, host_id, name, severity, description, refs)`
+  - `vuln_get` (method, line 486) `def vuln_get(self, vuln_id)`
+  - `vuln_update` (method, line 498) `def vuln_update(self, vuln_id, refs, severity, description)`
+  - `vuln_list` (method, line 536) `def vuln_list(self, workspace_id, severity)`
+  - `cred_add` (method, line 565) `def cred_add(self, host_id, username, password, realm, cred_type, origin)`
+  - `cred_list` (method, line 585) `def cred_list(self, workspace_id)`
+  - `loot_add` (method, line 604) `def loot_add(self, workspace_id, name, loot_type, path, notes, host_id)`
+  - `loot_list` (method, line 623) `def loot_list(self, workspace_id)`
+  - `note_add` (method, line 639) `def note_add(self, workspace_id, data, note_type, host_id)`
+  - `note_list` (method, line 656) `def note_list(self, workspace_id)`
+  - `import_nmap_xml` (method, line 672) `def import_nmap_xml(self, workspace_id, xml_path)`
+  - `export_csv` (method, line 748) `def export_csv(self, table, workspace_id)`
+  - `status` (method, line 783) `def status(self, workspace_id)`
+  - `close` (method, line 812) `def close(self)`
+- Depends on: [`core/c2_keyring.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/c2_keyring.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/config.py), [`core/crypto.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/crypto.py), [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/hardening.py)
+- Imported by: [`cli/commands/campaign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/campaign.py), [`cli/commands/collaboration.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/collaboration.py), [`cli/commands/database.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/database.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/api_v1.py), [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/autonomous_exploit_engine.py), [`modules/db_writer.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/db_writer.py), [`modules/estorides_importer.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/estorides_importer.py), [`modules/hash_cracker.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/hash_cracker.py), [`modules/integrations/nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/integrations/nuclei_parser.py), [`modules/lazy_search.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/lazy_search.py), [`modules/opsec_scorer.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/opsec_scorer.py), [`modules/sinks/campaign_db.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/sinks/campaign_db.py), [`modules/sinks/lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/sinks/lazy_intel.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/state_manager.py), [`scripts/devtools/core_smoke.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/scripts/devtools/core_smoke.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/autonomous_daemon.py), [`skills/mcp_tools/db.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/mcp_tools/db.py), [`tests/conftest.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/conftest.py), [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_autonomous_ops.py), [`tests/test_daemon_loop.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_daemon_loop.py), [`tests/test_db.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_db.py), [`tests/test_db_writer.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_db_writer.py), [`tests/test_outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_outcome_bus.py)
+
+## modules/db_writer.py
+- Doc: Single-writer asynchronous queue for campaign database writes.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `DBWriteQueue` (class, line 39) `class DBWriteQueue`
+  - `get_write_queue` (function, line 197) `def get_write_queue()`
+  - `set_write_queue` (function, line 206) `def set_write_queue(write_queue)`
+  - `submit_write` (function, line 213) `def submit_write(op)`
+  - `__init__` (method, line 56) `def __init__(self, db_factory, max_queue, synchronous)`
+  - `_db_instance` (method, line 73) `def _db_instance(self)`
+  - `_ensure_thread` (method, line 79) `def _ensure_thread(self)`
+  - `submit` (method, line 95) `def submit(self, op)`
+  - `_apply` (method, line 121) `def _apply(self, op)`
+  - `_run` (method, line 130) `def _run(self)`
+  - `flush` (method, line 141) `def flush(self, timeout)`
+  - `stop` (method, line 159) `def stop(self, timeout)`
+  - `stats` (method, line 179) `def stats(self)`
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/db.py)
+- Imported by: [`modules/sinks/campaign_db.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/sinks/campaign_db.py), [`tests/test_db_writer.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_db_writer.py)
+
+## modules/deception_alerts.py
+- Doc: Deception alert backbone: every trigger is a possible live intrusion.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `config` (function, line 44) `def config()`
+  - `_append_jsonl` (function, line 62) `def _append_jsonl(path, row)`
+  - `read_alerts` (function, line 74) `def read_alerts(limit, layer)`
+  - `_board_post` (function, line 92) `def _board_post(body)`
+  - `_channels_post` (function, line 102) `def _channels_post(text, channels)`
+  - `_cooldown_key` (function, line 125) `def _cooldown_key(layer, source, peer)`
+  - `emit_alert` (function, line 130) `def emit_alert(layer, source, peer, detail, severity)`
+  - `burst_count` (function, line 218) `def burst_count(layer, source, peer)`
+  - `reset_state` (function, line 233) `def reset_state()`
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/console.py), [`modules/ledger.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/ledger.py), [`modules/loop/event_store.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop/event_store.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/orchestrator_config.py)
+- Imported by: [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/extensions/decoy.py), [`modules/honeytokens.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/honeytokens.py), [`modules/masquerade_proxy.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/masquerade_proxy.py)
+
+## modules/decoy_api.py
+- Doc: Decoy API: fake internal endpoints that answer like the real thing.
+- Layer: presentation
+- Language: py
+- Symbols:
+  - `_digest` (function, line 37) `def _digest(text, length)`
+  - `_fake_timestamp` (function, line 42) `def _fake_timestamp(seed, day_offset)`
+  - `_fake_user` (function, line 60) `def _fake_user(index, seed)`
+  - `_payload_for` (function, line 81) `def _payload_for(path)`
+  - `match` (function, line 184) `def match(path)`
+  - `routes` (function, line 196) `def routes()`
+  - `api_response` (function, line 201) `def api_response(request_head, profile_name, latency_ms)`
+  - `latency_hint` (function, line 260) `def latency_hint(config)`
+- Depends on: [`core/masquerade_profiles.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/masquerade_profiles.py)
+
+## modules/defense_eval.py
+- Doc: Detection rule replay over recorded attack and control logs.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `RuleEvaluationError` (class, line 38) `class RuleEvaluationError(ValueError)`
+  - `Condition` (class, line 43) `class Condition`
+  - `Evaluation` (class, line 52) `class Evaluation`
+  - `DatasetSummary` (class, line 73) `class DatasetSummary`
+  - `RuleResult` (class, line 92) `class RuleResult`
+  - `parse_rule` (function, line 114) `def parse_rule(rule_text)`
+  - `_lookup` (function, line 166) `def _lookup(fields, field_name)`
+  - `_canonical_number` (function, line 178) `def _canonical_number(value)`
+  - `_compare` (function, line 193) `def _compare(actual, expected, op)`
+  - `_scalar_present` (function, line 222) `def _scalar_present(value)`
+  - `evaluate_event` (function, line 233) `def evaluate_event(conditions, fields)`
+  - `_parse_logs` (function, line 268) `def _parse_logs(text, dataset, max_events)`
+  - `evaluate_rule` (function, line 321) `def evaluate_rule(rule_text, target_logs, control_logs)`
+  - `metrics` (function, line 383) `def metrics(result)`
+  - `to_dict` (method, line 61) `def to_dict(self)`
+  - `to_dict` (method, line 81) `def to_dict(self)`
+  - `to_dict` (method, line 102) `def to_dict(self)`
+- Imported by: [`modules/closedloop.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/closedloop.py), [`modules/defense_stages.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/defense_stages.py)
+
+## modules/defense_stages.py
+- Doc: Orchestrator stage runners for defense validation and hunt verification.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_activity` (function, line 28) `def _activity(task_id)`
+  - `_params` (function, line 43) `def _params(stage)`
+  - `_render` (function, line 53) `def _render(value, task_id)`
+  - `_read_text` (function, line 58) `def _read_text(path)`
+  - `_load_dataset` (function, line 68) `def _load_dataset(stage, key, task_id)`
+  - `run_defense_validate` (function, line 83) `def run_defense_validate(task_id)`
+  - `run_closedloop_tune` (function, line 118) `def run_closedloop_tune(task_id)`
+  - `run_hunt_verify` (function, line 152) `def run_hunt_verify(task_id)`
+  - `_write_json` (function, line 231) `def _write_json(path, data)`
+  - `_Stub` (class, line 36) `class _Stub`
+  - `emit` (method, line 37) `def emit(self)`
+- Depends on: [`modules/closedloop.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/closedloop.py), [`modules/defense_eval.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/defense_eval.py), [`modules/hunt_verify.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/hunt_verify.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/orchestrator_config.py)
+- Imported by: [`modules/loop/engine_core.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop/engine_core.py)
+
+## modules/delegation_attacks.py
+- Doc: Active Directory delegation enumeration and abuse.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `DelegationTarget` (class, line 32) `class DelegationTarget`
+  - `DelegationAttackPath` (class, line 63) `class DelegationAttackPath`
+  - `DelegationEnumerator` (class, line 85) `class DelegationEnumerator`
+  - `__init__` (method, line 98) `def __init__(self, domain, raw_ldap_output)`
+  - `enumerate_from_uac_flags` (method, line 104) `def enumerate_from_uac_flags(self, accounts)`
+  - `parse_bloodhound_output` (method, line 151) `def parse_bloodhound_output(self, bloodhound_json)`
+  - `find_unconstrained_targets` (method, line 181) `def find_unconstrained_targets(self)`
+  - `find_constrained_targets` (method, line 189) `def find_constrained_targets(self)`
+  - `find_rbcd_targets` (method, line 197) `def find_rbcd_targets(self)`
+  - `find_dc_targets` (method, line 205) `def find_dc_targets(self)`
+  - `compute_attack_paths` (method, line 215) `def compute_attack_paths(self)`
+  - `summary` (method, line 296) `def summary(self)`
+- Imported by: [`cli/commands/active_directory.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/active_directory.py)
+
+## modules/detailed_search.py
+- Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
+- Layer: utility
+- Language: py
+- Symbols:
+  - `obtener_informacion` (function, line 40) `def obtener_informacion(url)`
+
+## modules/detection_feed.py
+- Doc: Dynamic detection feed for the Detection Oracle.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `FeedResult` (class, line 65) `class FeedResult`
+  - `DetectionFeed` (class, line 74) `class DetectionFeed`
+  - `get_feed` (function, line 441) `def get_feed()`
+  - `__init__` (method, line 84) `def __init__(self, cache_dir, sources)`
+  - `update_rules` (method, line 93) `def update_rules(self, source)`
+  - `_parse_sigma_feed` (method, line 126) `def _parse_sigma_feed(self, text)`
+  - `_extract_log_source` (method, line 173) `def _extract_log_source(self, doc)`
+  - `_extract_mitre` (method, line 181) `def _extract_mitre(self, doc)`
+  - `_extract_keywords` (method, line 190) `def _extract_keywords(self, doc)`
+  - `_extract_categories` (method, line 207) `def _extract_categories(self, doc)`
+  - `_cache_rules` (method, line 220) `def _cache_rules(self, rules, source)`
+  - `load_cached_rules` (method, line 247) `def load_cached_rules(self, source)`
+  - `adjust_from_feedback` (method, line 271) `def adjust_from_feedback(self, feedback_file)`
+  - `_load_rule_records` (method, line 346) `def _load_rule_records(self)`
+  - `write_calibration` (method, line 366) `def write_calibration(self, calibration, source)`
+  - `calibration` (method, line 412) `def calibration(self)`
+- Depends on: [`core/atomic_store.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/atomic_store.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/detection_oracle.py)
+- Imported by: [`modules/auto_purple.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/auto_purple.py), [`modules/detection_oracle.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/detection_oracle.py), [`tests/test_detection_calibration.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_detection_calibration.py), [`tests/test_review_hardening.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_review_hardening.py)
+
+## modules/detection_map.py
+- Doc: Single mapping from an offensive capability to its detection artifact.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `detection_for` (function, line 41) `def detection_for(capability)`
+  - `detection_for_command` (function, line 53) `def detection_for_command(command)`
+  - `detection_for_vector` (function, line 70) `def detection_for_vector(candidate)`
+- Depends on: [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/autonomous_exploit_engine.py)
+- Imported by: [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/autonomous_exploit_engine.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/chain_runner.py), [`tests/test_detection_map.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_detection_map.py)
+
+## modules/detection_oracle.py
+- Doc: modules/detection_oracle.py
+- Layer: utility
+- Language: py
+- Symbols:
+  - `SigmaRule` (class, line 52) `class SigmaRule`
+  - `DetectionAssessment` (class, line 65) `class DetectionAssessment`
+  - `IDetectionOracle` (class, line 92) `class IDetectionOracle(ABC)`
+  - `_benign_alternative_matches` (function, line 369) `def _benign_alternative_matches(command, args, benign_alternatives)`
+  - `DetectionOracle` (class, line 420) `class DetectionOracle(IDetectionOracle)`
+  - `_configured_calibration` (function, line 651) `def _configured_calibration()`
+  - `get_oracle` (function, line 680) `def get_oracle()`
+  - `reset_oracle` (function, line 689) `def reset_oracle(oracle)`
+  - `is_high_risk` (method, line 77) `def is_high_risk(self)`
+  - `is_critical_risk` (method, line 82) `def is_critical_risk(self)`
+  - `assess` (method, line 96) `def assess(self, command, args, action_category, benign_alternatives)`
+  - `probability` (method, line 106) `def probability(self, command, args, action_category, benign_alternatives)`
+  - `__init__` (method, line 435) `def __init__(self, rules, feed, calibration, calibration_weight)`
+  - `refresh` (method, line 447) `def refresh(self)`
+  - `technique_for_rules` (method, line 482) `def technique_for_rules(self, rule_ids)`
+  - `assess` (method, line 499) `def assess(self, command, args, action_category, benign_alternatives)`
+  - `probability` (method, line 548) `def probability(self, command, args, action_category, benign_alternatives)`
+  - `_match_rules` (method, line 560) `def _match_rules(self, text, action_category)`
+  - `_effective_probability` (method, line 579) `def _effective_probability(self, rule, action_category)`
+  - `_aggregate_probability` (method, line 600) `def _aggregate_probability(self, matched, action_category)`
+  - `_build_recommendation` (method, line 617) `def _build_recommendation(probability, matched, action_category)`
+- Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/__init__.py), [`modules/detection_feed.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/detection_feed.py)
+- Imported by: [`modules/auto_purple.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/auto_purple.py), [`modules/chain_runner.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/chain_runner.py), [`modules/detection_feed.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/detection_feed.py), [`modules/loop_ai_bridge.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop_ai_bridge.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/autonomous_daemon.py), [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_policy.py), [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/swan_agent.py), [`tests/test_detection_calibration.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_detection_calibration.py)
+
+## modules/detection_synthesizer.py
+- Doc: Detection rule synthesizer — offensive action to defensive rule.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `ActionFingerprint` (class, line 55) `class ActionFingerprint`
+  - `stable_rule_id` (function, line 79) `def stable_rule_id(fingerprint, kind)`
+  - `_sig_tokens` (function, line 93) `def _sig_tokens(command)`
+  - `_tactic_tags` (function, line 117) `def _tactic_tags(category, technique_id)`
+  - `synthesize_sigma` (function, line 133) `def synthesize_sigma(fingerprint)`
+  - `synthesize_yara` (function, line 184) `def synthesize_yara(fingerprint)`
+  - `save_rules` (function, line 228) `def save_rules(fingerprint, install)`
+  - `_slug` (function, line 260) `def _slug(name)`
+  - `as_dict` (method, line 66) `def as_dict(self)`
+
+## modules/dga.py
+- Doc: Domain Generation Algorithm (DGA) — seeded domain rotation for beacon channels.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `DgaGenerator` (class, line 48) `class DgaGenerator`
+  - `decoy_pool` (function, line 184) `def decoy_pool(count)`
+  - `domain_for_window` (function, line 197) `def domain_for_window(seed_secret, window_index, tld)`
+  - `generate_seed` (function, line 212) `def generate_seed()`
+  - `__init__` (method, line 64) `def __init__(self, seed_secret, window_seconds, label_length, alphabet, tld, decoys)`
+  - `window_seconds` (method, line 89) `def window_seconds(self)`
+  - `_window_index` (method, line 93) `def _window_index(self, when)`
+  - `_digest` (method, line 99) `def _digest(self, window_index, slot)`
+  - `label_for` (method, line 104) `def label_for(self, window_index, slot)`
+  - `domain_for` (method, line 123) `def domain_for(self, window_index, slot)`
+  - `current_window` (method, line 127) `def current_window(self, when)`
+  - `current_domain` (method, line 131) `def current_domain(self, when)`
+  - `domain_schedule` (method, line 135) `def domain_schedule(self, count, start)`
+  - `validate_domain` (method, line 151) `def validate_domain(self, candidate, when, lookahead)`
+  - `decoy_pool` (method, line 169) `def decoy_pool(self, count)`
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/secrets.py)
+- Imported by: [`modules/doh_beacon.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/doh_beacon.py)
+
+## modules/digest.py
+- Doc: Operator digest generation for loop runs.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `build_engine_digest` (function, line 19) `def build_engine_digest(task_id, status, rounds, findings, facts, blocks, reaction_backlog)`
+  - `write_digest` (function, line 70) `def write_digest(task_id, body, root)`
+  - `worker_results_digest` (function, line 81) `def worker_results_digest(rows)`
+- Imported by: [`modules/loop/engine_core.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop/engine_core.py)
 
 ## modules/dns_beacon.py
 - Doc: DNS Beacon — covert C2 channel via DNS tunneling.
@@ -25,8 +327,8 @@ Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
   - `process_query_log` (method, line 248) `def process_query_log(self, line)`
   - `_handle_result` (method, line 294) `def _handle_result(self, labels, query)`
   - `get_results` (method, line 327) `def get_results(self, beacon_id)`
-- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/safe_exec.py)
-- Imported by: [`cli/commands/dns_exfil.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/dns_exfil.py)
+- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/safe_exec.py)
+- Imported by: [`cli/commands/dns_exfil.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/dns_exfil.py)
 
 ## modules/doh_beacon.py
 - Doc: DoH Beacon — covert C2 channel over DNS-over-HTTPS.
@@ -48,8 +350,8 @@ Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
   - `check_in` (method, line 249) `def check_in(self)`
   - `send_result` (method, line 268) `def send_result(self, command, output, exit_code)`
   - `run` (method, line 300) `def run(self)`
-- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/safe_exec.py), [`modules/dga.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/dga.py)
-- Imported by: [`cli/commands/dns_exfil.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/dns_exfil.py), [`tests/test_lazy_covert_channels.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_lazy_covert_channels.py)
+- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/safe_exec.py), [`modules/dga.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/dga.py)
+- Imported by: [`cli/commands/dns_exfil.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/dns_exfil.py)
 
 ## modules/domain_dominance.py
 - Doc: Domain Dominance Engine — automated Active Directory takeover.
@@ -88,8 +390,8 @@ Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
   - `_save_credential` (method, line 893) `def _save_credential(self, username, secret, secret_type, source)`
   - `_save_session` (method, line 927) `def _save_session(self, session_id, target, method, user)`
   - `_save_dominance_report` (method, line 947) `def _save_dominance_report(self)`
-- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/hardening.py)
-- Imported by: [`cli/commands/lateral.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/lateral.py), [`tests/test_security_alerts_fix.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_security_alerts_fix.py)
+- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/hardening.py)
+- Imported by: [`cli/commands/lateral.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/lateral.py), [`tests/test_security_alerts_fix.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_security_alerts_fix.py)
 
 ## modules/dotnet_payload.py
 - Doc: .NET/C# payload generation — execute-assembly, inline-assembly, Roslyn compilation.
@@ -108,7 +410,7 @@ Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
   - `generate_powershell_reflective` (method, line 481) `def generate_powershell_reflective(self, config)`
   - `generate_inline_assembly` (method, line 500) `def generate_inline_assembly(self, config)`
   - `to_format` (method, line 520) `def to_format(self, data, fmt)`
-- Imported by: [`cli/commands/payload_arsenal.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/payload_arsenal.py)
+- Imported by: [`cli/commands/payload_arsenal.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/payload_arsenal.py)
 
 ## modules/dpapi_harvester.py
 - Doc: DPAPI credential decryption and harvesting engine.
@@ -134,12 +436,34 @@ Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
   - `export_credentials` (method, line 367) `def export_credentials(self)`
   - `masterkey_report` (method, line 386) `def masterkey_report(self)`
   - `DATA_BLOB` (class, line 160) `class DATA_BLOB(Structure)`
-- Imported by: [`cli/commands/dpapi.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/dpapi.py)
+- Imported by: [`cli/commands/dpapi.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/dpapi.py)
 
 ## modules/duckdns.sh
 - Doc: Solicita el TOKEN y el DOMAIN al usuario
 - Layer: utility
 - Language: sh
+
+## modules/e2e_beacon.py
+- Doc: End-to-end beacon verification with a step-by-step evidence trail.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_step` (function, line 28) `def _step(name, ok, detail, output)`
+  - `_payload` (function, line 38) `def _payload()`
+  - `_c2_base` (function, line 48) `def _c2_base(payload)`
+  - `_c2_tls_verify` (function, line 57) `def _c2_tls_verify(payload)`
+  - `_c2_ssl_context` (function, line 77) `def _c2_ssl_context(payload)`
+  - `_check_c2_auth` (function, line 91) `def _check_c2_auth(payload)`
+  - `_check_keyring` (function, line 109) `def _check_keyring()`
+  - `_check_lab_store` (function, line 122) `def _check_lab_store()`
+  - `_winrm_tasklist` (function, line 134) `def _winrm_tasklist(target, payload)`
+  - `_beacon_config_matches` (function, line 145) `def _beacon_config_matches()`
+  - `_deploy` (function, line 160) `def _deploy(target, payload, wait_s, client_id)`
+  - `_round_trip` (function, line 179) `def _round_trip(client_id, payload)`
+  - `run_e2e` (function, line 193) `def run_e2e(target, wait_s, replace)`
+  - `main` (function, line 248) `def main()`
+- Depends on: [`core/c2_keyring.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/c2_keyring.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/config.py), [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/secrets.py), [`modules/bof_delivery.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/bof_delivery.py), [`modules/c2_credentials.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/c2_credentials.py), [`modules/lazy_handoff.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/lazy_handoff.py)
+- Imported by: [`skills/mcp_tools/e2e_beacon.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/mcp_tools/e2e_beacon.py)
 
 ## modules/edr_catalog.py
 - Doc: EDR catalogue for stealth testing: one YAML per free-tier or trial EDR.
@@ -151,7 +475,6 @@ Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
   - `load_catalog` (function, line 121) `def load_catalog(directory)`
   - `get` (function, line 147) `def get(name, directory)`
   - `render_install` (function, line 160) `def render_install(profile, manager_host)`
-- Imported by: [`tests/test_edr_catalog.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_edr_catalog.py)
 
 ## modules/edr_detector.py
 - Doc: EDR/AV Detection and Evasion Profiling Engine.
@@ -170,288 +493,7 @@ Previous: [KB_modules_p5.md](Agent-KB_modules_p5)
   - `_generate_recommendations` (method, line 370) `def _generate_recommendations(profile)`
   - `_severity` (method, line 428) `def _severity(profile)`
   - `generate_edr_check_script` (method, line 440) `def generate_edr_check_script(remote_type)`
-- Imported by: [`cli/commands/edr_detect.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/edr_detect.py)
-
-## modules/eegg.sh
-- Doc: Definición de colores
-- Layer: utility
-- Language: sh
-- Symbols:
-  - `init_board` (function, line 26)
-  - `show_board` (function, line 40)
-  - `move_white_pawns` (function, line 61)
-  - `move_black_pawns` (function, line 78)
-
-## modules/emulation_runner.py
-- Doc: Single execution contract for Atomic emulation.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `EmulationStep` (class, line 28) `class EmulationStep`
-  - `EmulationResult` (class, line 40) `class EmulationResult`
-  - `EmulationReport` (class, line 69) `class EmulationReport`
-  - `EmulationRunner` (class, line 105) `class EmulationRunner`
-  - `to_dict` (method, line 53) `def to_dict(self)`
-  - `executed` (method, line 81) `def executed(self)`
-  - `shell` (method, line 86) `def shell(self)`
-  - `to_dict` (method, line 90) `def to_dict(self)`
-  - `__init__` (method, line 108) `def __init__(self, resolver, sessions_dir, shell_opener, remote_exec_fn, playbook_loader, outcome_recorder...`
-  - `_resolver_obj` (method, line 127) `def _resolver_obj(self)`
-  - `_playbook` (method, line 135) `def _playbook(self, name)`
-  - `_open_shell` (method, line 143) `def _open_shell(self, target, services, lhost, exploits_dir)`
-  - `_exec` (method, line 151) `def _exec(self, spec, target, command, lhost)`
-  - `_detect` (method, line 159) `def _detect(self, spec, output)`
-  - `_record` (method, line 170) `def _record(self)`
-  - `techniques_for_playbook` (method, line 182) `def techniques_for_playbook(self, playbook, platform)`
-  - `run` (method, line 202) `def run(self, target, techniques, playbook, platform, lhost, per_technique, include_manual, dry_run, executor...`
-  - `run_steps` (method, line 321) `def run_steps(self, steps, target, executor, platform, dry_run, source)`
-  - `_run_test` (method, line 399) `def _run_test(self, test, technique, target, spec, lhost, executor, dry_run, include_manual, report, sessions)`
-  - `_publish` (method, line 456) `def _publish(self, result, target, source, dry_run, sessions)`
-  - `_stage` (method, line 488) `def _stage(self, report, sessions)`
-- Depends on: [`modules/apt_playbooks.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/apt_playbooks.py), [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/atomic_exploit_bridge.py), [`modules/atomic_resolver.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/atomic_resolver.py), [`modules/outcome_bus.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/outcome_bus.py)
-- Imported by: [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/atomic_exploit_bridge.py), [`modules/playbook_engine.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/playbook_engine.py), [`tests/test_emulation_runner.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_emulation_runner.py), [`tests/test_finding_integrity.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_finding_integrity.py)
-
-## modules/engage_summary.py
-- Doc: Rich per-step engagement summaries from evidence and sessions artefacts.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `marker_lines` (function, line 32) `def marker_lines(text, limit)`
-  - `full_output` (function, line 48) `def full_output(step, sessions_dir)`
-  - `held_scan_ports` (function, line 61) `def held_scan_ports(target, sessions_dir)`
-  - `detail_for` (function, line 95) `def detail_for(tool, text, target, sessions_dir)`
-  - `next_actions` (function, line 145) `def next_actions(target, sessions_dir, limit)`
-  - `render_text` (function, line 170) `def render_text(engagement_id, target, shell, steps, sessions_dir)`
-  - `render_markdown` (function, line 204) `def render_markdown(engagement_id, target, shell, steps, next_list, sessions_dir)`
-  - `write_report` (function, line 253) `def write_report(engagement_id, target, shell, steps, sessions_dir)`
-- Depends on: [`modules/enrich.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/enrich.py), [`modules/evidence.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/evidence.py)
-- Imported by: [`skills/unified_orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/unified_orchestrator.py), [`tests/test_engage_summary.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_engage_summary.py)
-
-## modules/engagement_hooks.py
-- Doc: modules/engagement_hooks.py — Engagement narration and notification fabric
-- Layer: utility
-- Language: py
-- Symbols:
-  - `_safe_str` (function, line 82) `def _safe_str(value, maxlen)`
-  - `_load_payload` (function, line 92) `def _load_payload()`
-  - `EngagementEvent` (class, line 105) `class EngagementEvent`
-  - `INotificationSink` (class, line 154) `class INotificationSink(ABC)`
-  - `StreamEventSink` (class, line 171) `class StreamEventSink(INotificationSink)`
-  - `CollabNotificationSink` (class, line 208) `class CollabNotificationSink(INotificationSink)`
-  - `_OutboundHTTPSink` (class, line 246) `class _OutboundHTTPSink(INotificationSink)`
-  - `TelegramNotificationSink` (class, line 282) `class TelegramNotificationSink(_OutboundHTTPSink)`
-  - `DiscordNotificationSink` (class, line 315) `class DiscordNotificationSink(_OutboundHTTPSink)`
-  - `NotificationBroadcaster` (class, line 340) `class NotificationBroadcaster`
-  - `EngagementNarrator` (class, line 386) `class EngagementNarrator`
-  - `_load_seen_beacons` (function, line 448) `def _load_seen_beacons()`
-  - `_save_seen_beacons` (function, line 459) `def _save_seen_beacons(seen)`
-  - `_sanitize_client_id` (function, line 470) `def _sanitize_client_id(client_id)`
-  - `get_default_narrator` (function, line 485) `def get_default_narrator()`
-  - `publish_shell_obtained` (function, line 494) `def publish_shell_obtained(client_id, primary_ip, hostname, user, platform, narrator)`
-  - `append_approval_record` (function, line 567) `def append_approval_record(record)`
-  - `list_pending_approvals` (function, line 578) `def list_pending_approvals()`
-  - `resolve_approval` (function, line 604) `def resolve_approval(approval_id, decision, operator)`
-  - `is_valid_target` (function, line 629) `def is_valid_target(value)`
-  - `now` (method, line 128) `def now(cls, kind, target, message, payload, severity)`
-  - `render_line` (method, line 147) `def render_line(self)`
-  - `name` (method, line 159) `def name(self)`
-  - `deliver` (method, line 163) `def deliver(self, event)`
-  - `name` (method, line 182) `def name(self)`
-  - `deliver` (method, line 185) `def deliver(self, event)`
-  - `name` (method, line 217) `def name(self)`
-  - `deliver` (method, line 220) `def deliver(self, event)`
-  - `name` (method, line 256) `def name(self)`
-  - `_build_request` (method, line 259) `def _build_request(self, event)`
-  - `deliver` (method, line 262) `def deliver(self, event)`
-  - `name` (method, line 292) `def name(self)`
-  - `_build_request` (method, line 295) `def _build_request(self, event)`
-  - `name` (method, line 324) `def name(self)`
-  - `_build_request` (method, line 327) `def _build_request(self, event)`
-  - `__init__` (method, line 353) `def __init__(self, sinks)`
-  - `default` (method, line 358) `def default(cls)`
-  - `add` (method, line 369) `def add(self, sink)`
-  - `deliver` (method, line 374) `def deliver(self, event)`
-  - `__init__` (method, line 397) `def __init__(self, broadcaster)`
-  - `narrate` (method, line 404) `def narrate(self, kind, target, message, payload, severity)`
-  - `_persist` (method, line 421) `def _persist(self, event)`
-- Depends on: [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/collab_bp.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/security_sanitizers.py)
-- Imported by: [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/event_bus.py), [`modules/pipeline_engine.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/pipeline_engine.py)
-
-## modules/engagement_state.py
-- Doc: Operator engagement state primitives shared across layers.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `get_karma_name` (function, line 29) `def get_karma_name(elo)`
-  - `read_state_snapshot` (function, line 48) `def read_state_snapshot(sessions_dir)`
-  - `register_snapshot_provider` (function, line 77) `def register_snapshot_provider(provider)`
-  - `state_snapshot` (function, line 91) `def state_snapshot()`
-- Imported by: [`cli/engagement_hooks.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/engagement_hooks.py), [`modules/cli_auth.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/cli_auth.py), [`modules/lazybox.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/lazybox.py)
-
-## modules/enrich.py
-- Doc: Async target enrichment with scan dedup (LAZY enrich parity).
-- Layer: utility
-- Language: py
-- Symbols:
-  - `EnrichResult` (class, line 29) `class EnrichResult`
-  - `scan_files_for` (function, line 39) `def scan_files_for(sessions_dir, target)`
-  - `should_rescan` (function, line 56) `def should_rescan(sessions_dir, target, fresh_sec)`
-  - `resolve_dns` (function, line 71) `def resolve_dns(target, timeout)`
-  - `fetch_http` (function, line 84) `def fetch_http(target, timeout)`
-  - `EnrichEngine` (class, line 100) `class EnrichEngine`
-  - `shared_engine` (function, line 137) `def shared_engine()`
-  - `__init__` (method, line 103) `def __init__(self, max_workers)`
-  - `submit` (method, line 109) `def submit(self, target)`
-  - `_run` (method, line 122) `def _run(self, target)`
-  - `shutdown` (method, line 128) `def shutdown(self, wait)`
-- Imported by: [`cli/commands/pwn.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/pwn.py), [`cli/commands/session_ops.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/session_ops.py), [`modules/engage_summary.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/engage_summary.py), [`modules/loop/objective_bootstrap.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/loop/objective_bootstrap.py), [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/autonomous_daemon.py), [`tests/test_autonomous_ops.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_autonomous_ops.py)
-
-## modules/entra_id_attacks.py
-- Doc: Azure AD / Entra ID attack module — Graph API abuse, OAuth consent grants, device code phishing.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `EntraIDConfig` (class, line 57) `class EntraIDConfig`
-  - `EntraIDAttackEngine` (class, line 81) `class EntraIDAttackEngine`
-  - `__init__` (method, line 92) `def __init__(self, config)`
-  - `device_code_phish` (method, line 96) `def device_code_phish(self, scope)`
-  - `poll_device_code` (method, line 129) `def poll_device_code(self, device_code, interval, timeout)`
-  - `oauth_consent_grant` (method, line 166) `def oauth_consent_grant(self, redirect_uri)`
-  - `service_principal_credential_theft` (method, line 203) `def service_principal_credential_theft(self)`
-  - `managed_identity_abuse` (method, line 235) `def managed_identity_abuse(self, resource)`
-  - `entra_connect_sync_abuse` (method, line 266) `def entra_connect_sync_abuse(self)`
-  - `conditional_access_bypass` (method, line 307) `def conditional_access_bypass(self)`
-  - `enumerate_tenant` (method, line 345) `def enumerate_tenant(self)`
-  - `summary` (method, line 368) `def summary(self)`
-- Imported by: [`cli/commands/cloud_attacks.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/cloud_attacks.py)
-
-## modules/estorides_fusion.py
-- Doc: Estorides intel fusion: merge OSINT graph entities into campaign graphs.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `estorides_checkout` (function, line 64) `def estorides_checkout()`
-  - `find_export` (function, line 84) `def find_export(sessions_dir)`
-  - `run_export` (function, line 100) `def run_export(sessions_dir, cli_path, timeout_sec)`
-  - `_norm` (function, line 142) `def _norm(value)`
-  - `load_export` (function, line 147) `def load_export(path)`
-  - `_from_raw` (function, line 161) `def _from_raw(document)`
-  - `community_for` (function, line 210) `def community_for(kind, value)`
-  - `merge_estorides` (function, line 217) `def merge_estorides(nodes, edges, est, cap)`
-  - `find_lan_bundle` (function, line 304) `def find_lan_bundle(sessions_dir)`
-  - `load_lan_bundle` (function, line 324) `def load_lan_bundle(path)`
-  - `split_lan_targets` (function, line 376) `def split_lan_targets(est)`
-- Imported by: [`cli/commands/surface.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/surface.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/attack_surface3d.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/intel_fusion.py), [`tests/test_estorides_fusion.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_estorides_fusion.py)
-
-## modules/estorides_importer.py
-- Doc: estorides_importer
-- Layer: utility
-- Language: py
-- Symbols:
-  - `EstoridesEntity` (class, line 84) `class EstoridesEntity`
-  - `ImportResult` (class, line 96) `class ImportResult`
-  - `SeedResult` (class, line 128) `class SeedResult`
-  - `extract_seeds_from_world_model` (function, line 143) `def extract_seeds_from_world_model(world_model_path)`
-  - `extract_seeds_from_hosts_file` (function, line 176) `def extract_seeds_from_hosts_file(path)`
-  - `extract_seeds_from_db` (function, line 204) `def extract_seeds_from_db(db_path)`
-  - `extract_seeds_from_scope` (function, line 243) `def extract_seeds_from_scope(scope_entries)`
-  - `run_estorides_discover` (function, line 273) `def run_estorides_discover(seed_type, seed_value, max_depth, max_steps, out_json, timeout)`
-  - `run_estorides_run` (function, line 333) `def run_estorides_run(query, out_json, timeout)`
-  - `EstoridesCaseReader` (class, line 386) `class EstoridesCaseReader`
-  - `EstoridesStixParser` (class, line 496) `class EstoridesStixParser`
-  - `find_lan_bundle_files` (function, line 587) `def find_lan_bundle_files(lan_dir, sessions_dir)`
-  - `LanBundleReader` (class, line 623) `class LanBundleReader`
-  - `ensure_directories` (function, line 701) `def ensure_directories()`
-  - `EstoridesToLazyOwnBridge` (class, line 707) `class EstoridesToLazyOwnBridge`
-  - `FeedbackLoop` (class, line 890) `class FeedbackLoop`
-  - `export_combined_graph` (function, line 1036) `def export_combined_graph(output_path)`
-  - `success` (method, line 110) `def success(self)`
-  - `to_dict` (method, line 113) `def to_dict(self)`
-  - `new_assets` (method, line 139) `def new_assets(self)`
-  - `__init__` (method, line 389) `def __init__(self, db_path)`
-  - `available` (method, line 394) `def available(self)`
-  - `_ensure_conn` (method, line 397) `def _ensure_conn(self)`
-  - `list_cases` (method, line 403) `def list_cases(self, limit)`
-  - `get_entities` (method, line 415) `def get_entities(self, case_id, entity_types, limit)`
-  - `get_host_entities` (method, line 470) `def get_host_entities(self, case_id)`
-  - `get_all_entities` (method, line 474) `def get_all_entities(self, case_id)`
-  - `stats` (method, line 477) `def stats(self)`
-  - `close` (method, line 490) `def close(self)`
-  - `__init__` (method, line 512) `def __init__(self, stix_path)`
-  - `available` (method, line 516) `def available(self)`
-  - `parse` (method, line 519) `def parse(self)`
-  - `parse_by_type` (method, line 553) `def parse_by_type(self, entity_types)`
-  - `_extract_value` (method, line 564) `def _extract_value(obj, stix_type)`
-  - `__init__` (method, line 633) `def __init__(self, lan_dir)`
-  - `available` (method, line 637) `def available(self)`
-  - `read_devices` (method, line 640) `def read_devices(self)`
-  - `parse` (method, line 653) `def parse(self)`
-  - `attack_targets` (method, line 690) `def attack_targets(self)`
-  - `__init__` (method, line 710) `def __init__(self, db_path, config_path)`
-  - `import_entities` (method, line 718) `def import_entities(self, entities, add_to_scope, add_to_db)`
-  - `_import_to_db` (method, line 762) `def _import_to_db(self, imports, result)`
-  - `_import_to_scope` (method, line 808) `def _import_to_scope(self, imports, result)`
-  - `get_combined_surface` (method, line 841) `def get_combined_surface(self)`
-  - `__init__` (method, line 901) `def __init__(self, max_iterations, max_depth, max_steps, timeout)`
-  - `run` (method, line 917) `def run(self, seed_methods)`
-  - `_gather_seeds` (method, line 1010) `def _gather_seeds(self, methods, seen)`
-- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/db.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/world_model.py)
-- Imported by: [`cli/commands/estorides.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/estorides.py), [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/intelligence_engine.py)
-
-## modules/evasion_engine.py
-- Doc: Advanced Evasion Engine for LazyOwn C2 operations.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `TrafficMorphConfig` (class, line 25) `class TrafficMorphConfig`
-  - `MalleableProfile` (class, line 37) `class MalleableProfile`
-  - `EvasionEngine` (class, line 52) `class EvasionEngine`
-  - `__init__` (method, line 130) `def __init__(self, config)`
-  - `set_config` (method, line 136) `def set_config(self, config)`
-  - `_random_chrome_version` (method, line 139) `def _random_chrome_version(self)`
-  - `_random_firefox_version` (method, line 142) `def _random_firefox_version(self)`
-  - `_random_safari_version` (method, line 145) `def _random_safari_version(self)`
-  - `_generate_ja4_hash` (method, line 148) `def _generate_ja4_hash(self)`
-  - `_generate_user_agent` (method, line 164) `def _generate_user_agent(self, os_family)`
-  - `_generate_headers` (method, line 182) `def _generate_headers(self, user_agent)`
-  - `_pick_uri_pool` (method, line 211) `def _pick_uri_pool(self)`
-  - `_generate_cert_fingerprint` (method, line 219) `def _generate_cert_fingerprint(self)`
-  - `_compute_jitter` (method, line 222) `def _compute_jitter(self)`
-  - `_compute_sleep` (method, line 226) `def _compute_sleep(self)`
-  - `_get_domain_front` (method, line 234) `def _get_domain_front(self)`
-  - `generate_profile` (method, line 246) `def generate_profile(self, os_family)`
-  - `rotate_profile` (method, line 266) `def rotate_profile(self, os_family)`
-  - `get_active_profile` (method, line 271) `def get_active_profile(self)`
-  - `get_beacon_config` (method, line 274) `def get_beacon_config(self)`
-  - `morph_traffic` (method, line 289) `def morph_traffic(self, config)`
-  - `_persist_profile` (method, line 313) `def _persist_profile(self, profile)`
-  - `get_history` (method, line 330) `def get_history(self)`
-  - `profile_to_json` (method, line 345) `def profile_to_json(self, profile)`
-- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/secrets.py)
-- Imported by: [`cli/commands/evasive_payload.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/evasive_payload.py), [`skills/mcp_tools/evasion_generate.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/evasion_generate.py), [`skills/mcp_tools/evasion_rotate.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/evasion_rotate.py)
-
-## modules/evasive_payloads.py
-- Doc: Advanced evasive payload generation with multiple obfuscation strategies.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `EvasivePayloadGenerator` (class, line 18) `class EvasivePayloadGenerator`
-  - `__init__` (method, line 84) `def __init__(self)`
-  - `_random_var` (method, line 87) `def _random_var(self, length)`
-  - `_random_string` (method, line 93) `def _random_string(self, length)`
-  - `_xor_encode` (method, line 97) `def _xor_encode(self, data, key)`
-  - `_rot13` (method, line 102) `def _rot13(self, data)`
-  - `_gzip_compress` (method, line 114) `def _gzip_compress(self, data)`
-  - `_apply_encoding_chain` (method, line 118) `def _apply_encoding_chain(self, data, chain)`
-  - `generate_powershell_obfuscated` (method, line 138) `def generate_powershell_obfuscated(self, payload, obfuscation_level)`
-  - `generate_javascript_obfuscated` (method, line 178) `def generate_javascript_obfuscated(self, payload)`
-  - `generate_vba_obfuscated` (method, line 197) `def generate_vba_obfuscated(self, payload)`
-  - `generate_linux_evasive` (method, line 214) `def generate_linux_evasive(self, rhost, rport, technique)`
-  - `generate_shellcode_loader_powershell` (method, line 239) `def generate_shellcode_loader_powershell(self, shellcode_b64, injection_technique)`
-  - `generate_lolbas_execution` (method, line 284) `def generate_lolbas_execution(self, payload_url, technique)`
-  - `generate_polymorphic_command` (method, line 334) `def generate_polymorphic_command(self, base_cmd, iterations)`
-  - `list_techniques` (method, line 374) `def list_techniques(self)`
-- Imported by: [`cli/commands/evasive_payload.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/commands/evasive_payload.py)
+- Imported by: [`cli/commands/edr_detect.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/edr_detect.py)
 
 
 Next: [KB_modules_p7.md](Agent-KB_modules_p7)

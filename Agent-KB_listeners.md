@@ -4,8 +4,8 @@
 - Doc: Listener management contracts for the C2 server.
 - Layer: utility
 - Language: py
-- Depends on: [`lazyc2/listeners/blueprint.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/listeners/blueprint.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/blueprints/__init__.py)
+- Depends on: [`lazyc2/listeners/blueprint.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/listeners/blueprint.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py)
 
 ## lazyc2/listeners/blueprint.py
 - Doc: REST blueprint for C2 listener management.
@@ -18,5 +18,5 @@
   - `api_listeners_start` (function, line 48) `def api_listeners_start(listener_id)`
   - `api_listeners_stop` (function, line 56) `def api_listeners_stop(listener_id)`
   - `api_listeners_delete` (function, line 64) `def api_listeners_delete(listener_id)`
-- Depends on: [`lazyc2/security/auth.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/security/auth.py)
-- Imported by: [`lazyc2/listeners/__init__.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyc2/listeners/__init__.py)
+- Depends on: [`lazyc2/security/auth.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/security/auth.py)
+- Imported by: [`lazyc2/listeners/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/listeners/__init__.py)

@@ -4,11 +4,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 ## Suggested
 
-### Q: What does __init__.py depend on, and what depends on it? (211 connections)
-
-- Status: unanswered
-
-### Q: What does lazy_loop.py depend on, and what depends on it? (179 connections)
+### Q: What does __init__.py depend on, and what depends on it? (196 connections)
 
 - Status: unanswered
 
@@ -16,7 +12,11 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 - Status: unanswered
 
-### Q: How are the 261 files in 'skills/mcp_tools' related to each other?
+### Q: What does utils.py depend on, and what depends on it? (132 connections)
+
+- Status: unanswered
+
+### Q: How are the 232 files in 'modules: stores' related to each other?
 
 - Status: unanswered
 

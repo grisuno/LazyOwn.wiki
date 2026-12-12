@@ -29,7 +29,7 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `e` (function, line 1)
   - `r` (function, line 1)
   - `u` (function, line 1)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/show.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py)
 
 ## static/js/vis-network-9.1.2.min.js
 - Doc: as: @license vis.js is dual licensed under both  1.
@@ -171,7 +171,7 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `did` (class, line 48)
   - `did` (class, line 48)
   - `as` (class, line 48)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/process.py), [`gyms/docker/php2shell/src/info.php`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/gyms/docker/php2shell/src/info.php), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyown-docker/init.sh)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/process.py), [`gyms/docker/php2shell/src/info.php`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/gyms/docker/php2shell/src/info.php), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown-docker/init.sh)
 
 ## static/js/vis-network.min.js
 - Doc: as: @license vis.js is dual licensed under both  1.
@@ -313,7 +313,7 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `did` (class, line 48)
   - `did` (class, line 48)
   - `as` (class, line 48)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/process.py), [`gyms/docker/php2shell/src/info.php`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/gyms/docker/php2shell/src/info.php), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyown-docker/init.sh)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/process.py), [`gyms/docker/php2shell/src/info.php`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/gyms/docker/php2shell/src/info.php), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown-docker/init.sh)
 
 ## static/js/xterm-addon-fit-0.7.0.js
 - Layer: utility
@@ -394,5 +394,5 @@ Previous: [KB_js_p3.md](Agent-KB_js_p3)
   - `a` (class, line 1)
   - `n` (class, line 1)
   - `d` (class, line 1)
-- Depends on: [`gyms/docker/php2shell/src/info.php`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/gyms/docker/php2shell/src/info.php), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyown-docker/init.sh), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/colors.py)
+- Depends on: [`gyms/docker/php2shell/src/info.php`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/gyms/docker/php2shell/src/info.php), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown-docker/init.sh), [`modules/colors.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/colors.py)
 

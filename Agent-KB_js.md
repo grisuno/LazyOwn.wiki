@@ -182,7 +182,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `extends` (class, line 5)
   - `extends` (class, line 5)
   - `extends` (class, line 5)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/assign.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyown-docker/init.sh), [`modules/exp.c`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/exp.c)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/assign.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown-docker/init.sh), [`modules/exp.c`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/exp.c), [`modules/loop/graph.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop/graph.py)
 
 ## static/js/bootstrap-4.5.2.min.js
 - Doc: r: !
@@ -196,7 +196,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `d` (function, line 6)
   - `h` (function, line 6)
   - `i` (function, line 6)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/show.py), [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/text.py)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py), [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/text.py)
 
 ## static/js/bootstrap-5.3.0.bundle.min.js
 - Doc: W: !
@@ -231,7 +231,60 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `_n` (class, line 6)
   - `xn` (class, line 6)
   - `Nn` (class, line 6)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/show.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py)
+
+## static/js/campaign_timeline.js
+- Layer: utility
+- Language: js
+- Symbols:
+  - `byId` (function, line 33)
+  - `fetchJson` (function, line 96)
+  - `formatTime` (function, line 103)
+  - `textNode` (function, line 108)
+  - `svgNode` (function, line 115)
+  - `classToken` (function, line 123)
+  - `fillSelect` (function, line 128)
+  - `populateFilters` (function, line 140)
+  - `scheduleRender` (function, line 146)
+  - `appendEvents` (function, line 161)
+  - `applyFilters` (function, line 186)
+  - `buildLanes` (function, line 203)
+  - `xScale` (function, line 220)
+  - `renderTimeline` (function, line 226)
+  - `updatePlayhead` (function, line 305)
+  - `updateNarrator` (function, line 323)
+  - `tipLines` (function, line 334)
+  - `updatePlayheadTip` (function, line 343)
+  - `setPlayhead` (function, line 359)
+  - `scheduleDetails` (function, line 369)
+  - `renderDiff` (function, line 388)
+  - `loadDiff` (function, line 400)
+  - `ensureGraph` (function, line 413)
+  - `renderGraph` (function, line 437)
+  - `loadGraph` (function, line 466)
+  - `updateAttackCounts` (function, line 479)
+  - `renderAttack` (function, line 492)
+  - `storyLine` (function, line 508)
+  - `digestFor` (function, line 523)
+  - `renderStory` (function, line 533)
+  - `drawerRow` (function, line 552)
+  - `openDrawer` (function, line 563)
+  - `closeDrawer` (function, line 616)
+  - `showToast` (function, line 620)
+  - `maybeToast` (function, line 628)
+  - `tick` (function, line 636)
+  - `play` (function, line 650)
+  - `pause` (function, line 658)
+  - `togglePlay` (function, line 667)
+  - `connectLive` (function, line 672)
+  - `disconnectLive` (function, line 689)
+  - `loadStatus` (function, line 696)
+  - `loadOracle` (function, line 708)
+  - `loadManifest` (function, line 716)
+  - `bind` (function, line 726)
+  - `init` (function, line 762)
+  - `setTimeout` (method, line 623)
+- Depends on: [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown-docker/init.sh)
 
 ## static/js/chart.min.js
 - Doc: xt: !
@@ -326,7 +379,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `ya` (class, line 13)
   - `wa` (class, line 13)
   - `Wa` (class, line 13)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/show.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyown-docker/init.sh), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/notify.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown-docker/init.sh), [`modules/notify.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/notify.py)
 
 ## static/js/force-graph-1.43.5.min.js
 - Doc: Version 1.43.5 force-graph - https://github.com/vasturiano/force-graph...
@@ -364,7 +417,7 @@ Pages: [KB_js.md](Agent-KB_js), [KB_js_p2.md](Agent-KB_js_p2), [KB_js_p3.md](Age
   - `as` (class, line 5)
   - `Ho` (class, line 5)
   - `Jo` (class, line 5)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/assign.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/cli/style.py), [`modules/exp.c`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/exp.c)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/assign.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/style.py), [`modules/exp.c`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/exp.c)
 
 
 Next: [KB_js_p2.md](Agent-KB_js_p2)

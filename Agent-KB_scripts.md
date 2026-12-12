@@ -5,6 +5,32 @@
 - Layer: utility
 - Language: py
 
+## scripts/addon_migration_audit.py
+- Doc: Static audit that classifies CLI ``do_*`` commands for addon migration.
+- Layer: data_access
+- Language: py
+- Symbols:
+  - `CommandRecord` (class, line 57) `class CommandRecord`
+  - `_logical_line_count` (function, line 78) `def _logical_line_count(node)`
+  - `_call_name` (function, line 88) `def _call_name(call)`
+  - `_format_source` (function, line 98) `def _format_source(node, source)`
+  - `_module_string_constants` (function, line 107) `def _module_string_constants(tree)`
+  - `_extract_category` (function, line 121) `def _extract_category(func, source, constants)`
+  - `_first_shell_binary` (function, line 142) `def _first_shell_binary(call)`
+  - `_runner_passes_line` (function, line 162) `def _runner_passes_line(call)`
+  - `_param_key` (function, line 182) `def _param_key(subscript_or_call)`
+  - `_count_shell_runners` (function, line 208) `def _count_shell_runners(node)`
+  - `_uses_line` (function, line 217) `def _uses_line(func)`
+  - `_is_single_runner_statement` (function, line 225) `def _is_single_runner_statement(func)`
+  - `_has_branching` (function, line 247) `def _has_branching(func)`
+  - `_analyse_function` (function, line 255) `def _analyse_function(func, source)`
+  - `_classify` (function, line 315) `def _classify(facts, logical_lines)`
+  - `_is_lossless_replace` (function, line 334) `def _is_lossless_replace(bucket, facts)`
+  - `audit_module` (function, line 361) `def audit_module(path, shared_categories)`
+  - `_shared_category_constants` (function, line 401) `def _shared_category_constants()`
+  - `build_ledger` (function, line 409) `def build_ledger()`
+  - `main` (function, line 429) `def main()`
+
 ## scripts/backfill_addon_os_trigger.py
 - Doc: One-shot backfill: add ``os`` and ``trigger`` keys to every lazyaddon.
 - Layer: utility
@@ -47,6 +73,14 @@
   - `do_doctor` (function, line 348)
   - `main` (function, line 404)
 
+## scripts/check_claims.py
+- Doc: Fail when a README capability claim has no linked evidence.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `main` (function, line 25) `def main(argv)`
+- Depends on: [`core/claims.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/claims.py)
+
 ## scripts/check_contract_manifest.py
 - Doc: Verify that documented contracts still exist on disk.
 - Layer: utility
@@ -65,7 +99,7 @@
   - `main` (function, line 229) `def main(argv)`
   - `__post_init__` (method, line 53) `def __post_init__(self)`
   - `_resolve` (method, line 58) `def _resolve(self, path)`
-- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_contract_manifest.py)
+- Imported by: [`tests/test_contract_manifest.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_contract_manifest.py)
 
 ## scripts/check_dead_code.py
 - Doc: AST dead-code detector for the LazyOwn repo.
@@ -90,7 +124,6 @@
 - Symbols:
   - `_live_counts` (function, line 35) `def _live_counts()`
   - `main` (function, line 52) `def main()`
-- Imported by: [`tests/test_check_freeze.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_check_freeze.py)
 
 ## scripts/ci_docker.sh
 - Doc: run one CI command inside the LazyOwn sandbox image.
@@ -170,7 +203,7 @@
   - `json` (method, line 202) `def json()`
   - `iter_content` (method, line 205) `def iter_content(self)`
   - `raise_for_status` (method, line 209) `def raise_for_status()`
-- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/lazyown.py), [`modules/command_executor.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/command_executor.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/utils.py)
+- Depends on: [`lazyown.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown.py), [`modules/command_executor.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/command_executor.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/utils.py)
 
 ## scripts/docker_escape.sh
 - Doc: docker.sock escape: privileged container with host root bind mount.
@@ -207,14 +240,13 @@
   - `category_id` (method, line 192) `def category_id(self)`
   - `post` (method, line 206) `def post(self, title, body)`
   - `entries` (method, line 223) `def entries(self, limit)`
-- Imported by: [`tests/test_journal.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tests/test_journal.py)
 
 ## scripts/key.py
 - Layer: utility
 - Language: py
 - Symbols:
   - `main` (function, line 10) `def main()`
-- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/console.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/core/prompt.py)
+- Depends on: [`core/console.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/console.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/prompt.py)
 
 ## scripts/lazy_hermes_ask.sh
 - Doc: — detached Hermes task runner for LazyOwn.
@@ -251,7 +283,7 @@
   - `patch_opencode` (function, line 46) `def patch_opencode(set_default, host)`
   - `patch_hermes` (function, line 93) `def patch_hermes(host)`
   - `main` (function, line 150) `def main(argv)`
-- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/skills/mcp_tools/opencode_config.py)
+- Imported by: [`skills/mcp_tools/opencode_config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/mcp_tools/opencode_config.py)
 
 ## scripts/mcp_call.py
 - Doc: Call one LazyOwn MCP tool over stdio and print its text content.
@@ -315,10 +347,17 @@
 - Layer: utility
 - Language: py
 - Symbols:
-  - `_build_substitutions` (function, line 113) `def _build_substitutions(host_addr, port, toolname_value, basedir_value, tunnel)`
-  - `_fix_sessions_owner` (function, line 143) `def _fix_sessions_owner()`
-  - `_run_tool` (function, line 203) `def _run_tool(cmd)`
-- Depends on: [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/modules/security_sanitizers.py)
+  - `_build_substitutions` (function, line 129) `def _build_substitutions(host_addr, port, toolname_value, basedir_value, tunnel)`
+  - `_fix_sessions_owner` (function, line 159) `def _fix_sessions_owner()`
+  - `_run_tool` (function, line 219) `def _run_tool(cmd)`
+- Depends on: [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/security_sanitizers.py)
+
+## scripts/self_red_team.sh
+- Doc: Self-red-team: run the crown-jewel regression suites plus the honesty lint and a mutation smoke.
+- Layer: utility
+- Language: sh
+- Symbols:
+  - `run` (function, line 12)
 
 ## scripts/setup_hermes_mcp.sh
 - Doc: — register LazyOwn MCP server in Hermes Agent config Usage: bash scripts/setup_hermes_mcp.sh...

@@ -18,6 +18,15 @@
   - `build_module` (function, line 66) `def build_module(target_class, phase, category, title, methods, extra_imports)`
   - `main` (function, line 141) `def main()`
 
+## tools/extract_contract.py
+- Doc: AST-guided extraction of one top-level definition from a module.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_lazy_host_template` (function, line 16) `def _lazy_host_template()`
+  - `extract` (function, line 27) `def extract(source_path, names, host_names, header, imports)`
+  - `main` (function, line 58) `def main()`
+
 ## tools/gen_demo_gifs.py
 - Doc: Generate LazyOwn demo GIFs without external services.
 - Layer: utility
@@ -26,7 +35,7 @@
   - `font` (function, line 14) `def font(size)`
   - `render` (function, line 22) `def render(lines, path, hold)`
   - `main` (function, line 70) `def main()`
-- Imported by: [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tools/gen_demo_gifs_extra.py)
+- Imported by: [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tools/gen_demo_gifs_extra.py)
 
 ## tools/gen_demo_gifs_extra.py
 - Doc: Additional LazyOwn demo GIFs.
@@ -34,7 +43,7 @@
 - Language: py
 - Symbols:
   - `main` (function, line 49) `def main()`
-- Depends on: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/7ce3e55ad293a430a9762812df0a94a3e38ace04/tools/gen_demo_gifs.py)
+- Depends on: [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tools/gen_demo_gifs.py)
 
 ## tools/generate_metasploitable_gym.py
 - Doc: Generate the Metasploitable 2 gym catalogue.
