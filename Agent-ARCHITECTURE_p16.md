@@ -1,0 +1,127 @@
+# Architecture (page 16 of 16)
+Previous: [ARCHITECTURE_p15.md](Agent-ARCHITECTURE_p15)
+
+## External Imports (continued)
+- [`tests/test_rl_trainer_singleton_contract.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_rl_trainer_singleton_contract.py) -> __future__, ast, os, pathlib
+- [`tests/test_safe_console.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_safe_console.py) -> __future__, io, pathlib, rich, sys
+- [`tests/test_safe_shell_policy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_safe_shell_policy.py) -> __future__, logging, os, pytest, sys
+- [`tests/test_safe_subprocess.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_safe_subprocess.py) -> __future__, json, pathlib, pytest, sys
+- [`tests/test_safe_subprocess_behavior.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_safe_subprocess_behavior.py) -> __future__, json, pathlib, sys
+- [`tests/test_safety_gates.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_safety_gates.py) -> __future__, os, time
+- [`tests/test_scan_brief.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_scan_brief.py) -> __future__, os, pytest, time
+- [`tests/test_scope_bound_auto_gate.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_scope_bound_auto_gate.py) -> __future__, engagement_hooks, importlib, json, pathlib, pytest, sys, time
+- [`tests/test_scope_deny_priority.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_scope_deny_priority.py) -> __future__, pathlib, pytest
+- [`tests/test_scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_scope_guard.py) -> __future__, pathlib, pytest, sys, utils
+- [`tests/test_scope_guard_integration.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_scope_guard_integration.py) -> __future__, cmd2, pathlib, pytest, sys, types
+- [`tests/test_scopesentry_sync.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_scopesentry_sync.py) -> __future__, json, pytest, threading, types
+- [`tests/test_sdk_facade.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_sdk_facade.py) -> __future__, json, pathlib, pytest
+- [`tests/test_secret_env.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_secret_env.py) -> __future__, os
+- [`tests/test_security_alerts_fix.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_alerts_fix.py) -> __future__, ast, core.reverse_shell_secret, json, os, pathlib, pytest, ssl, time
+- [`tests/test_security_codeql_batch.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_codeql_batch.py) -> __future__, base64, flask, flask_login, importlib.util, logging, pathlib, pytest, ssl, stat, sys
+- [`tests/test_security_hardening.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_hardening.py) -> __future__, ast, hmac, pathlib, pytest, tempfile
+- [`tests/test_security_hardening_v2.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_hardening_v2.py) -> __future__, pathlib, pytest, re
+- [`tests/test_security_hardening_v3.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_hardening_v3.py) -> __future__, ast, modules.resource_script, os, pathlib, pytest, unittest.mock
+- [`tests/test_security_hardening_v4.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_hardening_v4.py) -> __future__, importlib, inspect, os, pathlib, pytest, subprocess, sys, tempfile, unittest.mock
+- [`tests/test_security_hardening_v5.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_hardening_v5.py) -> __future__, ast, os, pathlib, pytest, types
+- [`tests/test_security_lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_lazyc2.py) -> os, pathlib, pytest
+- [`tests/test_security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_sanitizers.py) -> __future__, json, os, pytest
+- [`tests/test_selection_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_selection_bridge.py) -> __future__, dataclasses, pathlib, sys
+- [`tests/test_selection_feed.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_selection_feed.py) -> __future__
+- [`tests/test_selection_lazyscript.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_selection_lazyscript.py) -> __future__, pytest
+- [`tests/test_selection_module.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_selection_module.py) -> __future__, pytest
+- [`tests/test_selection_parquet.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_selection_parquet.py) -> __future__, pathlib, sys
+- [`tests/test_selection_technique.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_selection_technique.py) -> __future__, pytest
+- [`tests/test_selection_technique_chain.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_selection_technique_chain.py) -> __future__, pytest
+- [`tests/test_selection_wiring.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_selection_wiring.py) -> __future__, modules.selection.registry
+- [`tests/test_selectors_base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_selectors_base.py) -> __future__, modules.selection.registry
+- [`tests/test_selectors_capabilities.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_selectors_capabilities.py) -> __future__, modules.selection.registry
+- [`tests/test_session_affinity.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_session_affinity.py) -> __future__, pytest
+- [`tests/test_session_brief.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_session_brief.py) -> __future__, pytest, re
+- [`tests/test_session_cortex.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_session_cortex.py) -> __future__, json, os, pytest
+- [`tests/test_session_index.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_session_index.py) -> __future__, datetime, flask, flask_login, json, os, pathlib, pytest, time
+- [`tests/test_session_lifecycle.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_session_lifecycle.py) -> __future__
+- [`tests/test_session_ops_command_set.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_session_ops_command_set.py) -> __future__, ast, cli.registry, dataclasses, pathlib, pytest, sys
+- [`tests/test_session_reclaim.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_session_reclaim.py) -> __future__, os, pytest, types
+- [`tests/test_session_secrets.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_session_secrets.py) -> __future__, os, pathlib, tempfile, unittest
+- [`tests/test_sessions_browser.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_sessions_browser.py) -> __future__, json, pathlib, sys
+- [`tests/test_shell_boot_smoke.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_shell_boot_smoke.py) -> __future__, json, os, pathlib, pytest, subprocess, sys
+- [`tests/test_shell_params_seeding.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_shell_params_seeding.py) -> __future__, pathlib
+- [`tests/test_shell_semantics.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_shell_semantics.py) -> __future__
+- [`tests/test_shell_session_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_shell_session_store.py) -> __future__, pathlib, pytest, sys
+- [`tests/test_shellsys_command_set.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_shellsys_command_set.py) -> __future__, ast, cli.registry, dataclasses, pathlib, pytest, sys
+- [`tests/test_short_url_file_containment.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_short_url_file_containment.py) -> __future__, ast, pathlib, pytest
+- [`tests/test_sidequest.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_sidequest.py) -> __future__
+- [`tests/test_single_implementation.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_single_implementation.py) -> __future__, utils
+- [`tests/test_single_source_of_truth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_single_source_of_truth.py) -> __future__, json, pathlib, tempfile, unittest
+- [`tests/test_sink_chain_feed.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_sink_chain_feed.py) -> __future__, json, pathlib
+- [`tests/test_sink_lazy_intel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_sink_lazy_intel.py) -> __future__, pathlib, pytest
+- [`tests/test_sleep_obfuscation.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_sleep_obfuscation.py) -> __future__, pytest
+- [`tests/test_socks_proxy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_socks_proxy.py) -> __future__
+- [`tests/test_ss_cve_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_ss_cve_context.py) -> __future__, pathlib, sys, tempfile, unittest
+- [`tests/test_stage_cap_contract.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_stage_cap_contract.py) -> __future__, pathlib, pytest, shutil
+- [`tests/test_stage_inprocess.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_stage_inprocess.py) -> __future__
+- [`tests/test_stall_dump.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_stall_dump.py) -> __future__, pytest
+- [`tests/test_status_bar_operators.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_status_bar_operators.py) -> __future__, json, pathlib, sys
+- [`tests/test_subprocess_ratchet.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_subprocess_ratchet.py) -> __future__, ast, pathlib
+- [`tests/test_surface_graph.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_surface_graph.py) -> __future__, csv, io, json, pathlib, pytest, sys
+- [`tests/test_sync_doc_stats.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_sync_doc_stats.py) -> __future__, importlib.util, json, pathlib, pytest
+- [`tests/test_t0027_regressions.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_t0027_regressions.py) -> __future__, pathlib, types
+- [`tests/test_target_for_scope.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_target_for_scope.py) -> __future__, types
+- [`tests/test_target_os.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_target_os.py) -> asyncio, json, pytest, subprocess
+- [`tests/test_task_fsm.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_task_fsm.py) -> __future__, pytest
+- [`tests/test_testme_law_imports.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_testme_law_imports.py) -> __future__, pytest, testme
+- [`tests/test_testme_laws.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_testme_laws.py) -> __future__
+- [`tests/test_themes.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_themes.py) -> __future__, pathlib, sys
+- [`tests/test_timeline_browser.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_timeline_browser.py) -> __future__, csv, pathlib, sys
+- [`tests/test_tips_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_tips_engine.py) -> __future__, pathlib, pytest, tempfile
+- [`tests/test_toast_bus.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_toast_bus.py) -> __future__, io, json, pathlib, sys, tempfile
+- [`tests/test_toastr_unify.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_toastr_unify.py) -> __future__
+- [`tests/test_token_gate.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_token_gate.py) -> __future__, flask, os, sys, tempfile, time, unittest
+- [`tests/test_tool_runtime.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_tool_runtime.py) -> __future__, json, pathlib, pytest, sys, types
+- [`tests/test_toolchain_pins.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_toolchain_pins.py) -> __future__, pathlib, re, yaml
+- [`tests/test_traffic_blob_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_traffic_blob_store.py) -> __future__, pytest, time
+- [`tests/test_traffic_gc.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_traffic_gc.py) -> __future__, os, time
+- [`tests/test_traffic_har.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_traffic_har.py) -> __future__, json, stat
+- [`tests/test_transcript_import.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_transcript_import.py) -> json
+- [`tests/test_triage_scheduler.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_triage_scheduler.py) -> __future__
+- [`tests/test_trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_trigger_policy.py) -> pathlib
+- [`tests/test_trusted_proxy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_trusted_proxy.py) -> __future__
+- [`tests/test_ttpscope_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_ttpscope_bridge.py) -> __future__, pathlib, pytest, sys, yaml
+- [`tests/test_tui_splash.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_tui_splash.py) -> __future__, io, unittest
+- [`tests/test_tui_style.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_tui_style.py) -> __future__, io, unittest
+- [`tests/test_tui_theme_command.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_tui_theme_command.py) -> __future__, unittest
+- [`tests/test_tui_themes.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_tui_themes.py) -> __future__, io, unittest
+- [`tests/test_unified_bridge_delegate.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_unified_bridge_delegate.py) -> __future__, itertools, pytest
+- [`tests/test_unified_dashboard.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_unified_dashboard.py) -> __future__, json
+- [`tests/test_utils_barrel_deprecation.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_utils_barrel_deprecation.py) -> __future__, ast, json, pathlib, re
+- [`tests/test_utils_import_silent.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_utils_import_silent.py) -> __future__, pathlib, subprocess, sys
+- [`tests/test_utils_symbol_freeze.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_utils_symbol_freeze.py) -> __future__, json, pathlib, utils
+- [`tests/test_verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_verb_catalog.py) -> json, pathlib, pytest, types
+- [`tests/test_verb_manifest.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_verb_manifest.py) -> __future__, pathlib, pytest
+- [`tests/test_viral_adoption.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_viral_adoption.py) -> ast, glob, json, pathlib, pytest
+- [`tests/test_virtualbox_migrations.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_virtualbox_migrations.py) -> __future__, pathlib, subprocess
+- [`tests/test_voidbox_gym.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_voidbox_gym.py) -> __future__, json, pytest
+- [`tests/test_vuln_mitigations.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_vuln_mitigations.py) -> __future__, ast, collections.abc, dataclasses, pathlib, pytest
+- [`tests/test_vulnbot_fallback.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_vulnbot_fallback.py) -> __future__, json, pytest
+- [`tests/test_web_state.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_web_state.py) -> __future__, pathlib, pytest, requests, sys, urllib.parse
+- [`tests/test_webshell_session.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_webshell_session.py) -> __future__, pathlib, sys, threading, unittest, urllib.parse
+- [`tests/test_winbox_gym.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_winbox_gym.py) -> __future__, contextlib, os, pathlib, sys, tempfile, unittest, unittest.mock, yaml
+- [`tests/test_wire_capture.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_wire_capture.py) -> __future__
+- [`tests/test_wired_orphans.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_wired_orphans.py) -> __future__, cmd2, json, modules.reflective_dll, pathlib, sys, unittest.mock
+- [`tests/test_wizard_binary_check.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_wizard_binary_check.py) -> __future__, pathlib, pytest, subprocess, sys
+- [`tests/test_wizard_llm.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_wizard_llm.py) -> __future__
+- [`tests/test_world_diff_retest.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_world_diff_retest.py) -> __future__, json, pathlib
+- [`tests/test_world_graph.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_world_graph.py) -> __future__, json, pathlib, sys
+- [`tests/test_world_model_extended.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_world_model_extended.py) -> __future__, pathlib, pytest, tempfile
+- [`tests/test_world_model_key_rotation.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_world_model_key_rotation.py) -> __future__, os, pathlib
+- [`tests/test_writeback_hygiene.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_writeback_hygiene.py) -> __future__
+- [`tests/test_xss_sanitization.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_xss_sanitization.py) -> __future__, pathlib
+- [`tools/contract_check.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tools/contract_check.py) -> __future__, ast, pathlib, sys
+- [`tools/extract_cluster.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tools/extract_cluster.py) -> __future__, ast, pathlib, sys, textwrap
+- [`tools/extract_contract.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tools/extract_contract.py) -> __future__, argparse, ast, pathlib
+- [`tools/gen_demo_gifs.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tools/gen_demo_gifs.py) -> PIL, os
+- [`tools/gen_demo_gifs_extra.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tools/gen_demo_gifs_extra.py) -> os, sys
+- [`tools/generate_metasploitable_gym.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tools/generate_metasploitable_gym.py) -> __future__, pathlib, yaml
+- [`tools/set_lazyaddon_updates.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tools/set_lazyaddon_updates.py) -> __future__, argparse, pathlib, re, yaml
+- [`utils.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/utils.py) -> argparse, base64, binascii, bisect, bs4, concurrent.futures, csv, ctypes, curses, datetime, defusedxml, glob, gzip, hashlib, html.parser, importlib.util, io, itertools, json, logging, os, pathlib, random, re, readline, requests, requests.exceptions, rich.panel, shlex, shutil, signal, socket, ssl, stat, string, struct, subprocess, sys, tempfile, threading, time, urllib.parse, urllib.request, uuid
+

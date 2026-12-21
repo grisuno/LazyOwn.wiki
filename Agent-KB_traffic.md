@@ -3,7 +3,7 @@
 ## modules/traffic/__init__.py
 - Layer: utility
 - Language: py
-- Imported by: [`tests/test_traffic_blob_store.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_traffic_blob_store.py)
+- Imported by: [`tests/test_traffic_blob_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_traffic_blob_store.py)
 
 ## modules/traffic/blob_store.py
 - Doc: Content-addressed blob storage for captured bodies.
@@ -19,4 +19,4 @@
   - `get` (method, line 93) `def get(self, ref)`
   - `preview` (method, line 120) `def preview(self, ref, limit)`
   - `delete` (method, line 135) `def delete(self, sha256)`
-- Imported by: [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/traffic_recorder.py)
+- Imported by: [`modules/traffic_recorder.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/traffic_recorder.py)

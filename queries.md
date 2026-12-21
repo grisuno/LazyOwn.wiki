@@ -4,23 +4,23 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 ## Suggested
 
-### Q: What does __init__.py depend on, and what depends on it? (196 connections)
+### Q: What does __init__.py depend on, and what depends on it? (342 connections)
 
 - Status: unanswered
 
-### Q: What does _context.py depend on, and what depends on it? (185 connections)
+### Q: What does lazy_loop.py depend on, and what depends on it? (223 connections)
 
 - Status: unanswered
 
-### Q: What does utils.py depend on, and what depends on it? (132 connections)
+### Q: What does __init__.py depend on, and what depends on it? (194 connections)
 
 - Status: unanswered
 
-### Q: How are the 232 files in 'modules: stores' related to each other?
+### Q: How are the 321 files in 'modules/loop: stores' related to each other?
 
 - Status: unanswered
 
-### Q: Why are __init__.py and __init__.py connected through 9 hops across 4 communities?
+### Q: Why are __init__.py and mitre.py connected through 15 hops across 5 communities?
 
 - Status: unanswered
 

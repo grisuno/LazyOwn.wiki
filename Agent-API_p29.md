@@ -1,423 +1,499 @@
-# API (page 29 of 30)
+# API (page 29 of 34)
 Previous: [API_p28.md](Agent-API_p28)
 
-## static/js/html2pdf.bundle.min.js (continued)
-- `cloneNode` (function) [`static/js/html2pdf.bundle.min.js:7332`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7332) -- Deep-clone a node and preserve contents/properties.
-- `unitConvert` (function) [`static/js/html2pdf.bundle.min.js:7363`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7363) -- Convert units from px using the conversion value 'k' from jsPDF.
-- `unitConvert` (function) [`static/js/html2pdf.bundle.min.js:7363`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7363) -- Convert units from px using the conversion value 'k' from jsPDF.
-- `toPx` (function) [`static/js/html2pdf.bundle.min.js:7376`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7376) -- Convert units to px using the conversion value 'k' from jsPDF.
-- `toPx` (function) [`static/js/html2pdf.bundle.min.js:7376`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7376) -- Convert units to px using the conversion value 'k' from jsPDF.
-- `objectOrFunction` (function) [`static/js/html2pdf.bundle.min.js:7391`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7391)
-- `isFunction` (function) [`static/js/html2pdf.bundle.min.js:7396`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7396)
-- `asap` (function) [`static/js/html2pdf.bundle.min.js:7417`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7417)
-- `asap` (function) [`static/js/html2pdf.bundle.min.js:7417`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7417)
-- `setScheduler` (function) [`static/js/html2pdf.bundle.min.js:7433`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7433)
-- `setAsap` (function) [`static/js/html2pdf.bundle.min.js:7437`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7437)
-- `useNextTick` (function) [`static/js/html2pdf.bundle.min.js:7450`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7450) -- node
-- `useVertxTimer` (function) [`static/js/html2pdf.bundle.min.js:7459`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7459) -- vertx
-- `useMutationObserver` (function) [`static/js/html2pdf.bundle.min.js:7469`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7469)
-- `useMessageChannel` (function) [`static/js/html2pdf.bundle.min.js:7481`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7481) -- web worker
-- `useSetTimeout` (function) [`static/js/html2pdf.bundle.min.js:7489`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7489)
-- `flush` (function) [`static/js/html2pdf.bundle.min.js:7499`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7499)
-- `attemptVertx` (function) [`static/js/html2pdf.bundle.min.js:7513`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7513)
-- `then` (function) [`static/js/html2pdf.bundle.min.js:7537`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7537)
-- `as.asap` (method) [`static/js/html2pdf.bundle.min.js:7551`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7551)
-- `resolve` (function) [`static/js/html2pdf.bundle.min.js:7592`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7592) -- let promise = Promise.resolve(1); promise.then(function(value){ value === 1 }); ``` @method resolve @static @param...
-- `noop` (function) [`static/js/html2pdf.bundle.min.js:7607`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7607)
-- `selfFulfillment` (function) [`static/js/html2pdf.bundle.min.js:7615`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7615)
-- `cannotReturnOwn` (function) [`static/js/html2pdf.bundle.min.js:7619`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7619)
-- `getThen` (function) [`static/js/html2pdf.bundle.min.js:7623`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7623)
-- `tryThen` (function) [`static/js/html2pdf.bundle.min.js:7632`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7632)
-- `handleForeignThenable` (function) [`static/js/html2pdf.bundle.min.js:7640`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7640)
-- `as.asap` (method) [`static/js/html2pdf.bundle.min.js:7641`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7641)
-- `handleOwnThenable` (function) [`static/js/html2pdf.bundle.min.js:7669`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7669)
-- `as.subscribe` (method) [`static/js/html2pdf.bundle.min.js:7675`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7675)
-- `handleMaybeThenable` (function) [`static/js/html2pdf.bundle.min.js:7683`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7683)
-- `resolve` (function) [`static/js/html2pdf.bundle.min.js:7700`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7700)
-- `publishRejection` (function) [`static/js/html2pdf.bundle.min.js:7710`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7710)
-- `fulfill` (function) [`static/js/html2pdf.bundle.min.js:7718`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7718)
-- `reject` (function) [`static/js/html2pdf.bundle.min.js:7731`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7731)
-- `subscribe` (function) [`static/js/html2pdf.bundle.min.js:7741`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7741)
-- `publish` (function) [`static/js/html2pdf.bundle.min.js:7757`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7757)
-- `tryCatch` (function) [`static/js/html2pdf.bundle.min.js:7783`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7783)
-- `invokeCallback` (function) [`static/js/html2pdf.bundle.min.js:7792`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7792)
-- `initializePromise` (function) [`static/js/html2pdf.bundle.min.js:7832`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7832)
-- `as.resolver` (method) [`static/js/html2pdf.bundle.min.js:7834`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7834)
-- `rejectPromise` (function) [`static/js/html2pdf.bundle.min.js:7836`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7836)
-- `nextId` (function) [`static/js/html2pdf.bundle.min.js:7845`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7845)
-- `makePromise` (function) [`static/js/html2pdf.bundle.min.js:7849`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7849)
-- `validationError` (function) [`static/js/html2pdf.bundle.min.js:7856`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7856)
-- `Enumerator` (function) [`static/js/html2pdf.bundle.min.js:7860`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7860)
-- `Enumerator` (function) [`static/js/html2pdf.bundle.min.js:7861`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7861)
-- `as.subscribe` (method) [`static/js/html2pdf.bundle.min.js:7944`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L7944)
-- `all` (function) [`static/js/html2pdf.bundle.min.js:8001`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8001) -- }, function(error) { error.message === "2" }); ``` @method all @static @param {Array} entries array of promises...
-- `as.setTimeout` (method) [`static/js/html2pdf.bundle.min.js:8013`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8013)
-- `as.setTimeout` (method) [`static/js/html2pdf.bundle.min.js:8019`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8019)
-- `as.setTimeout` (method) [`static/js/html2pdf.bundle.min.js:8038`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8038)
-- `as.setTimeout` (method) [`static/js/html2pdf.bundle.min.js:8044`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8044)
-- `race` (function) [`static/js/html2pdf.bundle.min.js:8070`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8070) -- An example real-world use case is implementing timeouts: ```javascript Promise.race([ajax('foo.json')...
-- `reject` (function) [`static/js/html2pdf.bundle.min.js:8122`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8122) -- promise.then(function(value){ Code here doesn't run because the promise is rejected! }, function(reason){...
-- `needsResolver` (function) [`static/js/html2pdf.bundle.min.js:8130`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8130)
-- `as` (function) [`static/js/html2pdf.bundle.min.js:8131`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8131)
-- `needsNew` (function) [`static/js/html2pdf.bundle.min.js:8134`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8134)
-- `with` (function) [`static/js/html2pdf.bundle.min.js:8147`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8147)
-- `that` (function) [`static/js/html2pdf.bundle.min.js:8148`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8148)
-- `getJSON` (function) [`static/js/html2pdf.bundle.min.js:8193`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8193)
-- `handler` (function) [`static/js/html2pdf.bundle.min.js:8203`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8203)
-- `Promise` (function) [`static/js/html2pdf.bundle.min.js:8243`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8243)
-- `Promise.findResult` (method) [`static/js/html2pdf.bundle.min.js:8339`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8339)
-- `foundBooks` (function) [`static/js/html2pdf.bundle.min.js:8370`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8370)
-- `failure` (function) [`static/js/html2pdf.bundle.min.js:8372`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8372)
-- `Promise.findAuthor` (method) [`static/js/html2pdf.bundle.min.js:8374`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8374)
-- `Promise.findBoooksByAuthor` (method) [`static/js/html2pdf.bundle.min.js:8380`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8380)
-- `Promise.then` (method) [`static/js/html2pdf.bundle.min.js:8402`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8402)
-- `findAuthor` (function) [`static/js/html2pdf.bundle.min.js:8419`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8419)
-- `Promise.findAuthor` (method) [`static/js/html2pdf.bundle.min.js:8451`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8451)
-- `polyfill` (function) [`static/js/html2pdf.bundle.min.js:8516`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8516) -- return Promise; }(); Promise$1.prototype.then = then; Promise$1.all = all; Promise$1.race = race; Promise$1.resolve...
-- `Worker` (function) [`static/js/html2pdf.bundle.min.js:8566`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8566)
-- `Worker` (function) [`static/js/html2pdf.bundle.min.js:8566`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8566)
-- `convert` (function) [`static/js/html2pdf.bundle.min.js:8582`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8582) -- Converts/casts promises into Workers.
-- `from` (function) [`static/js/html2pdf.bundle.min.js:8616`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8616)
-- `getType` (function) [`static/js/html2pdf.bundle.min.js:8617`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8617)
-- `to` (function) [`static/js/html2pdf.bundle.min.js:8645`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8645)
-- `toContainer` (function) [`static/js/html2pdf.bundle.min.js:8661`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8661)
-- `prerequisites` (function) [`static/js/html2pdf.bundle.min.js:8662`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8662)
-- `checkPageSize` (function) [`static/js/html2pdf.bundle.min.js:8665`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8665)
-- `toCanvas` (function) [`static/js/html2pdf.bundle.min.js:8695`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8695)
-- `prerequisites` (function) [`static/js/html2pdf.bundle.min.js:8696`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8696)
-- `toImg` (function) [`static/js/html2pdf.bundle.min.js:8718`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8718)
-- `prerequisites` (function) [`static/js/html2pdf.bundle.min.js:8719`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8719)
-- `toPdf` (function) [`static/js/html2pdf.bundle.min.js:8732`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8732)
-- `prerequisites` (function) [`static/js/html2pdf.bundle.min.js:8733`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8733)
-- `output` (function) [`static/js/html2pdf.bundle.min.js:8785`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8785)
-- `outputPdf` (function) [`static/js/html2pdf.bundle.min.js:8795`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8795)
-- `prerequisites` (function) [`static/js/html2pdf.bundle.min.js:8796`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8796)
-- `outputImg` (function) [`static/js/html2pdf.bundle.min.js:8812`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8812)
-- `prerequisites` (function) [`static/js/html2pdf.bundle.min.js:8813`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8813)
-- `save` (function) [`static/js/html2pdf.bundle.min.js:8836`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8836)
-- `prerequisites` (function) [`static/js/html2pdf.bundle.min.js:8837`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8837)
-- `set` (function) [`static/js/html2pdf.bundle.min.js:8850`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8850)
-- `set_prop` (function) [`static/js/html2pdf.bundle.min.js:8862`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8862) -- Set pre-defined properties.
-- `set_jsPDF` (function) [`static/js/html2pdf.bundle.min.js:8870`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8870)
-- `set_opt` (function) [`static/js/html2pdf.bundle.min.js:8877`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8877) -- Set any other properties in opt.
-- `get` (function) [`static/js/html2pdf.bundle.min.js:8890`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8890)
-- `setMargin` (function) [`static/js/html2pdf.bundle.min.js:8898`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8898)
-- `setPageSize` (function) [`static/js/html2pdf.bundle.min.js:8920`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8920)
-- `setProgress` (function) [`static/js/html2pdf.bundle.min.js:8943`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8943)
-- `updateProgress` (function) [`static/js/html2pdf.bundle.min.js:8955`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8955)
-- `then` (function) [`static/js/html2pdf.bundle.min.js:8962`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8962)
-- `then_main` (function) [`static/js/html2pdf.bundle.min.js:8966`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8966)
-- `then_pre` (function) [`static/js/html2pdf.bundle.min.js:8969`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8969)
-- `thenCore` (function) [`static/js/html2pdf.bundle.min.js:8979`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L8979)
-- `thenExternal` (function) [`static/js/html2pdf.bundle.min.js:9001`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9001)
-- `thenList` (function) [`static/js/html2pdf.bundle.min.js:9006`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9006)
-- `catchExternal` (function) [`static/js/html2pdf.bundle.min.js:9024`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9024)
-- `error` (function) [`static/js/html2pdf.bundle.min.js:9029`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9029)
-- `format_as_string` (function) [`static/js/html2pdf.bundle.min.js:9058`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9058)
-- `toContainer` (function) [`static/js/html2pdf.bundle.min.js:9182`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9182)
-- `pagebreak_loop` (function) [`static/js/html2pdf.bundle.min.js:9213`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9213)
-- `toContainer` (function) [`static/js/html2pdf.bundle.min.js:9287`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9287)
-- `toPdf` (function) [`static/js/html2pdf.bundle.min.js:9317`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9317)
-- `html2pdf` (function) [`static/js/html2pdf.bundle.min.js:9342`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9342) -- Generate a PDF from an HTML element or string using html2canvas and jsPDF.  @param {Element|string} source The...
-- `html2pdf` (function) [`static/js/html2pdf.bundle.min.js:9342`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js#L9342) -- Generate a PDF from an HTML element or string using html2canvas and jsPDF.  @param {Element|string} source The...
+## skills/mcp_tools/atomic_search.py
+Depends on: [`modules/atomic_enricher.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/atomic_enricher.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/atomic_search.py:74`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/atomic_search.py#L74) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_atomic_search MCP tool.
 
-## static/js/jquery-3.5.1.slim.min.js
-Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py), [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/style.py), [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/text.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown-docker/init.sh)
-- `e` (function) [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/jquery-3.5.1.slim.min.js#L2) -- /*! jQuery v3.5.1 -ajax,-ajax/jsonp,-ajax/load,-ajax/script,-ajax/var/location,-ajax/var/nonce,-ajax/var/rquery,-ajax...
-- `p` (function) [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/jquery-3.5.1.slim.min.js#L2) -- /*! jQuery v3.5.1 -ajax,-ajax/jsonp,-ajax/load,-ajax/script,-ajax/var/location,-ajax/var/nonce,-ajax/var/rquery,-ajax...
-- `h` (function) [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/jquery-3.5.1.slim.min.js#L2) -- /*! jQuery v3.5.1 -ajax,-ajax/jsonp,-ajax/load,-ajax/script,-ajax/var/location,-ajax/var/nonce,-ajax/var/rquery,-ajax...
-- `X` (function) [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/jquery-3.5.1.slim.min.js#L2) -- /*! jQuery v3.5.1 -ajax,-ajax/jsonp,-ajax/load,-ajax/script,-ajax/var/location,-ajax/var/nonce,-ajax/var/rquery,-ajax...
-- `ae` (function) [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/jquery-3.5.1.slim.min.js#L2) -- /*! jQuery v3.5.1 -ajax,-ajax/jsonp,-ajax/load,-ajax/script,-ajax/var/location,-ajax/var/nonce,-ajax/var/rquery,-ajax...
-- `i` (function) [`static/js/jquery-3.5.1.slim.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/jquery-3.5.1.slim.min.js#L2) -- /*! jQuery v3.5.1 -ajax,-ajax/jsonp,-ajax/load,-ajax/script,-ajax/var/location,-ajax/var/nonce,-ajax/var/rquery,-ajax...
+## skills/mcp_tools/atomic_shell.py
+Depends on: [`modules/atomic_exploit_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/atomic_exploit_bridge.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/atomic_shell.py:34`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/atomic_shell.py#L34) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_atomic_shell MCP tool.
 
-## static/js/loop_console/common.js
-Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py)
-Imported by: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/exploration.py)
-- `token` (function) [`static/js/loop_console/common.js:5`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L5)
-- `param` (function) [`static/js/loop_console/common.js:14`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L14)
-- `taskFromUrl` (function) [`static/js/loop_console/common.js:19`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L19)
-- `esc` (function) [`static/js/loop_console/common.js:23`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L23)
-- `fmtTs` (function) [`static/js/loop_console/common.js:32`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L32)
-- `get` (function) [`static/js/loop_console/common.js:40`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L40)
-- `post` (function) [`static/js/loop_console/common.js:51`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L51)
-- `setText` (function) [`static/js/loop_console/common.js:67`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L67)
-- `show` (function) [`static/js/loop_console/common.js:74`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L74)
-- `error` (function) [`static/js/loop_console/common.js:81`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L81)
-- `toTaskUrl` (function) [`static/js/loop_console/common.js:88`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L88)
-- `bindTaskPicker` (function) [`static/js/loop_console/common.js:92`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L92)
-- `sevClass` (function) [`static/js/loop_console/common.js:105`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/loop_console/common.js#L105)
+## skills/mcp_tools/auto_loop.py
+Depends on: [`modules/lazy_runner.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_runner.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+Imported by: [`tests/test_mcp_auto_loop_wrapper.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_mcp_auto_loop_wrapper.py)
+- `handle` (function) [`skills/mcp_tools/auto_loop.py:128`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/auto_loop.py#L128) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_auto_loop MCP tool through the shared runner.
 
-## static/js/particles.js
-Depends on: [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/process.py), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown-docker/init.sh)
-- `pJS` (function) [`static/js/particles.js:10`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L10)
-- `draw` (function) [`static/js/particles.js:463`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L463)
-- `d` (function) [`static/js/particles.js:513`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L513)
-- `init` (function) [`static/js/particles.js:799`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L799)
-- `process` (function) [`static/js/particles.js:881`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L881)
-- `process` (function) [`static/js/particles.js:972`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L972)
-- `setTimeout` (method) [`static/js/particles.js:1148`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L1148)
-- `interiorAngleDegrees` (function) [`static/js/particles.js:1248`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L1248)
-- `hexToRgb` (function) [`static/js/particles.js:1449`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L1449)
-- `clamp` (function) [`static/js/particles.js:1464`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L1464)
-- `isInArray` (function) [`static/js/particles.js:1468`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/particles.js#L1468)
+## skills/mcp_tools/auto_populate.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/auto_populate.py:39`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/auto_populate.py#L39) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_auto_populate MCP tool.
 
-## static/js/popper-2.5.4.min.js
-Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/assign.py)
-- `r` (function) [`static/js/popper-2.5.4.min.js:5`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/popper-2.5.4.min.js#L5)
+## skills/mcp_tools/auto_pwn.py
+Depends on: [`core/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/scope_guard.py), [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/autonomous_exploit_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/auto_pwn.py:47`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/auto_pwn.py#L47) `def handle(arguments, tool_name, ctx)` -- Run the full auto-pwn chain and return results with a summary.
 
-## static/js/purify-3.0.9.min.js
-- `V` (function) [`static/js/purify-3.0.9.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/purify-3.0.9.min.js#L2) -- /*! @license DOMPurify 3.0.9 | (c) Cure53 and other contributors | Released under the Apache license 2.0 and Mozilla...
-- `Z` (function) [`static/js/purify-3.0.9.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/purify-3.0.9.min.js#L2) -- /*! @license DOMPurify 3.0.9 | (c) Cure53 and other contributors | Released under the Apache license 2.0 and Mozilla...
+## skills/mcp_tools/autonomous_events.py
+Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/autonomous_daemon.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/autonomous_events.py:28`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/autonomous_events.py#L28) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_autonomous_events MCP tool.
 
-## static/js/quill-2.0.3.js
-Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/prompt.py), [`gyms/docker/php2shell/src/info.php`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/gyms/docker/php2shell/src/info.php), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown-docker/init.sh)
-- `i` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `l` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `n` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `s` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `d` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `t` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `r` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `r` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `n` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `C` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `h` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `n` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `n` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `l` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `q` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `e` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `t` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `l` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `h` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `e` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `l` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `e` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `l` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `n` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `e` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `t` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `l` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `r` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `r` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `n` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `t` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `r` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `e` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `w` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `q` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `l` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `e` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `e` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `R` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `e` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `r` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `e` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `i` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `st` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `e` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `n` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `r` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `A` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `f` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `n` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `n` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `n` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
-- `F` (function) [`static/js/quill-2.0.3.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/quill-2.0.3.js#L2) -- /*!
+## skills/mcp_tools/autonomous_inject.py
+Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/autonomous_daemon.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/autonomous_inject.py:34`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/autonomous_inject.py#L34) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_autonomous_inject MCP tool.
 
-## static/js/select2-4.1.0.min.js
-Depends on: [`core/text.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/text.py), [`modules/selection/module.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/module.py)
-- `e` (function) [`static/js/select2-4.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/select2-4.1.0.min.js#L2) -- /*!
-- `t` (function) [`static/js/select2-4.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/select2-4.1.0.min.js#L2) -- /*!
-- `d` (function) [`static/js/select2-4.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/select2-4.1.0.min.js#L2) -- /*!
+## skills/mcp_tools/autonomous_replay.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/autonomous_replay.py:53`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/autonomous_replay.py#L53) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_autonomous_replay MCP tool.
 
-## static/js/showdown-2.1.0.min.js
-Depends on: [`cli/style.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/style.py), [`modules/search.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/search.py)
-- `but` (function) [`static/js/showdown-2.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/showdown-2.1.0.min.js#L2) -- /*! showdown v 2.1.0 - 21-04-2022
-- `must` (function) [`static/js/showdown-2.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/showdown-2.1.0.min.js#L2) -- /*! showdown v 2.1.0 - 21-04-2022
-- `must` (function) [`static/js/showdown-2.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/showdown-2.1.0.min.js#L2) -- /*! showdown v 2.1.0 - 21-04-2022
-- `must` (function) [`static/js/showdown-2.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/showdown-2.1.0.min.js#L2) -- /*! showdown v 2.1.0 - 21-04-2022
-- `a` (function) [`static/js/showdown-2.1.0.min.js:2`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/showdown-2.1.0.min.js#L2) -- /*! showdown v 2.1.0 - 21-04-2022
+## skills/mcp_tools/autonomous_start.py
+Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/autonomous_daemon.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/autonomous_start.py:40`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/autonomous_start.py#L40) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_autonomous_start MCP tool.
 
-## static/js/socket.io-4.0.0.min.js
-- `o` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `r` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `v` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `b` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `f` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `m` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `r` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `r` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `p` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `c` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `r` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.0.0.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.0.0.min.js#L6) -- !
+## skills/mcp_tools/autonomous_status.py
+Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/autonomous_daemon.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/autonomous_status.py:21`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/autonomous_status.py#L21) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_autonomous_status MCP tool.
 
-## static/js/socket.io-4.3.2.min.js
-- `o` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `r` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `n` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `n` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `n` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `e` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `o` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `s` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `f` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `wt` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `h` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `Et` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
-- `Nt` (function) [`static/js/socket.io-4.3.2.min.js:6`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/socket.io-4.3.2.min.js#L6) -- !
+## skills/mcp_tools/autonomous_stop.py
+Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/autonomous_daemon.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/autonomous_stop.py:18`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/autonomous_stop.py#L18) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_autonomous_stop MCP tool.
 
-## static/js/tippy-6.js
-Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/assign.py), [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py)
-- `e` (function) [`static/js/tippy-6.js:1`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/tippy-6.js#L1)
-- `r` (function) [`static/js/tippy-6.js:1`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/tippy-6.js#L1)
-- `u` (function) [`static/js/tippy-6.js:1`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/tippy-6.js#L1)
+## skills/mcp_tools/bridge_suggest.py
+Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazyown_bridge.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/bridge_suggest.py:104`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/bridge_suggest.py#L104) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_bridge_suggest MCP tool.
 
-## static/js/vis-network-9.1.2.min.js
-Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py), [`core/process.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/process.py), [`gyms/docker/php2shell/src/info.php`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/gyms/docker/php2shell/src/info.php), [`lazyown-docker/init.sh`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyown-docker/init.sh)
-- `C` (function) [`static/js/vis-network-9.1.2.min.js:26`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L26) -- @license vis.js is dual licensed under both  1.
-- `g` (function) [`static/js/vis-network-9.1.2.min.js:26`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L26) -- @license vis.js is dual licensed under both  1.
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:26`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L26) -- @license vis.js is dual licensed under both  1.
-- `zo` (function) [`static/js/vis-network-9.1.2.min.js:26`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L26) -- @license vis.js is dual licensed under both  1.
-- `nc` (function) [`static/js/vis-network-9.1.2.min.js:26`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L26) -- @license vis.js is dual licensed under both  1.
-- `Pc` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `or` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `in` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `does` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `s` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `e` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `e` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `f` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `s` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `d` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `h` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `i` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `f` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `v` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `su` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `ku` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Nu` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Wu` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Xu` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `gp` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `np` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `vp` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `g` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `g` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `I` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `o` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `o` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `A` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `ov` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `mw` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `kw` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Ew` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Ow` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `qw` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `e` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `C` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `ik` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `nk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `sk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `dk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `lk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `fk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `yk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `bk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `kk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Ek` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Tk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Nk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Pk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Bk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Zk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Fk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Lk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Vk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Qk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Hk` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `dx` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Tx` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Px` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Bx` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Zx` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Fx` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Lx` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `Vx` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `qx` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `gE` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `CE` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `l` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `f` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `nE` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `dE` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `lE` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `o` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `uE` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `vE` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `A` (function) [`static/js/vis-network-9.1.2.min.js:33`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L33) -- !
-- `rO` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `g` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `g` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `has` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `does` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `I` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `v` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `lO` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `cO` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `fO` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `l` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `t` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `bO` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `a` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `ZO` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `u` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `LO` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
-- `e` (function) [`static/js/vis-network-9.1.2.min.js:48`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/vis-network-9.1.2.min.js#L48)
+## skills/mcp_tools/c2_adversary.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/c2_adversary.py:32`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/c2_adversary.py#L32) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_c2_adversary MCP tool.
+
+## skills/mcp_tools/c2_command.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/c2_command.py:37`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/c2_command.py#L37) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_c2_command MCP tool.
+
+## skills/mcp_tools/c2_notes.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/c2_notes.py:38`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/c2_notes.py#L38) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_c2_notes MCP tool.
+
+## skills/mcp_tools/c2_profile.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/c2_profile.py:39`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/c2_profile.py#L39) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_c2_profile MCP tool.
+
+## skills/mcp_tools/c2_redop.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/c2_redop.py:32`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/c2_redop.py#L32) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_c2_redop MCP tool.
+
+## skills/mcp_tools/c2_script.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/c2_script.py:32`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/c2_script.py#L32) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_c2_script MCP tool.
+
+## skills/mcp_tools/c2_search_agent.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/c2_search_agent.py:32`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/c2_search_agent.py#L32) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_c2_search_agent MCP tool.
+
+## skills/mcp_tools/c2_status.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/c2_status.py:20`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/c2_status.py#L20) `def handle(arguments, tool_name, ctx)` -- Query the C2 dashboard endpoint and return its JSON.
+
+## skills/mcp_tools/c2_vuln_analysis.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/c2_vuln_analysis.py:32`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/c2_vuln_analysis.py#L32) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_c2_vuln_analysis MCP tool.
+
+## skills/mcp_tools/campaign.py
+Depends on: [`skills/lazyown_campaign.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_campaign.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/campaign.py:46`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/campaign.py#L46) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_campaign MCP tool.
+
+## skills/mcp_tools/campaign_lessons.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/campaign_lessons.py:39`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/campaign_lessons.py#L39) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_campaign_lessons MCP tool.
+
+## skills/mcp_tools/campaign_sitrep.py
+Depends on: [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/killchain.py), [`skills/lazyown_mcp_helpers.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_mcp_helpers.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/campaign_sitrep.py:46`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/campaign_sitrep.py#L46) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_campaign_sitrep MCP tool.
+
+## skills/mcp_tools/campaign_tasks.py
+Depends on: [`modules/session_reader.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/session_reader.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/campaign_tasks.py:66`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/campaign_tasks.py#L66) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_campaign_tasks MCP tool.
+
+## skills/mcp_tools/capabilities.py
+Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/capabilities.py:39`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/capabilities.py#L39) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_capabilities MCP tool.
+
+## skills/mcp_tools/claudemd.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/claudemd.py:43`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/claudemd.py#L43) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_claudemd MCP tool.
+
+## skills/mcp_tools/collab_publish.py
+Depends on: [`modules/collab_bp.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/collab_bp.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/collab_publish.py:41`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/collab_publish.py#L41) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_collab_publish MCP tool.
+
+## skills/mcp_tools/command_help.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/command_help.py:31`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/command_help.py#L31) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_command_help MCP tool.
+
+## skills/mcp_tools/command_next.py
+Depends on: [`cli/command_chain.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/command_chain.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/command_next.py:45`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/command_next.py#L45) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_command_next MCP tool.
+
+## skills/mcp_tools/command_prev.py
+Depends on: [`cli/command_chain.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/command_chain.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/command_prev.py:31`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/command_prev.py#L31) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_command_prev MCP tool.
+
+## skills/mcp_tools/crack_facts.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/crack_facts.py:42`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/crack_facts.py#L42) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_crack_facts MCP tool.
+
+## skills/mcp_tools/create_addon.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/create_addon.py:115`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/create_addon.py#L115) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_create_addon MCP tool.
+
+## skills/mcp_tools/create_param.py
+Depends on: [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/param_registry.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/create_param.py:47`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/create_param.py#L47) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_create_param MCP tool.
+
+## skills/mcp_tools/create_tool.py
+Depends on: [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_facts.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/create_tool.py:55`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/create_tool.py#L55) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_create_tool MCP tool.
+
+## skills/mcp_tools/credentials.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/credentials.py:32`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/credentials.py#L32) `def handle(arguments, tool_name, ctx)` -- Collect, dedupe and format credentials from all session sources.
+
+## skills/mcp_tools/cron_schedule.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/cron_schedule.py:55`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/cron_schedule.py#L55) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_cron_schedule MCP tool.
+
+## skills/mcp_tools/cve_search.py
+Depends on: [`modules/cve_matcher.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/cve_matcher.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/cve_search.py:42`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/cve_search.py#L42) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_cve_search MCP tool.
+
+## skills/mcp_tools/daemon.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/daemon.py:34`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/daemon.py#L34) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_daemon MCP tool.
+
+## skills/mcp_tools/daemon_approve.py
+Depends on: [`skills/daemon_control.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/daemon_control.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/daemon_approve.py:37`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/daemon_approve.py#L37) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_daemon_approve MCP tool.
+
+## skills/mcp_tools/daemon_focus.py
+Depends on: [`skills/daemon_control.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/daemon_control.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/daemon_focus.py:33`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/daemon_focus.py#L33) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_daemon_focus MCP tool.
+
+## skills/mcp_tools/daemon_mode.py
+Depends on: [`skills/daemon_control.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/daemon_control.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/daemon_mode.py:33`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/daemon_mode.py#L33) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_daemon_mode MCP tool.
+
+## skills/mcp_tools/daemon_pause.py
+Depends on: [`skills/daemon_control.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/daemon_control.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/daemon_pause.py:21`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/daemon_pause.py#L21) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_daemon_pause MCP tool.
+
+## skills/mcp_tools/daemon_resume.py
+Depends on: [`skills/daemon_control.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/daemon_control.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/daemon_resume.py:20`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/daemon_resume.py#L20) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_daemon_resume MCP tool.
+
+## skills/mcp_tools/daemon_status.py
+Depends on: [`skills/daemon_control.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/daemon_control.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/daemon_status.py:22`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/daemon_status.py#L22) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_daemon_status MCP tool.
+
+## skills/mcp_tools/daemon_veto.py
+Depends on: [`skills/daemon_control.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/daemon_control.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/daemon_veto.py:37`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/daemon_veto.py#L37) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_daemon_veto MCP tool.
+
+## skills/mcp_tools/dashboard_snapshot.py
+Depends on: [`modules/dashboard_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/dashboard_engine.py), [`modules/exploit_recommender.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/exploit_recommender.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/world_model.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/dashboard_snapshot.py:28`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/dashboard_snapshot.py#L28) `def handle(arguments, tool_name, ctx)` -- Build and persist a dashboard snapshot, returning map and topology.
+
+## skills/mcp_tools/db.py
+Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/db.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/db.py:62`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/db.py#L62) `def handle(arguments, tool_name, ctx)` -- Dispatch one SQLite campaign-database operation and return its result.
+
+## skills/mcp_tools/delete_param.py
+Depends on: [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/param_registry.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/delete_param.py:26`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/delete_param.py#L26) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_delete_param MCP tool.
+
+## skills/mcp_tools/deploy_beacon.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/deploy_beacon.py:40`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/deploy_beacon.py#L40) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_deploy_beacon MCP tool.
+
+## skills/mcp_tools/discover_capabilities.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/discover_capabilities.py:42`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/discover_capabilities.py#L42) `def handle(arguments, tool_name, ctx)` -- Handle the discover request.
+
+## skills/mcp_tools/discover_commands.py
+Depends on: [`modules/lazyown_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazyown_bridge.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/discover_commands.py:52`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/discover_commands.py#L52) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_discover_commands MCP tool.
+
+## skills/mcp_tools/e2e_beacon.py
+Depends on: [`modules/e2e_beacon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/e2e_beacon.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/e2e_beacon.py:42`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/e2e_beacon.py#L42) `def handle(arguments, tool_name, ctx)` -- Run the e2e verifier in a worker thread and return its JSON report.
+
+## skills/mcp_tools/engage_approve.py
+Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/autonomous_daemon.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/engage_approve.py:40`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/engage_approve.py#L40) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_engage_approve MCP tool.
+
+## skills/mcp_tools/engage_list_pending.py
+Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/autonomous_daemon.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/engage_list_pending.py:21`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/engage_list_pending.py#L21) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_engage_list_pending MCP tool.
+
+## skills/mcp_tools/engage_status.py
+Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/autonomous_daemon.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/engage_status.py:31`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/engage_status.py#L31) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_engage_status MCP tool.
+
+## skills/mcp_tools/engage_target.py
+Depends on: [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/autonomous_daemon.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/engage_target.py:57`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/engage_target.py#L57) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_engage_target MCP tool.
+
+## skills/mcp_tools/eval_quality.py
+Depends on: [`modules/llm_evaluator.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/llm_evaluator.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/eval_quality.py:38`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/eval_quality.py#L38) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_eval_quality MCP tool.
+
+## skills/mcp_tools/evasion_generate.py
+Depends on: [`modules/evasion_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/evasion_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/evasion_generate.py:36`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/evasion_generate.py#L36) `def handle(arguments, tool_name, ctx)` -- Generate an evasion profile for the requested OS family as JSON.
+
+## skills/mcp_tools/evasion_rotate.py
+Depends on: [`modules/evasion_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/evasion_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/evasion_rotate.py:27`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/evasion_rotate.py#L27) `def handle(arguments, tool_name, ctx)` -- Rotate the active evasion profile and return it as JSON.
+
+## skills/mcp_tools/evidence_grep.py
+Depends on: [`skills/lazyown_mcp_helpers.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_mcp_helpers.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/evidence_grep.py:47`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/evidence_grep.py#L47) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_evidence_grep MCP tool.
+
+## skills/mcp_tools/execute_verb.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/execute_verb.py:41`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/execute_verb.py#L41) `def handle(arguments, tool_name, ctx)` -- Handle the execute request by delegating to the runtime dispatcher.
+
+## skills/mcp_tools/exploit_chain.py
+Depends on: [`modules/ai_exploit_chain.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/ai_exploit_chain.py), [`modules/autonomous_exploit_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/autonomous_exploit_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/exploit_chain.py:41`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/exploit_chain.py#L41) `def handle(arguments, tool_name, ctx)` -- Build and run an adaptive exploit chain, returning plan and results.
+
+## skills/mcp_tools/exploit_recommend.py
+Depends on: [`modules/exploit_recommender.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/exploit_recommender.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/world_model.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/exploit_recommend.py:44`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/exploit_recommend.py#L44) `def handle(arguments, tool_name, ctx)` -- Rank exploit matches for discovered services and return them as JSON.
+
+## skills/mcp_tools/exploitgym_list.py
+Depends on: [`modules/exploitgym_gym.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/exploitgym_gym.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/exploitgym_list.py:39`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/exploitgym_list.py#L39) `def handle(arguments, tool_name, ctx)` -- List ExploitGym tasks, optionally filtered by domain.
+
+## skills/mcp_tools/exploitgym_run.py
+Depends on: [`modules/exploitgym_gym.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/exploitgym_gym.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/exploitgym_run.py:48`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/exploitgym_run.py#L48) `def handle(arguments, tool_name, ctx)` -- Run the agent against an ExploitGym task (containerised only).
+
+## skills/mcp_tools/exploitgym_score.py
+Depends on: [`modules/exploitgym_gym.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/exploitgym_gym.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/exploitgym_score.py:41`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/exploitgym_score.py#L41) `def handle(arguments, tool_name, ctx)` -- Award Red Team Gym ELO for an ExploitGym task outcome.
+
+## skills/mcp_tools/exploitgym_status.py
+Depends on: [`modules/exploitgym_gym.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/exploitgym_gym.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/exploitgym_status.py:26`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/exploitgym_status.py#L26) `def handle(arguments, tool_name, ctx)` -- Report ExploitGym harness readiness without installing anything.
+
+## skills/mcp_tools/facts_show.py
+Depends on: [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_facts.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/facts_show.py:39`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/facts_show.py#L39) `def handle(arguments, tool_name, ctx)` -- Return the fact-store summary for a target, optionally re-parsing first.
+
+## skills/mcp_tools/fast_run.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/fast_run.py:49`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/fast_run.py#L49) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_fast_run MCP tool.
+
+## skills/mcp_tools/generate_report.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/generate_report.py:32`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/generate_report.py#L32) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_generate_report MCP tool.
+
+## skills/mcp_tools/get_beacons.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/get_beacons.py:20`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/get_beacons.py#L20) `def handle(arguments, tool_name, ctx)` -- Query the C2 for connected clients and return the JSON list.
+
+## skills/mcp_tools/get_config.py
+Depends on: [`sdk/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/sdk/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/get_config.py:27`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/get_config.py#L27) `def handle(arguments, tool_name, ctx)` -- Return the full `[`payload.json`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/payload.json)` as pretty-printed JSON text.
+
+## skills/mcp_tools/get_llm_budget.py
+Depends on: [`core/llm_budget.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/llm_budget.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/get_llm_budget.py:26`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/get_llm_budget.py#L26) `def handle(arguments, tool_name, ctx)` -- Return the LLM budget status, or an unavailable marker on failure.
+
+## skills/mcp_tools/graph_neighbors.py
+Depends on: [`cli/graph_advisor.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/graph_advisor.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/graph_neighbors.py:33`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/graph_neighbors.py#L33) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_graph_neighbors MCP tool.
+
+## skills/mcp_tools/graph_search.py
+Depends on: [`cli/graph_advisor.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/graph_advisor.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/graph_search.py:36`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/graph_search.py#L36) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_graph_search MCP tool.
+
+## skills/mcp_tools/graph_suggest_next.py
+Depends on: [`cli/graph_advisor.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/graph_advisor.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/graph_suggest_next.py:35`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/graph_suggest_next.py#L35) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_graph_suggest_next MCP tool.
+
+## skills/mcp_tools/graph_summary.py
+Depends on: [`cli/graph_advisor.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/graph_advisor.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/graph_summary.py:25`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/graph_summary.py#L25) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_graph_summary MCP tool.
+
+## skills/mcp_tools/groq_agent.py
+Depends on: [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_groq_agents.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/groq_agent.py:70`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/groq_agent.py#L70) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_groq_agent MCP tool.
+
+## skills/mcp_tools/harness_status.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/harness_status.py:23`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/harness_status.py#L23) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_harness_status MCP tool.
+
+## skills/mcp_tools/heartbeat_status.py
+Depends on: [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/event_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/heartbeat_status.py:20`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/heartbeat_status.py#L20) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_heartbeat_status MCP tool.
+
+## skills/mcp_tools/hive_collect.py
+Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/hive_mind.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/hive_collect.py:28`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/hive_collect.py#L28) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_hive_collect MCP tool.
+
+## skills/mcp_tools/hive_forget.py
+Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/hive_mind.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/hive_forget.py:25`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/hive_forget.py#L25) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_hive_forget MCP tool.
+
+## skills/mcp_tools/hive_plan.py
+Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/hive_mind.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/hive_plan.py:28`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/hive_plan.py#L28) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_hive_plan MCP tool.
+
+## skills/mcp_tools/hive_recall.py
+Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/hive_mind.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/hive_recall.py:29`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/hive_recall.py#L29) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_hive_recall MCP tool.
+
+## skills/mcp_tools/hive_recover.py
+Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/hive_mind.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/hive_recover.py:31`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/hive_recover.py#L31) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_hive_recover MCP tool.
+
+## skills/mcp_tools/hive_result.py
+Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/hive_mind.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/hive_result.py:22`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/hive_result.py#L22) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_hive_result MCP tool.
+
+## skills/mcp_tools/hive_spawn.py
+Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/hive_mind.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/hive_spawn.py:39`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/hive_spawn.py#L39) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_hive_spawn MCP tool.
+
+## skills/mcp_tools/hive_status.py
+Depends on: [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/hive_mind.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/hive_status.py:21`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/hive_status.py#L21) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_hive_status MCP tool.
+
+## skills/mcp_tools/inject_objective.py
+Depends on: [`skills/lazyown_objective.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_objective.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/inject_objective.py:52`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/inject_objective.py#L52) `def handle(arguments, tool_name, ctx)` -- Inject one objective into the queue and report the new pending count.
+
+## skills/mcp_tools/inspect_tool_schema.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/inspect_tool_schema.py:30`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/inspect_tool_schema.py#L30) `def handle(arguments, tool_name, ctx)` -- Handle the inspect request.
+
+## skills/mcp_tools/job_status.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/job_status.py:37`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/job_status.py#L37) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_job_status MCP tool.
+
+## skills/mcp_tools/lazy_addon.py
+Depends on: [`modules/auto_registry.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_registry.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_addon.py:27`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_addon.py#L27) `def handle(arguments, tool_name, ctx)` -- List addon triggers or return matches for a service as JSON.
+
+## skills/mcp_tools/lazy_board.py
+Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_board.py:36`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_board.py#L36) `def handle(arguments, tool_name, ctx)` -- Return one page of the broadcast board as JSON.
+
+## skills/mcp_tools/lazy_compact.py
+Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_loop.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_compact.py:35`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_compact.py#L35) `def handle(arguments, tool_name, ctx)` -- Dispatch the compaction action and return its result as JSON.
+
+## skills/mcp_tools/lazy_delete.py
+Depends on: [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_loop.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_delete.py:33`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_delete.py#L33) `def handle(arguments, tool_name, ctx)` -- Delete or preview-delete an intent and return the result as JSON.
+
+## skills/mcp_tools/lazy_finding.py
+Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+Imported by: [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_mentions.py)
+- `handle` (function) [`skills/mcp_tools/lazy_finding.py:34`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_finding.py#L34) `def handle(arguments, tool_name, ctx)` -- Persist a finding node and return its record as JSON.
+
+## skills/mcp_tools/lazy_hint.py
+Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_hint.py:26`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_hint.py#L26) `def handle(arguments, tool_name, ctx)` -- Create a hint node and return its record as JSON.
+
+## skills/mcp_tools/lazy_intel.py
+Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/__init__.py), [`modules/lazy_exposure.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_exposure.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_intel.py:53`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_intel.py#L53) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_lazy_intel MCP tool.
+
+## skills/mcp_tools/lazy_mention.py
+Depends on: [`modules/lazy_mentions.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_mentions.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_mention.py:28`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_mention.py#L28) `def handle(arguments, tool_name, ctx)` -- Return one page of mention items plus the next cursor as JSON.
+
+## skills/mcp_tools/lazy_proxy.py
+Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_proxy.py:39`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_proxy.py#L39) `def handle(arguments, tool_name, ctx)` -- Dispatch the proxy action and return its status as JSON.
+
+## skills/mcp_tools/lazy_status.py
+Depends on: [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_bridge.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_status.py:19`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_status.py#L19) `def handle(arguments, tool_name, ctx)` -- Return the lazy-bridge status snapshot as JSON.
+
+## skills/mcp_tools/lazy_sync.py
+Depends on: [`modules/lazy_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_bridge.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_sync.py:19`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_sync.py#L19) `def handle(arguments, tool_name, ctx)` -- Run a full lazy-bridge sync and return its result as JSON.
+
+## skills/mcp_tools/lazy_trace.py
+Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_trace.py:29`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_trace.py#L29) `def handle(arguments, tool_name, ctx)` -- Return up to the hit cap of matching activity-log entries as JSON.
+
+## skills/mcp_tools/lazy_workspace.py
+Depends on: [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazy_workspace.py:30`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazy_workspace.py#L30) `def handle(arguments, tool_name, ctx)` -- Dispatch the workspace action and return its result as JSON.
+
+## skills/mcp_tools/lazymode_exec.py
+Depends on: [`sdk/lazymode/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/sdk/lazymode/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazymode_exec.py:53`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazymode_exec.py#L53) `def handle(arguments, tool_name, ctx)` -- Run the script with the selected backend and return its result.
+
+## skills/mcp_tools/lazymode_playbook.py
+Depends on: [`modules/lazymode_playbook.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazymode_playbook.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazymode_playbook.py:53`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazymode_playbook.py#L53) `def handle(arguments, tool_name, ctx)` -- List lazymode playbooks or run one, returning JSON text.
+
+## skills/mcp_tools/lazymode_search.py
+Depends on: [`sdk/lazymode/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/sdk/lazymode/__init__.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazymode_search.py:43`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazymode_search.py#L43) `def handle(arguments, tool_name, ctx)` -- Return SDK surface entries matching the query as JSON text.
+
+## skills/mcp_tools/lazysearch.py
+Depends on: [`modules/lazy_search.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_search.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lazysearch.py:48`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lazysearch.py#L48) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_lazysearch MCP tool.
+
+## skills/mcp_tools/list_addons.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/list_addons.py:20`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/list_addons.py#L20) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_list_addons MCP tool.
+
+## skills/mcp_tools/list_agents.py
+Depends on: [`modules/mcp_agent_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/mcp_agent_bridge.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/list_agents.py:28`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/list_agents.py#L28) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_list_agents MCP tool.
+
+## skills/mcp_tools/list_event_rules.py
+Depends on: [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/event_engine.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/list_event_rules.py:25`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/list_event_rules.py#L25) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_list_event_rules MCP tool.
+
+## skills/mcp_tools/list_modules.py
+Depends on: [`modules/module_registry.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/module_registry.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/list_modules.py:27`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/list_modules.py#L27) `def handle(arguments, tool_name, ctx)` -- Return discovered modules as JSON, optionally filtered by type.
+
+## skills/mcp_tools/list_params.py
+Depends on: [`core/param_registry.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/param_registry.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/list_params.py:36`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/list_params.py#L36) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_list_params MCP tool.
+
+## skills/mcp_tools/list_plugins.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/list_plugins.py:17`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/list_plugins.py#L17) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_list_plugins MCP tool.
+
+## skills/mcp_tools/list_sessions.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/list_sessions.py:26`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/list_sessions.py#L26) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_list_sessions MCP tool.
+
+## skills/mcp_tools/list_targets.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/list_targets.py:30`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/list_targets.py#L30) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_list_targets MCP tool.
+
+## skills/mcp_tools/llm_ask.py
+Depends on: [`skills/lazyown_llm.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_llm.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/llm_ask.py:67`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/llm_ask.py#L67) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_llm_ask MCP tool.
+
+## skills/mcp_tools/lolbas_list.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lolbas_list.py:34`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lolbas_list.py#L34) `def handle(arguments, tool_name, ctx)` -- Return LOLBAS techniques discovered in plugin YAML files as JSON.
+
+## skills/mcp_tools/lolbas_use.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/lolbas_use.py:44`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/lolbas_use.py#L44) `def handle(arguments, tool_name, ctx)` -- Resolve and run one LOLBAS technique, returning command and output.
+
+## skills/mcp_tools/loop_smoke.py
+Depends on: [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_engine.py), [`modules/loop_limits.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop_limits.py), [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/loop_smoke.py:65`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/loop_smoke.py#L65) `def handle(arguments, tool_name, ctx)` -- Run a one-leg loop smoke test and return the goal verdict.
+
+## skills/mcp_tools/manage_permissions.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py)
+- `handle` (function) [`skills/mcp_tools/manage_permissions.py:56`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/manage_permissions.py#L56) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_manage_permissions MCP tool.
+
+## skills/mcp_tools/memory_recall.py
+Depends on: [`skills/mcp_tools/_context.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/_context.py), [`skills/mcp_tools/memory_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/memory_store.py)
+- `handle` (function) [`skills/mcp_tools/memory_recall.py:43`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/memory_recall.py#L43) `def handle(arguments, tool_name, ctx)` -- Handle the lazyown_memory_recall MCP tool.
 
 
 Next: [API_p30.md](Agent-API_p30)

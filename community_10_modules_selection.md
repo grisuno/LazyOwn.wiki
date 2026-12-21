@@ -1,146 +1,152 @@
 # modules/selection
 
-*Community 10 | 34 files | cohesion 0.55*
+*Community 10 | 67 files | cohesion 0.51*
 
 ## Definition
 
-This community groups 34 file(s) rooted at `modules/selection` with dominant language py (cohesion 0.55). Central symbols: `ActionDecision`, `AddonInfo`, `AddonRegistry`, `AddonUpdateResult`, `AdversarySelector`, `AtomicSelector`, `BloodhoundSelector`, `BridgeSelector`. Core file: [`cli/marketplace_config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py) (66 symbols). Documented purpose: Plugin/addon marketplace commands.  Discover, install, and manage community plugins, lazyaddons, and Lua payload generators from local and remote sources..
+This community groups 67 file(s) rooted at `tests` with dominant language py (cohesion 0.51). Central symbols: `ActionDecision`, `AdversarySelector`, `AtomicSelector`, `AutoPivotEngine`, `BloodhoundSelector`, `BridgeSelector`, `CalderaCommandSet`, `ChainSelector`. Core file: [`tests/test_phase1_data_gaps.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_phase1_data_gaps.py) (58 symbols). Documented purpose: Caldera-style command set — operation lifecycle, TTP coverage, and planner.  Wires the new ``modules/operation``, ``modules/planner``, and ``modules/ttp_coverag.
 
 ## Files
+
+### `tests` (23 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`tests/test_bloodhound_ingest.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_bloodhound_ingest.py) | py | testing | 18 | yes |
+| [`tests/test_chain_match_determinism.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_chain_match_determinism.py) | py | testing | 13 | yes |
+| [`tests/test_chain_selector.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_chain_selector.py) | py | testing | 15 | yes |
+| [`tests/test_chain_synth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_chain_synth.py) | py | testing | 13 | yes |
 
 ### `modules/selection` (20 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`modules/selection/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/__init__.py) | py | utility | 0 | yes |
-| [`modules/selection/_phase_categories.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/_phase_categories.py) | py | utility | 1 | yes |
-| [`modules/selection/adversary.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/adversary.py) | py | utility | 6 | yes |
-| [`modules/selection/atomic.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/atomic.py) | py | utility | 2 | yes |
-| [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/base.py) | py | utility | 4 | yes |
-| [`modules/selection/bloodhound.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/bloodhound.py) | py | utility | 2 | yes |
+| [`modules/selection/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/selection/__init__.py) | py | utility | 0 | yes |
+| [`modules/selection/_phase_categories.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/selection/_phase_categories.py) | py | utility | 1 | yes |
+| [`modules/selection/adversary.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/selection/adversary.py) | py | utility | 6 | yes |
 
-### `modules` (6 files)
+### `modules` (11 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`modules/addon_updater.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/addon_updater.py) | py | utility | 10 | yes |
-| [`modules/campaign_blacklist.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/campaign_blacklist.py) | py | utility | 4 | yes |
-| [`modules/chain_match.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/chain_match.py) | py | utility | 7 | yes |
-| [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/daemon_selectors.py) | py | utility | 24 | no |
-| [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/metrics.py) | py | utility | 24 | yes |
-| [`modules/module_registry.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/module_registry.py) | py | utility | 30 | yes |
+| [`modules/auto_pivot.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_pivot.py) | py | utility | 23 | yes |
+| [`modules/campaign_blacklist.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/campaign_blacklist.py) | py | utility | 4 | yes |
+| [`modules/chain_match.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/chain_match.py) | py | utility | 7 | yes |
 
-### `cli` (2 files)
+### `modules/emulation` (6 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`cli/marketplace_config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py) | py | infrastructure | 66 | yes |
-| [`cli/plugin_tiers.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/plugin_tiers.py) | py | infrastructure | 8 | yes |
+| [`modules/emulation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/__init__.py) | py | utility | 0 | yes |
+| [`modules/emulation/executor.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/executor.py) | py | utility | 4 | yes |
+| [`modules/emulation/facade.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/facade.py) | py | utility | 23 | yes |
 
-### `skills/mcp_tools` (2 files)
-
-| File | Language | Layer | Symbols | Doc |
-|------|----------|-------|---------|-----|
-| [`skills/mcp_tools/list_modules.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/mcp_tools/list_modules.py) | py | utility | 1 | yes |
-| [`skills/mcp_tools/metrics_summary.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/mcp_tools/metrics_summary.py) | py | utility | 1 | yes |
-
-### `tests` (2 files)
+### `skills/mcp_tools` (3 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_addon_updater.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_addon_updater.py) | py | testing | 13 | yes |
-| [`tests/test_module_registry.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_module_registry.py) | py | testing | 29 | yes |
+| [`skills/mcp_tools/pivot_status.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/pivot_status.py) | py | utility | 1 | yes |
+| [`skills/mcp_tools/playbook_generate.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/playbook_generate.py) | py | utility | 1 | yes |
+| [`skills/mcp_tools/playbook_run.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/mcp_tools/playbook_run.py) | py | utility | 3 | yes |
+
+### `modules/loop` (2 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`modules/loop/action_tools.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/action_tools.py) | py | presentation | 15 | yes |
+| [`modules/loop/planner_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/planner_bridge.py) | py | utility | 4 | yes |
 
 ### `cli/commands` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`cli/commands/marketplace.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py) | py | utility | 19 | yes |
+| [`cli/commands/caldera.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py) | py | utility | 23 | yes |
 
-### `static/js` (1 files)
+### `modules/sinks` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`static/js/select2-4.1.0.min.js`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/select2-4.1.0.min.js) | js | utility | 3 | yes |
+| [`modules/sinks/world_model.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/sinks/world_model.py) | py | business_logic | 1 | yes |
 
-*... and 14 more files in this community.*
+*... and 47 more files in this community.*
 
 
 ## Key Symbols
 
-- `_safe_git_clone` (function, [`cli/commands/marketplace.py:47`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L47)) `def _safe_git_clone(repo_url, dest, depth)` - Clone a git repository shallow, returning success.
-- `MarketplaceCommandSet` (class, [`cli/commands/marketplace.py:62`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L62)) `class MarketplaceCommandSet(LazyOwnCommandSet)` - Browse and install community plugins, addons, and tool integrations.
-- `_registry` (method, [`cli/commands/marketplace.py:68`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L68)) `def _registry(self)`
-- `_tiers` (method, [`cli/commands/marketplace.py:74`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L74)) `def _tiers(self)` - Load explicit tier overrides from plugins/tiers.yaml.
-- `_ratings_path` (method, [`cli/commands/marketplace.py:78`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L78)) `def _ratings_path(self)` - Return the operator-local ratings store.
-- `_tier_label` (method, [`cli/commands/marketplace.py:82`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L82)) `def _tier_label(self, name, tiers)` - Resolve the display tier for an installed name.
-- `_installed_plugins` (method, [`cli/commands/marketplace.py:86`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L86)) `def _installed_plugins(self)` - Return dict of category -> list of installed names.
-- `do_marketplace` (method, [`cli/commands/marketplace.py:104`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L104)) `def do_marketplace(self, line)` - Discover and install community plugins, addons, and tools.
-- `_mp_list` (method, [`cli/commands/marketplace.py:178`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L178)) `def _mp_list(self, tier_filter)` - Display installed plugins grouped by category, optionally tier-filtered.
-- `_mp_search` (method, [`cli/commands/marketplace.py:206`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L206)) `def _mp_search(self, query)` - Search installed and suggest community plugins.
-- `_mp_install` (method, [`cli/commands/marketplace.py:244`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L244)) `def _mp_install(self, name)` - Install a plugin from the community repository.
-- `_mp_update` (method, [`cli/commands/marketplace.py:303`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L303)) `def _mp_update(self)` - Refresh the community plugin index.
-- `_mp_update_addons` (method, [`cli/commands/marketplace.py:336`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L336)) `def _mp_update_addons(self, args)` - Git update opted-in lazyaddons through the shared updater.
-- `_mp_info` (method, [`cli/commands/marketplace.py:354`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L354)) `def _mp_info(self, name)` - Show detailed information about a plugin.
-- `_mp_rate` (method, [`cli/commands/marketplace.py:401`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L401)) `def _mp_rate(self, name, raw_stars)` - Record an operator rating for a plugin.
-- `_mp_ratings` (method, [`cli/commands/marketplace.py:415`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L415)) `def _mp_ratings(self, name)` - Show recorded operator ratings, optionally for one plugin.
-- `_mp_interactive_config` (method, [`cli/commands/marketplace.py:435`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L435)) `def _mp_interactive_config(self)` - Launch the interactive marketplace configurator (curses TUI).
-- `do_marketplace_config` (method, [`cli/commands/marketplace.py:447`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L447)) `def do_marketplace_config(self, line)` - Interactive marketplace manager (Textual TUI).
-- `_mp_toggle_addon` (method, [`cli/commands/marketplace.py:490`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py#L490)) `def _mp_toggle_addon(self, name, enable_state)` - Enable or disable an addon by name across all directories.
-- `MarketplaceConfig` (class, [`cli/marketplace_config.py:78`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L78)) `class MarketplaceConfig` - Centralised labels, columns and file templates.
-- `AddonInfo` (class, [`cli/marketplace_config.py:134`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L134)) `class AddonInfo` - One marketplace entry plus the rules to read and persist it.
-- `from_path` (method, [`cli/marketplace_config.py:151`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L151)) `def from_path(cls, path, kind)` - Build one entry from its file, tolerating malformed content.
-- `_from_yaml` (method, [`cli/marketplace_config.py:160`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L160)) `def _from_yaml(cls, path, kind)` - Parse a YAML addon or plugin metadata file.
-- `_from_json` (method, [`cli/marketplace_config.py:184`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L184)) `def _from_json(cls, path, kind)` - Parse a ``.tool`` JSON job.
-- `_from_read_only` (method, [`cli/marketplace_config.py:206`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L206)) `def _from_read_only(cls, path, kind)` - Build a read-only YARA or Nuclei row.
-- `toggleable` (method, [`cli/marketplace_config.py:221`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L221)) `def toggleable(self)` - Return whether this entry has a persisted enable/disable flag.
-- `read_text` (method, [`cli/marketplace_config.py:225`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L225)) `def read_text(self)` - Return the raw file text, capped for the in-app editor.
-- `read_data` (method, [`cli/marketplace_config.py:229`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L229)) `def read_data(self)` - Return the parsed mapping for the entry's format.
-- `validate_text` (method, [`cli/marketplace_config.py:238`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L238)) `def validate_text(self, text)` - Raise ``ValueError`` when the edited document is not usable.
-- `save_text` (method, [`cli/marketplace_config.py:260`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py#L260)) `def save_text(self, text)` - Validate and atomically rewrite the raw entry.
+- `_service` (function, [`cli/commands/caldera.py:47`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L47)) `def _service()` - Return the shared emulation facade (single source of truth).
+- `_resolve_manager` (function, [`cli/commands/caldera.py:52`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L52)) `def _resolve_manager()`
+- `_resolve_coverage` (function, [`cli/commands/caldera.py:56`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L56)) `def _resolve_coverage()`
+- `_resolve_planner` (function, [`cli/commands/caldera.py:60`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L60)) `def _resolve_planner(shell)`
+- `CalderaCommandSet` (class, [`cli/commands/caldera.py:67`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L67)) `class CalderaCommandSet(LazyOwnCommandSet)` - Operation lifecycle, TTP coverage, and fact-based planner.
+- `_shell` (method, [`cli/commands/caldera.py:73`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L73)) `def _shell(self)`
+- `do_op_list` (method, [`cli/commands/caldera.py:81`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L81)) `def do_op_list(self, line)` - List all operations.
+- `do_op_create` (method, [`cli/commands/caldera.py:97`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L97)) `def do_op_create(self, line)` - Create a new planned operation.
+- `do_op_plan` (method, [`cli/commands/caldera.py:115`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L115)) `def do_op_plan(self, line)` - Populate operation steps from a playbook YAML or via MITRE derive.
+- `do_op_start` (method, [`cli/commands/caldera.py:138`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L138)) `def do_op_start(self, line)` - Start (or resume) an operation.
+- `do_op_pause` (method, [`cli/commands/caldera.py:163`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L163)) `def do_op_pause(self, line)` - Pause a running operation.
+- `do_op_resume` (method, [`cli/commands/caldera.py:180`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L180)) `def do_op_resume(self, line)` - Resume a paused operation.
+- `do_op_stop` (method, [`cli/commands/caldera.py:197`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L197)) `def do_op_stop(self, line)` - Stop a running operation.
+- `do_op_status` (method, [`cli/commands/caldera.py:214`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L214)) `def do_op_status(self, line)` - Show the status of an operation.
+- `do_op_timeline` (method, [`cli/commands/caldera.py:246`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L246)) `def do_op_timeline(self, line)` - Show the event timeline of an operation.
+- `do_op_report` (method, [`cli/commands/caldera.py:269`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L269)) `def do_op_report(self, line)` - Generate a full report for an operation.
+- `do_ttp_matrix` (method, [`cli/commands/caldera.py:287`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L287)) `def do_ttp_matrix(self, line)` - Render the MITRE ATT&CK coverage matrix across all operations.
+- `do_ttp_rebuild` (method, [`cli/commands/caldera.py:296`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L296)) `def do_ttp_rebuild(self, line)` - Re-walk the operations directory to refresh the coverage matrix.
+- `do_ttp_show` (method, [`cli/commands/caldera.py:306`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L306)) `def do_ttp_show(self, line)` - Show details for a single MITRE technique.
+- `do_plan` (method, [`cli/commands/caldera.py:333`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L333)) `def do_plan(self, line)` - Pick the next best technique to run for a target.
+- `do_plan_detail` (method, [`cli/commands/caldera.py:361`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L361)) `def do_plan_detail(self, line)` - Show the full ranked plan (all candidates) for a target.
+- `do_emulation_step` (method, [`cli/commands/caldera.py:388`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L388)) `def do_emulation_step(self, line)` - Run the next best emulated technique for a target.
+- `do_plan_apply` (method, [`cli/commands/caldera.py:434`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py#L434)) `def do_plan_apply(self, line)` - Run the planner, then auto-create and start an operation.
+- `PivotNode` (class, [`modules/auto_pivot.py:23`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_pivot.py#L23)) `class PivotNode`
+- `PivotChain` (class, [`modules/auto_pivot.py:39`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_pivot.py#L39)) `class PivotChain`
+- `AutoPivotEngine` (class, [`modules/auto_pivot.py:47`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_pivot.py#L47)) `class AutoPivotEngine` - Manages automated pivoting through compromised hosts.
+- `__init__` (method, [`modules/auto_pivot.py:73`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_pivot.py#L73)) `def __init__(self, config)`
+- `set_config` (method, [`modules/auto_pivot.py:82`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_pivot.py#L82)) `def set_config(self, config)`
+- `_next_port` (method, [`modules/auto_pivot.py:85`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_pivot.py#L85)) `def _next_port(self)`
+- `add_pivot_node` (method, [`modules/auto_pivot.py:90`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_pivot.py#L90)) `def add_pivot_node(self, ip, access_type, credential_id, hostname)`
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 47
-- Cross-boundary resolved imports (EXTRACTED): 45
+- Internal resolved imports (EXTRACTED): 144
+- Cross-boundary resolved imports (EXTRACTED): 168
 
 ## Connections
 
-- No cross-community bridges recorded. This community is self-contained.
+- [EXTRACTED] depends_on community 7 <-> 10 (strength 0.9): Extracted import edge crosses communities: cli/apt_chain_support.py imports modules/chain_synth.py.
 
 ## Risks
 
-- [cycle] [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/hive_mind.py) -> [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_groq_agents.py) -> [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_mcp.py) -> [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/autonomous_daemon.py) -> [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/daemon_selectors.py) -> [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/swan_agent.py) -> [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/hive_mind.py)
-- [cycle] [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_groq_agents.py) -> [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_mcp.py) -> [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/autonomous_daemon.py) -> [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/daemon_selectors.py) -> [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/swan_agent.py) -> [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_groq_agents.py)
-- [cycle] [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_parquet_db.py) -> [`modules/selection/parquet.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/parquet.py) -> [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_parquet_db.py)
+- [cycle] [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_parquet_db.py) -> [`modules/selection/parquet.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/selection/parquet.py) -> [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_parquet_db.py)
+- [cycle] [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/planner.py) -> [`modules/emulation/frontier.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/frontier.py) -> [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/planner.py)
+- [layer strict] [`modules/loop/action_tools.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/action_tools.py) (presentation) -> [`core/atomic_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/atomic_store.py) (data_access)
+- [dataflow UNCHECKED_ALLOC] [`modules/auto_pivot.py:222`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_pivot.py#L222) `health_check` `sock`: Result of allocator stored in `sock` is never checked against NULL.
 
 ## Open Questions
 
-- Why do 3 file(s) lack file-level docs (e.g. [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/daemon_selectors.py))? What purpose do they serve?
-- Can the cycle [`skills/hive_mind.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/hive_mind.py) -> [`skills/lazyown_groq_agents.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_groq_agents.py) -> [`skills/lazyown_mcp.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_mcp.py) -> [`skills/autonomous_daemon.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/autonomous_daemon.py) -> [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/daemon_selectors.py) -> [`skills/swan_agent.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/swan_agent.py) be broken with an interface?
+- Why do 1 file(s) lack file-level docs (e.g. [`modules/selection/edb.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/selection/edb.py))? What purpose do they serve?
+- Can the cycle [`skills/lazyown_parquet_db.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_parquet_db.py) -> [`modules/selection/parquet.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/selection/parquet.py) be broken with an interface?
 - What would break if the most connected file in modules/selection changed?
-- Should modules/selection be split, given cohesion 0.55?
+- Should modules/selection be split, given cohesion 0.51?
 
 ## Sources
 
-- [`cli/commands/marketplace.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/marketplace.py)
-- [`cli/marketplace_config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/marketplace_config.py)
-- [`cli/plugin_tiers.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/plugin_tiers.py)
-- [`modules/addon_updater.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/addon_updater.py)
-- [`modules/campaign_blacklist.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/campaign_blacklist.py)
-- [`modules/chain_match.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/chain_match.py)
-- [`modules/daemon_selectors.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/daemon_selectors.py)
-- [`modules/metrics.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/metrics.py)
-- [`modules/module_registry.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/module_registry.py)
-- [`modules/selection/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/__init__.py)
-- [`modules/selection/_phase_categories.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/_phase_categories.py)
-- [`modules/selection/adversary.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/adversary.py)
-- [`modules/selection/atomic.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/atomic.py)
-- [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/base.py)
-- [`modules/selection/bloodhound.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/bloodhound.py)
-- [`modules/selection/bridge.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/bridge.py)
-- [`modules/selection/chain.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/chain.py)
-- [`modules/selection/command_selector.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/command_selector.py)
-- [`modules/selection/cred_spray.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/cred_spray.py)
-- [`modules/selection/edb.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/selection/edb.py)
-- *... and 14 more*
+- [`cli/commands/caldera.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/caldera.py)
+- [`modules/auto_pivot.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_pivot.py)
+- [`modules/campaign_blacklist.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/campaign_blacklist.py)
+- [`modules/chain_match.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/chain_match.py)
+- [`modules/chain_synth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/chain_synth.py)
+- [`modules/emulation/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/__init__.py)
+- [`modules/emulation/executor.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/executor.py)
+- [`modules/emulation/facade.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/facade.py)
+- [`modules/emulation/frontier.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/frontier.py)
+- [`modules/emulation/paths.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/paths.py)
+- [`modules/emulation/predicates.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/predicates.py)
+- [`modules/lazy_autofire.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_autofire.py)
+- [`modules/lazy_probes.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_probes.py)
+- [`modules/loop/action_tools.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/action_tools.py)
+- [`modules/loop/planner_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/planner_bridge.py)
+- [`modules/obs_parser.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/obs_parser.py)
+- [`modules/operation.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/operation.py)
+- [`modules/planner.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/planner.py)
+- [`modules/playbook_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/playbook_engine.py)
+- [`modules/selection/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/selection/__init__.py)
+- *... and 47 more*

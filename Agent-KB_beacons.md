@@ -4,8 +4,8 @@
 - Doc: Beacon domain contracts for the LazyOwn C2 server.
 - Layer: utility
 - Language: py
-- Depends on: [`lazyc2/beacons/service.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/beacons/service.py), [`lazyc2/beacons/store.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/beacons/store.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2.py), [`tests/test_beacon_first_checkin.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_beacon_first_checkin.py), [`tests/test_beacons_store.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_beacons_store.py), [`tests/test_loop_hardening_quickwins.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_loop_hardening_quickwins.py)
+- Depends on: [`lazyc2/beacons/service.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/beacons/service.py), [`lazyc2/beacons/store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/beacons/store.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2.py), [`tests/test_beacon_first_checkin.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_beacon_first_checkin.py), [`tests/test_beacon_redelivery.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_beacon_redelivery.py), [`tests/test_beacons_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_beacons_store.py), [`tests/test_loop_hardening_quickwins.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_loop_hardening_quickwins.py)
 
 ## lazyc2/beacons/service.py
 - Doc: Beacon command/result service for the C2 server.
@@ -13,35 +13,37 @@
 - Language: py
 - Symbols:
   - `mark_beacon_connected` (function, line 51) `def mark_beacon_connected(client_id)`
-  - `mark_first_checkin` (function, line 77) `def mark_first_checkin(client_id)`
-  - `note_seen` (function, line 103) `def note_seen(client_id)`
-  - `prune_stale` (function, line 116) `def prune_stale(connected_clients, results, ttl_sec)`
-  - `BeaconRuntime` (class, line 186) `class BeaconRuntime`
-  - `extract_first_ip` (function, line 234) `def extract_first_ip(raw)`
-  - `looks_like_credential` (function, line 248) `def looks_like_credential(value)`
-  - `normalise_platform` (function, line 265) `def normalise_platform(raw_platform)`
-  - `_try_copy_privesc_tool` (function, line 275) `def _try_copy_privesc_tool(platform, sessions_dir)`
-  - `build_privesc_command` (function, line 293) `def build_privesc_command(platform, config, sessions_dir)`
-  - `_queue_commands` (function, line 322) `def _queue_commands(rt, client_id, commands)`
-  - `first_checkin` (function, line 339) `def first_checkin(rt, client_id)`
-  - `send_command` (function, line 378) `def send_command(rt, client_id)`
-  - `publish_shell_engagement` (function, line 423) `def publish_shell_engagement(rt, client_id, primary_ip, hostname, user, platform)`
-  - `ingest_beacon_output` (function, line 479) `def ingest_beacon_output(rt, ips, hostname, command, output, user, raw_os)`
-  - `_record_ground_truth_os` (function, line 543) `def _record_ground_truth_os(rt, primary_ip, os_id, os_name)`
-  - `_emit_beacon_output_event` (function, line 577) `def _emit_beacon_output_event(primary_ip, command, user)`
-  - `_register_hook_handlers` (function, line 598) `def _register_hook_handlers(rt, hook_engine)`
-  - `_ingest_recon_results` (function, line 630) `def _ingest_recon_results(rt, hook_engine, client_id, primary_ip, hostname, user, discovered_ips, result_portscan)`
-  - `_queue_first_checkin_tasks` (function, line 674) `def _queue_first_checkin_tasks(rt, client_id, platform)`
-  - `_check_root_privileges` (function, line 696) `def _check_root_privileges(hook_engine, hctx, primary_ip, output, user)`
-  - `_suggest_credential_reuse` (function, line 722) `def _suggest_credential_reuse(primary_ip)`
-  - `run_conditional_hooks` (function, line 740) `def run_conditional_hooks(rt, client_id, primary_ip, hostname, user, platform, command, output, result_pwd...`
-  - `receive_result` (function, line 842) `def receive_result(rt, client_id)`
-  - `_publish` (function, line 438) `def _publish()`
-  - `_ingest` (function, line 497) `def _ingest()`
-  - `_queue_beacon_cmd` (function, line 605) `def _queue_beacon_cmd(action, ctx)`
-  - `_suggest` (function, line 728) `def _suggest()`
-- Depends on: [`core/atomic_store.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/atomic_store.py), [`modules/beacon_recon.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/beacon_recon.py), [`modules/bsb_compat.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/bsb_compat.py), [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/conditional_hooks.py), [`modules/credential_reuse.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/credential_reuse.py), [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/event_bus.py), [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/event_engine.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/killchain.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/security_sanitizers.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/state_manager.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/world_model.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/skills/lazyown_facts.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2.py), [`lazyc2/beacons/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/beacons/__init__.py)
+  - `mark_first_checkin` (function, line 76) `def mark_first_checkin(client_id)`
+  - `note_seen` (function, line 101) `def note_seen(client_id)`
+  - `prune_stale` (function, line 114) `def prune_stale(connected_clients, results, ttl_sec)`
+  - `BeaconRuntime` (class, line 185) `class BeaconRuntime`
+  - `extract_first_ip` (function, line 233) `def extract_first_ip(raw)`
+  - `looks_like_credential` (function, line 247) `def looks_like_credential(value)`
+  - `normalise_platform` (function, line 264) `def normalise_platform(raw_platform)`
+  - `_try_copy_privesc_tool` (function, line 274) `def _try_copy_privesc_tool(platform, sessions_dir)`
+  - `build_privesc_command` (function, line 292) `def build_privesc_command(platform, config, sessions_dir)`
+  - `_queue_commands` (function, line 321) `def _queue_commands(rt, client_id, commands)`
+  - `first_checkin` (function, line 338) `def first_checkin(rt, client_id)`
+  - `_redelivery_timeout` (function, line 386) `def _redelivery_timeout(rt)`
+  - `_may_deliver` (function, line 403) `def _may_deliver(rt, client_id, command)`
+  - `send_command` (function, line 435) `def send_command(rt, client_id)`
+  - `publish_shell_engagement` (function, line 480) `def publish_shell_engagement(rt, client_id, primary_ip, hostname, user, platform)`
+  - `ingest_beacon_output` (function, line 536) `def ingest_beacon_output(rt, ips, hostname, command, output, user, raw_os)`
+  - `_record_ground_truth_os` (function, line 600) `def _record_ground_truth_os(rt, primary_ip, os_id, os_name)`
+  - `_emit_beacon_output_event` (function, line 634) `def _emit_beacon_output_event(primary_ip, command, user)`
+  - `_register_hook_handlers` (function, line 655) `def _register_hook_handlers(rt, hook_engine)`
+  - `_ingest_recon_results` (function, line 687) `def _ingest_recon_results(rt, hook_engine, client_id, primary_ip, hostname, user, discovered_ips, result_portscan)`
+  - `_queue_first_checkin_tasks` (function, line 731) `def _queue_first_checkin_tasks(rt, client_id, platform)`
+  - `_check_root_privileges` (function, line 753) `def _check_root_privileges(hook_engine, hctx, primary_ip, output, user)`
+  - `_suggest_credential_reuse` (function, line 779) `def _suggest_credential_reuse(primary_ip)`
+  - `run_conditional_hooks` (function, line 797) `def run_conditional_hooks(rt, client_id, primary_ip, hostname, user, platform, command, output, result_pwd...`
+  - `receive_result` (function, line 899) `def receive_result(rt, client_id)`
+  - `_publish` (function, line 495) `def _publish()`
+  - `_ingest` (function, line 554) `def _ingest()`
+  - `_queue_beacon_cmd` (function, line 662) `def _queue_beacon_cmd(action, ctx)`
+  - `_suggest` (function, line 785) `def _suggest()`
+- Depends on: [`core/atomic_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/atomic_store.py), [`modules/beacon_recon.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/beacon_recon.py), [`modules/bsb_compat.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/bsb_compat.py), [`modules/conditional_hooks.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/conditional_hooks.py), [`modules/credential_reuse.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/credential_reuse.py), [`modules/event_bus.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/event_bus.py), [`modules/event_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/event_engine.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/killchain.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/security_sanitizers.py), [`modules/state_manager.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/state_manager.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/world_model.py), [`skills/lazyown_facts.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_facts.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2.py), [`lazyc2/beacons/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/beacons/__init__.py)
 
 ## lazyc2/beacons/store.py
 - Doc: Beacon queue, history and recon-state storage for the C2 server.
@@ -59,13 +61,15 @@
   - `save_queue` (method, line 125) `def save_queue(self, client_id, commands)`
   - `enqueue` (method, line 143) `def enqueue(self, client_id, command)`
   - `pop_next` (method, line 168) `def pop_next(self, client_id)`
-  - `recon_state_dir` (method, line 197) `def recon_state_dir(self, client_id)`
-  - `recon_state_path` (method, line 214) `def recon_state_path(self, client_id)`
-  - `load_recon_state` (method, line 229) `def load_recon_state(self, client_id)`
-  - `save_recon_state` (method, line 248) `def save_recon_state(self, client_id, state)`
-  - `history_path` (method, line 266) `def history_path(self, client_id)`
-  - `append_record` (method, line 278) `def append_record(self, record)`
-  - `read_records` (method, line 293) `def read_records(self, client_id, limit)`
-  - `_write_json_atomic` (method, line 311) `def _write_json_atomic(path, payload)`
-- Depends on: [`core/atomic_store.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/atomic_store.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/beacon_history.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/security_sanitizers.py)
-- Imported by: [`lazyc2/beacons/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/beacons/__init__.py)
+  - `peek_next` (method, line 197) `def peek_next(self, client_id)`
+  - `ack` (method, line 223) `def ack(self, client_id, command)`
+  - `recon_state_dir` (method, line 254) `def recon_state_dir(self, client_id)`
+  - `recon_state_path` (method, line 271) `def recon_state_path(self, client_id)`
+  - `load_recon_state` (method, line 286) `def load_recon_state(self, client_id)`
+  - `save_recon_state` (method, line 305) `def save_recon_state(self, client_id, state)`
+  - `history_path` (method, line 323) `def history_path(self, client_id)`
+  - `append_record` (method, line 335) `def append_record(self, record)`
+  - `read_records` (method, line 350) `def read_records(self, client_id, limit)`
+  - `_write_json_atomic` (method, line 368) `def _write_json_atomic(path, payload)`
+- Depends on: [`core/atomic_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/atomic_store.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/beacon_history.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/security_sanitizers.py)
+- Imported by: [`lazyc2/beacons/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/beacons/__init__.py)

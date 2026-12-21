@@ -1,0 +1,65 @@
+# Subsystem: loop_console
+
+## static/js/loop_console/common.js
+- Doc: Loop Console shared helpers: fetch with CSRF, formatting, task pickers.
+- Layer: utility
+- Language: js
+- Symbols:
+  - `token` (function, line 5)
+  - `param` (function, line 14)
+  - `taskFromUrl` (function, line 19)
+  - `esc` (function, line 23)
+  - `fmtTs` (function, line 32)
+  - `get` (function, line 40)
+  - `post` (function, line 51)
+  - `setText` (function, line 67)
+  - `show` (function, line 74)
+  - `error` (function, line 81)
+  - `toTaskUrl` (function, line 88)
+  - `bindTaskPicker` (function, line 92)
+  - `sevClass` (function, line 105)
+- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/show.py)
+- Imported by: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/exploration.py)
+
+## static/js/loop_console/live.js
+- Layer: utility
+- Language: js
+- Symbols:
+  - `esc` (function, line 102)
+  - `stripAnsi` (function, line 111)
+  - `categoryFor` (function, line 115)
+  - `clockOf` (function, line 129)
+  - `el` (function, line 138)
+  - `copyButton` (function, line 149)
+  - `createFeed` (function, line 162)
+  - `setStatus` (function, line 303)
+  - `setTask` (function, line 309)
+  - `nearBottom` (function, line 320)
+  - `scrollToEnd` (function, line 324)
+  - `maybeScroll` (function, line 339)
+  - `register` (function, line 349)
+  - `applyFilter` (function, line 368)
+  - `applyFilters` (function, line 375)
+  - `entryShell` (function, line 379)
+  - `pushEntry` (function, line 391)
+  - `appendActivity` (function, line 401)
+  - `closeModel` (function, line 489)
+  - `classifyLogLine` (function, line 497)
+  - `appendLogChunk` (function, line 511)
+  - `appendOutputLine` (function, line 546)
+  - `attachActivity` (function, line 562)
+  - `connectActivity` (function, line 573)
+  - `detachActivity` (function, line 595)
+  - `attachLoopLog` (function, line 602)
+  - `scheduleLogPoll` (function, line 622)
+  - `detachLoopLog` (function, line 628)
+  - `pollLog` (function, line 634)
+  - `refreshLoopStatus` (function, line 664)
+  - `exportText` (function, line 678)
+  - `destroy` (function, line 686)
+  - `visible` (function, line 370)
+  - `searchable` (function, line 514)
+  - `record` (function, line 666)
+  - `setTimeout` (method, line 156)
+  - `setTimeout` (method, line 263)
+- Imported by: [`modules/loop_progress.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop_progress.py)

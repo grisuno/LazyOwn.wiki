@@ -1,0 +1,79 @@
+# Subsystem: polynomials
+
+## modules/_kyber/kyber_py/polynomials/__init__.py
+- Layer: utility
+- Language: py
+
+## modules/_kyber/kyber_py/polynomials/polynomials.py
+- Doc: PolynomialRing: Initialise the polynomial ring:
+- Layer: utility
+- Language: py
+- Symbols:
+  - `PolynomialRing` (class, line 5) `class PolynomialRing(GenericPolynomialRing)`
+  - `Polynomial` (class, line 123) `class Polynomial(GenericPolynomial)`
+  - `PolynomialNTT` (class, line 208) `class PolynomialNTT(Polynomial)`
+  - `__init__` (method, line 12) `def __init__(self)`
+  - `_br` (method, line 25) `def _br(i, k)`
+  - `ntt_sample` (method, line 32) `def ntt_sample(self, input_bytes)`
+  - `cbd` (method, line 58) `def cbd(self, input_bytes, eta, is_ntt)`
+  - `decode` (method, line 81) `def decode(self, input_bytes, d, is_ntt)`
+  - `__call__` (method, line 108) `def __call__(self, coefficients, is_ntt)`
+  - `__init__` (method, line 124) `def __init__(self, parent, coefficients)`
+  - `encode` (method, line 128) `def encode(self, d)`
+  - `_compress_ele` (method, line 139) `def _compress_ele(self, x, d)`
+  - `_decompress_ele` (method, line 147) `def _decompress_ele(self, x, d)`
+  - `compress` (method, line 155) `def compress(self, d)`
+  - `decompress` (method, line 164) `def decompress(self, d)`
+  - `to_ntt` (method, line 175) `def to_ntt(self)`
+  - `from_ntt` (method, line 201) `def from_ntt(self)`
+  - `__init__` (method, line 209) `def __init__(self, parent, coefficients)`
+  - `to_ntt` (method, line 213) `def to_ntt(self)`
+  - `from_ntt` (method, line 221) `def from_ntt(self)`
+  - `_ntt_base_multiplication` (method, line 251) `def _ntt_base_multiplication(a0, a1, b0, b1, zeta)`
+  - `_ntt_coefficient_multiplication` (method, line 259) `def _ntt_coefficient_multiplication(self, f_coeffs, g_coeffs)`
+  - `_ntt_multiplication` (method, line 284) `def _ntt_multiplication(self, other)`
+  - `__add__` (method, line 293) `def __add__(self, other)`
+  - `__sub__` (method, line 297) `def __sub__(self, other)`
+  - `__mul__` (method, line 301) `def __mul__(self, other)`
+- Depends on: [`modules/_kyber/kyber_py/polynomials/polynomials_generic.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/_kyber/kyber_py/polynomials/polynomials_generic.py)
+- Imported by: [`modules/_kyber/kyber_py/ml_kem/ml_kem.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/_kyber/kyber_py/ml_kem/ml_kem.py), [`modules/_kyber/kyber_py/modules/modules.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/_kyber/kyber_py/modules/modules.py)
+
+## modules/_kyber/kyber_py/polynomials/polynomials_generic.py
+- Doc: GenericPolynomialRing: Initialise the polynomial ring:
+- Layer: utility
+- Language: py
+- Symbols:
+  - `GenericPolynomialRing` (class, line 4) `class GenericPolynomialRing`
+  - `GenericPolynomial` (class, line 49) `class GenericPolynomial`
+  - `__init__` (method, line 11) `def __init__(self, q, n)`
+  - `zero` (method, line 16) `def zero(self)`
+  - `gen` (method, line 22) `def gen(self)`
+  - `random_element` (method, line 28) `def random_element(self)`
+  - `__call__` (method, line 36) `def __call__(self, coefficients)`
+  - `__repr__` (method, line 45) `def __repr__(self)`
+  - `__init__` (method, line 50) `def __init__(self, parent, coefficients)`
+  - `is_zero` (method, line 54) `def is_zero(self)`
+  - `is_constant` (method, line 60) `def is_constant(self)`
+  - `_parse_coefficients` (method, line 66) `def _parse_coefficients(self, coefficients)`
+  - `reduce_coefficients` (method, line 81) `def reduce_coefficients(self)`
+  - `_add_mod_q` (method, line 88) `def _add_mod_q(self, x, y)`
+  - `_sub_mod_q` (method, line 94) `def _sub_mod_q(self, x, y)`
+  - `_schoolbook_multiplication` (method, line 100) `def _schoolbook_multiplication(self, other)`
+  - `__neg__` (method, line 117) `def __neg__(self)`
+  - `_add_` (method, line 124) `def _add_(self, other)`
+  - `__add__` (method, line 139) `def __add__(self, other)`
+  - `__radd__` (method, line 143) `def __radd__(self, other)`
+  - `__iadd__` (method, line 146) `def __iadd__(self, other)`
+  - `_sub_` (method, line 150) `def _sub_(self, other)`
+  - `__sub__` (method, line 165) `def __sub__(self, other)`
+  - `__rsub__` (method, line 169) `def __rsub__(self, other)`
+  - `__isub__` (method, line 172) `def __isub__(self, other)`
+  - `__mul__` (method, line 176) `def __mul__(self, other)`
+  - `__rmul__` (method, line 187) `def __rmul__(self, other)`
+  - `__imul__` (method, line 190) `def __imul__(self, other)`
+  - `__pow__` (method, line 194) `def __pow__(self, n)`
+  - `__eq__` (method, line 214) `def __eq__(self, other)`
+  - `__getitem__` (method, line 225) `def __getitem__(self, idx)`
+  - `__repr__` (method, line 228) `def __repr__(self)`
+  - `__str__` (method, line 249) `def __str__(self)`
+- Imported by: [`modules/_kyber/kyber_py/polynomials/polynomials.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/_kyber/kyber_py/polynomials/polynomials.py)

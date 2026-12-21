@@ -12,8 +12,22 @@
 - Layer: utility
 - Language: php
 
+## modules/_kyber/__init__.py
+- Doc: Vendored ML-KEM fallback (kyber-py 1.2.0, MIT/Apache-2.0).
+- Layer: utility
+- Language: py
+
+## modules/_kyber/kyber_py/__init__.py
+- Layer: utility
+- Language: py
+
 ## modules/legacy/__init__.py
 - Doc: Backward-compatibility shims for deprecated scripts.
+- Layer: utility
+- Language: py
+
+## modules/llm/__init__.py
+- Doc: Prompt builder namespace.
 - Layer: utility
 - Language: py
 
@@ -54,25 +68,12 @@
   - `drawPrompt` (method, line 146)
   - `draw` (method, line 152)
   - `dispose` (method, line 206)
-- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/assign.py), [`core/prompt.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/prompt.py)
+- Depends on: [`cli/assign.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/assign.py)
 
-## static/js/loop_console/common.js
-- Doc: Loop Console shared helpers: fetch with CSRF, formatting, task pickers.
+## tla/check.sh
+- Doc: Model-check every TLA+ spec in this directory with TLC.
 - Layer: utility
-- Language: js
+- Language: sh
 - Symbols:
-  - `token` (function, line 5)
-  - `param` (function, line 14)
-  - `taskFromUrl` (function, line 19)
-  - `esc` (function, line 23)
-  - `fmtTs` (function, line 32)
-  - `get` (function, line 40)
-  - `post` (function, line 51)
-  - `setText` (function, line 67)
-  - `show` (function, line 74)
-  - `error` (function, line 81)
-  - `toTaskUrl` (function, line 88)
-  - `bindTaskPicker` (function, line 92)
-  - `sevClass` (function, line 105)
-- Depends on: [`cli/show.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/show.py)
-- Imported by: [`cli/exploration.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/exploration.py)
+  - `check` (function, line 10)
+- Imported by: [`static/js/vis-network-9.1.2.min.js`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/static/js/vis-network-9.1.2.min.js), [`static/js/vis-network.min.js`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/static/js/vis-network.min.js)

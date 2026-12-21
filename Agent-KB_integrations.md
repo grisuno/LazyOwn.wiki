@@ -4,7 +4,7 @@
 - Doc: LazyOwn integrations — bridges to external platforms and tools.
 - Layer: utility
 - Language: py
-- Depends on: [`modules/integrations/misp_export.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/integrations/misp_export.py), [`modules/integrations/nuclei_bridge.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/integrations/nuclei_bridge.py), [`modules/integrations/searchsploit.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/integrations/searchsploit.py)
+- Depends on: [`modules/integrations/misp_export.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/integrations/misp_export.py), [`modules/integrations/nuclei_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/integrations/nuclei_bridge.py), [`modules/integrations/searchsploit.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/integrations/searchsploit.py)
 
 ## modules/integrations/misp_export.py
 - Doc: modules/integrations/misp_export.py
@@ -50,44 +50,46 @@
   - `_dict_to_fact_records` (method, line 459) `def _dict_to_fact_records(data)`
   - `_map_finding` (method, line 492) `def _map_finding(self, finding)`
   - `__init__` (method, line 503) `def __init__(self, data)`
-- Imported by: [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/integrations/__init__.py)
+- Imported by: [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/integrations/__init__.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_core_modules.py), [`tests/test_single_source_of_truth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_single_source_of_truth.py)
 
 ## modules/integrations/nuclei_bridge.py
 - Doc: modules/integrations/nuclei_bridge.py
 - Layer: utility
 - Language: py
 - Symbols:
-  - `NucleiTemplate` (class, line 71) `class NucleiTemplate`
-  - `TemplateSelector` (class, line 87) `class TemplateSelector(ABC)`
-  - `LocalTemplateIndex` (class, line 104) `class LocalTemplateIndex(TemplateSelector)`
-  - `NucleiRunner` (class, line 288) `class NucleiRunner`
-  - `NucleiBridge` (class, line 398) `class NucleiBridge`
-  - `get_bridge` (function, line 452) `def get_bridge()`
-  - `_main` (function, line 465) `def _main()`
-  - `select` (method, line 91) `def select(self, services, cves)`
-  - `__init__` (method, line 114) `def __init__(self, templates_dir)`
-  - `select` (method, line 121) `def select(self, services, cves)`
-  - `all_templates` (method, line 141) `def all_templates(self)`
-  - `build` (method, line 150) `def build(self)`
-  - `_ensure_built` (method, line 167) `def _ensure_built(self)`
-  - `_parse_template` (method, line 171) `def _parse_template(self, path)`
-  - `_parse_yaml` (method, line 181) `def _parse_yaml(self, text, path)`
-  - `_parse_regex` (method, line 210) `def _parse_regex(self, text, path)`
-  - `_normalise_tags` (method, line 247) `def _normalise_tags(raw)`
-  - `_extract_cve_from_tags` (method, line 255) `def _extract_cve_from_tags(tags)`
-  - `_extract_cve_from_text` (method, line 262) `def _extract_cve_from_text(text)`
-  - `_matches` (method, line 267) `def _matches(tmpl, service_lower, cve_upper)`
-  - `__init__` (method, line 297) `def __init__(self)`
-  - `run` (method, line 302) `def run(self, target, templates, output_dir)`
-  - `run_for_findings` (method, line 335) `def run_for_findings(self, target, findings, output_dir, selector)`
-  - `_build_command` (method, line 352) `def _build_command(self, target, templates, output_dir)`
-  - `_extract_context` (method, line 379) `def _extract_context(findings)`
-  - `__init__` (method, line 405) `def __init__(self, selector, runner)`
-  - `scan` (method, line 413) `def scan(self, target, findings, dry_run)`
-  - `list_templates` (method, line 436) `def list_templates(self, services, cves)`
-  - `_F` (class, line 492) `class _F`
-  - `__init__` (method, line 493) `def __init__(self, ftype, value)`
-- Imported by: [`modules/auto_nuclei.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/auto_nuclei.py), [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/integrations/__init__.py), [`modules/integrations/nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/integrations/nuclei_parser.py), [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/intelligence_engine.py)
+  - `template_dir_candidates` (function, line 49) `def template_dir_candidates(base_dir)`
+  - `resolve_template_dir` (function, line 72) `def resolve_template_dir(base_dir, candidates)`
+  - `NucleiTemplate` (class, line 116) `class NucleiTemplate`
+  - `TemplateSelector` (class, line 132) `class TemplateSelector(ABC)`
+  - `LocalTemplateIndex` (class, line 149) `class LocalTemplateIndex(TemplateSelector)`
+  - `NucleiRunner` (class, line 333) `class NucleiRunner`
+  - `NucleiBridge` (class, line 443) `class NucleiBridge`
+  - `get_bridge` (function, line 497) `def get_bridge()`
+  - `_main` (function, line 510) `def _main()`
+  - `select` (method, line 136) `def select(self, services, cves)`
+  - `__init__` (method, line 159) `def __init__(self, templates_dir)`
+  - `select` (method, line 166) `def select(self, services, cves)`
+  - `all_templates` (method, line 186) `def all_templates(self)`
+  - `build` (method, line 195) `def build(self)`
+  - `_ensure_built` (method, line 212) `def _ensure_built(self)`
+  - `_parse_template` (method, line 216) `def _parse_template(self, path)`
+  - `_parse_yaml` (method, line 226) `def _parse_yaml(self, text, path)`
+  - `_parse_regex` (method, line 255) `def _parse_regex(self, text, path)`
+  - `_normalise_tags` (method, line 292) `def _normalise_tags(raw)`
+  - `_extract_cve_from_tags` (method, line 300) `def _extract_cve_from_tags(tags)`
+  - `_extract_cve_from_text` (method, line 307) `def _extract_cve_from_text(text)`
+  - `_matches` (method, line 312) `def _matches(tmpl, service_lower, cve_upper)`
+  - `__init__` (method, line 342) `def __init__(self)`
+  - `run` (method, line 347) `def run(self, target, templates, output_dir)`
+  - `run_for_findings` (method, line 380) `def run_for_findings(self, target, findings, output_dir, selector)`
+  - `_build_command` (method, line 397) `def _build_command(self, target, templates, output_dir)`
+  - `_extract_context` (method, line 424) `def _extract_context(findings)`
+  - `__init__` (method, line 450) `def __init__(self, selector, runner)`
+  - `scan` (method, line 458) `def scan(self, target, findings, dry_run)`
+  - `list_templates` (method, line 481) `def list_templates(self, services, cves)`
+  - `_F` (class, line 537) `class _F`
+  - `__init__` (method, line 538) `def __init__(self, ftype, value)`
+- Imported by: [`cli/marketplace_config.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/marketplace_config.py), [`modules/auto_nuclei.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/auto_nuclei.py), [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/integrations/__init__.py), [`modules/integrations/nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/integrations/nuclei_parser.py), [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/intelligence_engine.py), [`tests/test_auto_nuclei.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_auto_nuclei.py)
 
 ## modules/integrations/nuclei_parser.py
 - Doc: Nuclei JSON output parser — feeds scan results into DB, WorldModel, and recommender.
@@ -111,8 +113,8 @@
   - `_recommend_for_finding` (method, line 468) `def _recommend_for_finding(self, finding, rhost)`
   - `_finding_to_dict` (method, line 504) `def _finding_to_dict(finding)`
   - `_summarize` (method, line 517) `def _summarize(findings)`
-- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/db.py), [`modules/integrations/nuclei_bridge.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/integrations/nuclei_bridge.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/world_model.py)
-- Imported by: [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/intelligence_engine.py)
+- Depends on: [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/db.py), [`modules/integrations/nuclei_bridge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/integrations/nuclei_bridge.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/world_model.py)
+- Imported by: [`modules/intelligence_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/intelligence_engine.py), [`tests/test_nuclei_parser.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_nuclei_parser.py)
 
 ## modules/integrations/searchsploit.py
 - Doc: modules/integrations/searchsploit.py
@@ -146,4 +148,4 @@
   - `search_cve` (method, line 286) `def search_cve(self, cve_id)`
   - `search_service` (method, line 293) `def search_service(self, name, version)`
   - `enrich_findings` (method, line 300) `def enrich_findings(self, findings)`
-- Imported by: [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/integrations/__init__.py)
+- Imported by: [`modules/integrations/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/integrations/__init__.py), [`tests/test_core_modules.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_core_modules.py)

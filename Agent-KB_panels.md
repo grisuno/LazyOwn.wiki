@@ -4,7 +4,7 @@
 - Doc: Dockable panels assembled from the reusable widgets.
 - Layer: utility
 - Language: py
-- Depends on: [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/panels/campaign_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/campaign_panel.py), [`lazygui/panels/credentials_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/credentials_panel.py), [`lazygui/panels/cve_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/cve_panel.py), [`lazygui/panels/event_log_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/event_log_panel.py), [`lazygui/panels/graph_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/graph_panel.py), [`lazygui/panels/history_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/history_panel.py), [`lazygui/panels/killchain_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/killchain_panel.py), [`lazygui/panels/listeners_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/listeners_panel.py), [`lazygui/panels/marketplace_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/marketplace_panel.py), [`lazygui/panels/sessions_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/sessions_panel.py), [`lazygui/panels/terminal_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/terminal_panel.py)
+- Depends on: [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/panels/campaign_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/campaign_panel.py), [`lazygui/panels/credentials_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/credentials_panel.py), [`lazygui/panels/cve_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/cve_panel.py), [`lazygui/panels/event_log_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/event_log_panel.py), [`lazygui/panels/graph_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/graph_panel.py), [`lazygui/panels/history_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/history_panel.py), [`lazygui/panels/killchain_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/killchain_panel.py), [`lazygui/panels/listeners_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/listeners_panel.py), [`lazygui/panels/marketplace_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/marketplace_panel.py), [`lazygui/panels/sessions_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/sessions_panel.py), [`lazygui/panels/terminal_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/terminal_panel.py)
 
 ## lazygui/panels/base.py
 - Doc: Common :class:`QDockWidget` base for every panel.
@@ -15,25 +15,22 @@
   - `__init__` (method, line 20) `def __init__(self, constants, backend, identifier, title, parent)`
   - `identifier` (method, line 43) `def identifier(self)`
   - `backend` (method, line 48) `def backend(self)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py), [`lazygui/panels/campaign_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/campaign_panel.py), [`lazygui/panels/credentials_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/credentials_panel.py), [`lazygui/panels/cve_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/cve_panel.py), [`lazygui/panels/event_log_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/event_log_panel.py), [`lazygui/panels/graph_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/graph_panel.py), [`lazygui/panels/history_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/history_panel.py), [`lazygui/panels/killchain_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/killchain_panel.py), [`lazygui/panels/listeners_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/listeners_panel.py), [`lazygui/panels/marketplace_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/marketplace_panel.py), [`lazygui/panels/sessions_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/sessions_panel.py), [`lazygui/panels/terminal_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/terminal_panel.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py), [`lazygui/panels/campaign_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/campaign_panel.py), [`lazygui/panels/credentials_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/credentials_panel.py), [`lazygui/panels/cve_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/cve_panel.py), [`lazygui/panels/event_log_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/event_log_panel.py), [`lazygui/panels/graph_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/graph_panel.py), [`lazygui/panels/history_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/history_panel.py), [`lazygui/panels/killchain_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/killchain_panel.py), [`lazygui/panels/listeners_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/listeners_panel.py), [`lazygui/panels/loops_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/loops_panel.py), [`lazygui/panels/marketplace_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/marketplace_panel.py), [`lazygui/panels/sessions_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/sessions_panel.py), [`lazygui/panels/terminal_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/terminal_panel.py), [`lazygui/panels/timeline_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/timeline_panel.py)
 
 ## lazygui/panels/campaign_panel.py
-- Doc: Campaign management panel for the operator console.
+- Doc: Campaign explorer panel for the operator console.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `CampaignPanel` (class, line 28) `class CampaignPanel(PanelBase)`
-  - `__init__` (method, line 31) `def __init__(self, constants, backend, parent)`
-  - `_refresh` (method, line 99) `def _refresh(self)`
-  - `_on_campaigns_changed` (method, line 102) `def _on_campaigns_changed(self, campaigns)`
-  - `_populate_tree` (method, line 106) `def _populate_tree(self)`
-  - `_request_new_campaign` (method, line 120) `def _request_new_campaign(self)`
-  - `_request_view_campaign` (method, line 123) `def _request_view_campaign(self)`
-  - `_request_run_playbook` (method, line 126) `def _request_run_playbook(self)`
-  - `campaign_count` (method, line 133) `def campaign_count(self)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+  - `CampaignPanel` (class, line 30) `class CampaignPanel(PanelBase)`
+  - `__init__` (method, line 33) `def __init__(self, constants, backend, parent)`
+  - `_build_ui` (method, line 52) `def _build_ui(self)`
+  - `_on_overview` (method, line 91) `def _on_overview(self, overview)`
+  - `_apply_filter` (method, line 126) `def _apply_filter(self)`
+  - `_open_explorer` (method, line 134) `def _open_explorer(self)`
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
 
 ## lazygui/panels/credentials_panel.py
 - Doc: Credentials and loot panel for the operator console.
@@ -45,8 +42,8 @@
   - `_build_ui` (method, line 50) `def _build_ui(self)`
   - `_refresh` (method, line 95) `def _refresh(self)`
   - `_copy_selected` (method, line 130) `def _copy_selected(self)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
 
 ## lazygui/panels/cve_panel.py
 - Doc: CVE tracker panel for the operator console.
@@ -60,8 +57,8 @@
   - `_request_lookup` (method, line 165) `def _request_lookup(self)`
   - `_request_search_exploits` (method, line 171) `def _request_search_exploits(self)`
   - `cve_count` (method, line 178) `def cve_count(self)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
 
 ## lazygui/panels/event_log_panel.py
 - Doc: Panel hosting the application-wide event log.
@@ -71,8 +68,8 @@
   - `EventLogPanel` (class, line 24) `class EventLogPanel(PanelBase)`
   - `__init__` (method, line 27) `def __init__(self, constants, backend, event_log, parent)`
   - `_on_level_changed` (method, line 69) `def _on_level_changed(self, _index)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/services/event_log.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/event_log.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py), [`lazygui/widgets/event_log_view.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/event_log_view.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/event_log.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/event_log.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py), [`lazygui/widgets/event_log_view.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/event_log_view.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
 
 ## lazygui/panels/graph_panel.py
 - Doc: Graph panel for Cobalt Strike-style attack topography visualization.
@@ -86,8 +83,8 @@
   - `_on_node_selected` (method, line 105) `def _on_node_selected(self, node_id)`
   - `_find_node_info` (method, line 109) `def _find_node_info(self, node_id)`
   - `graph_view` (method, line 118) `def graph_view(self)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py), [`lazygui/widgets/graph_view.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/graph_view.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py), [`lazygui/widgets/graph_view.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/graph_view.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
 
 ## lazygui/panels/history_panel.py
 - Doc: Command history panel showing beacon command logs.
@@ -98,8 +95,8 @@
   - `__init__` (method, line 33) `def __init__(self, constants, backend, parent)`
   - `_refresh` (method, line 87) `def _refresh(self)`
   - `_populate` (method, line 106) `def _populate(self)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
 
 ## lazygui/panels/killchain_panel.py
 - Doc: Kill-chain visualization panel for the operator console.
@@ -112,8 +109,8 @@
   - `_build_ui` (method, line 62) `def _build_ui(self)`
   - `_refresh` (method, line 96) `def _refresh(self)`
   - `_apply_visuals` (method, line 128) `def _apply_visuals(self)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/killchain.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/killchain.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
 
 ## lazygui/panels/listeners_panel.py
 - Doc: Panel that lists the listeners advertised by the backend.
@@ -126,8 +123,33 @@
   - `_on_filter_changed` (method, line 70) `def _on_filter_changed(self, text)`
   - `_populate_visible` (method, line 75) `def _populate_visible(self)`
   - `_matches_filter` (method, line 95) `def _matches_filter(self, listener)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py), [`lazygui/widgets/filter_bar.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/filter_bar.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py), [`lazygui/widgets/filter_bar.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/filter_bar.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
+
+## lazygui/panels/loops_panel.py
+- Doc: Autonomous loop board panel.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `LoopsPanel` (class, line 30) `class LoopsPanel(PanelBase)`
+  - `__init__` (method, line 33) `def __init__(self, constants, backend, parent)`
+  - `_build_ui` (method, line 60) `def _build_ui(self)`
+  - `_selected_task_id` (method, line 159) `def _selected_task_id(self)`
+  - `_on_tasks` (method, line 166) `def _on_tasks(self, tasks)`
+  - `_on_overview` (method, line 184) `def _on_overview(self, overview)`
+  - `_on_loop_config` (method, line 191) `def _on_loop_config(self, snapshot)`
+  - `_on_loop_signals` (method, line 204) `def _on_loop_signals(self, rows)`
+  - `_on_loop_intel` (method, line 211) `def _on_loop_intel(self, intel)`
+  - `_run_gym_epochs` (method, line 227) `def _run_gym_epochs(self)`
+  - `_on_skills` (method, line 234) `def _on_skills(self, skills)`
+  - `_on_skill_toggled` (method, line 265) `def _on_skill_toggled(self, item)`
+  - `_refresh_buttons` (method, line 274) `def _refresh_buttons(self)`
+  - `_control` (method, line 282) `def _control(self, action)`
+  - `_launch_loop` (method, line 288) `def _launch_loop(self)`
+  - `_handoff` (method, line 304) `def _handoff(self)`
+  - `_open_console` (method, line 310) `def _open_console(self)`
+  - `_open_configurator` (method, line 316) `def _open_configurator(self)`
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py)
 
 ## lazygui/panels/marketplace_panel.py
 - Doc: Marketplace panel for YARA rules, Nuclei templates, YAML addons and Lua plugins.
@@ -149,8 +171,8 @@
   - `_apply_filter` (method, line 270) `def _apply_filter(self)`
   - `_show_selected_info` (method, line 276) `def _show_selected_info(self)`
   - `_run_selected` (method, line 287) `def _run_selected(self)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
 
 ## lazygui/panels/sessions_panel.py
 - Doc: Panel that lists active sessions reported by the backend.
@@ -167,8 +189,8 @@
   - `_on_context_menu` (method, line 133) `def _on_context_menu(self, position)`
   - `_populate_visible` (method, line 182) `def _populate_visible(self)`
   - `_matches_filter` (method, line 202) `def _matches_filter(self, session)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py), [`lazygui/widgets/filter_bar.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/filter_bar.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py), [`lazygui/widgets/filter_bar.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/filter_bar.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
 
 ## lazygui/panels/terminal_panel.py
 - Doc: Console panel hosting the :class:`TerminalView` with beacon command support.
@@ -182,5 +204,16 @@
   - `_send_beacon_command` (method, line 90) `def _send_beacon_command(self)`
   - `_update_session_combo` (method, line 104) `def _update_session_combo(self, sessions)`
   - `_on_beacon_result` (method, line 119) `def _on_beacon_result(self, result)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/widgets/terminal_view.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/terminal_view.py)
-- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/__init__.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/widgets/terminal_view.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/terminal_view.py)
+- Imported by: [`lazygui/panels/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/__init__.py)
+
+## lazygui/panels/timeline_panel.py
+- Doc: Campaign timeline panel.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `TimelinePanel` (class, line 27) `class TimelinePanel(PanelBase)`
+  - `__init__` (method, line 30) `def __init__(self, constants, backend, parent)`
+  - `_build_ui` (method, line 48) `def _build_ui(self)`
+  - `_on_events` (method, line 67) `def _on_events(self, events)`
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py)

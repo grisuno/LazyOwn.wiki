@@ -1,14 +1,15 @@
-# Subsystem: blueprints
+# Subsystem: blueprints (page 1 of 2)
+Pages: [KB_blueprints.md](Agent-KB_blueprints), [KB_blueprints_p2.md](Agent-KB_blueprints_p2)
 
 ## lazyc2/blueprints/__init__.py
 - Doc: Flask Blueprints for the LazyOwn C2.
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `reset_blueprint_registrations` (function, line 51) `def reset_blueprint_registrations()`
-  - `register_blueprints` (function, line 63) `def register_blueprints(app)`
-- Depends on: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/api.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/api_v1.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/auth.py), [`lazyc2/blueprints/campaign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/campaign.py), [`lazyc2/blueprints/compliance.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/compliance.py), [`lazyc2/blueprints/gym.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/gym.py), [`lazyc2/blueprints/lazybox.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/lazybox.py), [`lazyc2/blueprints/loop_api.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/loop_api.py), [`lazyc2/blueprints/loop_console.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/loop_console.py), [`lazyc2/blueprints/loops.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/loops.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/operations.py), [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/phishing.py), [`lazyc2/listeners/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/listeners/__init__.py)
-- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2.py), [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/app_factory.py), [`tests/test_c2_boot_parity.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_c2_boot_parity.py)
+  - `reset_blueprint_registrations` (function, line 67) `def reset_blueprint_registrations()`
+  - `register_blueprints` (function, line 79) `def register_blueprints(app)`
+- Depends on: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/api.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/api_v1.py), [`lazyc2/blueprints/auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/auth.py), [`lazyc2/blueprints/beacon_creator.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/beacon_creator.py), [`lazyc2/blueprints/beacons.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/beacons.py), [`lazyc2/blueprints/bots.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/bots.py), [`lazyc2/blueprints/campaign.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/campaign.py), [`lazyc2/blueprints/compliance.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/compliance.py), [`lazyc2/blueprints/configurator.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/configurator.py), [`lazyc2/blueprints/emulation.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/emulation.py), [`lazyc2/blueprints/graphs.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/graphs.py), [`lazyc2/blueprints/gym.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/gym.py), [`lazyc2/blueprints/lazybox.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/lazybox.py), [`lazyc2/blueprints/loop_api.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/loop_api.py), [`lazyc2/blueprints/loop_console.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/loop_console.py), [`lazyc2/blueprints/loops.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/loops.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/operations.py), [`lazyc2/blueprints/phishing.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/phishing.py), [`lazyc2/blueprints/promptpacks.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/promptpacks.py), [`lazyc2/blueprints/tools.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/tools.py), [`lazyc2/listeners/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/listeners/__init__.py)
+- Imported by: [`lazyc2.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2.py), [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/app_factory.py), [`tests/test_c2_beacons_blueprint.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_beacons_blueprint.py), [`tests/test_c2_boot_parity.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_boot_parity.py), [`tests/test_c2_graphs_blueprint.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_graphs_blueprint.py), [`tests/test_c2_operations_blueprints.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_operations_blueprints.py), [`tests/test_c2_short_urls.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_short_urls.py), [`tests/test_c2_tools_registry.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_tools_registry.py), [`tests/test_security_codeql_batch.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_codeql_batch.py)
 
 ## lazyc2/blueprints/addons.py
 - Doc: LazyAddon creator blueprint for the C2 dashboard.
@@ -24,13 +25,13 @@
   - `_form_context` (function, line 164) `def _form_context(draft, issues)`
   - `_render_create` (function, line 193) `def _render_create(draft, issues)`
   - `_draft_from_document` (function, line 216) `def _draft_from_document(document)`
-  - `list_addons` (function, line 263) `def list_addons()`
-  - `create_addon` (function, line 277) `def create_addon()`
-  - `view_addon` (function, line 321) `def view_addon(name)`
-  - `delete_addon` (function, line 345) `def delete_addon(name)`
+  - `list_addons` (function, line 270) `def list_addons()`
+  - `create_addon` (function, line 284) `def create_addon()`
+  - `view_addon` (function, line 328) `def view_addon(name)`
+  - `delete_addon` (function, line 352) `def delete_addon(name)`
   - `wrapper` (function, line 110) `def wrapper()`
-- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/secrets.py), [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/addon_creator.py), [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/session_auth.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/extensions/decoy.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/security/csrf.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py), [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_addon_creator.py)
+- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/secrets.py), [`lazyc2/addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/addon_creator.py), [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/session_auth.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/decoy.py), [`lazyc2/security/csrf.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/csrf.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_addon_creator.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_addon_creator.py)
 
 ## lazyc2/blueprints/api.py
 - Doc: API blueprint for the LazyOwn C2 server.
@@ -47,8 +48,8 @@
   - `get_defaults` (function, line 182) `def get_defaults()`
   - `set_default` (function, line 211) `def set_default()`
   - `guarded` (function, line 146) `def guarded()`
-- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/api_authz.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/config.py), [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/defaults.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/api_v1.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/orchestrator.py)
+- Depends on: [`core/api_authz.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/api_authz.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/config.py), [`core/defaults.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/defaults.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`lazyc2/blueprints/api_v1.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/api_v1.py), [`lazyc2/blueprints/orchestrator.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/orchestrator.py), [`tests/test_core_defaults.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_core_defaults.py)
 
 ## lazyc2/blueprints/api_v1.py
 - Doc: Versioned REST API (``/api/v1``) for the LazyOwn C2 server.
@@ -67,80 +68,150 @@
   - `webhooks_list` (function, line 180) `def webhooks_list()`
   - `webhooks_register` (function, line 191) `def webhooks_register()`
   - `webhooks_delete` (function, line 228) `def webhooks_delete(index)`
-- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/safe_exec.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/api.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/beacon_history.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/db.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py)
+- Depends on: [`core/safe_exec.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/safe_exec.py), [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/api.py), [`modules/beacon_history.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/beacon_history.py), [`modules/db.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/db.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_api_v1.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_api_v1.py)
 
 ## lazyc2/blueprints/auth.py
 - Doc: Authentication and authorisation blueprint for the LazyOwn C2 server.
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `_payload_setting` (function, line 82) `def _payload_setting(key, default)`
-  - `_install_token_cookie` (function, line 92) `def _install_token_cookie(response)`
-  - `_forget_csrf_key` (function, line 102) `def _forget_csrf_key()`
-  - `init_auth_bp` (function, line 116) `def init_auth_bp(app, limiter, login_limit, register_limit)`
-  - `_rbac_available` (function, line 156) `def _rbac_available()`
-  - `_get_rbac_store` (function, line 161) `def _get_rbac_store()`
-  - `_get_rbac_user_obj` (function, line 173) `def _get_rbac_user_obj(flask_user)`
-  - `_get_tenant_manager` (function, line 184) `def _get_tenant_manager()`
-  - `register` (function, line 198) `def register()`
-  - `login` (function, line 260) `def login()`
-  - `mfa_setup` (function, line 316) `def mfa_setup()`
-  - `mfa_qr` (function, line 389) `def mfa_qr(username)`
-  - `mfa_verify` (function, line 411) `def mfa_verify()`
-  - `profile` (function, line 462) `def profile()`
-  - `logout` (function, line 487) `def logout()`
-  - `change_password` (function, line 507) `def change_password()`
-  - `admin_users` (function, line 579) `def admin_users()`
-  - `admin_set_role` (function, line 596) `def admin_set_role(user_id)`
-  - `admin_reset_mfa` (function, line 618) `def admin_reset_mfa(user_id)`
-  - `admin_delete_user` (function, line 630) `def admin_delete_user(user_id)`
-  - `admin_tenants` (function, line 649) `def admin_tenants()`
-  - `admin_create_tenant` (function, line 670) `def admin_create_tenant()`
-  - `admin_switch_tenant` (function, line 690) `def admin_switch_tenant(tenant_id)`
-  - `_complete_login` (function, line 428) `def _complete_login()`
-  - `Role` (class, line 38) `class Role(Enum)`
-  - `require_role` (function, line 59) `def require_role(role)`
-  - `valid_roles` (method, line 51) `def valid_roles(cls)`
-  - `decorator` (function, line 69) `def decorator(view)`
-  - `wrapper` (function, line 71) `def wrapper()`
-- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/enum.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/config.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/extensions/decoy.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/extensions/users.py), [`lazyc2/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/models.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/security/csrf_flow.py), [`lazyc2/security/token_gate.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/security/token_gate.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/lazy_rbac.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py)
+  - `_payload_setting` (function, line 83) `def _payload_setting(key, default)`
+  - `_install_token_cookie` (function, line 93) `def _install_token_cookie(response)`
+  - `_forget_csrf_key` (function, line 103) `def _forget_csrf_key()`
+  - `init_auth_bp` (function, line 117) `def init_auth_bp(app, limiter, login_limit, register_limit)`
+  - `_rbac_available` (function, line 158) `def _rbac_available()`
+  - `_get_rbac_store` (function, line 163) `def _get_rbac_store()`
+  - `_get_rbac_user_obj` (function, line 175) `def _get_rbac_user_obj(flask_user)`
+  - `_get_tenant_manager` (function, line 186) `def _get_tenant_manager()`
+  - `register` (function, line 200) `def register()`
+  - `login` (function, line 262) `def login()`
+  - `mfa_setup` (function, line 318) `def mfa_setup()`
+  - `mfa_qr` (function, line 391) `def mfa_qr(username)`
+  - `mfa_verify` (function, line 419) `def mfa_verify()`
+  - `profile` (function, line 470) `def profile()`
+  - `logout` (function, line 495) `def logout()`
+  - `change_password` (function, line 515) `def change_password()`
+  - `admin_users` (function, line 587) `def admin_users()`
+  - `admin_set_role` (function, line 604) `def admin_set_role(user_id)`
+  - `admin_reset_mfa` (function, line 626) `def admin_reset_mfa(user_id)`
+  - `admin_delete_user` (function, line 638) `def admin_delete_user(user_id)`
+  - `admin_tenants` (function, line 657) `def admin_tenants()`
+  - `admin_create_tenant` (function, line 678) `def admin_create_tenant()`
+  - `admin_switch_tenant` (function, line 698) `def admin_switch_tenant(tenant_id)`
+  - `_complete_login` (function, line 436) `def _complete_login()`
+  - `Role` (class, line 39) `class Role(Enum)`
+  - `require_role` (function, line 60) `def require_role(role)`
+  - `valid_roles` (method, line 52) `def valid_roles(cls)`
+  - `decorator` (function, line 70) `def decorator(view)`
+  - `wrapper` (function, line 72) `def wrapper()`
+- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/enum.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/config.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/decoy.py), [`lazyc2/extensions/users.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/users.py), [`lazyc2/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/models.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/csrf_flow.py), [`lazyc2/security/token_gate.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/token_gate.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_rbac.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_mfa_qr_authz.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_mfa_qr_authz.py)
+
+## lazyc2/blueprints/beacon_creator.py
+- Doc: Beacon creation and unified-protocol API blueprint for the C2 Flask app.
+- Layer: presentation
+- Language: py
+- Symbols:
+  - `_json_body` (function, line 27) `def _json_body()`
+  - `beacon_creator_page` (function, line 35) `def beacon_creator_page()`
+  - `api_beacon_catalog` (function, line 58) `def api_beacon_catalog()`
+  - `api_beacon_create` (function, line 72) `def api_beacon_create()`
+  - `api_beacon_created_list` (function, line 97) `def api_beacon_created_list()`
+  - `api_beacon_created_get` (function, line 111) `def api_beacon_created_get(name)`
+  - `api_beacon_created_delete` (function, line 124) `def api_beacon_created_delete(name)`
+  - `api_beacon_handshake` (function, line 134) `def api_beacon_handshake()`
+  - `api_lazybeacon_poll` (function, line 169) `def api_lazybeacon_poll(client_id)`
+  - `api_lazybeacon_report` (function, line 192) `def api_lazybeacon_report(client_id)`
+  - `init_beacon_creator_bp` (function, line 221) `def init_beacon_creator_bp(app, limiter, limit)`
+- Depends on: [`lazyc2/security/auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/auth.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/csrf_flow.py), [`modules/beacon_creator.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/beacon_creator.py), [`modules/beacon_protocol.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/beacon_protocol.py), [`modules/lazybeacon_server.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazybeacon_server.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_beaconing_unified.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_beaconing_unified.py)
+
+## lazyc2/blueprints/beacons.py
+- Doc: Beacon inspection API blueprint for the C2 server.
+- Layer: presentation
+- Language: py
+- Symbols:
+  - `_results` (function, line 24) `def _results()`
+  - `_bsb_clients` (function, line 29) `def _bsb_clients()`
+  - `_read_records` (function, line 34) `def _read_records(client_id)`
+  - `_safe_client_id` (function, line 40) `def _safe_client_id(client_id)`
+  - `_detect_beacon_type` (function, line 48) `def _detect_beacon_type(safe_id, platform)`
+  - `_beacon_capabilities` (function, line 65) `def _beacon_capabilities(beacon_type)`
+  - `_beacon_menu_bofs` (function, line 79) `def _beacon_menu_bofs(capabilities)`
+  - `_beacon_menu_playbooks` (function, line 93) `def _beacon_menu_playbooks()`
+  - `api_beacon_results` (function, line 106) `def api_beacon_results(client_id)`
+  - `api_beacon_menu` (function, line 130) `def api_beacon_menu(client_id)`
+  - `init_beacons_bp` (function, line 173) `def init_beacons_bp(app, limiter, limit)`
+- Depends on: [`lazyc2/security/auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/auth.py), [`modules/beacon_kinds.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/beacon_kinds.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py)
+
+## lazyc2/blueprints/bots.py
+- Doc: AI bot and knowledge-search blueprint for the C2 dashboard.
+- Layer: presentation
+- Language: py
+- Symbols:
+  - `_llm_client` (function, line 59) `def _llm_client()`
+  - `_shell` (function, line 64) `def _shell()`
+  - `_sessions_dir` (function, line 69) `def _sessions_dir()`
+  - `_templates_dir` (function, line 74) `def _templates_dir()`
+  - `_rhost` (function, line 79) `def _rhost()`
+  - `_load_event_config` (function, line 84) `def _load_event_config()`
+  - `_increase_elo` (function, line 94) `def _increase_elo()`
+  - `_write_session_file` (function, line 99) `def _write_session_file(name, content)`
+  - `_prompt_payload` (function, line 114) `def _prompt_payload()`
+  - `chatbot` (function, line 130) `def chatbot()`
+  - `vuln` (function, line 144) `def vuln()`
+  - `taskbot` (function, line 167) `def taskbot()`
+  - `search` (function, line 180) `def search()`
+  - `script` (function, line 194) `def script()`
+  - `redop` (function, line 208) `def redop()`
+  - `adversary` (function, line 226) `def adversary()`
+  - `generalbot` (function, line 240) `def generalbot()`
+  - `csv_to_html` (function, line 254) `def csv_to_html()`
+  - `search_results` (function, line 291) `def search_results()`
+  - `aicmd_view` (function, line 324) `def aicmd_view()`
+  - `aumentar_elo_route` (function, line 340) `def aumentar_elo_route(user_id)`
+  - `lazybot` (function, line 361) `def lazybot()`
+  - `lazyreport` (function, line 371) `def lazyreport()`
+  - `lazyphishingai` (function, line 383) `def lazyphishingai()`
+- Depends on: [`lazyc2/bots.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/bots.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/decoy.py), [`lazyc2/extensions/storage.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/storage.py), [`lazyc2/security/auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/auth.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/validators.py), [`modules/llm_adapter.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/llm_adapter.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_c2_bots_blueprint.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_bots_blueprint.py)
 
 ## lazyc2/blueprints/campaign.py
 - Doc: Campaign Explorer blueprint — navigable index over ``sessions/``.
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `_acquire_stream_slot` (function, line 44) `def _acquire_stream_slot(limit)`
-  - `_release_stream_slot` (function, line 61) `def _release_stream_slot()`
-  - `_payload_entries` (function, line 68) `def _payload_entries()`
-  - `_campaign_label` (function, line 81) `def _campaign_label()`
-  - `_index` (function, line 91) `def _index()`
-  - `campaign_page` (function, line 99) `def campaign_page()`
-  - `api_overview` (function, line 105) `def api_overview()`
-  - `api_host` (function, line 117) `def api_host(ip)`
-  - `api_file` (function, line 136) `def api_file()`
-  - `campaign_timeline_page` (function, line 159) `def campaign_timeline_page()`
-  - `api_search` (function, line 165) `def api_search()`
-  - `_sessions_dir` (function, line 174) `def _sessions_dir()`
-  - `_campaign_store` (function, line 179) `def _campaign_store()`
-  - `_to_int` (function, line 186) `def _to_int(value, default, low, high)`
-  - `_int_arg` (function, line 195) `def _int_arg(name, default, low, high)`
-  - `_float_arg` (function, line 200) `def _float_arg(name, default, low, high)`
-  - `_read_session_json` (function, line 209) `def _read_session_json(rel, cap)`
-  - `_filters` (function, line 236) `def _filters()`
-  - `api_events` (function, line 246) `def api_events()`
-  - `api_campaign_export` (function, line 266) `def api_campaign_export()`
-  - `api_stream` (function, line 304) `def api_stream()`
-  - `api_campaign_status` (function, line 354) `def api_campaign_status()`
-  - `api_campaign_oracle` (function, line 369) `def api_campaign_oracle()`
-  - `api_campaign_index` (function, line 379) `def api_campaign_index()`
-  - `api_campaign_diff` (function, line 395) `def api_campaign_diff()`
-  - `api_campaign_graph` (function, line 409) `def api_campaign_graph()`
-  - `_generate` (function, line 333) `def _generate()`
-- Depends on: [`cli/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/scope_guard.py), [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/session_auth.py), [`modules/campaign_export.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/campaign_export.py), [`modules/campaign_ledger.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/campaign_ledger.py), [`modules/campaign_oracle.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/campaign_oracle.py), [`modules/campaign_store.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/campaign_store.py), [`modules/campaign_stream.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/campaign_stream.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/orchestrator_config.py), [`modules/session_index.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/session_index.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py), [`tests/test_c2_campaign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_c2_campaign.py)
+  - `_acquire_stream_slot` (function, line 51) `def _acquire_stream_slot(limit)`
+  - `_release_stream_slot` (function, line 68) `def _release_stream_slot()`
+  - `_payload_entries` (function, line 75) `def _payload_entries()`
+  - `_campaign_label` (function, line 88) `def _campaign_label()`
+  - `_index` (function, line 98) `def _index()`
+  - `campaign_page` (function, line 106) `def campaign_page()`
+  - `api_overview` (function, line 112) `def api_overview()`
+  - `api_host` (function, line 124) `def api_host(ip)`
+  - `api_file` (function, line 143) `def api_file()`
+  - `campaign_timeline_page` (function, line 166) `def campaign_timeline_page()`
+  - `api_search` (function, line 172) `def api_search()`
+  - `_sessions_dir` (function, line 181) `def _sessions_dir()`
+  - `_campaign_store` (function, line 186) `def _campaign_store()`
+  - `_to_int` (function, line 193) `def _to_int(value, default, low, high)`
+  - `_int_arg` (function, line 202) `def _int_arg(name, default, low, high)`
+  - `_float_arg` (function, line 207) `def _float_arg(name, default, low, high)`
+  - `_read_session_json` (function, line 216) `def _read_session_json(rel, cap)`
+  - `_filters` (function, line 243) `def _filters()`
+  - `api_events` (function, line 253) `def api_events()`
+  - `api_campaign_export` (function, line 274) `def api_campaign_export()`
+  - `api_stream` (function, line 313) `def api_stream()`
+  - `api_campaign_status` (function, line 365) `def api_campaign_status()`
+  - `api_campaign_oracle` (function, line 380) `def api_campaign_oracle()`
+  - `api_campaign_index` (function, line 390) `def api_campaign_index()`
+  - `api_campaign_diff` (function, line 406) `def api_campaign_diff()`
+  - `api_campaign_graph` (function, line 420) `def api_campaign_graph()`
+  - `_generate` (function, line 344) `def _generate()`
+- Depends on: [`core/scope_guard.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/scope_guard.py), [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/session_auth.py), [`modules/campaign_export.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/campaign_export.py), [`modules/campaign_ledger.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/campaign_ledger.py), [`modules/campaign_oracle.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/campaign_oracle.py), [`modules/campaign_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/campaign_store.py), [`modules/campaign_stream.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/campaign_stream.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/orchestrator_config.py), [`modules/session_index.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/session_index.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_c2_campaign.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_campaign.py), [`tests/test_session_index.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_session_index.py)
 
 ## lazyc2/blueprints/compliance.py
 - Doc: Compliance blueprint — evidence chain and SIEM export surfaces.
@@ -153,8 +224,61 @@
   - `compliance_add_evidence` (function, line 88) `def compliance_add_evidence()`
   - `compliance_verify_evidence` (function, line 126) `def compliance_verify_evidence()`
   - `compliance_export` (function, line 140) `def compliance_export(format)`
-- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/hardening.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/extensions/decoy.py), [`modules/compliance.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/compliance.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/lazy_rbac.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py)
+- Depends on: [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/hardening.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/decoy.py), [`modules/compliance.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/compliance.py), [`modules/lazy_rbac.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_rbac.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py)
+
+## lazyc2/blueprints/configurator.py
+- Doc: Loop configurator blueprint: Flask page and APIs for loop settings.
+- Layer: presentation
+- Language: py
+- Symbols:
+  - `_body` (function, line 28) `def _body()`
+  - `loop_configurator_page` (function, line 36) `def loop_configurator_page()`
+  - `loop_skills_page` (function, line 42) `def loop_skills_page()`
+  - `api_loop_options` (function, line 48) `def api_loop_options()`
+  - `api_loop_skills` (function, line 58) `def api_loop_skills()`
+  - `api_loop_skills_set` (function, line 67) `def api_loop_skills_set()`
+  - `api_loop_configurator` (function, line 109) `def api_loop_configurator()`
+  - `api_loop_configurator_apply` (function, line 122) `def api_loop_configurator_apply()`
+- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/session_auth.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/csrf_flow.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/__init__.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_loop_configurator.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_loop_configurator.py), [`tests/test_loop_llm_profile_surface.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_loop_llm_profile_surface.py)
+
+## lazyc2/blueprints/emulation.py
+- Doc: Emulation blueprint — operations, TTP coverage and planner over HTTP.
+- Layer: presentation
+- Language: py
+- Symbols:
+  - `_service` (function, line 35) `def _service()`
+  - `emulation_config_view` (function, line 43) `def emulation_config_view()`
+  - `emulation_operations` (function, line 52) `def emulation_operations()`
+  - `emulation_operation` (function, line 64) `def emulation_operation(op_id)`
+  - `emulation_operation_action` (function, line 78) `def emulation_operation_action(op_id, action)`
+  - `emulation_coverage` (function, line 95) `def emulation_coverage()`
+  - `emulation_plan` (function, line 105) `def emulation_plan(target)`
+- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/session_auth.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/decoy.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/csrf_flow.py), [`modules/emulation/facade.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/emulation/facade.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_c2_emulation_routes.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_emulation_routes.py)
+
+## lazyc2/blueprints/graphs.py
+- Doc: Graph and intel API blueprint for the C2 server.
+- Layer: presentation
+- Language: py
+- Symbols:
+  - `_sessions_dir` (function, line 36) `def _sessions_dir()`
+  - `_requested_layout` (function, line 41) `def _requested_layout()`
+  - `_stage` (function, line 48) `def _stage(label, call, fallback)`
+  - `_graph_payload` (function, line 66) `def _graph_payload(build_graph, summary)`
+  - `_bundle_payload` (function, line 88) `def _bundle_payload(build_graph)`
+  - `api_intel_graph` (function, line 108) `def api_intel_graph()`
+  - `api_attack_graph` (function, line 132) `def api_attack_graph()`
+  - `api_world_graph` (function, line 154) `def api_world_graph()`
+  - `api_intel_bundle` (function, line 176) `def api_intel_bundle()`
+  - `api_attack_bundle` (function, line 193) `def api_attack_bundle()`
+  - `api_loop_graph` (function, line 210) `def api_loop_graph()`
+  - `surface_live` (function, line 241) `def surface_live()`
+  - `api_surface_live` (function, line 258) `def api_surface_live()`
+  - `get_data` (function, line 282) `def get_data()`
+- Depends on: [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/decoy.py), [`lazyc2/security/auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/auth.py), [`modules/attack_surface3d.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/attack_surface3d.py), [`modules/intel_fusion.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/intel_fusion.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_loop.py), [`modules/live_surface.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/live_surface.py), [`modules/world_graph.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/world_graph.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/world_model.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_security_codeql_batch.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_codeql_batch.py)
 
 ## lazyc2/blueprints/gym.py
 - Doc: Gym blueprint — Red Team Gym lab lifecycle for the dashboard.
@@ -168,8 +292,8 @@
   - `api_gym_nodes` (function, line 86) `def api_gym_nodes()`
   - `api_gym_start` (function, line 116) `def api_gym_start()`
   - `api_gym_stop` (function, line 145) `def api_gym_stop()`
-- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/session_auth.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/security/csrf_flow.py), [`modules/lab_runtime.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/lab_runtime.py), [`modules/lazybox.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/lazybox.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py)
+- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/session_auth.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/csrf_flow.py), [`modules/lab_runtime.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lab_runtime.py), [`modules/lazybox.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazybox.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_gym_blueprint.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_gym_blueprint.py)
 
 ## lazyc2/blueprints/lazybox.py
 - Doc: LazyBox blueprint — gym + gamification dashboard for the C2.
@@ -183,171 +307,185 @@
   - `api_lazybox_start` (function, line 57) `def api_lazybox_start()`
   - `api_lazybox_submit` (function, line 77) `def api_lazybox_submit()`
   - `api_lazybox_stop` (function, line 99) `def api_lazybox_stop()`
-- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/session_auth.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/security/csrf_flow.py), [`modules/lazybox.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/lazybox.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py)
+- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/session_auth.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/csrf_flow.py), [`modules/lazybox.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazybox.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py)
 
 ## lazyc2/blueprints/loop_api.py
 - Doc: Loop observation and control surfaces for the C2.
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `control_task` (function, line 23) `def control_task(task_id, action)`
-  - `api_loop_tasks` (function, line 49) `def api_loop_tasks()`
-  - `api_loop_task_control` (function, line 58) `def api_loop_task_control(task_id)`
-  - `api_loop_findings` (function, line 69) `def api_loop_findings()`
-  - `api_loop_approvals` (function, line 80) `def api_loop_approvals()`
-  - `api_loop_approval_decide` (function, line 90) `def api_loop_approval_decide(request_id)`
-  - `api_loop_triggers` (function, line 110) `def api_loop_triggers()`
-  - `api_loop_evidence` (function, line 119) `def api_loop_evidence(digest)`
-- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/session_auth.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/security/csrf_flow.py), [`modules/chain_approval.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/chain_approval.py), [`modules/evidence_store.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/evidence_store.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/lazy_loop.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop_triggers.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py), [`tests/test_c2_loop_console.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_c2_loop_console.py), [`tests/test_c2_loop_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_c2_loop_surfaces.py)
+  - `control_task` (function, line 30) `def control_task(task_id, action)`
+  - `api_loop_tasks` (function, line 56) `def api_loop_tasks()`
+  - `api_loop_task_control` (function, line 65) `def api_loop_task_control(task_id)`
+  - `api_loop_findings` (function, line 76) `def api_loop_findings()`
+  - `_approval_store` (function, line 91) `def _approval_store()`
+  - `_valid_request_id` (function, line 98) `def _valid_request_id(request_id)`
+  - `_list_approvals` (function, line 103) `def _list_approvals(status)`
+  - `_decide_approval` (function, line 110) `def _decide_approval(request_id, approve, note)`
+  - `api_chain_approvals` (function, line 121) `def api_chain_approvals()`
+  - `api_chain_approvals_decide` (function, line 144) `def api_chain_approvals_decide(request_id)`
+  - `api_loop_approvals` (function, line 176) `def api_loop_approvals()`
+  - `api_loop_approval_decide` (function, line 189) `def api_loop_approval_decide(request_id)`
+  - `api_loop_broadcast_stream` (function, line 210) `def api_loop_broadcast_stream()`
+  - `api_loop_broadcast` (function, line 267) `def api_loop_broadcast()`
+  - `api_guard_audit` (function, line 309) `def api_guard_audit()`
+  - `api_loop_triggers` (function, line 354) `def api_loop_triggers()`
+  - `api_loop_evidence` (function, line 363) `def api_loop_evidence(digest)`
+  - `_events` (function, line 243) `def _events()`
+- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/session_auth.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/decoy.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/csrf_flow.py), [`modules/chain_approval.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/chain_approval.py), [`modules/evidence_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/evidence_store.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_loop.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop_triggers.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_c2_loop_console.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_loop_console.py), [`tests/test_c2_loop_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_loop_surfaces.py), [`tests/test_security_codeql_batch.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_security_codeql_batch.py)
 
 ## lazyc2/blueprints/loop_console.py
 - Doc: Loop Console blueprint — the autonomous-loop operator surface for the C2.
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `_task` (function, line 33) `def _task()`
-  - `_body` (function, line 39) `def _body()`
-  - `_engine` (function, line 45) `def _engine()`
-  - `_store_dir` (function, line 52) `def _store_dir()`
-  - `_archive_path` (function, line 59) `def _archive_path(raw)`
-  - `loop_console_page` (function, line 87) `def loop_console_page()`
-  - `loop_task_page` (function, line 93) `def loop_task_page(task_id)`
-  - `loop_findings_page` (function, line 99) `def loop_findings_page()`
-  - `loop_traffic_page` (function, line 105) `def loop_traffic_page()`
-  - `loop_assets_page` (function, line 111) `def loop_assets_page()`
-  - `loop_agents_page` (function, line 117) `def loop_agents_page()`
-  - `loop_llm_page` (function, line 123) `def loop_llm_page()`
-  - `loop_intercept_page` (function, line 129) `def loop_intercept_page()`
-  - `loop_chat_page` (function, line 135) `def loop_chat_page()`
-  - `loop_catalog_page` (function, line 141) `def loop_catalog_page()`
-  - `api_console_overview` (function, line 152) `def api_console_overview()`
-  - `api_loop_config` (function, line 182) `def api_loop_config()`
-  - `api_loop_config_set` (function, line 191) `def api_loop_config_set()`
-  - `api_task_overview` (function, line 217) `def api_task_overview(task_id)`
-  - `api_task_graph` (function, line 229) `def api_task_graph(task_id)`
-  - `api_task_traces` (function, line 244) `def api_task_traces(task_id)`
-  - `api_finding_detail` (function, line 261) `def api_finding_detail(task_id, finding_id)`
-  - `_retest_gate` (function, line 292) `def _retest_gate(task_id)`
-  - `api_finding_retest` (function, line 323) `def api_finding_retest(task_id, finding_id)`
-  - `_asset_row` (function, line 352) `def _asset_row(node)`
-  - `api_assets` (function, line 365) `def api_assets()`
-  - `api_task_coverage` (function, line 382) `def api_task_coverage(task_id)`
-  - `api_task_traffic` (function, line 415) `def api_task_traffic(task_id)`
-  - `api_task_traffic_detail` (function, line 434) `def api_task_traffic_detail(task_id, digest)`
-  - `api_side_questions` (function, line 456) `def api_side_questions()`
-  - `api_side_question_ask` (function, line 486) `def api_side_question_ask()`
-  - `api_chat_log` (function, line 520) `def api_chat_log()`
-  - `api_chat_send` (function, line 551) `def api_chat_send()`
-  - `api_templates` (function, line 596) `def api_templates()`
-  - `api_templates_set` (function, line 605) `def api_templates_set()`
-  - `api_categories` (function, line 624) `def api_categories()`
-  - `api_categories_set` (function, line 634) `def api_categories_set()`
-  - `api_companies` (function, line 646) `def api_companies()`
-  - `api_companies_set` (function, line 655) `def api_companies_set()`
-  - `api_archives` (function, line 667) `def api_archives()`
-  - `api_archives_save` (function, line 677) `def api_archives_save()`
-  - `api_archives_restore` (function, line 693) `def api_archives_restore()`
-  - `api_prompts` (function, line 714) `def api_prompts()`
-  - `api_prompts_set` (function, line 749) `def api_prompts_set()`
-  - `api_intercept` (function, line 777) `def api_intercept()`
-  - `api_intercept_rules` (function, line 800) `def api_intercept_rules()`
-  - `api_intercept_decide` (function, line 834) `def api_intercept_decide()`
-  - `_llm_health` (function, line 869) `def _llm_health()`
-  - `api_llm_health` (function, line 882) `def api_llm_health()`
-  - `api_llm_retry` (function, line 899) `def api_llm_retry()`
-  - `api_loop_triggers_set` (function, line 910) `def api_loop_triggers_set()`
-  - `api_catalog` (function, line 940) `def api_catalog()`
-  - `api_catalog_bind` (function, line 967) `def api_catalog_bind()`
-  - `_gate` (function, line 305) `def _gate(command)`
-- Depends on: [`core/command_scope.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/command_scope.py), [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/session_auth.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/security/csrf_flow.py), [`modules/chain_approval.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/chain_approval.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/lazy_loop.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/llm_pool.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop/__init__.py), [`modules/loop/paths.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop/paths.py), [`modules/loop/stores.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop/stores.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop_triggers.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/utils.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py), [`tests/test_c2_loop_console.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_c2_loop_console.py)
+  - `_task` (function, line 35) `def _task()`
+  - `_body` (function, line 41) `def _body()`
+  - `_engine` (function, line 47) `def _engine()`
+  - `_loop_service` (function, line 54) `def _loop_service()`
+  - `_int_query` (function, line 61) `def _int_query(name, default, low, high)`
+  - `_bool_query` (function, line 70) `def _bool_query(name)`
+  - `_sse_stream` (function, line 75) `def _sse_stream(service)`
+  - `_store_dir` (function, line 112) `def _store_dir()`
+  - `_archive_path` (function, line 119) `def _archive_path(raw)`
+  - `loop_console_page` (function, line 158) `def loop_console_page()`
+  - `loop_task_page` (function, line 164) `def loop_task_page(task_id)`
+  - `loop_findings_page` (function, line 170) `def loop_findings_page()`
+  - `loop_traffic_page` (function, line 176) `def loop_traffic_page()`
+  - `loop_assets_page` (function, line 182) `def loop_assets_page()`
+  - `loop_labs_page` (function, line 188) `def loop_labs_page()`
+  - `loop_research_page` (function, line 194) `def loop_research_page()`
+  - `loop_agents_page` (function, line 200) `def loop_agents_page()`
+  - `loop_llm_page` (function, line 206) `def loop_llm_page()`
+  - `loop_intercept_page` (function, line 212) `def loop_intercept_page()`
+  - `loop_chat_page` (function, line 218) `def loop_chat_page()`
+  - `loop_catalog_page` (function, line 224) `def loop_catalog_page()`
+  - `api_console_overview` (function, line 235) `def api_console_overview()`
+  - `api_loop_config` (function, line 265) `def api_loop_config()`
+  - `api_loop_config_set` (function, line 274) `def api_loop_config_set()`
+  - `api_skill_gaps` (function, line 300) `def api_skill_gaps()`
+  - `api_skill_usage` (function, line 312) `def api_skill_usage()`
+  - `api_task_questions` (function, line 324) `def api_task_questions(task_id)`
+  - `api_task_question_answer` (function, line 345) `def api_task_question_answer(task_id, question_id)`
+  - `api_task_question_cancel` (function, line 368) `def api_task_question_cancel(task_id, question_id)`
+  - `api_task_outcome` (function, line 383) `def api_task_outcome(task_id)`
+  - `api_task_lessons` (function, line 395) `def api_task_lessons(task_id)`
+  - `api_task_overview` (function, line 411) `def api_task_overview(task_id)`
+  - `api_task_graph` (function, line 423) `def api_task_graph(task_id)`
+  - `api_task_traces` (function, line 438) `def api_task_traces(task_id)`
+  - `api_finding_detail` (function, line 455) `def api_finding_detail(task_id, finding_id)`
+  - `_retest_gate` (function, line 486) `def _retest_gate(task_id)`
+  - `api_finding_retest` (function, line 517) `def api_finding_retest(task_id, finding_id)`
+  - `_asset_row` (function, line 546) `def _asset_row(node)`
+  - `api_assets` (function, line 559) `def api_assets()`
+  - `api_task_coverage` (function, line 576) `def api_task_coverage(task_id)`
+  - `api_loop_task_plan` (function, line 609) `def api_loop_task_plan(task_id)`
+  - `api_loop_task_capabilities` (function, line 621) `def api_loop_task_capabilities(task_id)`
+  - `api_loop_task_web` (function, line 633) `def api_loop_task_web(task_id)`
+  - `api_loop_task_identity` (function, line 645) `def api_loop_task_identity(task_id)`
+  - `api_loop_task_objectives` (function, line 661) `def api_loop_task_objectives(task_id)`
+  - `api_loop_pivots` (function, line 678) `def api_loop_pivots()`
+  - `api_loop_labs` (function, line 688) `def api_loop_labs()`
+  - `api_loop_apt_distil` (function, line 698) `def api_loop_apt_distil()`
+  - `api_task_apt_distil` (function, line 722) `def api_task_apt_distil(task_id)`
+  - `api_apt_distil_scan` (function, line 739) `def api_apt_distil_scan()`
+  - `api_loop_gyms` (function, line 786) `def api_loop_gyms()`
+  - `api_loop_gym_epochs` (function, line 813) `def api_loop_gym_epochs()`
+  - `api_loop_experiments` (function, line 839) `def api_loop_experiments()`
+  - `api_loop_flags` (function, line 850) `def api_loop_flags()`
+  - `api_loop_stream` (function, line 861) `def api_loop_stream()`
+  - `api_traffic_har` (function, line 914) `def api_traffic_har()`
+  - `api_task_signals` (function, line 936) `def api_task_signals(task_id)`
+  - `api_task_chains` (function, line 953) `def api_task_chains(task_id)`
+  - `api_task_traffic` (function, line 963) `def api_task_traffic(task_id)`
+  - `api_task_traffic_detail` (function, line 982) `def api_task_traffic_detail(task_id, digest)`
+  - `api_task_traffic_diff` (function, line 999) `def api_task_traffic_diff(task_id, digest, other)`
+  - `api_side_questions` (function, line 1020) `def api_side_questions()`
+  - `api_side_question_ask` (function, line 1050) `def api_side_question_ask()`
+  - `api_chat_log` (function, line 1084) `def api_chat_log()`
+  - `api_chat_send` (function, line 1115) `def api_chat_send()`
+  - `api_templates` (function, line 1160) `def api_templates()`
+  - `api_templates_set` (function, line 1169) `def api_templates_set()`
+  - `api_categories` (function, line 1188) `def api_categories()`
+  - `api_categories_set` (function, line 1198) `def api_categories_set()`
+  - `api_companies` (function, line 1210) `def api_companies()`
+  - `api_companies_set` (function, line 1219) `def api_companies_set()`
+  - `api_archives` (function, line 1231) `def api_archives()`
+  - `api_archives_save` (function, line 1241) `def api_archives_save()`
+  - `api_archives_restore` (function, line 1257) `def api_archives_restore()`
+  - `api_prompts` (function, line 1278) `def api_prompts()`
+  - `api_prompts_set` (function, line 1313) `def api_prompts_set()`
+  - `api_loop_affinity` (function, line 1338) `def api_loop_affinity()`
+  - `api_loop_bedrock_gateway` (function, line 1346) `def api_loop_bedrock_gateway()`
+  - `api_loop_scopesentry_sync` (function, line 1373) `def api_loop_scopesentry_sync()`
+  - `api_intercept` (function, line 1400) `def api_intercept()`
+  - `api_intercept_rules` (function, line 1423) `def api_intercept_rules()`
+  - `api_intercept_decide` (function, line 1459) `def api_intercept_decide()`
+  - `_llm_health` (function, line 1494) `def _llm_health()`
+  - `api_llm_health` (function, line 1507) `def api_llm_health()`
+  - `api_llm_retry` (function, line 1523) `def api_llm_retry()`
+  - `_llm_profile_payload` (function, line 1532) `def _llm_profile_payload()`
+  - `api_llm_profile` (function, line 1551) `def api_llm_profile()`
+  - `api_llm_profile_set` (function, line 1558) `def api_llm_profile_set()`
+  - `api_llm_context_summary` (function, line 1575) `def api_llm_context_summary()`
+  - `api_task_turbo_get` (function, line 1587) `def api_task_turbo_get(task_id)`
+  - `api_task_turbo_set` (function, line 1595) `def api_task_turbo_set(task_id)`
+  - `api_task_brief` (function, line 1605) `def api_task_brief(task_id)`
+  - `api_task_hypotheses` (function, line 1617) `def api_task_hypotheses(task_id)`
+  - `api_task_capabilities` (function, line 1627) `def api_task_capabilities(task_id)`
+  - `api_task_coverage_frontier` (function, line 1637) `def api_task_coverage_frontier(task_id)`
+  - `_dreamer_context` (function, line 1657) `def _dreamer_context(task_id)`
+  - `api_task_dreamer` (function, line 1666) `def api_task_dreamer(task_id)`
+  - `api_task_dreamer_run` (function, line 1676) `def api_task_dreamer_run(task_id)`
+  - `api_task_dreamer_approve` (function, line 1687) `def api_task_dreamer_approve(task_id)`
+  - `api_task_dreamer_reject` (function, line 1707) `def api_task_dreamer_reject(task_id)`
+  - `api_loop_triggers_set` (function, line 1716) `def api_loop_triggers_set()`
+  - `_enabled_verb_rows` (function, line 1745) `def _enabled_verb_rows(limit)`
+  - `api_catalog` (function, line 1778) `def api_catalog()`
+  - `api_catalog_bind` (function, line 1809) `def api_catalog_bind()`
+  - `_gate` (function, line 499) `def _gate(command)`
+- Depends on: [`core/command_scope.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/command_scope.py), [`core/config.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/config.py), [`core/errors.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/errors.py), [`core/paths.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/paths.py), [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/session_auth.py), [`lazyc2/security/csrf_flow.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/security/csrf_flow.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/__init__.py), [`modules/apt_distil/epochs.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/apt_distil/epochs.py), [`modules/bedrock_gateway.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/bedrock_gateway.py), [`modules/chain_approval.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/chain_approval.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_loop.py), [`modules/lazy_proxy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_proxy.py), [`modules/llm_pool.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/llm_pool.py), [`modules/llm_timeouts.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/llm_timeouts.py), [`modules/local_llm_profile.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/local_llm_profile.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/__init__.py), [`modules/loop/paths.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/paths.py), [`modules/loop/service.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/service.py), [`modules/loop/stores.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/stores.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop_triggers.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_c2_loop_console.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_loop_console.py), [`tests/test_loop_llm_profile_surface.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_loop_llm_profile_surface.py), [`tests/test_loop_service.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_loop_service.py)
 
 ## lazyc2/blueprints/loops.py
 - Doc: Loops blueprint — autonomous loop control API for the dashboard.
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `_generic_loop_error` (function, line 54) `def _generic_loop_error()`
-  - `_loops_start` (function, line 63) `def _loops_start()`
-  - `_loops_list` (function, line 118) `def _loops_list()`
-  - `_loop_log` (function, line 126) `def _loop_log(loop_id)`
-  - `_loop_stop` (function, line 144) `def _loop_stop(loop_id)`
-  - `_default_guard` (function, line 161) `def _default_guard(view, needs_csrf)`
-  - `init_loops_bp` (function, line 182) `def init_loops_bp(limiter, guard)`
-  - `wrapper` (function, line 173) `def wrapper()`
-  - `_limited` (function, line 205) `def _limited(view, limit_string)`
-- Depends on: [`modules/loop_manager.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop_manager.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py)
+  - `_generic_loop_error` (function, line 52) `def _generic_loop_error()`
+  - `_loops_start` (function, line 61) `def _loops_start()`
+  - `_loops_list` (function, line 122) `def _loops_list()`
+  - `_loop_log` (function, line 130) `def _loop_log(loop_id)`
+  - `_loop_stop` (function, line 148) `def _loop_stop(loop_id)`
+  - `_default_guard` (function, line 165) `def _default_guard(view, needs_csrf)`
+  - `init_loops_bp` (function, line 186) `def init_loops_bp(limiter, guard)`
+  - `wrapper` (function, line 177) `def wrapper()`
+  - `_limited` (function, line 210) `def _limited(view, limit_string)`
+- Depends on: [`modules/loop_manager.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop_manager.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py), [`tests/test_c2_loop_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_c2_loop_surfaces.py)
 
 ## lazyc2/blueprints/operations.py
 - Doc: Operations blueprint — tasks, CVEs, notes, and event management.
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `task_detail` (function, line 33) `def task_detail(task_id)`
-  - `get_tasks` (function, line 48) `def get_tasks()`
-  - `tasks` (function, line 57) `def tasks()`
-  - `edit_task` (function, line 66) `def edit_task(task_id)`
-  - `cves` (function, line 92) `def cves()`
-  - `cve_detail` (function, line 117) `def cve_detail(cve_id)`
-  - `edit_cve` (function, line 132) `def edit_cve(cve_id)`
-  - `edit_notes` (function, line 158) `def edit_notes()`
-  - `get_notes` (function, line 173) `def get_notes()`
-  - `view_note` (function, line 182) `def view_note()`
-  - `event_config` (function, line 192) `def event_config()`
-  - `event_config_view` (function, line 198) `def event_config_view()`
-  - `events` (function, line 218) `def events()`
-- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/session_auth.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/extensions/decoy.py), [`lazyc2/extensions/storage.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/extensions/storage.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py)
+  - `task_detail` (function, line 37) `def task_detail(task_id)`
+  - `get_tasks` (function, line 52) `def get_tasks()`
+  - `tasks` (function, line 61) `def tasks()`
+  - `edit_task` (function, line 72) `def edit_task(task_id)`
+  - `cves` (function, line 98) `def cves()`
+  - `cve_detail` (function, line 123) `def cve_detail(cve_id)`
+  - `edit_cve` (function, line 138) `def edit_cve(cve_id)`
+  - `edit_notes` (function, line 164) `def edit_notes()`
+  - `get_notes` (function, line 185) `def get_notes()`
+  - `view_note` (function, line 194) `def view_note()`
+  - `event_config` (function, line 203) `def event_config()`
+  - `event_config_view` (function, line 209) `def event_config_view()`
+  - `events` (function, line 235) `def events()`
+- Depends on: [`lazyc2/blueprints/session_auth.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/session_auth.py), [`lazyc2/extensions/decoy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/decoy.py), [`lazyc2/extensions/storage.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/extensions/storage.py), [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/c2_surfaces.py), [`modules/session_state.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/session_state.py)
+- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazyc2/blueprints/__init__.py)
 
-## lazyc2/blueprints/orchestrator.py
-- Doc: Orchestrator REST + web panel for the LazyOwn C2 dashboard.
-- Layer: presentation
-- Language: py
-- Symbols:
-  - `_error` (function, line 56) `def _error(message, status)`
-  - `_namespaced_path` (function, line 61) `def _namespaced_path(name)`
-  - `_world_snapshot` (function, line 66) `def _world_snapshot()`
-  - `_status_payload` (function, line 86) `def _status_payload()`
-  - `status` (function, line 102) `def status()`
-  - `world` (function, line 109) `def world()`
-  - `verbs` (function, line 123) `def verbs()`
-  - `_read_body_name` (function, line 139) `def _read_body_name()`
-  - `verbs_toggle` (function, line 147) `def verbs_toggle()`
-  - `stages_toggle` (function, line 164) `def stages_toggle()`
-  - `stage_names` (function, line 178) `def stage_names()`
-  - `triggers` (function, line 191) `def triggers()`
-  - `triggers_add` (function, line 200) `def triggers_add()`
-  - `triggers_seed` (function, line 220) `def triggers_seed()`
-  - `triggers_delete` (function, line 229) `def triggers_delete(trigger_id)`
-  - `panel` (function, line 240) `def panel()`
-  - `panel_json` (function, line 260) `def panel_json()`
-- Depends on: [`lazyc2/blueprints/api.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/api.py), [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/__init__.py), [`modules/killchain.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/killchain.py), [`modules/loop_triggers.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/loop_triggers.py), [`modules/orchestrator_config.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/orchestrator_config.py), [`modules/trigger_policy.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/trigger_policy.py), [`modules/verb_catalog.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/verb_catalog.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/world_model.py)
-- Imported by: [`lazyc2/app_factory.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/app_factory.py)
 
-## lazyc2/blueprints/phishing.py
-- Doc: Phishing blueprint for the LazyOwn C2 server.
-- Layer: presentation
-- Language: py
-- Symbols:
-  - `_get_config` (function, line 45) `def _get_config(key, default)`
-  - `create_short_url` (function, line 52) `def create_short_url()`
-  - `track_interaction` (function, line 92) `def track_interaction(short_url)`
-  - `update_short_url` (function, line 129) `def update_short_url(short_url)`
-  - `delete_short_url` (function, line 156) `def delete_short_url(short_url)`
-  - `redirect_to_file` (function, line 174) `def redirect_to_file(short_url)`
-  - `webserver_report` (function, line 197) `def webserver_report(filename)`
-  - `download_files` (function, line 215) `def download_files(filename)`
-- Depends on: [`core/secrets.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/core/secrets.py), [`lazyc2/extensions/short_urls.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/extensions/short_urls.py), [`lazyc2/phishing/paths.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/phishing/paths.py), [`lazyc2/security/auth.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/security/auth.py), [`lazyc2/security/validators.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/security/validators.py), [`modules/security_sanitizers.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/security_sanitizers.py), [`utils.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/utils.py)
-- Imported by: [`lazyc2/blueprints/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/__init__.py)
-
-## lazyc2/blueprints/session_auth.py
-- Doc: Session-based authentication gate for operator dashboard blueprints.
-- Layer: presentation
-- Language: py
-- Symbols:
-  - `require_operator_session` (function, line 20) `def require_operator_session(blueprint, login_endpoint)`
-  - `_guard` (function, line 36) `def _guard()`
-- Imported by: [`lazyc2/blueprints/addons.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/addons.py), [`lazyc2/blueprints/campaign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/campaign.py), [`lazyc2/blueprints/gym.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/gym.py), [`lazyc2/blueprints/lazybox.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/lazybox.py), [`lazyc2/blueprints/loop_api.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/loop_api.py), [`lazyc2/blueprints/loop_console.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/loop_console.py), [`lazyc2/blueprints/operations.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazyc2/blueprints/operations.py), [`tests/test_c2_campaign.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/tests/test_c2_campaign.py)
+Next: [KB_blueprints_p2.md](Agent-KB_blueprints_p2)

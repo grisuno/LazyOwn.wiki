@@ -4,35 +4,49 @@
 - Doc: Service layer.
 - Layer: business_logic
 - Language: py
-- Depends on: [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/services/event_log.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/event_log.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/factory.py), [`lazygui/services/local_backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/local_backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/teamserver_backend.py)
+- Depends on: [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/event_log.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/event_log.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/factory.py), [`lazygui/services/local_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/local_backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/teamserver_backend.py)
 
 ## lazygui/services/backend.py
 - Doc: Backend abstraction.
 - Layer: business_logic
 - Language: py
 - Symbols:
-  - `BackendStatus` (class, line 34) `class BackendStatus(StrEnum)`
-  - `BackendDescriptor` (class, line 45) `class BackendDescriptor`
-  - `Backend` (class, line 53) `class Backend(QObject)`
-  - `__init__` (method, line 82) `def __init__(self, descriptor, parent)`
-  - `descriptor` (method, line 89) `def descriptor(self)`
-  - `status` (method, line 94) `def status(self)`
-  - `_set_status` (method, line 98) `def _set_status(self, new_status)`
-  - `start` (method, line 105) `def start(self)`
-  - `stop` (method, line 109) `def stop(self)`
-  - `send_command` (method, line 113) `def send_command(self, command, target_session)`
-  - `refresh` (method, line 117) `def refresh(self)`
-  - `resize_terminal` (method, line 121) `def resize_terminal(self, columns, rows)`
-  - `feed_terminal_input` (method, line 125) `def feed_terminal_input(self, data)`
-  - `known_sessions` (method, line 129) `def known_sessions(self)`
-  - `known_listeners` (method, line 133) `def known_listeners(self)`
-  - `known_topology` (method, line 137) `def known_topology(self)`
-  - `known_campaigns` (method, line 141) `def known_campaigns(self)`
-  - `request_world_model` (method, line 145) `def request_world_model(self)`
-  - `request_beacon_history` (method, line 155) `def request_beacon_history(self, client_id)`
-  - `request_session_state` (method, line 169) `def request_session_state(self)`
-- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/enum.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/modules/world_model.py)
-- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/app.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/base.py), [`lazygui/panels/campaign_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/campaign_panel.py), [`lazygui/panels/credentials_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/credentials_panel.py), [`lazygui/panels/cve_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/cve_panel.py), [`lazygui/panels/event_log_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/event_log_panel.py), [`lazygui/panels/graph_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/graph_panel.py), [`lazygui/panels/history_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/history_panel.py), [`lazygui/panels/killchain_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/killchain_panel.py), [`lazygui/panels/listeners_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/listeners_panel.py), [`lazygui/panels/marketplace_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/marketplace_panel.py), [`lazygui/panels/sessions_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/sessions_panel.py), [`lazygui/panels/terminal_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/terminal_panel.py), [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/__init__.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/factory.py), [`lazygui/services/local_backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/local_backend.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/teamserver_backend.py), [`lazygui/widgets/beacon_command_modal.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/beacon_command_modal.py), [`lazygui/widgets/status_badge.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/status_badge.py), [`lazygui/windows/main_window.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/windows/main_window.py)
+  - `_local_engine` (function, line 35) `def _local_engine()`
+  - `BackendStatus` (class, line 42) `class BackendStatus(StrEnum)`
+  - `BackendDescriptor` (class, line 53) `class BackendDescriptor`
+  - `Backend` (class, line 61) `class Backend(QObject)`
+  - `__init__` (method, line 98) `def __init__(self, descriptor, parent)`
+  - `descriptor` (method, line 106) `def descriptor(self)`
+  - `status` (method, line 111) `def status(self)`
+  - `_set_status` (method, line 115) `def _set_status(self, new_status)`
+  - `start` (method, line 122) `def start(self)`
+  - `stop` (method, line 126) `def stop(self)`
+  - `send_command` (method, line 130) `def send_command(self, command, target_session)`
+  - `refresh` (method, line 134) `def refresh(self)`
+  - `resize_terminal` (method, line 138) `def resize_terminal(self, columns, rows)`
+  - `feed_terminal_input` (method, line 142) `def feed_terminal_input(self, data)`
+  - `known_sessions` (method, line 146) `def known_sessions(self)`
+  - `known_listeners` (method, line 150) `def known_listeners(self)`
+  - `known_topology` (method, line 154) `def known_topology(self)`
+  - `known_campaigns` (method, line 158) `def known_campaigns(self)`
+  - `request_world_model` (method, line 162) `def request_world_model(self)`
+  - `request_beacon_history` (method, line 172) `def request_beacon_history(self, client_id)`
+  - `request_campaigns` (method, line 186) `def request_campaigns(self)`
+  - `request_loop_tasks` (method, line 190) `def request_loop_tasks(self)`
+  - `request_loop_overview` (method, line 194) `def request_loop_overview(self)`
+  - `control_loop_task` (method, line 198) `def control_loop_task(self, task_id, action)`
+  - `request_loop_skills` (method, line 207) `def request_loop_skills(self)`
+  - `set_loop_skill` (method, line 211) `def set_loop_skill(self, skill_id, enabled)`
+  - `request_loop_config` (method, line 220) `def request_loop_config(self)`
+  - `apply_loop_config` (method, line 230) `def apply_loop_config(self, patch)`
+  - `_log_config_error` (method, line 245) `def _log_config_error(self, exc)`
+  - `request_loop_intel` (method, line 256) `def request_loop_intel(self, task_id)`
+  - `request_loop_signals` (method, line 287) `def request_loop_signals(self, task_id)`
+  - `request_timeline` (method, line 304) `def request_timeline(self, limit)`
+  - `web_base_url` (method, line 312) `def web_base_url(self)`
+  - `request_session_state` (method, line 316) `def request_session_state(self)`
+- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/enum.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py), [`modules/lazy_engine.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_engine.py), [`modules/lazy_loop.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/lazy_loop.py), [`modules/loop/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/__init__.py), [`modules/loop/service.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/loop/service.py), [`modules/world_model.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/world_model.py)
+- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/app.py), [`lazygui/panels/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/base.py), [`lazygui/panels/campaign_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/campaign_panel.py), [`lazygui/panels/credentials_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/credentials_panel.py), [`lazygui/panels/cve_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/cve_panel.py), [`lazygui/panels/event_log_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/event_log_panel.py), [`lazygui/panels/graph_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/graph_panel.py), [`lazygui/panels/history_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/history_panel.py), [`lazygui/panels/killchain_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/killchain_panel.py), [`lazygui/panels/listeners_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/listeners_panel.py), [`lazygui/panels/loops_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/loops_panel.py), [`lazygui/panels/marketplace_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/marketplace_panel.py), [`lazygui/panels/sessions_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/sessions_panel.py), [`lazygui/panels/terminal_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/terminal_panel.py), [`lazygui/panels/timeline_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/timeline_panel.py), [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/__init__.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/factory.py), [`lazygui/services/local_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/local_backend.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/teamserver_backend.py), [`lazygui/widgets/beacon_command_modal.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/beacon_command_modal.py), [`lazygui/widgets/status_badge.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/status_badge.py), [`lazygui/windows/main_window.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/windows/main_window.py), [`tests/test_lazygui_animations.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_lazygui_animations.py), [`tests/test_lazygui_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_lazygui_backend.py), [`tests/test_lazygui_resilience.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_lazygui_resilience.py)
 
 ## lazygui/services/event_log.py
 - Doc: In-memory ring buffer for :class:`EventRecord`.
@@ -46,8 +60,8 @@
   - `extend` (method, line 42) `def extend(self, records)`
   - `clear` (method, line 47) `def clear(self)`
   - `snapshot` (method, line 52) `def snapshot(self, minimum_level)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py)
-- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/app.py), [`lazygui/panels/event_log_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/event_log_panel.py), [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/__init__.py), [`lazygui/widgets/event_log_view.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/event_log_view.py), [`lazygui/windows/main_window.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/windows/main_window.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py)
+- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/app.py), [`lazygui/panels/event_log_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/event_log_panel.py), [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/__init__.py), [`lazygui/widgets/event_log_view.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/event_log_view.py), [`lazygui/windows/main_window.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/windows/main_window.py)
 
 ## lazygui/services/factory.py
 - Doc: Factory for backend instances.
@@ -58,8 +72,8 @@
   - `create_local` (method, line 30) `def create_local(self, parent)`
   - `create_teamserver` (method, line 34) `def create_teamserver(self, credentials, parent)`
   - `create` (method, line 42) `def create(self, kind, parent, credentials)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/config/paths.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/paths.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/services/local_backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/local_backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/teamserver_backend.py)
-- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/app.py), [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/__init__.py), [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/static/js/html2pdf.bundle.min.js)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/config/paths.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/paths.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/local_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/local_backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/teamserver_backend.py)
+- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/app.py), [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/__init__.py), [`static/js/html2pdf.bundle.min.js`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/static/js/html2pdf.bundle.min.js)
 
 ## lazygui/services/local_backend.py
 - Doc: Local backend that runs the LazyOwn cmd2 console on a PTY.
@@ -86,8 +100,8 @@
   - `_reap_child` (method, line 220) `def _reap_child(self)`
   - `_emit_event` (method, line 235) `def _emit_event(self, level, message)`
   - `announce_local_operator` (method, line 249) `def announce_local_operator(self)`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/config/paths.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/paths.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py)
-- Imported by: [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/__init__.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/factory.py)
+- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/config/paths.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/paths.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py)
+- Imported by: [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/__init__.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/factory.py)
 
 ## lazygui/services/models.py
 - Doc: Immutable domain types consumed by the UI.
@@ -106,68 +120,94 @@
   - `DashboardPayload` (class, line 139) `class DashboardPayload`
   - `CampaignSummary` (class, line 151) `class CampaignSummary`
   - `BeaconResult` (class, line 164) `class BeaconResult`
+  - `LoopTask` (class, line 181) `class LoopTask`
+  - `LoopOverview` (class, line 194) `class LoopOverview`
+  - `LoopIntel` (class, line 205) `class LoopIntel`
+  - `LoopSkill` (class, line 217) `class LoopSkill`
+  - `TimelineEvent` (class, line 236) `class TimelineEvent`
   - `numeric` (method, line 34) `def numeric(self)`
   - `now` (method, line 96) `def now(cls, level, source, message)`
   - `empty` (method, line 133) `def empty(cls)`
-- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/cli/commands/enum.py)
-- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/app.py), [`lazygui/panels/campaign_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/campaign_panel.py), [`lazygui/panels/event_log_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/event_log_panel.py), [`lazygui/panels/graph_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/graph_panel.py), [`lazygui/panels/listeners_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/listeners_panel.py), [`lazygui/panels/sessions_panel.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/panels/sessions_panel.py), [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/__init__.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/services/event_log.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/event_log.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/factory.py), [`lazygui/services/local_backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/local_backend.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/teamserver_backend.py), [`lazygui/widgets/beacon_command_modal.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/beacon_command_modal.py), [`lazygui/widgets/event_log_view.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/event_log_view.py), [`lazygui/widgets/graph_view.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/graph_view.py), [`lazygui/widgets/toast.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/widgets/toast.py), [`lazygui/windows/connect_dialog.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/windows/connect_dialog.py), [`lazygui/windows/main_window.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/windows/main_window.py)
+- Depends on: [`cli/commands/enum.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/cli/commands/enum.py)
+- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/app.py), [`lazygui/panels/event_log_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/event_log_panel.py), [`lazygui/panels/graph_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/graph_panel.py), [`lazygui/panels/listeners_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/listeners_panel.py), [`lazygui/panels/loops_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/loops_panel.py), [`lazygui/panels/sessions_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/sessions_panel.py), [`lazygui/panels/timeline_panel.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/panels/timeline_panel.py), [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/__init__.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/event_log.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/event_log.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/factory.py), [`lazygui/services/local_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/local_backend.py), [`lazygui/services/teamserver_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/teamserver_backend.py), [`lazygui/widgets/beacon_command_modal.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/beacon_command_modal.py), [`lazygui/widgets/event_log_view.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/event_log_view.py), [`lazygui/widgets/graph_view.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/graph_view.py), [`lazygui/widgets/toast.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/widgets/toast.py), [`lazygui/windows/connect_dialog.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/windows/connect_dialog.py), [`lazygui/windows/main_window.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/windows/main_window.py), [`tests/test_lazygui_animations.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_lazygui_animations.py), [`tests/test_lazygui_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_lazygui_backend.py), [`tests/test_lazygui_graph_widget.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_lazygui_graph_widget.py), [`tests/test_lazygui_models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_lazygui_models.py), [`tests/test_lazygui_resilience.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_lazygui_resilience.py)
 
 ## lazygui/services/teamserver_backend.py
 - Doc: Teamserver backend with Socket.IO real-time and full HTTP API coverage.
 - Layer: business_logic
 - Language: py
 - Symbols:
-  - `TeamserverCredentials` (class, line 45) `class TeamserverCredentials`
-  - `TeamserverBackend` (class, line 54) `class TeamserverBackend(Backend)`
-  - `__init__` (method, line 57) `def __init__(self, constants, credentials, parent)`
-  - `start` (method, line 88) `def start(self)`
-  - `stop` (method, line 105) `def stop(self)`
-  - `send_command` (method, line 120) `def send_command(self, command, target_session)`
-  - `refresh` (method, line 132) `def refresh(self)`
-  - `_register_poll_failure` (method, line 150) `def _register_poll_failure(self, signature, message)`
-  - `_register_poll_success` (method, line 165) `def _register_poll_success(self)`
-  - `_log_throttled` (method, line 173) `def _log_throttled(self, signature, message)`
-  - `_apply_poll_backoff` (method, line 192) `def _apply_poll_backoff(self)`
-  - `_restore_poll_interval` (method, line 202) `def _restore_poll_interval(self)`
-  - `_set_poll_interval` (method, line 206) `def _set_poll_interval(self, interval_ms)`
-  - `resize_terminal` (method, line 213) `def resize_terminal(self, columns, rows)`
-  - `feed_terminal_input` (method, line 225) `def feed_terminal_input(self, data)`
-  - `known_sessions` (method, line 243) `def known_sessions(self)`
-  - `known_listeners` (method, line 247) `def known_listeners(self)`
-  - `known_topology` (method, line 251) `def known_topology(self)`
-  - `known_campaigns` (method, line 255) `def known_campaigns(self)`
-  - `request_beacon_results` (method, line 259) `def request_beacon_results(self, client_id)`
-  - `request_world_model` (method, line 284) `def request_world_model(self)`
-  - `request_beacon_history` (method, line 301) `def request_beacon_history(self, client_id)`
-  - `_poll_beacon_results` (method, line 319) `def _poll_beacon_results(self)`
-  - `_establish_flask_session` (method, line 362) `def _establish_flask_session(self)`
-  - `_build_http_session` (method, line 382) `def _build_http_session(self)`
-  - `_build_url` (method, line 392) `def _build_url(self, path)`
-  - `_http_get_json` (method, line 398) `def _http_get_json(self, path)`
-  - `_http_post_form` (method, line 412) `def _http_post_form(self, path, payload)`
-  - `_post_session_command` (method, line 432) `def _post_session_command(self, command, client_id)`
-  - `_send_command_via_pty` (method, line 443) `def _send_command_via_pty(self, command)`
-  - `_dispatch_terminal_lines` (method, line 467) `def _dispatch_terminal_lines(self, data)`
-  - `_refresh_topology` (method, line 475) `def _refresh_topology(self)`
-  - `_refresh_dashboard` (method, line 485) `def _refresh_dashboard(self)`
-  - `_install_http_polling` (method, line 513) `def _install_http_polling(self)`
-  - `_start_socketio` (method, line 532) `def _start_socketio(self)`
-  - `_stop_socketio` (method, line 628) `def _stop_socketio(self)`
-  - `_update_from_payload` (method, line 638) `def _update_from_payload(self, payload)`
-  - `_update_sessions` (method, line 645) `def _update_sessions(self, payload)`
-  - `_update_listeners` (method, line 685) `def _update_listeners(self, payload)`
-  - `_update_operator` (method, line 716) `def _update_operator(self, payload)`
-  - `_parse_graph_nodes` (method, line 729) `def _parse_graph_nodes(self, payload)`
-  - `_parse_graph_edges` (method, line 753) `def _parse_graph_edges(self, payload)`
-  - `_build_topology_from_payload` (method, line 772) `def _build_topology_from_payload(self, payload)`
-  - `_emit_event` (method, line 888) `def _emit_event(self, level, message)`
-  - `_connect_sio` (function, line 533) `def _connect_sio()`
-  - `_on_pty_connect` (function, line 569) `def _on_pty_connect()`
-  - `_on_pty_output` (function, line 573) `def _on_pty_output(data)`
-  - `_on_terminal_connect` (function, line 579) `def _on_terminal_connect()`
-  - `_on_terminal_response` (function, line 583) `def _on_terminal_response(data)`
-  - `_on_output` (function, line 589) `def _on_output(data)`
-  - `_on_connect` (function, line 595) `def _on_connect()`
-  - `_on_disconnect` (function, line 599) `def _on_disconnect()`
-- Depends on: [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/config/constants.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/models.py)
-- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/app.py), [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/__init__.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/services/factory.py), [`lazygui/windows/connect_dialog.py`](https://github.com/grisuno/LazyOwn/blob/6aa4841f37c726f1c1b91ba57a23788548530bcc/lazygui/windows/connect_dialog.py)
+  - `TeamserverCredentials` (class, line 52) `class TeamserverCredentials`
+  - `TeamserverBackend` (class, line 61) `class TeamserverBackend(Backend)`
+  - `__init__` (method, line 64) `def __init__(self, constants, credentials, parent)`
+  - `start` (method, line 107) `def start(self)`
+  - `stop` (method, line 123) `def stop(self)`
+  - `send_command` (method, line 137) `def send_command(self, command, target_session)`
+  - `refresh` (method, line 149) `def refresh(self)`
+  - `_register_poll_failure` (method, line 167) `def _register_poll_failure(self, signature, message)`
+  - `_register_poll_success` (method, line 182) `def _register_poll_success(self)`
+  - `_log_throttled` (method, line 190) `def _log_throttled(self, signature, message)`
+  - `_apply_poll_backoff` (method, line 209) `def _apply_poll_backoff(self)`
+  - `_restore_poll_interval` (method, line 218) `def _restore_poll_interval(self)`
+  - `resize_terminal` (method, line 222) `def resize_terminal(self, columns, rows)`
+  - `feed_terminal_input` (method, line 234) `def feed_terminal_input(self, data)`
+  - `known_sessions` (method, line 252) `def known_sessions(self)`
+  - `known_listeners` (method, line 256) `def known_listeners(self)`
+  - `known_topology` (method, line 260) `def known_topology(self)`
+  - `known_campaigns` (method, line 264) `def known_campaigns(self)`
+  - `request_beacon_results` (method, line 268) `def request_beacon_results(self, client_id)`
+  - `request_world_model` (method, line 293) `def request_world_model(self)`
+  - `request_beacon_history` (method, line 310) `def request_beacon_history(self, client_id)`
+  - `_poll_beacon_results` (method, line 328) `def _poll_beacon_results(self)`
+  - `_establish_flask_session` (method, line 371) `def _establish_flask_session(self)`
+  - `_exchange_session_token` (method, line 400) `def _exchange_session_token(self)`
+  - `_build_http_session` (method, line 434) `def _build_http_session(self)`
+  - `_build_url` (method, line 449) `def _build_url(self, path)`
+  - `_http_get_json` (method, line 455) `def _http_get_json(self, path)`
+  - `_http_post_json` (method, line 477) `def _http_post_json(self, path, payload)`
+  - `_http_post_form` (method, line 499) `def _http_post_form(self, path, payload)`
+  - `_handle_unauthorized` (method, line 529) `def _handle_unauthorized(self)`
+  - `_renew_session` (method, line 565) `def _renew_session(self)`
+  - `_project_root` (method, line 581) `def _project_root(self)`
+  - `_post_session_command` (method, line 587) `def _post_session_command(self, command, client_id)`
+  - `_send_command_via_pty` (method, line 598) `def _send_command_via_pty(self, command)`
+  - `_run_command_via_http` (method, line 620) `def _run_command_via_http(self, command)`
+  - `_run_command_via_http_now` (method, line 633) `def _run_command_via_http_now(self, command)`
+  - `_dispatch_terminal_lines` (method, line 648) `def _dispatch_terminal_lines(self, data)`
+  - `_refresh_topology` (method, line 656) `def _refresh_topology(self)`
+  - `_refresh_dashboard` (method, line 666) `def _refresh_dashboard(self)`
+  - `_poll_loops` (method, line 694) `def _poll_loops(self)`
+  - `request_campaigns` (method, line 703) `def request_campaigns(self)`
+  - `request_loop_tasks` (method, line 716) `def request_loop_tasks(self)`
+  - `request_loop_overview` (method, line 740) `def request_loop_overview(self)`
+  - `control_loop_task` (method, line 759) `def control_loop_task(self, task_id, action)`
+  - `request_loop_skills` (method, line 778) `def request_loop_skills(self)`
+  - `set_loop_skill` (method, line 808) `def set_loop_skill(self, skill_id, enabled)`
+  - `request_loop_signals` (method, line 823) `def request_loop_signals(self, task_id)`
+  - `request_loop_intel` (method, line 841) `def request_loop_intel(self, task_id)`
+  - `request_loop_config` (method, line 870) `def request_loop_config(self)`
+  - `apply_loop_config` (method, line 883) `def apply_loop_config(self, patch)`
+  - `request_timeline` (method, line 900) `def request_timeline(self, limit)`
+  - `web_base_url` (method, line 927) `def web_base_url(self)`
+  - `_poll_loop` (method, line 933) `def _poll_loop(self)`
+  - `_start_socketio` (method, line 968) `def _start_socketio(self)`
+  - `_local_cert_path` (method, line 1092) `def _local_cert_path(self)`
+  - `_stop_socketio` (method, line 1110) `def _stop_socketio(self)`
+  - `_update_from_payload` (method, line 1121) `def _update_from_payload(self, payload)`
+  - `_update_sessions` (method, line 1128) `def _update_sessions(self, payload)`
+  - `_update_listeners` (method, line 1168) `def _update_listeners(self, payload)`
+  - `_update_operator` (method, line 1199) `def _update_operator(self, payload)`
+  - `_parse_graph_nodes` (method, line 1212) `def _parse_graph_nodes(self, payload)`
+  - `_parse_graph_edges` (method, line 1236) `def _parse_graph_edges(self, payload)`
+  - `_build_topology_from_payload` (method, line 1255) `def _build_topology_from_payload(self, payload)`
+  - `_emit_event` (method, line 1371) `def _emit_event(self, level, message)`
+  - `_register_handlers` (function, line 978) `def _register_handlers(client)`
+  - `_connect_sio` (function, line 1017) `def _connect_sio()`
+  - `_on_pty_connect` (function, line 984) `def _on_pty_connect()`
+  - `_on_pty_output` (function, line 988) `def _on_pty_output(data)`
+  - `_on_terminal_connect` (function, line 994) `def _on_terminal_connect()`
+  - `_on_terminal_response` (function, line 998) `def _on_terminal_response(data)`
+  - `_on_output` (function, line 1004) `def _on_output(data)`
+  - `_on_connect` (function, line 1010) `def _on_connect()`
+  - `_on_disconnect` (function, line 1014) `def _on_disconnect()`
+- Depends on: [`lazygui/config/c2_endpoint.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/c2_endpoint.py), [`lazygui/config/constants.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/config/constants.py), [`lazygui/services/backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/backend.py), [`lazygui/services/models.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/models.py)
+- Imported by: [`lazygui/app.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/app.py), [`lazygui/services/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/__init__.py), [`lazygui/services/factory.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/services/factory.py), [`lazygui/windows/connect_dialog.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/lazygui/windows/connect_dialog.py), [`tests/test_lazygui_backend.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_lazygui_backend.py), [`tests/test_lazygui_resilience.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/tests/test_lazygui_resilience.py)
