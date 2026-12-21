@@ -22,13 +22,13 @@ Editing these files can break the listed number of dependents. Run their tests a
 - [`modules/__init__.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/__init__.py) -- 50 direct, 342 total dependents
 - [`modules/shell_session_store.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/shell_session_store.py) -- 2 direct, 226 total dependents
 - [`modules/atomic_exploit/session_manager.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/atomic_exploit/session_manager.py) -- 7 direct, 223 total dependents
-- [`modules/selection/base.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/selection/base.py) -- 42 direct, 222 total dependents
+- [`skills/lazyown_policy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/skills/lazyown_policy.py) -- 9 direct, 221 total dependents
+- [`modules/verb_capabilities.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/verb_capabilities.py) -- 4 direct, 220 total dependents
+- [`core/tls.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/tls.py) -- 1 direct, 219 total dependents
 - [`modules/nmap_fingerprint.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/nmap_fingerprint.py) -- 6 direct, 219 total dependents
-- [`core/host_policy.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/host_policy.py) -- 12 direct, 218 total dependents
-- [`modules/c2_surfaces.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/c2_surfaces.py) -- 5 direct, 218 total dependents
-- [`core/tls.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/tls.py) -- 1 direct, 213 total dependents
+- [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/hardening.py) -- 38 direct, 218 total dependents
 - [`core/command_scope.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/command_scope.py) -- 9 direct, 212 total dependents
-- [`core/hardening.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/core/hardening.py) -- 38 direct, 212 total dependents
+- [`modules/intercept.py`](https://github.com/grisuno/LazyOwn/blob/81b98acd7bfb6b6c658630f9ba6a787abc55af43/modules/intercept.py) -- 8 direct, 208 total dependents
 
 ## Hotspots (complexity + centrality)
 

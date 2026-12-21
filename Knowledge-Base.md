@@ -603,7 +603,7 @@ Files ranked by composite score for the current query context. The ranking combi
 | 9 | `paths.py` | 0.2001 | 0.0000 | 0.0007 | 0.00 | 2.00 |
 | 10 | `strict_yaml.py` | 0.2001 | 0.0000 | 0.0005 | 0.00 | 2.00 |
 
-**Query anchors:** tests/test_session_index.py, tests/test_gitignore_contract.py, tests/test_packaging.py, skills/claude_md_orchestrator/orchestrator.py, modules/macos_payloads.py, tests/test_guard_rules.py, tests/test_single_implementation.py, tests/test_loop_intercept_rules.py (+6 more)
+**Query anchors:** tests/test_loop_destructive.py, modules/beacon_mutation/detection.py, skills/claude_md_orchestrator/orchestrator.py, tests/test_layer_architecture.py, tests/test_hash_cracker.py, tests/test_session_index.py, tests/test_single_implementation.py, tests/test_addon_creator.py (+6 more)
 
 **Top result justification paths:**
 
@@ -1230,42 +1230,42 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
   Path: banner_config.py
 - `banner_config.py` imports `subprocess` (1 hop to `engagement_hooks.py`) [high]
   Path: banner_config.py -> engagement_hooks.py
+- `banner_config.py` imports `subprocess` (1 hop to `safe_exec.py`) [high]
+  Path: banner_config.py -> safe_exec.py
 - `banner_config.py` imports `subprocess` (1 hop to `parsers.py`) [high]
   Path: banner_config.py -> parsers.py
 - `banner_config.py` imports `subprocess` (1 hop to `cli_auth.py`) [high]
   Path: banner_config.py -> cli_auth.py
-- `banner_config.py` imports `subprocess` (1 hop to `safe_exec.py`) [high]
-  Path: banner_config.py -> safe_exec.py
+- `banner_config.py` imports `subprocess` (2 hops to `engagement_state.py`) [high]
+  Path: banner_config.py -> engagement_hooks.py -> engagement_state.py
+- `banner_config.py` imports `subprocess` (2 hops to `config.py`) [high]
+  Path: banner_config.py -> engagement_hooks.py -> config.py
 - `banner_config.py` imports `subprocess` (2 hops to `palette.py`) [high]
   Path: banner_config.py -> engagement_hooks.py -> palette.py
 - `banner_config.py` imports `subprocess` (2 hops to `lazy_rbac.py`) [high]
   Path: banner_config.py -> engagement_hooks.py -> lazy_rbac.py
-- `banner_config.py` imports `subprocess` (2 hops to `config.py`) [high]
-  Path: banner_config.py -> engagement_hooks.py -> config.py
-- `banner_config.py` imports `subprocess` (2 hops to `engagement_state.py`) [high]
-  Path: banner_config.py -> engagement_hooks.py -> engagement_state.py
 - `banner_config.py` imports `subprocess` (2 hops to `__init__.py`) [high]
   Path: banner_config.py -> cli_auth.py -> __init__.py
 - `banner_config.py` imports `subprocess` (2 hops to `secrets.py`) [high]
   Path: banner_config.py -> cli_auth.py -> secrets.py
-- `banner_config.py` imports `subprocess` (3 hops to `enum.py`) [high]
-  Path: banner_config.py -> engagement_hooks.py -> lazy_rbac.py -> enum.py
-- `banner_config.py` imports `subprocess` (3 hops to `paths.py`) [high]
-  Path: banner_config.py -> engagement_hooks.py -> lazy_rbac.py -> paths.py
 - `banner_config.py` imports `subprocess` (3 hops to `credential_vault.py`) [high]
   Path: banner_config.py -> engagement_hooks.py -> config.py -> credential_vault.py
 - `banner_config.py` imports `subprocess` (3 hops to `payload_schema.py`) [high]
   Path: banner_config.py -> engagement_hooks.py -> config.py -> payload_schema.py
-- `banner_config.py` imports `subprocess` (3 hops to `network.py`) [high]
-  Path: banner_config.py -> cli_auth.py -> __init__.py -> network.py
-- `banner_config.py` imports `subprocess` (3 hops to `errors.py`) [high]
-  Path: banner_config.py -> cli_auth.py -> __init__.py -> errors.py
-- `banner_config.py` imports `subprocess` (3 hops to `dependencies.py`) [high]
-  Path: banner_config.py -> cli_auth.py -> __init__.py -> dependencies.py
+- `banner_config.py` imports `subprocess` (3 hops to `paths.py`) [high]
+  Path: banner_config.py -> engagement_hooks.py -> lazy_rbac.py -> paths.py
+- `banner_config.py` imports `subprocess` (3 hops to `enum.py`) [high]
+  Path: banner_config.py -> engagement_hooks.py -> lazy_rbac.py -> enum.py
+- `banner_config.py` imports `subprocess` (3 hops to `console.py`) [high]
+  Path: banner_config.py -> cli_auth.py -> __init__.py -> console.py
+- `banner_config.py` imports `subprocess` (3 hops to `process.py`) [high]
+  Path: banner_config.py -> cli_auth.py -> __init__.py -> process.py
 - `banner_config.py` imports `subprocess` (3 hops to `validators.py`) [high]
   Path: banner_config.py -> cli_auth.py -> __init__.py -> validators.py
-- `banner_config.py` imports `subprocess` (3 hops to `crypto.py`) [high]
-  Path: banner_config.py -> cli_auth.py -> __init__.py -> crypto.py
+- `banner_config.py` imports `subprocess` (3 hops to `dependencies.py`) [high]
+  Path: banner_config.py -> cli_auth.py -> __init__.py -> dependencies.py
+- `banner_config.py` imports `subprocess` (3 hops to `errors.py`) [high]
+  Path: banner_config.py -> cli_auth.py -> __init__.py -> errors.py
 
 ---
 
@@ -1471,18 +1471,18 @@ Files sorted by how many other files would be affected if they changed. High-imp
 | `__init__.py` | 50 | 0 | 342 |
 | `shell_session_store.py` | 2 | 50 | 226 |
 | `session_manager.py` | 7 | 50 | 223 |
-| `base.py` | 42 | 50 | 222 |
+| `lazyown_policy.py` | 9 | 50 | 221 |
+| `verb_capabilities.py` | 4 | 50 | 220 |
+| `tls.py` | 1 | 50 | 219 |
 | `nmap_fingerprint.py` | 6 | 50 | 219 |
-| `host_policy.py` | 12 | 50 | 218 |
-| `c2_surfaces.py` | 5 | 50 | 218 |
-| `tls.py` | 1 | 50 | 213 |
+| `hardening.py` | 38 | 50 | 218 |
 | `command_scope.py` | 9 | 50 | 212 |
-| `hardening.py` | 38 | 50 | 212 |
-| `evidence.py` | 4 | 50 | 211 |
-| `verb_capabilities.py` | 4 | 50 | 211 |
-| `lesson_ingestor.py` | 5 | 50 | 208 |
-| `executor.py` | 3 | 50 | 206 |
-| `custom_tools.py` | 5 | 50 | 205 |
+| `intercept.py` | 8 | 50 | 208 |
+| `lazy_hebb.py` | 5 | 50 | 207 |
+| `findings.py` | 7 | 50 | 206 |
+| `ai_exploit_chain.py` | 4 | 50 | 205 |
+| `lazy_deviations.py` | 6 | 50 | 202 |
+| `errors.py` | 3 | 50 | 202 |
 
 ---
 
